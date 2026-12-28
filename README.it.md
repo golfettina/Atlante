@@ -4,9 +4,7 @@
 
 <img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: animazioni 3D originali di distensioni su panca, alzate laterali e leg extension; 22 esercizi disponibili, oltre 900 previsti, MP4 gratuiti">
 
-<a href="https://golfettina.github.io/Atlante/?lang=it"><img src="docs/assets/website-button-it.svg" width="370" alt="APRI IL SITO ATLANTE"></a>
-
-**[Esplora la libreria e scarica i video gratuiti ↗](https://golfettina.github.io/Atlante/?lang=it)**
+<a href="https://golfettina.github.io/Atlante/?lang=it"><img src="docs/assets/website-button-it.svg" width="370" alt="Apri il sito Atlante"></a>
 
 # Atlante
 
@@ -14,7 +12,7 @@
 
 Video Full HD gratuiti · gruppi muscolari evidenziati · sorgenti Blender modificabili facoltativi
 
-[Esplora la libreria](https://golfettina.github.io/Atlante/?lang=it#gallery) · [Guida per sviluppatori](https://golfettina.github.io/Atlante/developers/it/) · [Catalogo JSON in italiano](locales/it/catalog.json) · [Scarica i video](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-it.zip)
+[Guida per sviluppatori](https://golfettina.github.io/Atlante/developers/it/) · [Catalogo JSON in italiano](locales/it/catalog.json) · [Scarica i video](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-it.zip)
 
 **IN SVILUPPO** · **22 esercizi disponibili** · oltre 900 previsti · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 

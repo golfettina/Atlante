@@ -4,9 +4,7 @@
 
 <img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: animaciones 3D originales de press de banca, elevaciones laterales y extensiones de piernas; 22 ejercicios disponibles, más de 900 previstos, MP4 gratuitos">
 
-<a href="https://golfettina.github.io/Atlante/?lang=es"><img src="docs/assets/website-button-es.svg" width="370" alt="ABRIR EL SITIO ATLANTE"></a>
-
-**[Explora la biblioteca y descarga los vídeos gratuitos ↗](https://golfettina.github.io/Atlante/?lang=es)**
+<a href="https://golfettina.github.io/Atlante/?lang=es"><img src="docs/assets/website-button-es.svg" width="370" alt="Visita el sitio Atlante"></a>
 
 # Atlante
 
@@ -14,7 +12,7 @@
 
 Vídeos Full HD gratuitos · grupos musculares resaltados · archivos fuente editables de Blender opcionales
 
-[Explora la biblioteca](https://golfettina.github.io/Atlante/?lang=es#gallery) · [Guía para desarrolladores](https://golfettina.github.io/Atlante/developers/es/) · [Catálogo JSON en español](locales/es/catalog.json) · [Descarga los vídeos](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-es.zip)
+[Guía para desarrolladores](https://golfettina.github.io/Atlante/developers/es/) · [Catálogo JSON en español](locales/es/catalog.json) · [Descarga los vídeos](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-es.zip)
 
 **EN DESARROLLO** · **22 ejercicios disponibles** · más de 900 previstos · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 

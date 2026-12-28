@@ -4,9 +4,7 @@
 
 <img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: original 3D exercise animations showing dumbbell bench press, lateral raise and leg extension; 22 available, 900+ roadmap, free MP4s">
 
-<a href="https://golfettina.github.io/Atlante/?lang=en"><img src="docs/assets/website-button-en.svg" width="370" alt="OPEN ATLANTE WEBSITE"></a>
-
-**[Explore the exercise library and download free videos ↗](https://golfettina.github.io/Atlante/?lang=en)**
+<a href="https://golfettina.github.io/Atlante/?lang=en"><img src="docs/assets/website-button-en.svg" width="370" alt="Visit Atlante website"></a>
 
 # Atlante
 
@@ -14,7 +12,7 @@
 
 Free full-HD video · highlighted muscle groups · optional editable Blender sources
 
-[Interactive exercise gallery](https://golfettina.github.io/Atlante/) · [Developer guide](https://golfettina.github.io/Atlante/developers/) · [Free videos](#exercise-library) · [Download collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2) · [Catalog JSON](catalog.json)
+[Developer guide](https://golfettina.github.io/Atlante/developers/) · [Free videos](#exercise-library) · [Download collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2) · [Catalog JSON](catalog.json)
 
 **WORK IN PROGRESS** · **22 exercises available** · 900+ exercise roadmap · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
