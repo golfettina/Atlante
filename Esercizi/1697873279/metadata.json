@@ -1,0 +1,62 @@
+{
+  "id": 1697873279,
+  "slug": "standing-dumbbell-lateral-raise",
+  "name": "Dumbbell lateral raise",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Trapezius",
+    "Serratus"
+  ],
+  "video": "Esercizi/1697873279/1697873279.mp4",
+  "thumbnail": "Esercizi/1697873279/1697873279.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.533,
+  "frames": 256,
+  "sha256": "15b1dbe5f2599c1605fb6c72819d4bdbcab3141a1981d0f318ba47bcafe93131",
+  "description": "A standing dumbbell raise to the sides.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/zXyYr"
+  },
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "tutorial": [
+    "Stand upright holding dumbbells at your sides with slightly bent elbows.",
+    "Lift the arms sideways toward shoulder height without shrugging or swinging.",
+    "Lower the weights smoothly, maintaining a comfortable range."
+  ],
+  "movement_pattern": [
+    "Isolation"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "1697873279",
+    "slug": "standing-dumbbell-lateral-raise",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1697873279"
+  },
+  "metadata_file": "Esercizi/1697873279/metadata.json",
+  "primary_muscle_details": [
+    "Lateral deltoids"
+  ],
+  "secondary_muscle_details": [
+    "Supraspinatus",
+    "Upper trapezius",
+    "Serratus anterior"
+  ],
+  "movement_detail": "Shoulder abduction"
+}

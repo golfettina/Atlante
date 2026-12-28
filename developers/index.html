@@ -1,0 +1,148 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Atlante — Developer guide</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="guide.css"></head><body><main><nav><a class="brand" href="../">ATLANTE<span>.</span></a><div class="navlinks"><div class="langnav" aria-label="Language"><a href="./" aria-current="page">EN</a><a href="it/">IT</a><a href="es/">ES</a></div><a href="../?lang=en#gallery">Exercise library</a><a href="https://github.com/golfettina/Atlante">GitHub ↗</a></div></nav><header class="devhero"><div class="eyebrow"><i></i> DEVELOPER GUIDE · SDK v0.3.0</div><h1>Build with<br>Atlante<span>.</span></h1><p>Everything you need to bring original exercise videos, muscles, equipment and tutorials into your app. Free and open, no API key.</p><div class="hero-actions"><a class="button primary" href="../sdk/web/example.html">Live example ↗</a><a class="button secondary" href="../catalog.json">Catalog JSON ↗</a></div></header><div class="guide-grid"><aside aria-label="On this page"><p class="eyebrow">ON THIS PAGE</p><a href="#start">Overview</a><a href="#web">Web & React</a><a href="#ios">iOS / macOS</a><a href="#android">Android</a><a href="#data">JSON data</a><a href="#offline">Offline</a><a href="#errors">Troubleshooting</a><a href="#license">Attribution</a></aside><div class="guide-content"><section id="start"><span class="eyebrow">01 / START HERE</span><h2>Choose your integration</h2><p>Atlante plays pre-rendered 1080p MP4s; it does not draw a real-time 3D model. There is no API key or account. Pick one video or use the catalog to search by muscle and equipment.</p><div class="platforms"><a href="#web"><strong>Web</strong><small>Plain HTML, JS, React</small></a><a href="#ios"><strong>iOS / macOS</strong><small>Swift Package · iOS 15+</small></a><a href="#android"><strong>Android</strong><small>Kotlin source · API 23+</small></a><a href="#data"><strong>Data API</strong><small>JSON · offline · Python</small></a></div><p><a class="button primary" href="../sdk/web/example.html">Try the working video example ↗</a></p></section>
+<section id="web"><span class="eyebrow">02 / WEB</span><h2>Embed in a website</h2><p>Save this as <code>index.html</code>. Serve it via HTTP(S), such as <code>python3 -m http.server 8000</code> in its folder. Open localhost:8000. This example uses the pinned catalog and module, then looks up exercise 1619892959.</p><div class="codebox"><div class="codehead"><span>HTML + JavaScript</span><button type="button" class="copy">Copy code</button></div><pre><code>&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;video id=&quot;exercise&quot; style=&quot;width:100%;max-width:680px;aspect-ratio:16/9&quot;&gt;&lt;/video&gt;
+&lt;p id=&quot;status&quot; role=&quot;status&quot;&gt;Loading…&lt;/p&gt;
+&lt;script type=&quot;module&quot;&gt;
+import { ExerciseLibrary, ExercisePlayer }
+  from &#x27;https://cdn.jsdelivr.net/gh/golfettina/Atlante@v0.3.0/sdk/web/atlante.mjs&#x27;;
+try {
+  const library = await ExerciseLibrary.load(
+    &#x27;https://cdn.jsdelivr.net/gh/golfettina/Atlante@v0.3.2/catalog.json&#x27;
+  );
+  const player = new ExercisePlayer(document.querySelector(&#x27;#exercise&#x27;), library);
+  const exercise = player.load(1619892959);
+  player.speed = 0.75;
+  document.querySelector(&#x27;#status&#x27;).textContent = exercise.name;
+  window.addEventListener(&#x27;pagehide&#x27;, () =&gt; player.dispose(), {once:true});
+} catch(error) {
+  document.querySelector(&#x27;#status&#x27;).textContent = error.message;
+}
+&lt;/script&gt;</code></pre></div><h3>Search and display exercise details</h3><p>Values within a filter are alternatives (OR), while different filters are combined (AND). IDs and slugs identify exact movements; an empty secondary list means no secondary muscles are listed.</p><div class="codebox"><div class="codehead"><span>JavaScript</span><button type="button" class="copy">Copy code</button></div><pre><code>const chest = library.filter({
+  primary: [&#x27;Chest&#x27;],
+  equipment: [&#x27;Dumbbells&#x27;, &#x27;Barbell&#x27;]
+});
+const triceps = library.filter({ secondary: [&#x27;Triceps&#x27;] });
+const results = library.filter({ query: &#x27;leg&#x27;, equipment: [&#x27;Machine&#x27;] });
+const e = library.get(&#x27;dumbbell-flat-bench-press&#x27;);
+console.log(e.primary_muscles, e.secondary_muscles, e.equipment, e.tutorial);
+console.log(library.videoURL(e), library.metadataURL(e));</code></pre></div><h3>React integration</h3><p>In an existing React app, create this component. The effect aborts pending requests and releases the video on unmount or ID changes. If your bundler blocks URL imports, download the pinned module into your app and import it locally.</p><div class="codebox"><div class="codehead"><span>React / JSX</span><button type="button" class="copy">Copy code</button></div><pre><code>import { useEffect, useRef, useState } from &#x27;react&#x27;;
+import { ExerciseLibrary, ExercisePlayer }
+  from &#x27;./atlante.mjs&#x27;;
+
+export default function AtlanteExercise({ id = 1619892959 }) {
+  const video = useRef(null);
+  const [exercise, setExercise] = useState(null);
+  const [error, setError] = useState(&#x27;&#x27;);
+  useEffect(() =&gt; {
+    const controller = new AbortController();
+    let player;
+    setError(&#x27;&#x27;); setExercise(null);
+    ExerciseLibrary.load(
+      &#x27;https://cdn.jsdelivr.net/gh/golfettina/Atlante@v0.3.2/catalog.json&#x27;,
+      { signal: controller.signal }
+    ).then(library =&gt; {
+      if (controller.signal.aborted) return;
+      player = new ExercisePlayer(video.current, library);
+      setExercise(player.load(id));
+    }).catch(err =&gt; {
+      if (!controller.signal.aborted) setError(err.message);
+    });
+    return () =&gt; { controller.abort(); player?.dispose(); };
+  }, [id]);
+  return &lt;section&gt;
+    &lt;video ref={video} style={{width:&#x27;100%&#x27;, aspectRatio:&#x27;16/9&#x27;}} /&gt;
+    &lt;p role=&quot;status&quot;&gt;{error || exercise?.name || &#x27;Loading…&#x27;}&lt;/p&gt;
+    {exercise &amp;&amp; &lt;ol&gt;{exercise.tutorial.map(step =&gt; &lt;li key={step}&gt;{step}&lt;/li&gt;)}&lt;/ol&gt;}
+  &lt;/section&gt;;
+}</code></pre></div><p>Download <a href="https://cdn.jsdelivr.net/gh/golfettina/Atlante@v0.3.0/sdk/web/atlante.mjs">atlante.mjs</a> into the component folder before building. Use <code>&lt;AtlanteExercise id={1619892959} /&gt;</code>.</p></section><section id="ios"><span class="eyebrow">03 / APPLE</span><h2>Integrate on iOS and macOS</h2><ol><li>Open your project in Xcode and choose File → Add Package Dependencies.</li><li>Enter the repository URL below and choose version 0.3.0 or a compatible later version.</li><li>Add the AtlanteKit product to your target. Minimum deployment: iOS 15, macOS 12.</li><li>Replace a SwiftUI view with the example below. Run the app and tap Play.</li></ol><div class="codebox"><div class="codehead"><span>Swift Package URL</span><button type="button" class="copy">Copy code</button></div><pre><code>https://github.com/golfettina/Atlante.git</code></pre></div><div class="codebox"><div class="codehead"><span>SwiftUI</span><button type="button" class="copy">Copy code</button></div><pre><code>import AtlanteKit
+import SwiftUI
+
+struct ContentView: View {
+    @State private var library: ExerciseLibrary?
+    @State private var error: String?
+    var body: some View {
+        Group {
+            if let library, let exercise = library.exercise(id: 1619892959) {
+                ExercisePlayer(exercise, library: library)
+                Text(exercise.name)
+            } else if let error {
+                Text(error)
+            } else {
+                ProgressView()
+            }
+        }
+        .task {
+            do {
+                library = try await ExerciseLibrary.load(from: URL(
+                    string: &quot;https://cdn.jsdelivr.net/gh/golfettina/Atlante@v0.3.2/catalog.json&quot;
+                )!)
+            } catch { self.error = error.localizedDescription }
+        }
+    }
+}</code></pre></div><h3>Use metadata, filters and offline files</h3><div class="codebox"><div class="codehead"><span>Swift</span><button type="button" class="copy">Copy code</button></div><pre><code>let chest = library.filter(primary: [&quot;Chest&quot;], equipment: [&quot;Dumbbells&quot;])
+let e = library.exercise(slug: &quot;dumbbell-flat-bench-press&quot;)
+if let e {
+    print(e.primaryMuscles, e.secondaryMuscles, e.tutorial)
+    print(library.videoURL(for: e))
+}
+// Bundle folder reference: atlante/catalog.json + atlante/Esercizi/
+if let local = Bundle.main.url(forResource: &quot;catalog&quot;, withExtension: &quot;json&quot;, subdirectory: &quot;atlante&quot;) {
+    let offline = try await ExerciseLibrary.load(from: local)
+    print(offline.exercises.count)
+}</code></pre></div><p>For custom playback, use <code>ExercisePlayback</code> with its AVQueuePlayer and playback methods. The package compiled for iOS Simulator and passed macOS tests; physical-device playback is not yet verified.</p></section><section id="android"><span class="eyebrow">04 / ANDROID</span><h2>Integrate in a Kotlin app</h2><p>The compiled AAR and Kotlin source are available. Runtime requires Android API 23+. Gradle 8.9 / SDK 35 compilation and JVM unit test passed; physical-device playback is not yet verified.</p><h3>Quick setup with the AAR</h3><p><a class="button primary" href="https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-Android-0.3.0.aar">Download the compiled AAR ↓</a></p><p>Place it in your app’s <code>libs/</code> folder, then add this dependency in <code>app/build.gradle.kts</code> and sync Gradle.</p><div class="codebox"><div class="codehead"><span>Gradle Kotlin DSL</span><button type="button" class="copy">Copy code</button></div><pre><code>dependencies {
+    implementation(files(&quot;libs/Atlante-Android-0.3.0.aar&quot;))
+}</code></pre></div><h3>Alternatively: build from source</h3><ol><li>Download source for <a href="https://github.com/golfettina/Atlante/tree/v0.3.0/android">v0.3.0</a>. Copy <code>android/player</code> into your project as <code>atlante-player</code>.</li><li>Add compatible Android and Kotlin plugin versions in your root Gradle configuration (reference uses AGP 8.7.3 and Kotlin 2.0.21).</li><li>Include the module and add the dependency below. Sync Gradle.</li></ol><div class="codebox"><div class="codehead"><span>Gradle Kotlin DSL</span><button type="button" class="copy">Copy code</button></div><pre><code>// settings.gradle.kts
+include(&quot;:atlante-player&quot;)
+
+// app/build.gradle.kts
+dependencies {
+    implementation(project(&quot;:atlante-player&quot;))
+}</code></pre></div><div class="codebox"><div class="codehead"><span>Kotlin / Activity</span><button type="button" class="copy">Copy code</button></div><pre><code>import io.github.golfettina.atlante.ExerciseLibrary
+import io.github.golfettina.atlante.ExercisePlayerView
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+// Within an Activity or Fragment coroutine:
+val library = withContext(Dispatchers.IO) {
+    ExerciseLibrary.loadRemote(
+        &quot;https://cdn.jsdelivr.net/gh/golfettina/Atlante@v0.3.2/catalog.json&quot;
+    )
+}
+val exercise = library.exercise(1619892959) ?: error(&quot;Unknown exercise&quot;)
+val player = ExercisePlayerView(this)
+player.bind(exercise, library)
+// Add player to your Activity layout, e.g. setContentView(player).</code></pre></div><p>Use your app’s own coroutine scope and error handling. Pause in screen lifecycle; release on permanent disposal. The library manifest declares Internet permission.</p><h3>Compose</h3><div class="codebox"><div class="codehead"><span>Kotlin / Compose</span><button type="button" class="copy">Copy code</button></div><pre><code>import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.runtime.key
+import androidx.compose.ui.viewinterop.AndroidView
+
+key(exercise.id) {
+    AndroidView(
+        factory = { context -&gt; ExercisePlayerView(context).also {
+            it.bind(exercise, library)
+        } },
+        modifier = Modifier.fillMaxWidth().aspectRatio(16f / 9f),
+        onRelease = { it.release() }
+    )
+}</code></pre></div><p>Keep this as a composable block after loading the catalog. For offline use place JSON and selected exercise folders in <code>src/main/assets/atlante/</code> and use <code>ExerciseLibrary.fromAssets(context, "atlante")</code> on a worker thread. <a href="https://github.com/golfettina/Atlante/blob/v0.3.0/android/README.md">Full Android build guide ↗</a></p></section><section id="data"><p>From v0.3.2, numeric exercise IDs, slugs and media paths are independently defined. Older identifiers intentionally do not resolve; select current exercise IDs from this catalog. SDK formats remain compatible.</p><span class="eyebrow">05 / DATA</span><h2>Use the JSON directly</h2><p>The API is a static catalog, not a server with query endpoints. Filter on the client. The latest catalog can change; pinned releases make reproducible builds. Asset paths resolve relative to the catalog URL.</p><div class="codebox"><div class="codehead"><span>Shell</span><button type="button" class="copy">Copy code</button></div><pre><code>curl -L https://golfettina.github.io/Atlante/catalog.json -o catalog.json</code></pre></div><div class="codebox"><div class="codehead"><span>Python 3</span><button type="button" class="copy">Copy code</button></div><pre><code>import json
+from urllib.request import urlopen
+from urllib.parse import urljoin
+
+url = &quot;https://golfettina.github.io/Atlante/catalog.json&quot;
+with urlopen(url) as response:
+    exercises = json.load(response)[&quot;exercises&quot;]
+    base = response.url
+for e in exercises:
+    if &quot;Chest&quot; in e[&quot;primary_muscles&quot;]:
+        print(e[&quot;id&quot;], e[&quot;name&quot;], urljoin(base, e[&quot;video&quot;]))</code></pre></div><h3>Localized data</h3><p>Choose <a href="../locales/it/catalog.json">Italian JSON</a> or <a href="../locales/es/catalog.json">Spanish JSON</a>; stable IDs and canonical English fields remain for SDK filtering. The <code>localized</code> object provides names, descriptions, tutorials, muscle groups and equipment in the selected language. Catalog-level <code>labels</code> maps canonical filters to display translations. The free archives include the corresponding localized metadata and identical MP4s.</p><h3>Catalog reference</h3><div class="tablewrap"><table><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody><tr><td><code>id / slug</code></td><td>Stable exercise identifiers</td></tr><tr><td><code>name / description</code></td><td>Human-readable name and original description</td></tr><tr><td><code>primary_muscles / secondary_muscles</code></td><td>Arrays of muscle groups</td></tr><tr><td><code>equipment / equipment_category / equipment_taxonomy</code></td><td>Equipment names and grouping</td></tr><tr><td><code>tutorial</code></td><td>Original step-by-step execution cues</td></tr><tr><td><code>video / thumbnail / metadata_file</code></td><td>Relative file paths</td></tr><tr><td><code>width / height / fps / duration_seconds / sha256</code></td><td>Video properties and integrity hash</td></tr><tr><td><code>source</code></td><td>Optional editable Blender source availability</td></tr><tr><td><code>difficulty / movement_pattern</code></td><td>Additional exercise classification</td></tr></tbody></table></div><p><a href="../catalog.json">Latest catalog ↗</a> · <a href="../Esercizi/1619892959/metadata.json">Real per-exercise record ↗</a> · <a href="../Esercizi/1619892959/1619892959.mp4">Direct MP4 ↗</a></p></section><h3>Independent classification</h3><p>All 22 videos were reviewed independently. The raw JSON adds <code>primary_muscle_details</code>, <code>secondary_muscle_details</code> and <code>movement_detail</code>, also in the <code>localized</code> object. Group filters remain compatible with SDKs; native SDK models expose the broad groups, while detailed names are available in the JSON record. <a href="https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md">Review and references</a>.</p><section id="offline"><span class="eyebrow">06 / OFFLINE</span><h2>Host only the videos you need</h2><ol><li>Download the <a href="https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-en.zip">free collection</a> or individual exercise folders.</li><li>Preserve the following directory structure. Keep only the matching exercise entries in catalog.json if you omit files.</li><li>Point your app at local JSON. In a website use HTTP(S); iOS uses bundle URLs; Android uses assets.</li></ol><div class="codebox"><div class="codehead"><span>Directory structure</span><button type="button" class="copy">Copy code</button></div><pre><code>atlante/
+  catalog.json
+  Esercizi/
+    1619892959/
+      1619892959.mp4
+      1619892959.jpg
+      metadata.json</code></pre></div><p>Cache or host selected MP4s directly for production. HTTP servers should send video/mp4 and support byte-range requests for seeking. No paid Blender files are required.</p></section><section id="errors"><span class="eyebrow">07 / TROUBLESHOOTING</span><h2>Common errors</h2><dl><dt>Catalog returns 404</dt><dd>Check case-sensitive paths and the release tag. The catalog URL must point to a real JSON file, not a GitHub HTML page.</dd><dt>Video doesn’t autoplay</dt><dd>Browser policies may require a gesture. Use built-in controls or muted autoplay.</dd><dt>Video is missing offline</dt><dd>Ensure the relative file path matches the catalog and that the MP4 was copied.</dd><dt>No results for a filter</dt><dd>Use exact muscle or equipment names in the catalog. Only published exercises are returned.</dd><dt>Android AAR missing</dt><dd>Check the official AAR download link and the filename in your app’s libs folder; the source module is also available.</dd></dl></section><section id="license"><span class="eyebrow">08 / ATTRIBUTION</span><h2>Use it freely, give credit</h2><p>Published Atlante assets and repository code are CC BY 4.0, including commercial reuse with credit, license link and indication of changes. For catalog metadata, include the complete attribution linked below.</p><div class="codebox"><div class="codehead"><span>Suggested attribution</span><button type="button" class="copy">Copy code</button></div><pre><code>Atlante by golfettina — https://github.com/golfettina/Atlante — CC BY 4.0
+Complete credits: https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md
+Changes: [describe changes if any]</code></pre></div><p><a href="https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md">Full attribution details</a>. Illustrative exercise demonstrations, not personalized training advice.</p></section></div></div><footer><a href="../">Back to Atlante</a> · <a href="https://github.com/golfettina/Atlante">GitHub</a> · CC BY 4.0 · <a href="https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md">Credits &amp; attribution</a></footer></main><script>try{localStorage.setItem("atlante-locale","en")}catch{}</script><script src="guide.js"></script></body></html>

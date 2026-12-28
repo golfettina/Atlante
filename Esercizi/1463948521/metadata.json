@@ -1,0 +1,71 @@
+{
+  "id": 1463948521,
+  "slug": "seated-overhand-front-lat-pulldown",
+  "name": "Lat pulldown",
+  "equipment": [
+    "Cable machine",
+    "Lat pulldown bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms",
+    "Back",
+    "Trapezius",
+    "Shoulders",
+    "Upper Arm Flexors"
+  ],
+  "video": "Esercizi/1463948521/1463948521.mp4",
+  "thumbnail": "Esercizi/1463948521/1463948521.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.067,
+  "frames": 272,
+  "sha256": "06f421847190c0a91262dd5884daf74cf4d7ebb8238cd352cfc9f5950aef8342",
+  "description": "A seated vertical pulling movement with a cable machine.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/CEDh3"
+  },
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Lat pulldown bar"
+  ],
+  "tutorial": [
+    "Sit with thighs secured under the pad and grip the overhead bar.",
+    "Pull the bar toward the upper chest by drawing elbows downward.",
+    "Return slowly overhead without leaning far back or pulling behind the neck."
+  ],
+  "movement_pattern": [
+    "Pull"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Machine",
+  "metadata_source": {
+    "id": "1463948521",
+    "slug": "seated-overhand-front-lat-pulldown",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1463948521"
+  },
+  "metadata_file": "Esercizi/1463948521/metadata.json",
+  "primary_muscle_details": [
+    "Latissimus dorsi"
+  ],
+  "secondary_muscle_details": [
+    "Biceps brachii",
+    "Brachialis",
+    "Brachioradialis",
+    "Teres major",
+    "Middle/lower trapezius",
+    "Rhomboids",
+    "Posterior deltoids"
+  ],
+  "movement_detail": "Vertical pull"
+}

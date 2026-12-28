@@ -1,0 +1,119 @@
+{
+  "id": 1546882234,
+  "slug": "seated-neutral-grip-cable-row",
+  "name": "Machine seated cable row",
+  "equipment": [
+    "Cable machine",
+    "Neutral-grip V handle"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Biceps",
+    "Forearms",
+    "Back",
+    "Upper Arm Flexors"
+  ],
+  "video": "../../Esercizi/1546882234/1546882234.mp4",
+  "thumbnail": "../../Esercizi/1546882234/1546882234.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.067,
+  "frames": 272,
+  "sha256": "52d3ef6c9750e7426fcb4158a06fdf45e76012749f07e08c0d253eee88d64c30",
+  "description": "A seated horizontal pulling exercise using a cable machine.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/wYrWE"
+  },
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Neutral-grip V handle"
+  ],
+  "tutorial": [
+    "Sit braced with feet supported; reach for the cable handle.",
+    "Draw elbows back, bringing the handle toward your torso without jerking.",
+    "Extend arms forward gradually while keeping your trunk stable."
+  ],
+  "movement_pattern": [
+    "Pull"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Machine",
+  "metadata_source": {
+    "id": "1546882234",
+    "slug": "seated-neutral-grip-cable-row",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1546882234",
+    "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+  },
+  "metadata_file": "Esercizi/1546882234/metadata.json",
+  "primary_muscle_details": [
+    "Latissimus dorsi",
+    "Middle trapezius",
+    "Rhomboids"
+  ],
+  "secondary_muscle_details": [
+    "Posterior deltoids",
+    "Biceps brachii",
+    "Brachialis",
+    "Brachioradialis",
+    "Teres major"
+  ],
+  "movement_detail": "Horizontal pull",
+  "locale": "it",
+  "localized": {
+    "name": "Rematore da seduti ai cavi con presa neutra",
+    "description": "Trazione orizzontale da seduti con una macchina a cavi.",
+    "tutorial": [
+      "Siediti in posizione stabile con i piedi appoggiati; afferra l’impugnatura del cavo.",
+      "Porta i gomiti indietro e l’impugnatura verso il tronco senza strappi.",
+      "Estendi gradualmente le braccia in avanti mantenendo il tronco stabile."
+    ],
+    "primary_muscle_details": [
+      "Gran dorsale",
+      "Trapezio medio",
+      "Romboidi"
+    ],
+    "secondary_muscle_details": [
+      "Deltoidi posteriori",
+      "Bicipite brachiale",
+      "Brachiale",
+      "Brachioradiale",
+      "Grande rotondo"
+    ],
+    "movement_detail": "Trazione orizzontale",
+    "primary_muscles": [
+      "Schiena",
+      "Trapezio"
+    ],
+    "secondary_muscles": [
+      "Spalle",
+      "Bicipiti",
+      "Avambracci",
+      "Schiena",
+      "Flessori del braccio"
+    ],
+    "equipment": [
+      "Macchina ai cavi",
+      "Impugnatura triangolare a presa neutra"
+    ],
+    "equipment_taxonomy": [
+      "Macchina ai cavi",
+      "Impugnatura triangolare a presa neutra"
+    ],
+    "movement_pattern": [
+      "Trazione"
+    ],
+    "equipment_category": "Macchinario",
+    "difficulty": "Principiante"
+  }
+}

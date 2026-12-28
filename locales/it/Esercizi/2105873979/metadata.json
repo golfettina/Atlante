@@ -1,0 +1,113 @@
+{
+  "id": 2105873979,
+  "slug": "alternating-bodyweight-forward-lunge",
+  "name": "Forward lunge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Glutes",
+    "Adductors",
+    "Core"
+  ],
+  "video": "../../Esercizi/2105873979/2105873979.mp4",
+  "thumbnail": "../../Esercizi/2105873979/2105873979.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "frames": 224,
+  "sha256": "c896c1b22ba8df4653362270957da0b658c1fb2983258516240d5fdae2b7ddee",
+  "description": "An alternating forward lunge using body weight.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/t298J"
+  },
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Start upright with feet together or hip-width apart.",
+    "Step forward and bend both knees, keeping the front foot grounded.",
+    "Push through the front foot to return; alternate sides with control."
+  ],
+  "movement_pattern": [
+    "Lunge"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "2105873979",
+    "slug": "alternating-bodyweight-forward-lunge",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-2105873979",
+    "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+  },
+  "metadata_file": "Esercizi/2105873979/metadata.json",
+  "primary_muscle_details": [
+    "Quadriceps",
+    "Gluteus maximus"
+  ],
+  "secondary_muscle_details": [
+    "Hamstrings",
+    "Calves",
+    "Gluteus medius",
+    "Hip adductors",
+    "Abdominals"
+  ],
+  "movement_detail": "Alternating forward lunge",
+  "locale": "it",
+  "localized": {
+    "name": "Affondi alternati in avanti",
+    "description": "Affondi alternati in avanti a corpo libero.",
+    "tutorial": [
+      "Parti in piedi con i piedi uniti oppure alla larghezza delle anche.",
+      "Fai un passo in avanti e fletti entrambe le ginocchia, mantenendo il piede anteriore a terra.",
+      "Spingi sul piede anteriore per tornare; alterna i lati in modo controllato."
+    ],
+    "primary_muscle_details": [
+      "Quadricipiti",
+      "Grande gluteo"
+    ],
+    "secondary_muscle_details": [
+      "Ischiocrurali",
+      "Polpacci",
+      "Medio gluteo",
+      "Adduttori dell'anca",
+      "Addominali"
+    ],
+    "movement_detail": "Affondo in avanti alternato",
+    "primary_muscles": [
+      "Quadricipiti",
+      "Glutei"
+    ],
+    "secondary_muscles": [
+      "Ischiocrurali",
+      "Polpacci",
+      "Glutei",
+      "Adduttori",
+      "Core"
+    ],
+    "equipment": [
+      "Corpo libero"
+    ],
+    "equipment_taxonomy": [
+      "Corpo libero"
+    ],
+    "movement_pattern": [
+      "Affondo"
+    ],
+    "equipment_category": "Corpo libero",
+    "difficulty": "Principiante"
+  }
+}

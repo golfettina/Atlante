@@ -1,0 +1,85 @@
+{
+  "id": 1191123342,
+  "slug": "seated-machine-knee-extension",
+  "name": "Leg extension",
+  "equipment": [
+    "Leg extension machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [],
+  "video": "../../Esercizi/1191123342/1191123342.mp4",
+  "thumbnail": "../../Esercizi/1191123342/1191123342.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.6,
+  "frames": 288,
+  "sha256": "5f39578a5c3cb5c3b852068e6e8631dce30e5fb8a70890f62a65c4605ae8f356",
+  "description": "A seated knee-extension movement on a resistance machine.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/ROo8N"
+  },
+  "equipment_taxonomy": [
+    "Leg extension machine"
+  ],
+  "tutorial": [
+    "Adjust the seat and shin pad so the knees align with the machine pivot.",
+    "Extend the knees smoothly without kicking the pad or locking forcefully.",
+    "Lower the pad in control to the starting position."
+  ],
+  "movement_pattern": [
+    "Isolation"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Machine",
+  "metadata_source": {
+    "id": "1191123342",
+    "slug": "seated-machine-knee-extension",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1191123342",
+    "localization": "Nombres y categorías anatómicas traducidos de forma independiente al español; descripciones y tutoriales originales de Atlante."
+  },
+  "metadata_file": "Esercizi/1191123342/metadata.json",
+  "primary_muscle_details": [
+    "Quadriceps"
+  ],
+  "secondary_muscle_details": [],
+  "movement_detail": "Knee extension",
+  "locale": "es",
+  "localized": {
+    "name": "Extensión de piernas en máquina",
+    "description": "Extensión de rodillas sentado en una máquina de resistencia.",
+    "tutorial": [
+      "Ajusta el asiento y la almohadilla para las tibias, alineando las rodillas con el eje de la máquina.",
+      "Extiende las rodillas suavemente, sin golpear la almohadilla ni bloquearlas con fuerza.",
+      "Baja la almohadilla de forma controlada hasta la posición inicial."
+    ],
+    "primary_muscle_details": [
+      "Cuádriceps"
+    ],
+    "secondary_muscle_details": [],
+    "movement_detail": "Extensión de rodilla",
+    "primary_muscles": [
+      "Cuádriceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Máquina de extensión de piernas"
+    ],
+    "equipment_taxonomy": [
+      "Máquina de extensión de piernas"
+    ],
+    "movement_pattern": [
+      "Aislamiento"
+    ],
+    "equipment_category": "Máquina",
+    "difficulty": "Principiante"
+  }
+}

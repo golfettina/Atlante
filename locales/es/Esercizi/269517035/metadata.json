@@ -1,0 +1,117 @@
+{
+  "id": 269517035,
+  "slug": "barbell-deadlift-from-floor",
+  "name": "Barbell deadlift",
+  "equipment": [
+    "Barbell",
+    "Weight plates"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Trapezius",
+    "Forearms",
+    "Core"
+  ],
+  "video": "../../Esercizi/269517035/269517035.mp4",
+  "thumbnail": "../../Esercizi/269517035/269517035.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.533,
+  "frames": 136,
+  "sha256": "7f02c93ef71e666b3d9985148c51dc848d49713ea6c23856c137930c300d7f52",
+  "description": "A barbell lifted from the floor to a standing position.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/ijhTP"
+  },
+  "equipment_taxonomy": [
+    "Barbell",
+    "Weight plates"
+  ],
+  "tutorial": [
+    "Stand with the bar over midfoot; hinge and bend knees to grasp it.",
+    "Brace your trunk, push through your feet and keep the bar close as you stand.",
+    "Hinge at the hips and bend the knees to return the bar to the floor."
+  ],
+  "movement_pattern": [
+    "Hinge"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "269517035",
+    "slug": "barbell-deadlift-from-floor",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-269517035",
+    "localization": "Nombres y categorías anatómicas traducidos de forma independiente al español; descripciones y tutoriales originales de Atlante."
+  },
+  "metadata_file": "Esercizi/269517035/metadata.json",
+  "primary_muscle_details": [
+    "Gluteus maximus",
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_muscle_details": [
+    "Erector spinae",
+    "Trapezius",
+    "Forearm grip muscles",
+    "Abdominals"
+  ],
+  "movement_detail": "Hip hinge with knee extension",
+  "locale": "es",
+  "localized": {
+    "name": "Peso muerto con barra",
+    "description": "Elevación de una barra desde el suelo hasta ponerse de pie.",
+    "tutorial": [
+      "Colócate con la barra sobre la mitad del pie; flexiona caderas y rodillas para agarrarla.",
+      "Estabiliza el tronco, empuja con los pies y mantén la barra cerca del cuerpo al levantarte.",
+      "Flexiona las caderas y las rodillas para devolver la barra al suelo."
+    ],
+    "primary_muscle_details": [
+      "Glúteo mayor",
+      "Isquiotibiales",
+      "Cuádriceps"
+    ],
+    "secondary_muscle_details": [
+      "Erectores espinales",
+      "Trapecio",
+      "Músculos de agarre del antebrazo",
+      "Abdominales"
+    ],
+    "movement_detail": "Bisagra de cadera con extensión de rodilla",
+    "primary_muscles": [
+      "Glúteos",
+      "Isquiotibiales",
+      "Cuádriceps"
+    ],
+    "secondary_muscles": [
+      "Zona lumbar",
+      "Trapecio",
+      "Antebrazos",
+      "Zona media"
+    ],
+    "equipment": [
+      "Barra",
+      "Discos de peso"
+    ],
+    "equipment_taxonomy": [
+      "Barra",
+      "Discos de peso"
+    ],
+    "movement_pattern": [
+      "Bisagra de cadera"
+    ],
+    "equipment_category": "Pesas libres",
+    "difficulty": "Intermedio"
+  }
+}

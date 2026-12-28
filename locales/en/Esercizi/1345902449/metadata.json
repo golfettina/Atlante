@@ -1,0 +1,103 @@
+{
+  "id": 1345902449,
+  "slug": "bodyweight-seated-russian-twist-feet-raised",
+  "name": "Bodyweight Russian twist",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Hip Flexors"
+  ],
+  "video": "../../Esercizi/1345902449/1345902449.mp4",
+  "thumbnail": "../../Esercizi/1345902449/1345902449.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "frames": 296,
+  "sha256": "1bf0e25b383a35c2da2ba3e5c630ad74319fd8bb336146aa8b9d8b57bed1c256",
+  "description": "A seated rotational core exercise performed without additional weights.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/6lCtX"
+  },
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Sit with knees bent and torso slightly inclined; brace your abdomen.",
+    "Rotate the torso gently side to side without jerking the lower back.",
+    "Keep the movement controlled and breathe throughout."
+  ],
+  "movement_pattern": [
+    "Core",
+    "Rotation"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "1345902449",
+    "slug": "bodyweight-seated-russian-twist-feet-raised",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1345902449",
+    "localization": "Original reviewed English labels and tutorials."
+  },
+  "metadata_file": "Esercizi/1345902449/metadata.json",
+  "primary_muscle_details": [
+    "External obliques",
+    "Internal obliques"
+  ],
+  "secondary_muscle_details": [
+    "Rectus abdominis",
+    "Transversus abdominis",
+    "Hip flexors"
+  ],
+  "movement_detail": "Trunk rotation",
+  "locale": "en",
+  "localized": {
+    "name": "Bodyweight Russian twist",
+    "description": "A seated rotational core exercise performed without additional weights.",
+    "tutorial": [
+      "Sit with knees bent and torso slightly inclined; brace your abdomen.",
+      "Rotate the torso gently side to side without jerking the lower back.",
+      "Keep the movement controlled and breathe throughout."
+    ],
+    "primary_muscle_details": [
+      "External obliques",
+      "Internal obliques"
+    ],
+    "secondary_muscle_details": [
+      "Rectus abdominis",
+      "Transversus abdominis",
+      "Hip flexors"
+    ],
+    "movement_detail": "Trunk rotation",
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "equipment_taxonomy": [
+      "Bodyweight"
+    ],
+    "movement_pattern": [
+      "Core",
+      "Rotation"
+    ],
+    "equipment_category": "Bodyweight",
+    "difficulty": "intermediate"
+  }
+}

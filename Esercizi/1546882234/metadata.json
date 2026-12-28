@@ -1,0 +1,71 @@
+{
+  "id": 1546882234,
+  "slug": "seated-neutral-grip-cable-row",
+  "name": "Machine seated cable row",
+  "equipment": [
+    "Cable machine",
+    "Neutral-grip V handle"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Biceps",
+    "Forearms",
+    "Back",
+    "Upper Arm Flexors"
+  ],
+  "video": "Esercizi/1546882234/1546882234.mp4",
+  "thumbnail": "Esercizi/1546882234/1546882234.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.067,
+  "frames": 272,
+  "sha256": "52d3ef6c9750e7426fcb4158a06fdf45e76012749f07e08c0d253eee88d64c30",
+  "description": "A seated horizontal pulling exercise using a cable machine.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/wYrWE"
+  },
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Neutral-grip V handle"
+  ],
+  "tutorial": [
+    "Sit braced with feet supported; reach for the cable handle.",
+    "Draw elbows back, bringing the handle toward your torso without jerking.",
+    "Extend arms forward gradually while keeping your trunk stable."
+  ],
+  "movement_pattern": [
+    "Pull"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Machine",
+  "metadata_source": {
+    "id": "1546882234",
+    "slug": "seated-neutral-grip-cable-row",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1546882234"
+  },
+  "metadata_file": "Esercizi/1546882234/metadata.json",
+  "primary_muscle_details": [
+    "Latissimus dorsi",
+    "Middle trapezius",
+    "Rhomboids"
+  ],
+  "secondary_muscle_details": [
+    "Posterior deltoids",
+    "Biceps brachii",
+    "Brachialis",
+    "Brachioradialis",
+    "Teres major"
+  ],
+  "movement_detail": "Horizontal pull"
+}

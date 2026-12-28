@@ -1,0 +1,69 @@
+{
+  "id": 361745107,
+  "slug": "forearm-toe-supported-plank",
+  "name": "Front plank on elbows",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Quadriceps",
+    "Shoulders",
+    "Serratus",
+    "Lower Back"
+  ],
+  "video": "Esercizi/361745107/361745107.mp4",
+  "thumbnail": "Esercizi/361745107/361745107.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.267,
+  "frames": 128,
+  "sha256": "0ec6e5f1ed433ddd3100e1e3e1a20a63f24fb37c164dacb727dae460e787cd22",
+  "description": "An isometric plank performed with forearms and feet supporting the body.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/i6XHz"
+  },
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Place elbows under shoulders and support yourself on forearms and toes.",
+    "Brace the abdomen and hold a straight line from head to heels.",
+    "Breathe steadily; stop when you cannot maintain the position."
+  ],
+  "movement_pattern": [
+    "Core"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "361745107",
+    "slug": "forearm-toe-supported-plank",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-361745107"
+  },
+  "metadata_file": "Esercizi/361745107/metadata.json",
+  "primary_muscle_details": [
+    "Rectus abdominis",
+    "Internal obliques",
+    "External obliques",
+    "Transversus abdominis"
+  ],
+  "secondary_muscle_details": [
+    "Gluteus maximus",
+    "Quadriceps",
+    "Anterior deltoids",
+    "Serratus anterior",
+    "Erector spinae"
+  ],
+  "movement_detail": "Isometric trunk anti-extension"
+}

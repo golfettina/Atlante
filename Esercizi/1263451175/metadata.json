@@ -1,0 +1,59 @@
+{
+  "id": 1263451175,
+  "slug": "supine-bent-knee-crunch",
+  "name": "Crunches",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "video": "Esercizi/1263451175/1263451175.mp4",
+  "thumbnail": "Esercizi/1263451175/1263451175.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.6,
+  "frames": 288,
+  "sha256": "a747f73e6118431437818481ec7ca24c4f1f8a8f1b693a97918f1a424e88878e",
+  "description": "A floor-based abdominal curling movement.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/5BpIY"
+  },
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Lie on your back with knees bent and feet on the floor.",
+    "Curl the shoulder blades off the floor by contracting the abdomen; keep the neck relaxed.",
+    "Lower slowly before the next repetition without pulling on your head."
+  ],
+  "movement_pattern": [
+    "Core"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "1263451175",
+    "slug": "supine-bent-knee-crunch",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1263451175"
+  },
+  "metadata_file": "Esercizi/1263451175/metadata.json",
+  "primary_muscle_details": [
+    "Rectus abdominis"
+  ],
+  "secondary_muscle_details": [
+    "External obliques",
+    "Internal obliques"
+  ],
+  "movement_detail": "Trunk flexion"
+}

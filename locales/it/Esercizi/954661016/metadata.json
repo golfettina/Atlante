@@ -1,0 +1,97 @@
+{
+  "id": 954661016,
+  "slug": "standing-bilateral-dumbbell-biceps-curl",
+  "name": "Dumbbell curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Upper Arm Flexors",
+    "Forearms"
+  ],
+  "video": "../../Esercizi/954661016/954661016.mp4",
+  "thumbnail": "../../Esercizi/954661016/954661016.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.4,
+  "frames": 192,
+  "sha256": "9d9b89525f05a9b4401f150bb0885fef96ba91df82ae4a1a0b4d501bc7046186",
+  "description": "An elbow-flexion exercise using a pair of dumbbells.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/tBzrj"
+  },
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "tutorial": [
+    "Stand tall holding dumbbells by your sides, palms facing forward.",
+    "Bend the elbows while keeping upper arms close to your torso.",
+    "Lower slowly to the starting position without swinging."
+  ],
+  "movement_pattern": [
+    "Isolation"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "954661016",
+    "slug": "standing-bilateral-dumbbell-biceps-curl",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-954661016",
+    "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+  },
+  "metadata_file": "Esercizi/954661016/metadata.json",
+  "primary_muscle_details": [
+    "Biceps brachii"
+  ],
+  "secondary_muscle_details": [
+    "Brachialis",
+    "Brachioradialis"
+  ],
+  "movement_detail": "Elbow flexion",
+  "locale": "it",
+  "localized": {
+    "name": "Curl bilaterale con manubri in piedi",
+    "description": "Flessione dei gomiti con una coppia di manubri.",
+    "tutorial": [
+      "Stai in piedi con i manubri ai lati e i palmi rivolti in avanti.",
+      "Fletti i gomiti mantenendo la parte superiore delle braccia vicina al tronco.",
+      "Abbassa lentamente i manubri fino alla posizione iniziale, senza oscillare."
+    ],
+    "primary_muscle_details": [
+      "Bicipite brachiale"
+    ],
+    "secondary_muscle_details": [
+      "Brachiale",
+      "Brachioradiale"
+    ],
+    "movement_detail": "Flessione del gomito",
+    "primary_muscles": [
+      "Bicipiti"
+    ],
+    "secondary_muscles": [
+      "Flessori del braccio",
+      "Avambracci"
+    ],
+    "equipment": [
+      "Manubri"
+    ],
+    "equipment_taxonomy": [
+      "Manubri"
+    ],
+    "movement_pattern": [
+      "Isolamento"
+    ],
+    "equipment_category": "Pesi liberi",
+    "difficulty": "Principiante"
+  }
+}

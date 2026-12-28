@@ -1,0 +1,2455 @@
+{
+  "project": "Atlante",
+  "version": "0.3.2",
+  "exercises": [
+    {
+      "id": 2105873979,
+      "slug": "alternating-bodyweight-forward-lunge",
+      "name": "Forward lunge",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "primary_muscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Hamstrings",
+        "Calves",
+        "Glutes",
+        "Adductors",
+        "Core"
+      ],
+      "video": "../../Esercizi/2105873979/2105873979.mp4",
+      "thumbnail": "../../Esercizi/2105873979/2105873979.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.467,
+      "frames": 224,
+      "sha256": "c896c1b22ba8df4653362270957da0b658c1fb2983258516240d5fdae2b7ddee",
+      "description": "An alternating forward lunge using body weight.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/t298J"
+      },
+      "equipment_taxonomy": [
+        "Bodyweight"
+      ],
+      "tutorial": [
+        "Start upright with feet together or hip-width apart.",
+        "Step forward and bend both knees, keeping the front foot grounded.",
+        "Push through the front foot to return; alternate sides with control."
+      ],
+      "movement_pattern": [
+        "Lunge"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Bodyweight",
+      "metadata_source": {
+        "id": "2105873979",
+        "slug": "alternating-bodyweight-forward-lunge",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-2105873979",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/2105873979/metadata.json",
+      "primary_muscle_details": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_muscle_details": [
+        "Hamstrings",
+        "Calves",
+        "Gluteus medius",
+        "Hip adductors",
+        "Abdominals"
+      ],
+      "movement_detail": "Alternating forward lunge",
+      "locale": "it",
+      "localized": {
+        "name": "Affondi alternati in avanti",
+        "description": "Affondi alternati in avanti a corpo libero.",
+        "tutorial": [
+          "Parti in piedi con i piedi uniti oppure alla larghezza delle anche.",
+          "Fai un passo in avanti e fletti entrambe le ginocchia, mantenendo il piede anteriore a terra.",
+          "Spingi sul piede anteriore per tornare; alterna i lati in modo controllato."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Ischiocrurali",
+          "Polpacci",
+          "Medio gluteo",
+          "Adduttori dell'anca",
+          "Addominali"
+        ],
+        "movement_detail": "Affondo in avanti alternato",
+        "primary_muscles": [
+          "Quadricipiti",
+          "Glutei"
+        ],
+        "secondary_muscles": [
+          "Ischiocrurali",
+          "Polpacci",
+          "Glutei",
+          "Adduttori",
+          "Core"
+        ],
+        "equipment": [
+          "Corpo libero"
+        ],
+        "equipment_taxonomy": [
+          "Corpo libero"
+        ],
+        "movement_pattern": [
+          "Affondo"
+        ],
+        "equipment_category": "Corpo libero",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 1426416667,
+      "slug": "barbell-back-squat",
+      "name": "Barbell squat",
+      "equipment": [
+        "Barbell",
+        "Weight plates"
+      ],
+      "primary_muscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Adductors",
+        "Hamstrings",
+        "Lower Back",
+        "Core",
+        "Calves"
+      ],
+      "video": "../../Esercizi/1426416667/1426416667.mp4",
+      "thumbnail": "../../Esercizi/1426416667/1426416667.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.733,
+      "frames": 232,
+      "sha256": "e3a0ea6b1ec9e00b7dfea9854c6f21b3ff0138ca13fca0a6feb18e6cb5109619",
+      "description": "A squat with a barbell supported across the shoulders.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/Sc8ZG"
+      },
+      "equipment_taxonomy": [
+        "Barbell",
+        "Weight plates"
+      ],
+      "tutorial": [
+        "Set the bar securely across the upper back; stand with feet at a comfortable width.",
+        "Bend hips and knees together; keep feet grounded and knees tracking over toes.",
+        "Push through the floor to stand; use rack safeties and a manageable load."
+      ],
+      "movement_pattern": [
+        "Squat"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "1426416667",
+        "slug": "barbell-back-squat",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1426416667",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1426416667/metadata.json",
+      "primary_muscle_details": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_muscle_details": [
+        "Hip adductors",
+        "Hamstrings",
+        "Erector spinae",
+        "Abdominals",
+        "Calves"
+      ],
+      "movement_detail": "Bilateral squat",
+      "locale": "it",
+      "localized": {
+        "name": "Squat con bilanciere dietro le spalle",
+        "description": "Squat con bilanciere appoggiato sulle spalle.",
+        "tutorial": [
+          "Posiziona saldamente il bilanciere sulla parte alta della schiena; divarica i piedi a una distanza comoda.",
+          "Fletti insieme anche e ginocchia, tenendo i piedi appoggiati e le ginocchia in linea con le punte.",
+          "Spingi sul pavimento per rialzarti; usa i fermi di sicurezza del rack e un carico gestibile."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Adduttori dell'anca",
+          "Ischiocrurali",
+          "Erettori spinali",
+          "Addominali",
+          "Polpacci"
+        ],
+        "movement_detail": "Squat bilaterale",
+        "primary_muscles": [
+          "Quadricipiti",
+          "Glutei"
+        ],
+        "secondary_muscles": [
+          "Adduttori",
+          "Ischiocrurali",
+          "Lombari",
+          "Core",
+          "Polpacci"
+        ],
+        "equipment": [
+          "Bilanciere",
+          "Dischi"
+        ],
+        "equipment_taxonomy": [
+          "Bilanciere",
+          "Dischi"
+        ],
+        "movement_pattern": [
+          "Squat"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 269517035,
+      "slug": "barbell-deadlift-from-floor",
+      "name": "Barbell deadlift",
+      "equipment": [
+        "Barbell",
+        "Weight plates"
+      ],
+      "primary_muscles": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondary_muscles": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "video": "../../Esercizi/269517035/269517035.mp4",
+      "thumbnail": "../../Esercizi/269517035/269517035.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.533,
+      "frames": 136,
+      "sha256": "7f02c93ef71e666b3d9985148c51dc848d49713ea6c23856c137930c300d7f52",
+      "description": "A barbell lifted from the floor to a standing position.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/ijhTP"
+      },
+      "equipment_taxonomy": [
+        "Barbell",
+        "Weight plates"
+      ],
+      "tutorial": [
+        "Stand with the bar over midfoot; hinge and bend knees to grasp it.",
+        "Brace your trunk, push through your feet and keep the bar close as you stand.",
+        "Hinge at the hips and bend the knees to return the bar to the floor."
+      ],
+      "movement_pattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "269517035",
+        "slug": "barbell-deadlift-from-floor",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-269517035",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/269517035/metadata.json",
+      "primary_muscle_details": [
+        "Gluteus maximus",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondary_muscle_details": [
+        "Erector spinae",
+        "Trapezius",
+        "Forearm grip muscles",
+        "Abdominals"
+      ],
+      "movement_detail": "Hip hinge with knee extension",
+      "locale": "it",
+      "localized": {
+        "name": "Stacco da terra con bilanciere",
+        "description": "Sollevamento del bilanciere da terra fino alla posizione eretta.",
+        "tutorial": [
+          "Posizionati con il bilanciere sopra la metà del piede; fletti le anche e le ginocchia per afferrarlo.",
+          "Contrai il tronco, spingi attraverso i piedi e mantieni il bilanciere vicino al corpo mentre ti alzi.",
+          "Fletti le anche e le ginocchia per riportare il bilanciere a terra."
+        ],
+        "primary_muscle_details": [
+          "Grande gluteo",
+          "Ischiocrurali",
+          "Quadricipiti"
+        ],
+        "secondary_muscle_details": [
+          "Erettori spinali",
+          "Trapezio",
+          "Muscoli di presa dell'avambraccio",
+          "Addominali"
+        ],
+        "movement_detail": "Cerniera d'anca con estensione del ginocchio",
+        "primary_muscles": [
+          "Glutei",
+          "Ischiocrurali",
+          "Quadricipiti"
+        ],
+        "secondary_muscles": [
+          "Lombari",
+          "Trapezio",
+          "Avambracci",
+          "Core"
+        ],
+        "equipment": [
+          "Bilanciere",
+          "Dischi"
+        ],
+        "equipment_taxonomy": [
+          "Bilanciere",
+          "Dischi"
+        ],
+        "movement_pattern": [
+          "Cerniera d'anca"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 1889479275,
+      "slug": "barbell-flat-bench-press",
+      "name": "Barbell bench press",
+      "equipment": [
+        "Barbell",
+        "Bench",
+        "Weight plates"
+      ],
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "video": "../../Esercizi/1889479275/1889479275.mp4",
+      "thumbnail": "../../Esercizi/1889479275/1889479275.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 6.667,
+      "frames": 200,
+      "sha256": "a22825d1ce0a473e599b41f4e6cf2134ff011ca90ae9ea1845edb0fc4953292b",
+      "description": "A horizontal barbell press on a flat bench.",
+      "source": {
+        "availability": "free_sample",
+        "download": "https://github.com/golfettina/Atlante/releases/download/v0.1.0/Atlante-bench-press-Blender-demo.zip"
+      },
+      "equipment_taxonomy": [
+        "Barbell",
+        "Bench",
+        "Weight plates"
+      ],
+      "tutorial": [
+        "Lie on a flat bench with feet planted; grip the bar evenly.",
+        "Lower the bar under control toward your chest, elbows comfortably angled.",
+        "Press back up without bouncing; use safeties or a spotter."
+      ],
+      "movement_pattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "1889479275",
+        "slug": "barbell-flat-bench-press",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1889479275",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1889479275/metadata.json",
+      "primary_muscle_details": [
+        "Pectoralis major"
+      ],
+      "secondary_muscle_details": [
+        "Triceps brachii",
+        "Anterior deltoids"
+      ],
+      "movement_detail": "Horizontal push",
+      "locale": "it",
+      "localized": {
+        "name": "Panca piana con bilanciere",
+        "description": "Distensioni orizzontali con bilanciere su panca piana.",
+        "tutorial": [
+          "Sdraiati sulla panca con i piedi ben appoggiati; impugna il bilanciere in modo simmetrico.",
+          "Abbassa il bilanciere verso il petto in modo controllato, con i gomiti a un’angolazione comoda.",
+          "Spingi verso l’alto senza rimbalzi; usa le barre di sicurezza o fatti assistere."
+        ],
+        "primary_muscle_details": [
+          "Grande pettorale"
+        ],
+        "secondary_muscle_details": [
+          "Tricipite brachiale",
+          "Deltoidi anteriori"
+        ],
+        "movement_detail": "Spinta orizzontale",
+        "primary_muscles": [
+          "Pettorali"
+        ],
+        "secondary_muscles": [
+          "Tricipiti",
+          "Spalle"
+        ],
+        "equipment": [
+          "Bilanciere",
+          "Panca",
+          "Dischi"
+        ],
+        "equipment_taxonomy": [
+          "Bilanciere",
+          "Panca",
+          "Dischi"
+        ],
+        "movement_pattern": [
+          "Spinta"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 1421278780,
+      "slug": "bench-supported-barbell-hip-thrust",
+      "name": "Barbell hip thrust",
+      "equipment": [
+        "Barbell",
+        "Weight plates",
+        "Bench"
+      ],
+      "primary_muscles": [
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Hamstrings",
+        "Lower Back",
+        "Quadriceps",
+        "Core"
+      ],
+      "video": "../../Esercizi/1421278780/1421278780.mp4",
+      "thumbnail": "../../Esercizi/1421278780/1421278780.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.333,
+      "frames": 130,
+      "sha256": "f9343f58a589802c9b3e8be1630ea6994333c41a79e7db53e28cf9d495fd68ad",
+      "description": "A hip extension exercise with a barbell and a bench supporting the upper back.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/T9zGy"
+      },
+      "equipment_taxonomy": [
+        "Barbell",
+        "Weight plates",
+        "Bench"
+      ],
+      "tutorial": [
+        "Position your upper back against a stable bench with a padded bar over the hips.",
+        "Press through your feet to extend the hips while keeping ribs and pelvis controlled.",
+        "Lower the hips smoothly instead of arching the lower back."
+      ],
+      "movement_pattern": [
+        "Hinge"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "1421278780",
+        "slug": "bench-supported-barbell-hip-thrust",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1421278780",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1421278780/metadata.json",
+      "primary_muscle_details": [
+        "Gluteus maximus"
+      ],
+      "secondary_muscle_details": [
+        "Hamstrings",
+        "Erector spinae",
+        "Quadriceps",
+        "Abdominals"
+      ],
+      "movement_detail": "Horizontal hip extension",
+      "locale": "it",
+      "localized": {
+        "name": "Hip thrust con bilanciere e panca",
+        "description": "Estensione delle anche con bilanciere e panca a sostegno della parte alta della schiena.",
+        "tutorial": [
+          "Appoggia la parte alta della schiena su una panca stabile e posiziona un bilanciere imbottito sulle anche.",
+          "Spingi attraverso i piedi per estendere le anche, mantenendo gabbia toracica e bacino sotto controllo.",
+          "Abbassa le anche dolcemente senza inarcare la zona lombare."
+        ],
+        "primary_muscle_details": [
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Ischiocrurali",
+          "Erettori spinali",
+          "Quadricipiti",
+          "Addominali"
+        ],
+        "movement_detail": "Estensione orizzontale dell'anca",
+        "primary_muscles": [
+          "Glutei"
+        ],
+        "secondary_muscles": [
+          "Ischiocrurali",
+          "Lombari",
+          "Quadricipiti",
+          "Core"
+        ],
+        "equipment": [
+          "Bilanciere",
+          "Dischi",
+          "Panca"
+        ],
+        "equipment_taxonomy": [
+          "Bilanciere",
+          "Dischi",
+          "Panca"
+        ],
+        "movement_pattern": [
+          "Cerniera d'anca"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 1345902449,
+      "slug": "bodyweight-seated-russian-twist-feet-raised",
+      "name": "Bodyweight Russian twist",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "primary_muscles": [
+        "Core"
+      ],
+      "secondary_muscles": [
+        "Core",
+        "Hip Flexors"
+      ],
+      "video": "../../Esercizi/1345902449/1345902449.mp4",
+      "thumbnail": "../../Esercizi/1345902449/1345902449.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 9.867,
+      "frames": 296,
+      "sha256": "1bf0e25b383a35c2da2ba3e5c630ad74319fd8bb336146aa8b9d8b57bed1c256",
+      "description": "A seated rotational core exercise performed without additional weights.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/6lCtX"
+      },
+      "equipment_taxonomy": [
+        "Bodyweight"
+      ],
+      "tutorial": [
+        "Sit with knees bent and torso slightly inclined; brace your abdomen.",
+        "Rotate the torso gently side to side without jerking the lower back.",
+        "Keep the movement controlled and breathe throughout."
+      ],
+      "movement_pattern": [
+        "Core",
+        "Rotation"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Bodyweight",
+      "metadata_source": {
+        "id": "1345902449",
+        "slug": "bodyweight-seated-russian-twist-feet-raised",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1345902449",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1345902449/metadata.json",
+      "primary_muscle_details": [
+        "External obliques",
+        "Internal obliques"
+      ],
+      "secondary_muscle_details": [
+        "Rectus abdominis",
+        "Transversus abdominis",
+        "Hip flexors"
+      ],
+      "movement_detail": "Trunk rotation",
+      "locale": "it",
+      "localized": {
+        "name": "Russian twist a corpo libero con piedi sollevati",
+        "description": "Rotazione del tronco da seduti, senza pesi aggiuntivi.",
+        "tutorial": [
+          "Siediti con le ginocchia piegate e il tronco leggermente inclinato; contrai l’addome.",
+          "Ruota delicatamente il tronco da un lato all’altro senza strappi nella zona lombare.",
+          "Mantieni il movimento controllato e respira durante tutto l’esercizio."
+        ],
+        "primary_muscle_details": [
+          "Obliqui esterni",
+          "Obliqui interni"
+        ],
+        "secondary_muscle_details": [
+          "Retto dell'addome",
+          "Trasverso dell'addome",
+          "Flessori dell'anca"
+        ],
+        "movement_detail": "Rotazione del tronco",
+        "primary_muscles": [
+          "Core"
+        ],
+        "secondary_muscles": [
+          "Core",
+          "Flessori dell'anca"
+        ],
+        "equipment": [
+          "Corpo libero"
+        ],
+        "equipment_taxonomy": [
+          "Corpo libero"
+        ],
+        "movement_pattern": [
+          "Core",
+          "Rotazione"
+        ],
+        "equipment_category": "Corpo libero",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 1619892959,
+      "slug": "dumbbell-flat-bench-press",
+      "name": "Dumbbell bench press",
+      "equipment": [
+        "Dumbbells",
+        "Bench"
+      ],
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "video": "../../Esercizi/1619892959/1619892959.mp4",
+      "thumbnail": "../../Esercizi/1619892959/1619892959.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 9.6,
+      "frames": 288,
+      "sha256": "b1f602fe7fb9ce8354f4230e0d5a34b3703cdb7d6658a491d6371199ee27216f",
+      "description": "A horizontal pressing exercise performed with dumbbells on a flat bench.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/DsC4j"
+      },
+      "equipment_taxonomy": [
+        "Dumbbells",
+        "Bench"
+      ],
+      "tutorial": [
+        "Lie on the bench holding dumbbells over the chest, feet supported.",
+        "Lower the weights on either side under control with wrists aligned.",
+        "Press up evenly and avoid colliding the dumbbells."
+      ],
+      "movement_pattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "1619892959",
+        "slug": "dumbbell-flat-bench-press",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1619892959",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1619892959/metadata.json",
+      "primary_muscle_details": [
+        "Pectoralis major"
+      ],
+      "secondary_muscle_details": [
+        "Triceps brachii",
+        "Anterior deltoids"
+      ],
+      "movement_detail": "Horizontal push",
+      "locale": "it",
+      "localized": {
+        "name": "Distensioni su panca piana con manubri",
+        "description": "Distensioni orizzontali con manubri su panca piana.",
+        "tutorial": [
+          "Sdraiati sulla panca tenendo i manubri sopra il petto e i piedi appoggiati.",
+          "Abbassa i pesi ai lati in modo controllato mantenendo i polsi allineati.",
+          "Spingi verso l’alto in modo uniforme senza far urtare i manubri."
+        ],
+        "primary_muscle_details": [
+          "Grande pettorale"
+        ],
+        "secondary_muscle_details": [
+          "Tricipite brachiale",
+          "Deltoidi anteriori"
+        ],
+        "movement_detail": "Spinta orizzontale",
+        "primary_muscles": [
+          "Pettorali"
+        ],
+        "secondary_muscles": [
+          "Tricipiti",
+          "Spalle"
+        ],
+        "equipment": [
+          "Manubri",
+          "Panca"
+        ],
+        "equipment_taxonomy": [
+          "Manubri",
+          "Panca"
+        ],
+        "movement_pattern": [
+          "Spinta"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 361745107,
+      "slug": "forearm-toe-supported-plank",
+      "name": "Front plank on elbows",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "primary_muscles": [
+        "Core"
+      ],
+      "secondary_muscles": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders",
+        "Serratus",
+        "Lower Back"
+      ],
+      "video": "../../Esercizi/361745107/361745107.mp4",
+      "thumbnail": "../../Esercizi/361745107/361745107.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.267,
+      "frames": 128,
+      "sha256": "0ec6e5f1ed433ddd3100e1e3e1a20a63f24fb37c164dacb727dae460e787cd22",
+      "description": "An isometric plank performed with forearms and feet supporting the body.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/i6XHz"
+      },
+      "equipment_taxonomy": [
+        "Bodyweight"
+      ],
+      "tutorial": [
+        "Place elbows under shoulders and support yourself on forearms and toes.",
+        "Brace the abdomen and hold a straight line from head to heels.",
+        "Breathe steadily; stop when you cannot maintain the position."
+      ],
+      "movement_pattern": [
+        "Core"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Bodyweight",
+      "metadata_source": {
+        "id": "361745107",
+        "slug": "forearm-toe-supported-plank",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-361745107",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/361745107/metadata.json",
+      "primary_muscle_details": [
+        "Rectus abdominis",
+        "Internal obliques",
+        "External obliques",
+        "Transversus abdominis"
+      ],
+      "secondary_muscle_details": [
+        "Gluteus maximus",
+        "Quadriceps",
+        "Anterior deltoids",
+        "Serratus anterior",
+        "Erector spinae"
+      ],
+      "movement_detail": "Isometric trunk anti-extension",
+      "locale": "it",
+      "localized": {
+        "name": "Plank sugli avambracci",
+        "description": "Plank isometrico sostenuto da avambracci e piedi.",
+        "tutorial": [
+          "Posiziona i gomiti sotto le spalle e appoggiati su avambracci e punte dei piedi.",
+          "Contrai l’addome e mantieni una linea diritta dalla testa ai talloni.",
+          "Respira regolarmente; interrompi quando non riesci più a mantenere la posizione."
+        ],
+        "primary_muscle_details": [
+          "Retto dell'addome",
+          "Obliqui interni",
+          "Obliqui esterni",
+          "Trasverso dell'addome"
+        ],
+        "secondary_muscle_details": [
+          "Grande gluteo",
+          "Quadricipiti",
+          "Deltoidi anteriori",
+          "Dentato anteriore",
+          "Erettori spinali"
+        ],
+        "movement_detail": "Anti-estensione isometrica del tronco",
+        "primary_muscles": [
+          "Core"
+        ],
+        "secondary_muscles": [
+          "Glutei",
+          "Quadricipiti",
+          "Spalle",
+          "Dentato anteriore",
+          "Lombari"
+        ],
+        "equipment": [
+          "Corpo libero"
+        ],
+        "equipment_taxonomy": [
+          "Corpo libero"
+        ],
+        "movement_pattern": [
+          "Core"
+        ],
+        "equipment_category": "Corpo libero",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 693774276,
+      "slug": "full-body-jumping-jack",
+      "name": "Jumping jack",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "primary_muscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Calves",
+        "Hamstrings",
+        "Adductors",
+        "Shoulders",
+        "Core"
+      ],
+      "video": "../../Esercizi/693774276/693774276.mp4",
+      "thumbnail": "../../Esercizi/693774276/693774276.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.8,
+      "frames": 264,
+      "sha256": "a76399b6f956fad390952f2d2904367cf52ef763ee7c8bccbfcead79f2f86de7",
+      "description": "A jumping exercise combining sideward leg movements and arm raises.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/gxfkR"
+      },
+      "equipment_taxonomy": [
+        "Bodyweight"
+      ],
+      "tutorial": [
+        "Stand upright with feet together and arms at your sides.",
+        "Jump feet apart as you raise arms overhead, landing softly.",
+        "Jump back to the starting stance; keep the rhythm comfortable."
+      ],
+      "movement_pattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Bodyweight",
+      "metadata_source": {
+        "id": "693774276",
+        "slug": "full-body-jumping-jack",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-693774276",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/693774276/metadata.json",
+      "primary_muscle_details": [
+        "Quadriceps",
+        "Gluteus medius",
+        "Gluteus maximus"
+      ],
+      "secondary_muscle_details": [
+        "Calves",
+        "Hamstrings",
+        "Hip adductors",
+        "Deltoids",
+        "Abdominals"
+      ],
+      "movement_detail": "Full-body plyometric jumps",
+      "locale": "it",
+      "localized": {
+        "name": "Jumping jack",
+        "description": "Salti con apertura laterale delle gambe e sollevamento delle braccia.",
+        "tutorial": [
+          "Stai in piedi con i piedi uniti e le braccia ai lati.",
+          "Fai un salto divaricando i piedi e sollevando le braccia sopra la testa, atterrando dolcemente.",
+          "Salta di nuovo per tornare alla posizione iniziale, mantenendo un ritmo comodo."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Medio gluteo",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Polpacci",
+          "Ischiocrurali",
+          "Adduttori dell'anca",
+          "Deltoidi",
+          "Addominali"
+        ],
+        "movement_detail": "Salti pliometrici a corpo intero",
+        "primary_muscles": [
+          "Quadricipiti",
+          "Glutei"
+        ],
+        "secondary_muscles": [
+          "Polpacci",
+          "Ischiocrurali",
+          "Adduttori",
+          "Spalle",
+          "Core"
+        ],
+        "equipment": [
+          "Corpo libero"
+        ],
+        "equipment_taxonomy": [
+          "Corpo libero"
+        ],
+        "movement_pattern": [
+          "Cardio",
+          "Pliometria"
+        ],
+        "equipment_category": "Corpo libero",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 1857163227,
+      "slug": "inclined-plate-loaded-leg-press",
+      "name": "Machine leg press",
+      "equipment": [
+        "Leg press machine",
+        "Weight plates"
+      ],
+      "primary_muscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "video": "../../Esercizi/1857163227/1857163227.mp4",
+      "thumbnail": "../../Esercizi/1857163227/1857163227.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 6.033,
+      "frames": 181,
+      "sha256": "b77577f354766040a86ba1a4d870e0ec51c07c5454651258e1f21a87566a5d21",
+      "description": "A leg press performed on an inclined resistance machine.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/k5PNe"
+      },
+      "equipment_taxonomy": [
+        "Leg press machine",
+        "Weight plates"
+      ],
+      "tutorial": [
+        "Sit with your back and pelvis supported; place both feet securely on the platform.",
+        "Release safeties as instructed and lower the platform by bending hips and knees.",
+        "Press through the feet without forcefully locking knees; re-engage safeties when finished."
+      ],
+      "movement_pattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Machine",
+      "metadata_source": {
+        "id": "1857163227",
+        "slug": "inclined-plate-loaded-leg-press",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1857163227",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1857163227/metadata.json",
+      "primary_muscle_details": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_muscle_details": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "movement_detail": "Bilateral inclined leg press",
+      "locale": "it",
+      "localized": {
+        "name": "Pressa inclinata per gambe",
+        "description": "Spinta delle gambe su una macchina inclinata.",
+        "tutorial": [
+          "Siediti con schiena e bacino appoggiati; posiziona entrambi i piedi saldamente sulla pedana.",
+          "Sgancia i fermi come indicato e abbassa la pedana flettendo anche e ginocchia.",
+          "Spingi con i piedi senza bloccare con forza le ginocchia; reinserisci i fermi al termine."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Ischiocrurali",
+          "Polpacci"
+        ],
+        "movement_detail": "Pressa inclinata bilaterale",
+        "primary_muscles": [
+          "Quadricipiti",
+          "Glutei"
+        ],
+        "secondary_muscles": [
+          "Ischiocrurali",
+          "Polpacci"
+        ],
+        "equipment": [
+          "Pressa per gambe",
+          "Dischi"
+        ],
+        "equipment_taxonomy": [
+          "Pressa per gambe",
+          "Dischi"
+        ],
+        "movement_pattern": [
+          "Squat"
+        ],
+        "equipment_category": "Macchinario",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 1191123342,
+      "slug": "seated-machine-knee-extension",
+      "name": "Leg extension",
+      "equipment": [
+        "Leg extension machine"
+      ],
+      "primary_muscles": [
+        "Quadriceps"
+      ],
+      "secondary_muscles": [],
+      "video": "../../Esercizi/1191123342/1191123342.mp4",
+      "thumbnail": "../../Esercizi/1191123342/1191123342.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 9.6,
+      "frames": 288,
+      "sha256": "5f39578a5c3cb5c3b852068e6e8631dce30e5fb8a70890f62a65c4605ae8f356",
+      "description": "A seated knee-extension movement on a resistance machine.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/ROo8N"
+      },
+      "equipment_taxonomy": [
+        "Leg extension machine"
+      ],
+      "tutorial": [
+        "Adjust the seat and shin pad so the knees align with the machine pivot.",
+        "Extend the knees smoothly without kicking the pad or locking forcefully.",
+        "Lower the pad in control to the starting position."
+      ],
+      "movement_pattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Machine",
+      "metadata_source": {
+        "id": "1191123342",
+        "slug": "seated-machine-knee-extension",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1191123342",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1191123342/metadata.json",
+      "primary_muscle_details": [
+        "Quadriceps"
+      ],
+      "secondary_muscle_details": [],
+      "movement_detail": "Knee extension",
+      "locale": "it",
+      "localized": {
+        "name": "Estensioni delle ginocchia alla macchina (leg extension)",
+        "description": "Estensione delle ginocchia da seduti su una macchina isotonica.",
+        "tutorial": [
+          "Regola sedile e rullo per le tibie, allineando le ginocchia al perno della macchina.",
+          "Estendi le ginocchia dolcemente, senza calciare il rullo o bloccarle con forza.",
+          "Riporta il rullo nella posizione iniziale in modo controllato."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti"
+        ],
+        "secondary_muscle_details": [],
+        "movement_detail": "Estensione del ginocchio",
+        "primary_muscles": [
+          "Quadricipiti"
+        ],
+        "secondary_muscles": [],
+        "equipment": [
+          "Macchina per l'estensione delle gambe"
+        ],
+        "equipment_taxonomy": [
+          "Macchina per l'estensione delle gambe"
+        ],
+        "movement_pattern": [
+          "Isolamento"
+        ],
+        "equipment_category": "Macchinario",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 1546882234,
+      "slug": "seated-neutral-grip-cable-row",
+      "name": "Machine seated cable row",
+      "equipment": [
+        "Cable machine",
+        "Neutral-grip V handle"
+      ],
+      "primary_muscles": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Biceps",
+        "Forearms",
+        "Back",
+        "Upper Arm Flexors"
+      ],
+      "video": "../../Esercizi/1546882234/1546882234.mp4",
+      "thumbnail": "../../Esercizi/1546882234/1546882234.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 9.067,
+      "frames": 272,
+      "sha256": "52d3ef6c9750e7426fcb4158a06fdf45e76012749f07e08c0d253eee88d64c30",
+      "description": "A seated horizontal pulling exercise using a cable machine.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/wYrWE"
+      },
+      "equipment_taxonomy": [
+        "Cable machine",
+        "Neutral-grip V handle"
+      ],
+      "tutorial": [
+        "Sit braced with feet supported; reach for the cable handle.",
+        "Draw elbows back, bringing the handle toward your torso without jerking.",
+        "Extend arms forward gradually while keeping your trunk stable."
+      ],
+      "movement_pattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Machine",
+      "metadata_source": {
+        "id": "1546882234",
+        "slug": "seated-neutral-grip-cable-row",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1546882234",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1546882234/metadata.json",
+      "primary_muscle_details": [
+        "Latissimus dorsi",
+        "Middle trapezius",
+        "Rhomboids"
+      ],
+      "secondary_muscle_details": [
+        "Posterior deltoids",
+        "Biceps brachii",
+        "Brachialis",
+        "Brachioradialis",
+        "Teres major"
+      ],
+      "movement_detail": "Horizontal pull",
+      "locale": "it",
+      "localized": {
+        "name": "Rematore da seduti ai cavi con presa neutra",
+        "description": "Trazione orizzontale da seduti con una macchina a cavi.",
+        "tutorial": [
+          "Siediti in posizione stabile con i piedi appoggiati; afferra l’impugnatura del cavo.",
+          "Porta i gomiti indietro e l’impugnatura verso il tronco senza strappi.",
+          "Estendi gradualmente le braccia in avanti mantenendo il tronco stabile."
+        ],
+        "primary_muscle_details": [
+          "Gran dorsale",
+          "Trapezio medio",
+          "Romboidi"
+        ],
+        "secondary_muscle_details": [
+          "Deltoidi posteriori",
+          "Bicipite brachiale",
+          "Brachiale",
+          "Brachioradiale",
+          "Grande rotondo"
+        ],
+        "movement_detail": "Trazione orizzontale",
+        "primary_muscles": [
+          "Schiena",
+          "Trapezio"
+        ],
+        "secondary_muscles": [
+          "Spalle",
+          "Bicipiti",
+          "Avambracci",
+          "Schiena",
+          "Flessori del braccio"
+        ],
+        "equipment": [
+          "Macchina ai cavi",
+          "Impugnatura triangolare a presa neutra"
+        ],
+        "equipment_taxonomy": [
+          "Macchina ai cavi",
+          "Impugnatura triangolare a presa neutra"
+        ],
+        "movement_pattern": [
+          "Trazione"
+        ],
+        "equipment_category": "Macchinario",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 1463948521,
+      "slug": "seated-overhand-front-lat-pulldown",
+      "name": "Lat pulldown",
+      "equipment": [
+        "Cable machine",
+        "Lat pulldown bar"
+      ],
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Back",
+        "Trapezius",
+        "Shoulders",
+        "Upper Arm Flexors"
+      ],
+      "video": "../../Esercizi/1463948521/1463948521.mp4",
+      "thumbnail": "../../Esercizi/1463948521/1463948521.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 9.067,
+      "frames": 272,
+      "sha256": "06f421847190c0a91262dd5884daf74cf4d7ebb8238cd352cfc9f5950aef8342",
+      "description": "A seated vertical pulling movement with a cable machine.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/CEDh3"
+      },
+      "equipment_taxonomy": [
+        "Cable machine",
+        "Lat pulldown bar"
+      ],
+      "tutorial": [
+        "Sit with thighs secured under the pad and grip the overhead bar.",
+        "Pull the bar toward the upper chest by drawing elbows downward.",
+        "Return slowly overhead without leaning far back or pulling behind the neck."
+      ],
+      "movement_pattern": [
+        "Pull"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Machine",
+      "metadata_source": {
+        "id": "1463948521",
+        "slug": "seated-overhand-front-lat-pulldown",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1463948521",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1463948521/metadata.json",
+      "primary_muscle_details": [
+        "Latissimus dorsi"
+      ],
+      "secondary_muscle_details": [
+        "Biceps brachii",
+        "Brachialis",
+        "Brachioradialis",
+        "Teres major",
+        "Middle/lower trapezius",
+        "Rhomboids",
+        "Posterior deltoids"
+      ],
+      "movement_detail": "Vertical pull",
+      "locale": "it",
+      "localized": {
+        "name": "Trazioni alla lat machine al petto",
+        "description": "Trazione verticale alla macchina a cavi da seduti.",
+        "tutorial": [
+          "Siediti bloccando le cosce sotto il rullo e afferra la barra in alto.",
+          "Tira la barra verso la parte alta del petto portando i gomiti verso il basso.",
+          "Riporta lentamente la barra in alto senza inclinarti troppo indietro né tirarla dietro la nuca."
+        ],
+        "primary_muscle_details": [
+          "Gran dorsale"
+        ],
+        "secondary_muscle_details": [
+          "Bicipite brachiale",
+          "Brachiale",
+          "Brachioradiale",
+          "Grande rotondo",
+          "Trapezio medio/inferiore",
+          "Romboidi",
+          "Deltoidi posteriori"
+        ],
+        "movement_detail": "Trazione verticale",
+        "primary_muscles": [
+          "Schiena"
+        ],
+        "secondary_muscles": [
+          "Bicipiti",
+          "Avambracci",
+          "Schiena",
+          "Trapezio",
+          "Spalle",
+          "Flessori del braccio"
+        ],
+        "equipment": [
+          "Macchina ai cavi",
+          "Barra per lat machine"
+        ],
+        "equipment_taxonomy": [
+          "Macchina ai cavi",
+          "Barra per lat machine"
+        ],
+        "movement_pattern": [
+          "Trazione"
+        ],
+        "equipment_category": "Macchinario",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 479593932,
+      "slug": "seated-supinated-dumbbell-wrist-curl",
+      "name": "Dumbbell wrist curl",
+      "equipment": [
+        "Dumbbells",
+        "Bench"
+      ],
+      "primary_muscles": [
+        "Forearms"
+      ],
+      "secondary_muscles": [
+        "Forearms"
+      ],
+      "video": "../../Esercizi/479593932/479593932.mp4",
+      "thumbnail": "../../Esercizi/479593932/479593932.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 5.067,
+      "frames": 152,
+      "sha256": "1abccfde5027a3af845d2f008f8ef30b591ebafb68e493951639ed58361ad851",
+      "description": "A seated wrist curl using dumbbells with the forearms supported.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/TjrNS"
+      },
+      "equipment_taxonomy": [
+        "Dumbbells",
+        "Bench"
+      ],
+      "tutorial": [
+        "Sit with your forearms supported on your thighs or a bench and palms up.",
+        "Move only at the wrists, curling the dumbbells upward.",
+        "Lower slowly without forcing the wrist into an uncomfortable range."
+      ],
+      "movement_pattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "479593932",
+        "slug": "seated-supinated-dumbbell-wrist-curl",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-479593932",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/479593932/metadata.json",
+      "primary_muscle_details": [
+        "Flexor carpi radialis",
+        "Flexor carpi ulnaris"
+      ],
+      "secondary_muscle_details": [
+        "Flexor digitorum superficialis",
+        "Flexor digitorum profundus",
+        "Palmaris longus"
+      ],
+      "movement_detail": "Wrist flexion",
+      "locale": "it",
+      "localized": {
+        "name": "Flessioni dei polsi con manubri",
+        "description": "Flessione dei polsi da seduti con manubri e avambracci appoggiati.",
+        "tutorial": [
+          "Siediti appoggiando gli avambracci sulle cosce o su una panca, con i palmi verso l’alto.",
+          "Muovi soltanto i polsi, sollevando i manubri con la flessione.",
+          "Abbassa lentamente senza forzare i polsi oltre un’ampiezza comoda."
+        ],
+        "primary_muscle_details": [
+          "Flessore radiale del carpo",
+          "Flessore ulnare del carpo"
+        ],
+        "secondary_muscle_details": [
+          "Flessore superficiale delle dita",
+          "Flessore profondo delle dita",
+          "Palmare lungo"
+        ],
+        "movement_detail": "Flessione del polso",
+        "primary_muscles": [
+          "Avambracci"
+        ],
+        "secondary_muscles": [
+          "Avambracci"
+        ],
+        "equipment": [
+          "Manubri",
+          "Panca"
+        ],
+        "equipment_taxonomy": [
+          "Manubri",
+          "Panca"
+        ],
+        "movement_pattern": [
+          "Isolamento"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 2013699461,
+      "slug": "standard-floor-push-up",
+      "name": "Push-up",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "primary_muscles": [
+        "Chest"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Shoulders",
+        "Serratus",
+        "Core"
+      ],
+      "video": "../../Esercizi/2013699461/2013699461.mp4",
+      "thumbnail": "../../Esercizi/2013699461/2013699461.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.467,
+      "frames": 224,
+      "sha256": "8a9bf3177640cb10bd6111362da2e8fdc5508b33aaf1211703811cb8898e3cf4",
+      "description": "A floor-based upper-body pressing exercise.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/VNvwW"
+      },
+      "equipment_taxonomy": [
+        "Bodyweight"
+      ],
+      "tutorial": [
+        "Start in a high plank with hands slightly wider than shoulders.",
+        "Bend elbows to lower the chest while maintaining a straight body line.",
+        "Press the floor away to return to the start."
+      ],
+      "movement_pattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Bodyweight",
+      "metadata_source": {
+        "id": "2013699461",
+        "slug": "standard-floor-push-up",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-2013699461",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/2013699461/metadata.json",
+      "primary_muscle_details": [
+        "Pectoralis major"
+      ],
+      "secondary_muscle_details": [
+        "Triceps brachii",
+        "Anterior deltoids",
+        "Serratus anterior",
+        "Abdominals"
+      ],
+      "movement_detail": "Horizontal push",
+      "locale": "it",
+      "localized": {
+        "name": "Piegamenti a terra sulle braccia",
+        "description": "Esercizio di spinta della parte superiore del corpo a terra.",
+        "tutorial": [
+          "Parti in plank alto con le mani leggermente più larghe delle spalle.",
+          "Fletti i gomiti per abbassare il petto mantenendo il corpo allineato.",
+          "Spingi contro il pavimento per tornare alla posizione iniziale."
+        ],
+        "primary_muscle_details": [
+          "Grande pettorale"
+        ],
+        "secondary_muscle_details": [
+          "Tricipite brachiale",
+          "Deltoidi anteriori",
+          "Dentato anteriore",
+          "Addominali"
+        ],
+        "movement_detail": "Spinta orizzontale",
+        "primary_muscles": [
+          "Pettorali"
+        ],
+        "secondary_muscles": [
+          "Tricipiti",
+          "Spalle",
+          "Dentato anteriore",
+          "Core"
+        ],
+        "equipment": [
+          "Corpo libero"
+        ],
+        "equipment_taxonomy": [
+          "Corpo libero"
+        ],
+        "movement_pattern": [
+          "Spinta"
+        ],
+        "equipment_category": "Corpo libero",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 954661016,
+      "slug": "standing-bilateral-dumbbell-biceps-curl",
+      "name": "Dumbbell curl",
+      "equipment": [
+        "Dumbbells"
+      ],
+      "primary_muscles": [
+        "Biceps"
+      ],
+      "secondary_muscles": [
+        "Upper Arm Flexors",
+        "Forearms"
+      ],
+      "video": "../../Esercizi/954661016/954661016.mp4",
+      "thumbnail": "../../Esercizi/954661016/954661016.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 6.4,
+      "frames": 192,
+      "sha256": "9d9b89525f05a9b4401f150bb0885fef96ba91df82ae4a1a0b4d501bc7046186",
+      "description": "An elbow-flexion exercise using a pair of dumbbells.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/tBzrj"
+      },
+      "equipment_taxonomy": [
+        "Dumbbells"
+      ],
+      "tutorial": [
+        "Stand tall holding dumbbells by your sides, palms facing forward.",
+        "Bend the elbows while keeping upper arms close to your torso.",
+        "Lower slowly to the starting position without swinging."
+      ],
+      "movement_pattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "954661016",
+        "slug": "standing-bilateral-dumbbell-biceps-curl",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-954661016",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/954661016/metadata.json",
+      "primary_muscle_details": [
+        "Biceps brachii"
+      ],
+      "secondary_muscle_details": [
+        "Brachialis",
+        "Brachioradialis"
+      ],
+      "movement_detail": "Elbow flexion",
+      "locale": "it",
+      "localized": {
+        "name": "Curl bilaterale con manubri in piedi",
+        "description": "Flessione dei gomiti con una coppia di manubri.",
+        "tutorial": [
+          "Stai in piedi con i manubri ai lati e i palmi rivolti in avanti.",
+          "Fletti i gomiti mantenendo la parte superiore delle braccia vicina al tronco.",
+          "Abbassa lentamente i manubri fino alla posizione iniziale, senza oscillare."
+        ],
+        "primary_muscle_details": [
+          "Bicipite brachiale"
+        ],
+        "secondary_muscle_details": [
+          "Brachiale",
+          "Brachioradiale"
+        ],
+        "movement_detail": "Flessione del gomito",
+        "primary_muscles": [
+          "Bicipiti"
+        ],
+        "secondary_muscles": [
+          "Flessori del braccio",
+          "Avambracci"
+        ],
+        "equipment": [
+          "Manubri"
+        ],
+        "equipment_taxonomy": [
+          "Manubri"
+        ],
+        "movement_pattern": [
+          "Isolamento"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 1697873279,
+      "slug": "standing-dumbbell-lateral-raise",
+      "name": "Dumbbell lateral raise",
+      "equipment": [
+        "Dumbbells"
+      ],
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Shoulders",
+        "Trapezius",
+        "Serratus"
+      ],
+      "video": "../../Esercizi/1697873279/1697873279.mp4",
+      "thumbnail": "../../Esercizi/1697873279/1697873279.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.533,
+      "frames": 256,
+      "sha256": "15b1dbe5f2599c1605fb6c72819d4bdbcab3141a1981d0f318ba47bcafe93131",
+      "description": "A standing dumbbell raise to the sides.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/zXyYr"
+      },
+      "equipment_taxonomy": [
+        "Dumbbells"
+      ],
+      "tutorial": [
+        "Stand upright holding dumbbells at your sides with slightly bent elbows.",
+        "Lift the arms sideways toward shoulder height without shrugging or swinging.",
+        "Lower the weights smoothly, maintaining a comfortable range."
+      ],
+      "movement_pattern": [
+        "Isolation"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "1697873279",
+        "slug": "standing-dumbbell-lateral-raise",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1697873279",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1697873279/metadata.json",
+      "primary_muscle_details": [
+        "Lateral deltoids"
+      ],
+      "secondary_muscle_details": [
+        "Supraspinatus",
+        "Upper trapezius",
+        "Serratus anterior"
+      ],
+      "movement_detail": "Shoulder abduction",
+      "locale": "it",
+      "localized": {
+        "name": "Alzate laterali con manubri",
+        "description": "Sollevamento laterale dei manubri in piedi.",
+        "tutorial": [
+          "In piedi, tieni i manubri ai lati con i gomiti leggermente flessi.",
+          "Solleva le braccia lateralmente verso l’altezza delle spalle, senza sollevare le spalle o oscillare.",
+          "Abbassa i pesi in modo fluido mantenendo un’ampiezza di movimento comoda."
+        ],
+        "primary_muscle_details": [
+          "Deltoidi laterali"
+        ],
+        "secondary_muscle_details": [
+          "Sovraspinato",
+          "Trapezio superiore",
+          "Dentato anteriore"
+        ],
+        "movement_detail": "Abduzione della spalla",
+        "primary_muscles": [
+          "Spalle"
+        ],
+        "secondary_muscles": [
+          "Spalle",
+          "Trapezio",
+          "Dentato anteriore"
+        ],
+        "equipment": [
+          "Manubri"
+        ],
+        "equipment_taxonomy": [
+          "Manubri"
+        ],
+        "movement_pattern": [
+          "Isolamento"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 660383683,
+      "slug": "standing-dumbbell-squat-weights-at-sides",
+      "name": "Dumbbell squat",
+      "equipment": [
+        "Dumbbells"
+      ],
+      "primary_muscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Adductors",
+        "Hamstrings",
+        "Core",
+        "Lower Back",
+        "Calves",
+        "Forearms"
+      ],
+      "video": "../../Esercizi/660383683/660383683.mp4",
+      "thumbnail": "../../Esercizi/660383683/660383683.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 6.933,
+      "frames": 208,
+      "sha256": "e769fd60685b956219739030b814ecd350cc0bf6654f3713d76e0fbaefba5c83",
+      "description": "A squat performed while holding dumbbells.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/jMKX7"
+      },
+      "equipment_taxonomy": [
+        "Dumbbells"
+      ],
+      "tutorial": [
+        "Stand with dumbbells held securely and feet at a comfortable width.",
+        "Bend hips and knees while keeping the weights steady and heels grounded.",
+        "Push through both feet to stand with control."
+      ],
+      "movement_pattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "660383683",
+        "slug": "standing-dumbbell-squat-weights-at-sides",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-660383683",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/660383683/metadata.json",
+      "primary_muscle_details": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_muscle_details": [
+        "Hip adductors",
+        "Hamstrings",
+        "Abdominals",
+        "Erector spinae",
+        "Calves",
+        "Forearm grip muscles"
+      ],
+      "movement_detail": "Bilateral squat",
+      "locale": "it",
+      "localized": {
+        "name": "Squat con manubri ai lati",
+        "description": "Squat eseguito impugnando dei manubri.",
+        "tutorial": [
+          "Stai in piedi impugnando saldamente i manubri, con i piedi divaricati a una distanza comoda.",
+          "Fletti anche e ginocchia mantenendo stabili i pesi e i talloni a terra.",
+          "Spingi con entrambi i piedi per rialzarti in modo controllato."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Adduttori dell'anca",
+          "Ischiocrurali",
+          "Addominali",
+          "Erettori spinali",
+          "Polpacci",
+          "Muscoli di presa dell'avambraccio"
+        ],
+        "movement_detail": "Squat bilaterale",
+        "primary_muscles": [
+          "Quadricipiti",
+          "Glutei"
+        ],
+        "secondary_muscles": [
+          "Adduttori",
+          "Ischiocrurali",
+          "Core",
+          "Lombari",
+          "Polpacci",
+          "Avambracci"
+        ],
+        "equipment": [
+          "Manubri"
+        ],
+        "equipment_taxonomy": [
+          "Manubri"
+        ],
+        "movement_pattern": [
+          "Squat"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 1154858304,
+      "slug": "standing-strict-dumbbell-overhead-press",
+      "name": "Standing dumbbell press",
+      "equipment": [
+        "Dumbbells"
+      ],
+      "primary_muscles": [
+        "Shoulders"
+      ],
+      "secondary_muscles": [
+        "Triceps",
+        "Trapezius",
+        "Serratus",
+        "Core"
+      ],
+      "video": "../../Esercizi/1154858304/1154858304.mp4",
+      "thumbnail": "../../Esercizi/1154858304/1154858304.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.533,
+      "frames": 256,
+      "sha256": "69e851b459ff81d5605375f59e12039a5a504fd28420e92450cbbd85e161bb43",
+      "description": "A standing shoulder press using a dumbbell in each hand.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/VmT1u"
+      },
+      "equipment_taxonomy": [
+        "Dumbbells"
+      ],
+      "tutorial": [
+        "Stand with feet stable and dumbbells near shoulder height.",
+        "Brace your trunk and press both weights overhead in a comfortable path.",
+        "Lower to shoulder height without excessive back arching."
+      ],
+      "movement_pattern": [
+        "Push"
+      ],
+      "difficulty": "intermediate",
+      "equipment_category": "Free weights",
+      "metadata_source": {
+        "id": "1154858304",
+        "slug": "standing-strict-dumbbell-overhead-press",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1154858304",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1154858304/metadata.json",
+      "primary_muscle_details": [
+        "Anterior deltoids",
+        "Lateral deltoids"
+      ],
+      "secondary_muscle_details": [
+        "Triceps brachii",
+        "Trapezius",
+        "Serratus anterior",
+        "Abdominals"
+      ],
+      "movement_detail": "Vertical push",
+      "locale": "it",
+      "localized": {
+        "name": "Spinte sopra la testa con manubri in piedi",
+        "description": "Distensioni per le spalle in piedi con un manubrio per mano.",
+        "tutorial": [
+          "Stai in piedi con un appoggio stabile e i manubri vicino all’altezza delle spalle.",
+          "Stabilizza il tronco e spingi entrambi i pesi sopra la testa seguendo una traiettoria comoda.",
+          "Abbassa i manubri all’altezza delle spalle senza inarcare eccessivamente la schiena."
+        ],
+        "primary_muscle_details": [
+          "Deltoidi anteriori",
+          "Deltoidi laterali"
+        ],
+        "secondary_muscle_details": [
+          "Tricipite brachiale",
+          "Trapezio",
+          "Dentato anteriore",
+          "Addominali"
+        ],
+        "movement_detail": "Spinta verticale",
+        "primary_muscles": [
+          "Spalle"
+        ],
+        "secondary_muscles": [
+          "Tricipiti",
+          "Trapezio",
+          "Dentato anteriore",
+          "Core"
+        ],
+        "equipment": [
+          "Manubri"
+        ],
+        "equipment_taxonomy": [
+          "Manubri"
+        ],
+        "movement_pattern": [
+          "Spinta"
+        ],
+        "equipment_category": "Pesi liberi",
+        "difficulty": "Intermedio"
+      }
+    },
+    {
+      "id": 1263451175,
+      "slug": "supine-bent-knee-crunch",
+      "name": "Crunches",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "primary_muscles": [
+        "Core"
+      ],
+      "secondary_muscles": [
+        "Core"
+      ],
+      "video": "../../Esercizi/1263451175/1263451175.mp4",
+      "thumbnail": "../../Esercizi/1263451175/1263451175.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 9.6,
+      "frames": 288,
+      "sha256": "a747f73e6118431437818481ec7ca24c4f1f8a8f1b693a97918f1a424e88878e",
+      "description": "A floor-based abdominal curling movement.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/5BpIY"
+      },
+      "equipment_taxonomy": [
+        "Bodyweight"
+      ],
+      "tutorial": [
+        "Lie on your back with knees bent and feet on the floor.",
+        "Curl the shoulder blades off the floor by contracting the abdomen; keep the neck relaxed.",
+        "Lower slowly before the next repetition without pulling on your head."
+      ],
+      "movement_pattern": [
+        "Core"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Bodyweight",
+      "metadata_source": {
+        "id": "1263451175",
+        "slug": "supine-bent-knee-crunch",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1263451175",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1263451175/metadata.json",
+      "primary_muscle_details": [
+        "Rectus abdominis"
+      ],
+      "secondary_muscle_details": [
+        "External obliques",
+        "Internal obliques"
+      ],
+      "movement_detail": "Trunk flexion",
+      "locale": "it",
+      "localized": {
+        "name": "Crunch addominali a terra",
+        "description": "Flessione addominale del tronco da terra.",
+        "tutorial": [
+          "Sdraiati sulla schiena con le ginocchia piegate e i piedi a terra.",
+          "Solleva le scapole dal pavimento contraendo l’addome; mantieni il collo rilassato.",
+          "Scendi lentamente prima della ripetizione successiva senza tirare la testa."
+        ],
+        "primary_muscle_details": [
+          "Retto dell'addome"
+        ],
+        "secondary_muscle_details": [
+          "Obliqui esterni",
+          "Obliqui interni"
+        ],
+        "movement_detail": "Flessione del tronco",
+        "primary_muscles": [
+          "Core"
+        ],
+        "secondary_muscles": [
+          "Core"
+        ],
+        "equipment": [
+          "Corpo libero"
+        ],
+        "equipment_taxonomy": [
+          "Corpo libero"
+        ],
+        "movement_pattern": [
+          "Core"
+        ],
+        "equipment_category": "Corpo libero",
+        "difficulty": "Principiante"
+      }
+    },
+    {
+      "id": 1553172173,
+      "slug": "unassisted-pronated-grip-pull-up",
+      "name": "Pull-ups",
+      "equipment": [
+        "Pull-up bar",
+        "Bodyweight"
+      ],
+      "primary_muscles": [
+        "Back"
+      ],
+      "secondary_muscles": [
+        "Biceps",
+        "Forearms",
+        "Trapezius",
+        "Shoulders",
+        "Back",
+        "Upper Arm Flexors"
+      ],
+      "video": "../../Esercizi/1553172173/1553172173.mp4",
+      "thumbnail": "../../Esercizi/1553172173/1553172173.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.467,
+      "frames": 224,
+      "sha256": "0a1a851d0503e82c2747809cc47560a0618e090d1f09b67911b56edc34816626",
+      "description": "A bodyweight pulling exercise performed on a horizontal bar.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/OjIy0"
+      },
+      "equipment_taxonomy": [
+        "Pull-up bar",
+        "Bodyweight"
+      ],
+      "tutorial": [
+        "Grasp the bar with an overhand grip and begin from a controlled hang.",
+        "Draw elbows down and lift your torso toward the bar without swinging.",
+        "Lower in control; use assistance if needed."
+      ],
+      "movement_pattern": [
+        "Pull"
+      ],
+      "difficulty": "advanced",
+      "equipment_category": "Bodyweight",
+      "metadata_source": {
+        "id": "1553172173",
+        "slug": "unassisted-pronated-grip-pull-up",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1553172173",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/1553172173/metadata.json",
+      "primary_muscle_details": [
+        "Latissimus dorsi"
+      ],
+      "secondary_muscle_details": [
+        "Biceps brachii",
+        "Brachialis",
+        "Brachioradialis",
+        "Middle/lower trapezius",
+        "Posterior deltoids",
+        "Teres major",
+        "Rhomboids"
+      ],
+      "movement_detail": "Vertical pull",
+      "locale": "it",
+      "localized": {
+        "name": "Trazioni alla sbarra con presa prona",
+        "description": "Trazione a corpo libero su una sbarra orizzontale.",
+        "tutorial": [
+          "Afferra la sbarra con presa prona e parti da una sospensione controllata.",
+          "Porta i gomiti verso il basso e solleva il tronco verso la sbarra senza oscillare.",
+          "Scendi in modo controllato; usa un’assistenza se necessario."
+        ],
+        "primary_muscle_details": [
+          "Gran dorsale"
+        ],
+        "secondary_muscle_details": [
+          "Bicipite brachiale",
+          "Brachiale",
+          "Brachioradiale",
+          "Trapezio medio/inferiore",
+          "Deltoidi posteriori",
+          "Grande rotondo",
+          "Romboidi"
+        ],
+        "movement_detail": "Trazione verticale",
+        "primary_muscles": [
+          "Schiena"
+        ],
+        "secondary_muscles": [
+          "Bicipiti",
+          "Avambracci",
+          "Trapezio",
+          "Spalle",
+          "Schiena",
+          "Flessori del braccio"
+        ],
+        "equipment": [
+          "Sbarra per trazioni",
+          "Corpo libero"
+        ],
+        "equipment_taxonomy": [
+          "Sbarra per trazioni",
+          "Corpo libero"
+        ],
+        "movement_pattern": [
+          "Trazione"
+        ],
+        "equipment_category": "Corpo libero",
+        "difficulty": "Avanzato"
+      }
+    },
+    {
+      "id": 509539567,
+      "slug": "unloaded-standing-squat",
+      "name": "Bodyweight squat",
+      "equipment": [
+        "Bodyweight"
+      ],
+      "primary_muscles": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary_muscles": [
+        "Adductors",
+        "Hamstrings",
+        "Core",
+        "Lower Back",
+        "Calves"
+      ],
+      "video": "../../Esercizi/509539567/509539567.mp4",
+      "thumbnail": "../../Esercizi/509539567/509539567.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.8,
+      "frames": 264,
+      "sha256": "25596120a786cf39785f0fd94e726c74564fed496a59218e6fa7be6c1e20dda8",
+      "description": "A squat without external weights.",
+      "source": {
+        "availability": "paid_pack_available",
+        "download": null,
+        "purchase_url": "https://payhip.com/b/83VOm"
+      },
+      "equipment_taxonomy": [
+        "Bodyweight"
+      ],
+      "tutorial": [
+        "Stand with feet comfortably apart and toes slightly outward.",
+        "Bend hips and knees, keeping heels down and knees aligned with toes.",
+        "Drive through the feet to stand upright."
+      ],
+      "movement_pattern": [
+        "Squat"
+      ],
+      "difficulty": "beginner",
+      "equipment_category": "Bodyweight",
+      "metadata_source": {
+        "id": "509539567",
+        "slug": "unloaded-standing-squat",
+        "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+        "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-509539567",
+        "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+      },
+      "metadata_file": "Esercizi/509539567/metadata.json",
+      "primary_muscle_details": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_muscle_details": [
+        "Hip adductors",
+        "Hamstrings",
+        "Abdominals",
+        "Erector spinae",
+        "Calves"
+      ],
+      "movement_detail": "Bilateral squat",
+      "locale": "it",
+      "localized": {
+        "name": "Squat a corpo libero",
+        "description": "Squat senza pesi esterni.",
+        "tutorial": [
+          "In piedi, divarica comodamente i piedi con le punte leggermente rivolte verso l’esterno.",
+          "Fletti anche e ginocchia, mantenendo i talloni a terra e le ginocchia in linea con le punte.",
+          "Spingi attraverso i piedi per tornare in posizione eretta."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Adduttori dell'anca",
+          "Ischiocrurali",
+          "Addominali",
+          "Erettori spinali",
+          "Polpacci"
+        ],
+        "movement_detail": "Squat bilaterale",
+        "primary_muscles": [
+          "Quadricipiti",
+          "Glutei"
+        ],
+        "secondary_muscles": [
+          "Adduttori",
+          "Ischiocrurali",
+          "Core",
+          "Lombari",
+          "Polpacci"
+        ],
+        "equipment": [
+          "Corpo libero"
+        ],
+        "equipment_taxonomy": [
+          "Corpo libero"
+        ],
+        "movement_pattern": [
+          "Squat"
+        ],
+        "equipment_category": "Corpo libero",
+        "difficulty": "Principiante"
+      }
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "attribution": "Atlante by golfettina — https://github.com/golfettina/Atlante",
+  "exercise_metadata_attribution": {
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent exercise classification, independently authored exercise identities and localized labels; original Atlante descriptions/tutorials and media retained. Historical provenance is documented in credits.",
+    "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+  },
+  "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md",
+  "locale": "it",
+  "labels": {
+    "muscles": {
+      "Adductors": "Adduttori",
+      "Back": "Schiena",
+      "Biceps": "Bicipiti",
+      "Calves": "Polpacci",
+      "Chest": "Pettorali",
+      "Core": "Core",
+      "Forearms": "Avambracci",
+      "Glutes": "Glutei",
+      "Hamstrings": "Ischiocrurali",
+      "Hip Flexors": "Flessori dell'anca",
+      "Lower Back": "Lombari",
+      "Quadriceps": "Quadricipiti",
+      "Serratus": "Dentato anteriore",
+      "Shoulders": "Spalle",
+      "Trapezius": "Trapezio",
+      "Triceps": "Tricipiti",
+      "Upper Arm Flexors": "Flessori del braccio"
+    },
+    "equipment": {
+      "Barbell": "Bilanciere",
+      "Bench": "Panca",
+      "Bodyweight": "Corpo libero",
+      "Cable machine": "Macchina ai cavi",
+      "Dumbbells": "Manubri",
+      "Free weights": "Pesi liberi",
+      "Lat pulldown bar": "Barra per lat machine",
+      "Leg extension machine": "Macchina per l'estensione delle gambe",
+      "Leg press machine": "Pressa per gambe",
+      "Machine": "Macchinario",
+      "Neutral-grip V handle": "Impugnatura triangolare a presa neutra",
+      "Pull-up bar": "Sbarra per trazioni",
+      "Weight plates": "Dischi"
+    },
+    "movement_pattern": {
+      "Cardio": "Cardio",
+      "Core": "Core",
+      "Hinge": "Cerniera d'anca",
+      "Isolation": "Isolamento",
+      "Lunge": "Affondo",
+      "Plyometric": "Pliometria",
+      "Pull": "Trazione",
+      "Push": "Spinta",
+      "Rotation": "Rotazione",
+      "Squat": "Squat"
+    },
+    "difficulty": {
+      "advanced": "Avanzato",
+      "beginner": "Principiante",
+      "intermediate": "Intermedio"
+    }
+  }
+}

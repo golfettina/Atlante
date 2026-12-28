@@ -1,0 +1,71 @@
+{
+  "id": 1553172173,
+  "slug": "unassisted-pronated-grip-pull-up",
+  "name": "Pull-ups",
+  "equipment": [
+    "Pull-up bar",
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms",
+    "Trapezius",
+    "Shoulders",
+    "Back",
+    "Upper Arm Flexors"
+  ],
+  "video": "Esercizi/1553172173/1553172173.mp4",
+  "thumbnail": "Esercizi/1553172173/1553172173.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "frames": 224,
+  "sha256": "0a1a851d0503e82c2747809cc47560a0618e090d1f09b67911b56edc34816626",
+  "description": "A bodyweight pulling exercise performed on a horizontal bar.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/OjIy0"
+  },
+  "equipment_taxonomy": [
+    "Pull-up bar",
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Grasp the bar with an overhand grip and begin from a controlled hang.",
+    "Draw elbows down and lift your torso toward the bar without swinging.",
+    "Lower in control; use assistance if needed."
+  ],
+  "movement_pattern": [
+    "Pull"
+  ],
+  "difficulty": "advanced",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "1553172173",
+    "slug": "unassisted-pronated-grip-pull-up",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1553172173"
+  },
+  "metadata_file": "Esercizi/1553172173/metadata.json",
+  "primary_muscle_details": [
+    "Latissimus dorsi"
+  ],
+  "secondary_muscle_details": [
+    "Biceps brachii",
+    "Brachialis",
+    "Brachioradialis",
+    "Middle/lower trapezius",
+    "Posterior deltoids",
+    "Teres major",
+    "Rhomboids"
+  ],
+  "movement_detail": "Vertical pull"
+}

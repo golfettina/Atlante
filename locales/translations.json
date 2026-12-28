@@ -1,0 +1,1466 @@
+{
+  "en": {
+    "labels": {
+      "muscles": {
+        "Adductors": "Adductors",
+        "Back": "Back",
+        "Biceps": "Biceps",
+        "Calves": "Calves",
+        "Chest": "Chest",
+        "Core": "Core",
+        "Forearms": "Forearms",
+        "Glutes": "Glutes",
+        "Hamstrings": "Hamstrings",
+        "Hip Flexors": "Hip Flexors",
+        "Lower Back": "Lower Back",
+        "Quadriceps": "Quadriceps",
+        "Serratus": "Serratus",
+        "Shoulders": "Shoulders",
+        "Trapezius": "Trapezius",
+        "Triceps": "Triceps",
+        "Upper Arm Flexors": "Upper Arm Flexors"
+      },
+      "equipment": {
+        "Barbell": "Barbell",
+        "Bench": "Bench",
+        "Bodyweight": "Bodyweight",
+        "Cable machine": "Cable machine",
+        "Dumbbells": "Dumbbells",
+        "Free weights": "Free weights",
+        "Lat pulldown bar": "Lat pulldown bar",
+        "Leg extension machine": "Leg extension machine",
+        "Leg press machine": "Leg press machine",
+        "Machine": "Machine",
+        "Neutral-grip V handle": "Neutral-grip V handle",
+        "Pull-up bar": "Pull-up bar",
+        "Weight plates": "Weight plates"
+      },
+      "movement_pattern": {
+        "Cardio": "Cardio",
+        "Core": "Core",
+        "Hinge": "Hinge",
+        "Isolation": "Isolation",
+        "Lunge": "Lunge",
+        "Plyometric": "Plyometric",
+        "Pull": "Pull",
+        "Push": "Push",
+        "Rotation": "Rotation",
+        "Squat": "Squat"
+      },
+      "difficulty": {
+        "advanced": "advanced",
+        "beginner": "beginner",
+        "intermediate": "intermediate"
+      }
+    },
+    "exercises": {
+      "269517035": {
+        "name": "Barbell deadlift",
+        "description": "A barbell lifted from the floor to a standing position.",
+        "tutorial": [
+          "Stand with the bar over midfoot; hinge and bend knees to grasp it.",
+          "Brace your trunk, push through your feet and keep the bar close as you stand.",
+          "Hinge at the hips and bend the knees to return the bar to the floor."
+        ],
+        "primary_muscle_details": [
+          "Gluteus maximus",
+          "Hamstrings",
+          "Quadriceps"
+        ],
+        "secondary_muscle_details": [
+          "Erector spinae",
+          "Trapezius",
+          "Forearm grip muscles",
+          "Abdominals"
+        ],
+        "movement_detail": "Hip hinge with knee extension"
+      },
+      "361745107": {
+        "name": "Front plank on elbows",
+        "description": "An isometric plank performed with forearms and feet supporting the body.",
+        "tutorial": [
+          "Place elbows under shoulders and support yourself on forearms and toes.",
+          "Brace the abdomen and hold a straight line from head to heels.",
+          "Breathe steadily; stop when you cannot maintain the position."
+        ],
+        "primary_muscle_details": [
+          "Rectus abdominis",
+          "Internal obliques",
+          "External obliques",
+          "Transversus abdominis"
+        ],
+        "secondary_muscle_details": [
+          "Gluteus maximus",
+          "Quadriceps",
+          "Anterior deltoids",
+          "Serratus anterior",
+          "Erector spinae"
+        ],
+        "movement_detail": "Isometric trunk anti-extension"
+      },
+      "479593932": {
+        "name": "Dumbbell wrist curl",
+        "description": "A seated wrist curl using dumbbells with the forearms supported.",
+        "tutorial": [
+          "Sit with your forearms supported on your thighs or a bench and palms up.",
+          "Move only at the wrists, curling the dumbbells upward.",
+          "Lower slowly without forcing the wrist into an uncomfortable range."
+        ],
+        "primary_muscle_details": [
+          "Flexor carpi radialis",
+          "Flexor carpi ulnaris"
+        ],
+        "secondary_muscle_details": [
+          "Flexor digitorum superficialis",
+          "Flexor digitorum profundus",
+          "Palmaris longus"
+        ],
+        "movement_detail": "Wrist flexion"
+      },
+      "509539567": {
+        "name": "Bodyweight squat",
+        "description": "A squat without external weights.",
+        "tutorial": [
+          "Stand with feet comfortably apart and toes slightly outward.",
+          "Bend hips and knees, keeping heels down and knees aligned with toes.",
+          "Drive through the feet to stand upright."
+        ],
+        "primary_muscle_details": [
+          "Quadriceps",
+          "Gluteus maximus"
+        ],
+        "secondary_muscle_details": [
+          "Hip adductors",
+          "Hamstrings",
+          "Abdominals",
+          "Erector spinae",
+          "Calves"
+        ],
+        "movement_detail": "Bilateral squat"
+      },
+      "660383683": {
+        "name": "Dumbbell squat",
+        "description": "A squat performed while holding dumbbells.",
+        "tutorial": [
+          "Stand with dumbbells held securely and feet at a comfortable width.",
+          "Bend hips and knees while keeping the weights steady and heels grounded.",
+          "Push through both feet to stand with control."
+        ],
+        "primary_muscle_details": [
+          "Quadriceps",
+          "Gluteus maximus"
+        ],
+        "secondary_muscle_details": [
+          "Hip adductors",
+          "Hamstrings",
+          "Abdominals",
+          "Erector spinae",
+          "Calves",
+          "Forearm grip muscles"
+        ],
+        "movement_detail": "Bilateral squat"
+      },
+      "693774276": {
+        "name": "Jumping jack",
+        "description": "A jumping exercise combining sideward leg movements and arm raises.",
+        "tutorial": [
+          "Stand upright with feet together and arms at your sides.",
+          "Jump feet apart as you raise arms overhead, landing softly.",
+          "Jump back to the starting stance; keep the rhythm comfortable."
+        ],
+        "primary_muscle_details": [
+          "Quadriceps",
+          "Gluteus medius",
+          "Gluteus maximus"
+        ],
+        "secondary_muscle_details": [
+          "Calves",
+          "Hamstrings",
+          "Hip adductors",
+          "Deltoids",
+          "Abdominals"
+        ],
+        "movement_detail": "Full-body plyometric jumps"
+      },
+      "954661016": {
+        "name": "Dumbbell curl",
+        "description": "An elbow-flexion exercise using a pair of dumbbells.",
+        "tutorial": [
+          "Stand tall holding dumbbells by your sides, palms facing forward.",
+          "Bend the elbows while keeping upper arms close to your torso.",
+          "Lower slowly to the starting position without swinging."
+        ],
+        "primary_muscle_details": [
+          "Biceps brachii"
+        ],
+        "secondary_muscle_details": [
+          "Brachialis",
+          "Brachioradialis"
+        ],
+        "movement_detail": "Elbow flexion"
+      },
+      "1154858304": {
+        "name": "Standing dumbbell press",
+        "description": "A standing shoulder press using a dumbbell in each hand.",
+        "tutorial": [
+          "Stand with feet stable and dumbbells near shoulder height.",
+          "Brace your trunk and press both weights overhead in a comfortable path.",
+          "Lower to shoulder height without excessive back arching."
+        ],
+        "primary_muscle_details": [
+          "Anterior deltoids",
+          "Lateral deltoids"
+        ],
+        "secondary_muscle_details": [
+          "Triceps brachii",
+          "Trapezius",
+          "Serratus anterior",
+          "Abdominals"
+        ],
+        "movement_detail": "Vertical push"
+      },
+      "1191123342": {
+        "name": "Leg extension",
+        "description": "A seated knee-extension movement on a resistance machine.",
+        "tutorial": [
+          "Adjust the seat and shin pad so the knees align with the machine pivot.",
+          "Extend the knees smoothly without kicking the pad or locking forcefully.",
+          "Lower the pad in control to the starting position."
+        ],
+        "primary_muscle_details": [
+          "Quadriceps"
+        ],
+        "secondary_muscle_details": [],
+        "movement_detail": "Knee extension"
+      },
+      "1263451175": {
+        "name": "Crunches",
+        "description": "A floor-based abdominal curling movement.",
+        "tutorial": [
+          "Lie on your back with knees bent and feet on the floor.",
+          "Curl the shoulder blades off the floor by contracting the abdomen; keep the neck relaxed.",
+          "Lower slowly before the next repetition without pulling on your head."
+        ],
+        "primary_muscle_details": [
+          "Rectus abdominis"
+        ],
+        "secondary_muscle_details": [
+          "External obliques",
+          "Internal obliques"
+        ],
+        "movement_detail": "Trunk flexion"
+      },
+      "1345902449": {
+        "name": "Bodyweight Russian twist",
+        "description": "A seated rotational core exercise performed without additional weights.",
+        "tutorial": [
+          "Sit with knees bent and torso slightly inclined; brace your abdomen.",
+          "Rotate the torso gently side to side without jerking the lower back.",
+          "Keep the movement controlled and breathe throughout."
+        ],
+        "primary_muscle_details": [
+          "External obliques",
+          "Internal obliques"
+        ],
+        "secondary_muscle_details": [
+          "Rectus abdominis",
+          "Transversus abdominis",
+          "Hip flexors"
+        ],
+        "movement_detail": "Trunk rotation"
+      },
+      "1421278780": {
+        "name": "Barbell hip thrust",
+        "description": "A hip extension exercise with a barbell and a bench supporting the upper back.",
+        "tutorial": [
+          "Position your upper back against a stable bench with a padded bar over the hips.",
+          "Press through your feet to extend the hips while keeping ribs and pelvis controlled.",
+          "Lower the hips smoothly instead of arching the lower back."
+        ],
+        "primary_muscle_details": [
+          "Gluteus maximus"
+        ],
+        "secondary_muscle_details": [
+          "Hamstrings",
+          "Erector spinae",
+          "Quadriceps",
+          "Abdominals"
+        ],
+        "movement_detail": "Horizontal hip extension"
+      },
+      "1426416667": {
+        "name": "Barbell squat",
+        "description": "A squat with a barbell supported across the shoulders.",
+        "tutorial": [
+          "Set the bar securely across the upper back; stand with feet at a comfortable width.",
+          "Bend hips and knees together; keep feet grounded and knees tracking over toes.",
+          "Push through the floor to stand; use rack safeties and a manageable load."
+        ],
+        "primary_muscle_details": [
+          "Quadriceps",
+          "Gluteus maximus"
+        ],
+        "secondary_muscle_details": [
+          "Hip adductors",
+          "Hamstrings",
+          "Erector spinae",
+          "Abdominals",
+          "Calves"
+        ],
+        "movement_detail": "Bilateral squat"
+      },
+      "1463948521": {
+        "name": "Lat pulldown",
+        "description": "A seated vertical pulling movement with a cable machine.",
+        "tutorial": [
+          "Sit with thighs secured under the pad and grip the overhead bar.",
+          "Pull the bar toward the upper chest by drawing elbows downward.",
+          "Return slowly overhead without leaning far back or pulling behind the neck."
+        ],
+        "primary_muscle_details": [
+          "Latissimus dorsi"
+        ],
+        "secondary_muscle_details": [
+          "Biceps brachii",
+          "Brachialis",
+          "Brachioradialis",
+          "Teres major",
+          "Middle/lower trapezius",
+          "Rhomboids",
+          "Posterior deltoids"
+        ],
+        "movement_detail": "Vertical pull"
+      },
+      "1546882234": {
+        "name": "Machine seated cable row",
+        "description": "A seated horizontal pulling exercise using a cable machine.",
+        "tutorial": [
+          "Sit braced with feet supported; reach for the cable handle.",
+          "Draw elbows back, bringing the handle toward your torso without jerking.",
+          "Extend arms forward gradually while keeping your trunk stable."
+        ],
+        "primary_muscle_details": [
+          "Latissimus dorsi",
+          "Middle trapezius",
+          "Rhomboids"
+        ],
+        "secondary_muscle_details": [
+          "Posterior deltoids",
+          "Biceps brachii",
+          "Brachialis",
+          "Brachioradialis",
+          "Teres major"
+        ],
+        "movement_detail": "Horizontal pull"
+      },
+      "1553172173": {
+        "name": "Pull-ups",
+        "description": "A bodyweight pulling exercise performed on a horizontal bar.",
+        "tutorial": [
+          "Grasp the bar with an overhand grip and begin from a controlled hang.",
+          "Draw elbows down and lift your torso toward the bar without swinging.",
+          "Lower in control; use assistance if needed."
+        ],
+        "primary_muscle_details": [
+          "Latissimus dorsi"
+        ],
+        "secondary_muscle_details": [
+          "Biceps brachii",
+          "Brachialis",
+          "Brachioradialis",
+          "Middle/lower trapezius",
+          "Posterior deltoids",
+          "Teres major",
+          "Rhomboids"
+        ],
+        "movement_detail": "Vertical pull"
+      },
+      "1619892959": {
+        "name": "Dumbbell bench press",
+        "description": "A horizontal pressing exercise performed with dumbbells on a flat bench.",
+        "tutorial": [
+          "Lie on the bench holding dumbbells over the chest, feet supported.",
+          "Lower the weights on either side under control with wrists aligned.",
+          "Press up evenly and avoid colliding the dumbbells."
+        ],
+        "primary_muscle_details": [
+          "Pectoralis major"
+        ],
+        "secondary_muscle_details": [
+          "Triceps brachii",
+          "Anterior deltoids"
+        ],
+        "movement_detail": "Horizontal push"
+      },
+      "1697873279": {
+        "name": "Dumbbell lateral raise",
+        "description": "A standing dumbbell raise to the sides.",
+        "tutorial": [
+          "Stand upright holding dumbbells at your sides with slightly bent elbows.",
+          "Lift the arms sideways toward shoulder height without shrugging or swinging.",
+          "Lower the weights smoothly, maintaining a comfortable range."
+        ],
+        "primary_muscle_details": [
+          "Lateral deltoids"
+        ],
+        "secondary_muscle_details": [
+          "Supraspinatus",
+          "Upper trapezius",
+          "Serratus anterior"
+        ],
+        "movement_detail": "Shoulder abduction"
+      },
+      "1857163227": {
+        "name": "Machine leg press",
+        "description": "A leg press performed on an inclined resistance machine.",
+        "tutorial": [
+          "Sit with your back and pelvis supported; place both feet securely on the platform.",
+          "Release safeties as instructed and lower the platform by bending hips and knees.",
+          "Press through the feet without forcefully locking knees; re-engage safeties when finished."
+        ],
+        "primary_muscle_details": [
+          "Quadriceps",
+          "Gluteus maximus"
+        ],
+        "secondary_muscle_details": [
+          "Hamstrings",
+          "Calves"
+        ],
+        "movement_detail": "Bilateral inclined leg press"
+      },
+      "1889479275": {
+        "name": "Barbell bench press",
+        "description": "A horizontal barbell press on a flat bench.",
+        "tutorial": [
+          "Lie on a flat bench with feet planted; grip the bar evenly.",
+          "Lower the bar under control toward your chest, elbows comfortably angled.",
+          "Press back up without bouncing; use safeties or a spotter."
+        ],
+        "primary_muscle_details": [
+          "Pectoralis major"
+        ],
+        "secondary_muscle_details": [
+          "Triceps brachii",
+          "Anterior deltoids"
+        ],
+        "movement_detail": "Horizontal push"
+      },
+      "2013699461": {
+        "name": "Push-up",
+        "description": "A floor-based upper-body pressing exercise.",
+        "tutorial": [
+          "Start in a high plank with hands slightly wider than shoulders.",
+          "Bend elbows to lower the chest while maintaining a straight body line.",
+          "Press the floor away to return to the start."
+        ],
+        "primary_muscle_details": [
+          "Pectoralis major"
+        ],
+        "secondary_muscle_details": [
+          "Triceps brachii",
+          "Anterior deltoids",
+          "Serratus anterior",
+          "Abdominals"
+        ],
+        "movement_detail": "Horizontal push"
+      },
+      "2105873979": {
+        "name": "Forward lunge",
+        "description": "An alternating forward lunge using body weight.",
+        "tutorial": [
+          "Start upright with feet together or hip-width apart.",
+          "Step forward and bend both knees, keeping the front foot grounded.",
+          "Push through the front foot to return; alternate sides with control."
+        ],
+        "primary_muscle_details": [
+          "Quadriceps",
+          "Gluteus maximus"
+        ],
+        "secondary_muscle_details": [
+          "Hamstrings",
+          "Calves",
+          "Gluteus medius",
+          "Hip adductors",
+          "Abdominals"
+        ],
+        "movement_detail": "Alternating forward lunge"
+      }
+    }
+  },
+  "it": {
+    "labels": {
+      "muscles": {
+        "Adductors": "Adduttori",
+        "Back": "Schiena",
+        "Biceps": "Bicipiti",
+        "Calves": "Polpacci",
+        "Chest": "Pettorali",
+        "Core": "Core",
+        "Forearms": "Avambracci",
+        "Glutes": "Glutei",
+        "Hamstrings": "Ischiocrurali",
+        "Hip Flexors": "Flessori dell'anca",
+        "Lower Back": "Lombari",
+        "Quadriceps": "Quadricipiti",
+        "Serratus": "Dentato anteriore",
+        "Shoulders": "Spalle",
+        "Trapezius": "Trapezio",
+        "Triceps": "Tricipiti",
+        "Upper Arm Flexors": "Flessori del braccio"
+      },
+      "equipment": {
+        "Barbell": "Bilanciere",
+        "Bench": "Panca",
+        "Bodyweight": "Corpo libero",
+        "Cable machine": "Macchina ai cavi",
+        "Dumbbells": "Manubri",
+        "Free weights": "Pesi liberi",
+        "Lat pulldown bar": "Barra per lat machine",
+        "Leg extension machine": "Macchina per l'estensione delle gambe",
+        "Leg press machine": "Pressa per gambe",
+        "Machine": "Macchinario",
+        "Neutral-grip V handle": "Impugnatura triangolare a presa neutra",
+        "Pull-up bar": "Sbarra per trazioni",
+        "Weight plates": "Dischi"
+      },
+      "movement_pattern": {
+        "Cardio": "Cardio",
+        "Core": "Core",
+        "Hinge": "Cerniera d'anca",
+        "Isolation": "Isolamento",
+        "Lunge": "Affondo",
+        "Plyometric": "Pliometria",
+        "Pull": "Trazione",
+        "Push": "Spinta",
+        "Rotation": "Rotazione",
+        "Squat": "Squat"
+      },
+      "difficulty": {
+        "advanced": "Avanzato",
+        "beginner": "Principiante",
+        "intermediate": "Intermedio"
+      }
+    },
+    "exercises": {
+      "269517035": {
+        "name": "Stacco da terra con bilanciere",
+        "description": "Sollevamento del bilanciere da terra fino alla posizione eretta.",
+        "tutorial": [
+          "Posizionati con il bilanciere sopra la metà del piede; fletti le anche e le ginocchia per afferrarlo.",
+          "Contrai il tronco, spingi attraverso i piedi e mantieni il bilanciere vicino al corpo mentre ti alzi.",
+          "Fletti le anche e le ginocchia per riportare il bilanciere a terra."
+        ],
+        "primary_muscle_details": [
+          "Grande gluteo",
+          "Ischiocrurali",
+          "Quadricipiti"
+        ],
+        "secondary_muscle_details": [
+          "Erettori spinali",
+          "Trapezio",
+          "Muscoli di presa dell'avambraccio",
+          "Addominali"
+        ],
+        "movement_detail": "Cerniera d'anca con estensione del ginocchio"
+      },
+      "361745107": {
+        "name": "Plank sugli avambracci",
+        "description": "Plank isometrico sostenuto da avambracci e piedi.",
+        "tutorial": [
+          "Posiziona i gomiti sotto le spalle e appoggiati su avambracci e punte dei piedi.",
+          "Contrai l’addome e mantieni una linea diritta dalla testa ai talloni.",
+          "Respira regolarmente; interrompi quando non riesci più a mantenere la posizione."
+        ],
+        "primary_muscle_details": [
+          "Retto dell'addome",
+          "Obliqui interni",
+          "Obliqui esterni",
+          "Trasverso dell'addome"
+        ],
+        "secondary_muscle_details": [
+          "Grande gluteo",
+          "Quadricipiti",
+          "Deltoidi anteriori",
+          "Dentato anteriore",
+          "Erettori spinali"
+        ],
+        "movement_detail": "Anti-estensione isometrica del tronco"
+      },
+      "479593932": {
+        "name": "Flessioni dei polsi con manubri",
+        "description": "Flessione dei polsi da seduti con manubri e avambracci appoggiati.",
+        "tutorial": [
+          "Siediti appoggiando gli avambracci sulle cosce o su una panca, con i palmi verso l’alto.",
+          "Muovi soltanto i polsi, sollevando i manubri con la flessione.",
+          "Abbassa lentamente senza forzare i polsi oltre un’ampiezza comoda."
+        ],
+        "primary_muscle_details": [
+          "Flessore radiale del carpo",
+          "Flessore ulnare del carpo"
+        ],
+        "secondary_muscle_details": [
+          "Flessore superficiale delle dita",
+          "Flessore profondo delle dita",
+          "Palmare lungo"
+        ],
+        "movement_detail": "Flessione del polso"
+      },
+      "509539567": {
+        "name": "Squat a corpo libero",
+        "description": "Squat senza pesi esterni.",
+        "tutorial": [
+          "In piedi, divarica comodamente i piedi con le punte leggermente rivolte verso l’esterno.",
+          "Fletti anche e ginocchia, mantenendo i talloni a terra e le ginocchia in linea con le punte.",
+          "Spingi attraverso i piedi per tornare in posizione eretta."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Adduttori dell'anca",
+          "Ischiocrurali",
+          "Addominali",
+          "Erettori spinali",
+          "Polpacci"
+        ],
+        "movement_detail": "Squat bilaterale"
+      },
+      "660383683": {
+        "name": "Squat con manubri ai lati",
+        "description": "Squat eseguito impugnando dei manubri.",
+        "tutorial": [
+          "Stai in piedi impugnando saldamente i manubri, con i piedi divaricati a una distanza comoda.",
+          "Fletti anche e ginocchia mantenendo stabili i pesi e i talloni a terra.",
+          "Spingi con entrambi i piedi per rialzarti in modo controllato."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Adduttori dell'anca",
+          "Ischiocrurali",
+          "Addominali",
+          "Erettori spinali",
+          "Polpacci",
+          "Muscoli di presa dell'avambraccio"
+        ],
+        "movement_detail": "Squat bilaterale"
+      },
+      "693774276": {
+        "name": "Jumping jack",
+        "description": "Salti con apertura laterale delle gambe e sollevamento delle braccia.",
+        "tutorial": [
+          "Stai in piedi con i piedi uniti e le braccia ai lati.",
+          "Fai un salto divaricando i piedi e sollevando le braccia sopra la testa, atterrando dolcemente.",
+          "Salta di nuovo per tornare alla posizione iniziale, mantenendo un ritmo comodo."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Medio gluteo",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Polpacci",
+          "Ischiocrurali",
+          "Adduttori dell'anca",
+          "Deltoidi",
+          "Addominali"
+        ],
+        "movement_detail": "Salti pliometrici a corpo intero"
+      },
+      "954661016": {
+        "name": "Curl bilaterale con manubri in piedi",
+        "description": "Flessione dei gomiti con una coppia di manubri.",
+        "tutorial": [
+          "Stai in piedi con i manubri ai lati e i palmi rivolti in avanti.",
+          "Fletti i gomiti mantenendo la parte superiore delle braccia vicina al tronco.",
+          "Abbassa lentamente i manubri fino alla posizione iniziale, senza oscillare."
+        ],
+        "primary_muscle_details": [
+          "Bicipite brachiale"
+        ],
+        "secondary_muscle_details": [
+          "Brachiale",
+          "Brachioradiale"
+        ],
+        "movement_detail": "Flessione del gomito"
+      },
+      "1154858304": {
+        "name": "Spinte sopra la testa con manubri in piedi",
+        "description": "Distensioni per le spalle in piedi con un manubrio per mano.",
+        "tutorial": [
+          "Stai in piedi con un appoggio stabile e i manubri vicino all’altezza delle spalle.",
+          "Stabilizza il tronco e spingi entrambi i pesi sopra la testa seguendo una traiettoria comoda.",
+          "Abbassa i manubri all’altezza delle spalle senza inarcare eccessivamente la schiena."
+        ],
+        "primary_muscle_details": [
+          "Deltoidi anteriori",
+          "Deltoidi laterali"
+        ],
+        "secondary_muscle_details": [
+          "Tricipite brachiale",
+          "Trapezio",
+          "Dentato anteriore",
+          "Addominali"
+        ],
+        "movement_detail": "Spinta verticale"
+      },
+      "1191123342": {
+        "name": "Estensioni delle ginocchia alla macchina (leg extension)",
+        "description": "Estensione delle ginocchia da seduti su una macchina isotonica.",
+        "tutorial": [
+          "Regola sedile e rullo per le tibie, allineando le ginocchia al perno della macchina.",
+          "Estendi le ginocchia dolcemente, senza calciare il rullo o bloccarle con forza.",
+          "Riporta il rullo nella posizione iniziale in modo controllato."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti"
+        ],
+        "secondary_muscle_details": [],
+        "movement_detail": "Estensione del ginocchio"
+      },
+      "1263451175": {
+        "name": "Crunch addominali a terra",
+        "description": "Flessione addominale del tronco da terra.",
+        "tutorial": [
+          "Sdraiati sulla schiena con le ginocchia piegate e i piedi a terra.",
+          "Solleva le scapole dal pavimento contraendo l’addome; mantieni il collo rilassato.",
+          "Scendi lentamente prima della ripetizione successiva senza tirare la testa."
+        ],
+        "primary_muscle_details": [
+          "Retto dell'addome"
+        ],
+        "secondary_muscle_details": [
+          "Obliqui esterni",
+          "Obliqui interni"
+        ],
+        "movement_detail": "Flessione del tronco"
+      },
+      "1345902449": {
+        "name": "Russian twist a corpo libero con piedi sollevati",
+        "description": "Rotazione del tronco da seduti, senza pesi aggiuntivi.",
+        "tutorial": [
+          "Siediti con le ginocchia piegate e il tronco leggermente inclinato; contrai l’addome.",
+          "Ruota delicatamente il tronco da un lato all’altro senza strappi nella zona lombare.",
+          "Mantieni il movimento controllato e respira durante tutto l’esercizio."
+        ],
+        "primary_muscle_details": [
+          "Obliqui esterni",
+          "Obliqui interni"
+        ],
+        "secondary_muscle_details": [
+          "Retto dell'addome",
+          "Trasverso dell'addome",
+          "Flessori dell'anca"
+        ],
+        "movement_detail": "Rotazione del tronco"
+      },
+      "1421278780": {
+        "name": "Hip thrust con bilanciere e panca",
+        "description": "Estensione delle anche con bilanciere e panca a sostegno della parte alta della schiena.",
+        "tutorial": [
+          "Appoggia la parte alta della schiena su una panca stabile e posiziona un bilanciere imbottito sulle anche.",
+          "Spingi attraverso i piedi per estendere le anche, mantenendo gabbia toracica e bacino sotto controllo.",
+          "Abbassa le anche dolcemente senza inarcare la zona lombare."
+        ],
+        "primary_muscle_details": [
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Ischiocrurali",
+          "Erettori spinali",
+          "Quadricipiti",
+          "Addominali"
+        ],
+        "movement_detail": "Estensione orizzontale dell'anca"
+      },
+      "1426416667": {
+        "name": "Squat con bilanciere dietro le spalle",
+        "description": "Squat con bilanciere appoggiato sulle spalle.",
+        "tutorial": [
+          "Posiziona saldamente il bilanciere sulla parte alta della schiena; divarica i piedi a una distanza comoda.",
+          "Fletti insieme anche e ginocchia, tenendo i piedi appoggiati e le ginocchia in linea con le punte.",
+          "Spingi sul pavimento per rialzarti; usa i fermi di sicurezza del rack e un carico gestibile."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Adduttori dell'anca",
+          "Ischiocrurali",
+          "Erettori spinali",
+          "Addominali",
+          "Polpacci"
+        ],
+        "movement_detail": "Squat bilaterale"
+      },
+      "1463948521": {
+        "name": "Trazioni alla lat machine al petto",
+        "description": "Trazione verticale alla macchina a cavi da seduti.",
+        "tutorial": [
+          "Siediti bloccando le cosce sotto il rullo e afferra la barra in alto.",
+          "Tira la barra verso la parte alta del petto portando i gomiti verso il basso.",
+          "Riporta lentamente la barra in alto senza inclinarti troppo indietro né tirarla dietro la nuca."
+        ],
+        "primary_muscle_details": [
+          "Gran dorsale"
+        ],
+        "secondary_muscle_details": [
+          "Bicipite brachiale",
+          "Brachiale",
+          "Brachioradiale",
+          "Grande rotondo",
+          "Trapezio medio/inferiore",
+          "Romboidi",
+          "Deltoidi posteriori"
+        ],
+        "movement_detail": "Trazione verticale"
+      },
+      "1546882234": {
+        "name": "Rematore da seduti ai cavi con presa neutra",
+        "description": "Trazione orizzontale da seduti con una macchina a cavi.",
+        "tutorial": [
+          "Siediti in posizione stabile con i piedi appoggiati; afferra l’impugnatura del cavo.",
+          "Porta i gomiti indietro e l’impugnatura verso il tronco senza strappi.",
+          "Estendi gradualmente le braccia in avanti mantenendo il tronco stabile."
+        ],
+        "primary_muscle_details": [
+          "Gran dorsale",
+          "Trapezio medio",
+          "Romboidi"
+        ],
+        "secondary_muscle_details": [
+          "Deltoidi posteriori",
+          "Bicipite brachiale",
+          "Brachiale",
+          "Brachioradiale",
+          "Grande rotondo"
+        ],
+        "movement_detail": "Trazione orizzontale"
+      },
+      "1553172173": {
+        "name": "Trazioni alla sbarra con presa prona",
+        "description": "Trazione a corpo libero su una sbarra orizzontale.",
+        "tutorial": [
+          "Afferra la sbarra con presa prona e parti da una sospensione controllata.",
+          "Porta i gomiti verso il basso e solleva il tronco verso la sbarra senza oscillare.",
+          "Scendi in modo controllato; usa un’assistenza se necessario."
+        ],
+        "primary_muscle_details": [
+          "Gran dorsale"
+        ],
+        "secondary_muscle_details": [
+          "Bicipite brachiale",
+          "Brachiale",
+          "Brachioradiale",
+          "Trapezio medio/inferiore",
+          "Deltoidi posteriori",
+          "Grande rotondo",
+          "Romboidi"
+        ],
+        "movement_detail": "Trazione verticale"
+      },
+      "1619892959": {
+        "name": "Distensioni su panca piana con manubri",
+        "description": "Distensioni orizzontali con manubri su panca piana.",
+        "tutorial": [
+          "Sdraiati sulla panca tenendo i manubri sopra il petto e i piedi appoggiati.",
+          "Abbassa i pesi ai lati in modo controllato mantenendo i polsi allineati.",
+          "Spingi verso l’alto in modo uniforme senza far urtare i manubri."
+        ],
+        "primary_muscle_details": [
+          "Grande pettorale"
+        ],
+        "secondary_muscle_details": [
+          "Tricipite brachiale",
+          "Deltoidi anteriori"
+        ],
+        "movement_detail": "Spinta orizzontale"
+      },
+      "1697873279": {
+        "name": "Alzate laterali con manubri",
+        "description": "Sollevamento laterale dei manubri in piedi.",
+        "tutorial": [
+          "In piedi, tieni i manubri ai lati con i gomiti leggermente flessi.",
+          "Solleva le braccia lateralmente verso l’altezza delle spalle, senza sollevare le spalle o oscillare.",
+          "Abbassa i pesi in modo fluido mantenendo un’ampiezza di movimento comoda."
+        ],
+        "primary_muscle_details": [
+          "Deltoidi laterali"
+        ],
+        "secondary_muscle_details": [
+          "Sovraspinato",
+          "Trapezio superiore",
+          "Dentato anteriore"
+        ],
+        "movement_detail": "Abduzione della spalla"
+      },
+      "1857163227": {
+        "name": "Pressa inclinata per gambe",
+        "description": "Spinta delle gambe su una macchina inclinata.",
+        "tutorial": [
+          "Siediti con schiena e bacino appoggiati; posiziona entrambi i piedi saldamente sulla pedana.",
+          "Sgancia i fermi come indicato e abbassa la pedana flettendo anche e ginocchia.",
+          "Spingi con i piedi senza bloccare con forza le ginocchia; reinserisci i fermi al termine."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Ischiocrurali",
+          "Polpacci"
+        ],
+        "movement_detail": "Pressa inclinata bilaterale"
+      },
+      "1889479275": {
+        "name": "Panca piana con bilanciere",
+        "description": "Distensioni orizzontali con bilanciere su panca piana.",
+        "tutorial": [
+          "Sdraiati sulla panca con i piedi ben appoggiati; impugna il bilanciere in modo simmetrico.",
+          "Abbassa il bilanciere verso il petto in modo controllato, con i gomiti a un’angolazione comoda.",
+          "Spingi verso l’alto senza rimbalzi; usa le barre di sicurezza o fatti assistere."
+        ],
+        "primary_muscle_details": [
+          "Grande pettorale"
+        ],
+        "secondary_muscle_details": [
+          "Tricipite brachiale",
+          "Deltoidi anteriori"
+        ],
+        "movement_detail": "Spinta orizzontale"
+      },
+      "2013699461": {
+        "name": "Piegamenti a terra sulle braccia",
+        "description": "Esercizio di spinta della parte superiore del corpo a terra.",
+        "tutorial": [
+          "Parti in plank alto con le mani leggermente più larghe delle spalle.",
+          "Fletti i gomiti per abbassare il petto mantenendo il corpo allineato.",
+          "Spingi contro il pavimento per tornare alla posizione iniziale."
+        ],
+        "primary_muscle_details": [
+          "Grande pettorale"
+        ],
+        "secondary_muscle_details": [
+          "Tricipite brachiale",
+          "Deltoidi anteriori",
+          "Dentato anteriore",
+          "Addominali"
+        ],
+        "movement_detail": "Spinta orizzontale"
+      },
+      "2105873979": {
+        "name": "Affondi alternati in avanti",
+        "description": "Affondi alternati in avanti a corpo libero.",
+        "tutorial": [
+          "Parti in piedi con i piedi uniti oppure alla larghezza delle anche.",
+          "Fai un passo in avanti e fletti entrambe le ginocchia, mantenendo il piede anteriore a terra.",
+          "Spingi sul piede anteriore per tornare; alterna i lati in modo controllato."
+        ],
+        "primary_muscle_details": [
+          "Quadricipiti",
+          "Grande gluteo"
+        ],
+        "secondary_muscle_details": [
+          "Ischiocrurali",
+          "Polpacci",
+          "Medio gluteo",
+          "Adduttori dell'anca",
+          "Addominali"
+        ],
+        "movement_detail": "Affondo in avanti alternato"
+      }
+    }
+  },
+  "es": {
+    "labels": {
+      "muscles": {
+        "Adductors": "Aductores",
+        "Back": "Espalda",
+        "Biceps": "Bíceps",
+        "Calves": "Pantorrillas",
+        "Chest": "Pectorales",
+        "Core": "Zona media",
+        "Forearms": "Antebrazos",
+        "Glutes": "Glúteos",
+        "Hamstrings": "Isquiotibiales",
+        "Hip Flexors": "Flexores de cadera",
+        "Lower Back": "Zona lumbar",
+        "Quadriceps": "Cuádriceps",
+        "Serratus": "Serrato anterior",
+        "Shoulders": "Hombros",
+        "Trapezius": "Trapecio",
+        "Triceps": "Tríceps",
+        "Upper Arm Flexors": "Flexores del brazo"
+      },
+      "equipment": {
+        "Barbell": "Barra",
+        "Bench": "Banco",
+        "Bodyweight": "Peso corporal",
+        "Cable machine": "Máquina de poleas",
+        "Dumbbells": "Mancuernas",
+        "Free weights": "Pesas libres",
+        "Lat pulldown bar": "Barra de jalón",
+        "Leg extension machine": "Máquina de extensión de piernas",
+        "Leg press machine": "Prensa de piernas",
+        "Machine": "Máquina",
+        "Neutral-grip V handle": "Agarre en V neutro",
+        "Pull-up bar": "Barra de dominadas",
+        "Weight plates": "Discos de peso"
+      },
+      "movement_pattern": {
+        "Cardio": "Cardio",
+        "Core": "Zona media",
+        "Hinge": "Bisagra de cadera",
+        "Isolation": "Aislamiento",
+        "Lunge": "Zancada",
+        "Plyometric": "Pliometría",
+        "Pull": "Tracción",
+        "Push": "Empuje",
+        "Rotation": "Rotación",
+        "Squat": "Sentadilla"
+      },
+      "difficulty": {
+        "advanced": "Avanzado",
+        "beginner": "Principiante",
+        "intermediate": "Intermedio"
+      }
+    },
+    "exercises": {
+      "269517035": {
+        "name": "Peso muerto con barra",
+        "description": "Elevación de una barra desde el suelo hasta ponerse de pie.",
+        "tutorial": [
+          "Colócate con la barra sobre la mitad del pie; flexiona caderas y rodillas para agarrarla.",
+          "Estabiliza el tronco, empuja con los pies y mantén la barra cerca del cuerpo al levantarte.",
+          "Flexiona las caderas y las rodillas para devolver la barra al suelo."
+        ],
+        "primary_muscle_details": [
+          "Glúteo mayor",
+          "Isquiotibiales",
+          "Cuádriceps"
+        ],
+        "secondary_muscle_details": [
+          "Erectores espinales",
+          "Trapecio",
+          "Músculos de agarre del antebrazo",
+          "Abdominales"
+        ],
+        "movement_detail": "Bisagra de cadera con extensión de rodilla"
+      },
+      "361745107": {
+        "name": "Plancha sobre los antebrazos",
+        "description": "Plancha isométrica con el cuerpo apoyado en antebrazos y pies.",
+        "tutorial": [
+          "Coloca los codos debajo de los hombros y apóyate en antebrazos y puntas de los pies.",
+          "Activa el abdomen y mantén una línea recta desde la cabeza hasta los talones.",
+          "Respira con regularidad; detente cuando no puedas mantener la posición."
+        ],
+        "primary_muscle_details": [
+          "Recto abdominal",
+          "Oblicuos internos",
+          "Oblicuos externos",
+          "Transverso abdominal"
+        ],
+        "secondary_muscle_details": [
+          "Glúteo mayor",
+          "Cuádriceps",
+          "Deltoides anteriores",
+          "Serrato anterior",
+          "Erectores espinales"
+        ],
+        "movement_detail": "Antiextensión isométrica del tronco"
+      },
+      "479593932": {
+        "name": "Flexiones de muñecas con mancuernas",
+        "description": "Flexión de muñecas sentado, con mancuernas y antebrazos apoyados.",
+        "tutorial": [
+          "Siéntate con los antebrazos apoyados en muslos o banco y las palmas hacia arriba.",
+          "Mueve solo las muñecas, flexionándolas para elevar las mancuernas.",
+          "Baja lentamente sin forzar las muñecas fuera de un rango cómodo."
+        ],
+        "primary_muscle_details": [
+          "Flexor radial del carpo",
+          "Flexor cubital del carpo"
+        ],
+        "secondary_muscle_details": [
+          "Flexor superficial de los dedos",
+          "Flexor profundo de los dedos",
+          "Palmar largo"
+        ],
+        "movement_detail": "Flexión de muñeca"
+      },
+      "509539567": {
+        "name": "Sentadilla sin carga",
+        "description": "Sentadilla sin cargas externas.",
+        "tutorial": [
+          "Colócate de pie, con los pies separados cómodamente y las puntas ligeramente hacia fuera.",
+          "Flexiona las caderas y las rodillas, manteniendo los talones apoyados y las rodillas alineadas con las puntas.",
+          "Empuja con los pies para volver a la posición erguida."
+        ],
+        "primary_muscle_details": [
+          "Cuádriceps",
+          "Glúteo mayor"
+        ],
+        "secondary_muscle_details": [
+          "Aductores de cadera",
+          "Isquiotibiales",
+          "Abdominales",
+          "Erectores espinales",
+          "Pantorrillas"
+        ],
+        "movement_detail": "Sentadilla bilateral"
+      },
+      "660383683": {
+        "name": "Sentadilla con mancuernas a los lados",
+        "description": "Sentadilla realizada sosteniendo mancuernas.",
+        "tutorial": [
+          "Ponte de pie sujetando firmemente las mancuernas y con los pies separados a una distancia cómoda.",
+          "Flexiona caderas y rodillas manteniendo las pesas estables y los talones apoyados.",
+          "Empuja con ambos pies para levantarte de forma controlada."
+        ],
+        "primary_muscle_details": [
+          "Cuádriceps",
+          "Glúteo mayor"
+        ],
+        "secondary_muscle_details": [
+          "Aductores de cadera",
+          "Isquiotibiales",
+          "Abdominales",
+          "Erectores espinales",
+          "Pantorrillas",
+          "Músculos de agarre del antebrazo"
+        ],
+        "movement_detail": "Sentadilla bilateral"
+      },
+      "693774276": {
+        "name": "Saltos de tijera",
+        "description": "Ejercicio de saltos que combina apertura lateral de las piernas y elevación de los brazos.",
+        "tutorial": [
+          "Ponte de pie con los pies juntos y los brazos a los lados.",
+          "Salta separando los pies y elevando los brazos por encima de la cabeza; aterriza suavemente.",
+          "Salta de nuevo para volver a la posición inicial, manteniendo un ritmo cómodo."
+        ],
+        "primary_muscle_details": [
+          "Cuádriceps",
+          "Glúteo medio",
+          "Glúteo mayor"
+        ],
+        "secondary_muscle_details": [
+          "Pantorrillas",
+          "Isquiotibiales",
+          "Aductores de cadera",
+          "Deltoides",
+          "Abdominales"
+        ],
+        "movement_detail": "Saltos pliométricos de cuerpo completo"
+      },
+      "954661016": {
+        "name": "Curl de bíceps bilateral de pie con mancuernas",
+        "description": "Flexión de los codos con un par de mancuernas.",
+        "tutorial": [
+          "Ponte de pie con las mancuernas a los lados y las palmas hacia delante.",
+          "Flexiona los codos manteniendo la parte superior de los brazos cerca del tronco.",
+          "Baja lentamente hasta la posición inicial, sin balancearte."
+        ],
+        "primary_muscle_details": [
+          "Bíceps braquial"
+        ],
+        "secondary_muscle_details": [
+          "Braquial",
+          "Braquiorradial"
+        ],
+        "movement_detail": "Flexión del codo"
+      },
+      "1154858304": {
+        "name": "Press de hombros de pie con mancuernas",
+        "description": "Press de hombros de pie con una mancuerna en cada mano.",
+        "tutorial": [
+          "Ponte de pie con una base estable y las mancuernas cerca de la altura de los hombros.",
+          "Estabiliza el tronco y empuja ambas pesas por encima de la cabeza en una trayectoria cómoda.",
+          "Baja hasta la altura de los hombros sin arquear excesivamente la espalda."
+        ],
+        "primary_muscle_details": [
+          "Deltoides anteriores",
+          "Deltoides laterales"
+        ],
+        "secondary_muscle_details": [
+          "Tríceps braquial",
+          "Trapecio",
+          "Serrato anterior",
+          "Abdominales"
+        ],
+        "movement_detail": "Empuje vertical"
+      },
+      "1191123342": {
+        "name": "Extensión de piernas en máquina",
+        "description": "Extensión de rodillas sentado en una máquina de resistencia.",
+        "tutorial": [
+          "Ajusta el asiento y la almohadilla para las tibias, alineando las rodillas con el eje de la máquina.",
+          "Extiende las rodillas suavemente, sin golpear la almohadilla ni bloquearlas con fuerza.",
+          "Baja la almohadilla de forma controlada hasta la posición inicial."
+        ],
+        "primary_muscle_details": [
+          "Cuádriceps"
+        ],
+        "secondary_muscle_details": [],
+        "movement_detail": "Extensión de rodilla"
+      },
+      "1263451175": {
+        "name": "Crunch abdominal en el suelo",
+        "description": "Flexión abdominal del tronco realizada en el suelo.",
+        "tutorial": [
+          "Túmbate boca arriba con las rodillas flexionadas y los pies en el suelo.",
+          "Eleva los omóplatos del suelo contrayendo el abdomen; mantén el cuello relajado.",
+          "Baja lentamente antes de la siguiente repetición sin tirar de la cabeza."
+        ],
+        "primary_muscle_details": [
+          "Recto abdominal"
+        ],
+        "secondary_muscle_details": [
+          "Oblicuos externos",
+          "Oblicuos internos"
+        ],
+        "movement_detail": "Flexión del tronco"
+      },
+      "1345902449": {
+        "name": "Giro ruso sin carga con pies elevados",
+        "description": "Ejercicio de rotación del tronco sentado, sin peso adicional.",
+        "tutorial": [
+          "Siéntate con las rodillas flexionadas y el tronco ligeramente inclinado; activa el abdomen.",
+          "Gira suavemente el tronco de un lado al otro sin movimientos bruscos de la zona lumbar.",
+          "Controla el movimiento y respira durante todo el ejercicio."
+        ],
+        "primary_muscle_details": [
+          "Oblicuos externos",
+          "Oblicuos internos"
+        ],
+        "secondary_muscle_details": [
+          "Recto abdominal",
+          "Transverso abdominal",
+          "Flexores de cadera"
+        ],
+        "movement_detail": "Rotación del tronco"
+      },
+      "1421278780": {
+        "name": "Empuje de cadera con barra y banco",
+        "description": "Extensión de cadera con barra y un banco que sostiene la parte superior de la espalda.",
+        "tutorial": [
+          "Coloca la parte alta de la espalda contra un banco estable y una barra acolchada sobre las caderas.",
+          "Empuja con los pies para extender las caderas manteniendo controladas la caja torácica y la pelvis.",
+          "Baja las caderas suavemente, sin arquear la zona lumbar."
+        ],
+        "primary_muscle_details": [
+          "Glúteo mayor"
+        ],
+        "secondary_muscle_details": [
+          "Isquiotibiales",
+          "Erectores espinales",
+          "Cuádriceps",
+          "Abdominales"
+        ],
+        "movement_detail": "Extensión horizontal de cadera"
+      },
+      "1426416667": {
+        "name": "Sentadilla con barra sobre la espalda",
+        "description": "Sentadilla con una barra apoyada sobre los hombros.",
+        "tutorial": [
+          "Coloca la barra de forma segura sobre la parte superior de la espalda; separa los pies a una distancia cómoda.",
+          "Flexiona caderas y rodillas a la vez; mantén los pies apoyados y las rodillas alineadas con las puntas.",
+          "Empuja el suelo para levantarte; utiliza los topes de seguridad del rack y una carga manejable."
+        ],
+        "primary_muscle_details": [
+          "Cuádriceps",
+          "Glúteo mayor"
+        ],
+        "secondary_muscle_details": [
+          "Aductores de cadera",
+          "Isquiotibiales",
+          "Erectores espinales",
+          "Abdominales",
+          "Pantorrillas"
+        ],
+        "movement_detail": "Sentadilla bilateral"
+      },
+      "1463948521": {
+        "name": "Jalón al pecho en polea alta",
+        "description": "Tracción vertical sentado en una máquina de poleas.",
+        "tutorial": [
+          "Siéntate con los muslos sujetos bajo la almohadilla y agarra la barra superior.",
+          "Tira de la barra hacia la parte alta del pecho llevando los codos hacia abajo.",
+          "Vuelve despacio a la posición superior sin inclinarte demasiado hacia atrás ni tirar tras la nuca."
+        ],
+        "primary_muscle_details": [
+          "Dorsal ancho"
+        ],
+        "secondary_muscle_details": [
+          "Bíceps braquial",
+          "Braquial",
+          "Braquiorradial",
+          "Redondo mayor",
+          "Trapecio medio/inferior",
+          "Romboides",
+          "Deltoides posteriores"
+        ],
+        "movement_detail": "Tracción vertical"
+      },
+      "1546882234": {
+        "name": "Remo sentado en polea con agarre neutro",
+        "description": "Ejercicio de tracción horizontal sentado en una máquina de poleas.",
+        "tutorial": [
+          "Siéntate con el tronco estable y los pies apoyados; agarra el mango del cable.",
+          "Lleva los codos hacia atrás y el mango hacia el torso, sin tirones.",
+          "Extiende gradualmente los brazos hacia delante, manteniendo el tronco estable."
+        ],
+        "primary_muscle_details": [
+          "Dorsal ancho",
+          "Trapecio medio",
+          "Romboides"
+        ],
+        "secondary_muscle_details": [
+          "Deltoides posteriores",
+          "Bíceps braquial",
+          "Braquial",
+          "Braquiorradial",
+          "Redondo mayor"
+        ],
+        "movement_detail": "Tracción horizontal"
+      },
+      "1553172173": {
+        "name": "Dominadas con agarre prono",
+        "description": "Ejercicio de tracción con peso corporal en una barra horizontal.",
+        "tutorial": [
+          "Agarra la barra con las palmas hacia delante y empieza desde una suspensión controlada.",
+          "Lleva los codos hacia abajo y eleva el torso hacia la barra sin balancearte.",
+          "Desciende de forma controlada; utiliza asistencia si la necesitas."
+        ],
+        "primary_muscle_details": [
+          "Dorsal ancho"
+        ],
+        "secondary_muscle_details": [
+          "Bíceps braquial",
+          "Braquial",
+          "Braquiorradial",
+          "Trapecio medio/inferior",
+          "Deltoides posteriores",
+          "Redondo mayor",
+          "Romboides"
+        ],
+        "movement_detail": "Tracción vertical"
+      },
+      "1619892959": {
+        "name": "Press de banca plano con mancuernas",
+        "description": "Press horizontal con mancuernas en banco plano.",
+        "tutorial": [
+          "Túmbate en el banco con las mancuernas sobre el pecho y los pies apoyados.",
+          "Baja las pesas a ambos lados de forma controlada, manteniendo las muñecas alineadas.",
+          "Empuja hacia arriba de forma uniforme sin que choquen las mancuernas."
+        ],
+        "primary_muscle_details": [
+          "Pectoral mayor"
+        ],
+        "secondary_muscle_details": [
+          "Tríceps braquial",
+          "Deltoides anteriores"
+        ],
+        "movement_detail": "Empuje horizontal"
+      },
+      "1697873279": {
+        "name": "Elevaciones laterales con mancuernas",
+        "description": "Elevación lateral de mancuernas de pie.",
+        "tutorial": [
+          "Ponte de pie con las mancuernas a los lados y los codos ligeramente flexionados.",
+          "Eleva los brazos hacia los lados hasta aproximadamente la altura de los hombros, sin encogerlos ni balancearte.",
+          "Baja las pesas suavemente, dentro de un rango de movimiento cómodo."
+        ],
+        "primary_muscle_details": [
+          "Deltoides laterales"
+        ],
+        "secondary_muscle_details": [
+          "Supraespinoso",
+          "Trapecio superior",
+          "Serrato anterior"
+        ],
+        "movement_detail": "Abducción del hombro"
+      },
+      "1857163227": {
+        "name": "Prensa de piernas inclinada",
+        "description": "Prensa de piernas en una máquina de resistencia inclinada.",
+        "tutorial": [
+          "Siéntate con la espalda y la pelvis apoyadas; coloca ambos pies firmemente en la plataforma.",
+          "Desbloquea los seguros según las indicaciones y baja la plataforma flexionando caderas y rodillas.",
+          "Empuja con los pies sin bloquear las rodillas con fuerza; activa los seguros al terminar."
+        ],
+        "primary_muscle_details": [
+          "Cuádriceps",
+          "Glúteo mayor"
+        ],
+        "secondary_muscle_details": [
+          "Isquiotibiales",
+          "Pantorrillas"
+        ],
+        "movement_detail": "Prensa inclinada bilateral"
+      },
+      "1889479275": {
+        "name": "Press de banca plano con barra",
+        "description": "Press horizontal con barra en banco plano.",
+        "tutorial": [
+          "Túmbate en un banco plano con los pies apoyados; agarra la barra de forma simétrica.",
+          "Baja la barra hacia el pecho de forma controlada, con los codos en un ángulo cómodo.",
+          "Empuja hacia arriba sin rebotes; utiliza los soportes de seguridad o pide asistencia."
+        ],
+        "primary_muscle_details": [
+          "Pectoral mayor"
+        ],
+        "secondary_muscle_details": [
+          "Tríceps braquial",
+          "Deltoides anteriores"
+        ],
+        "movement_detail": "Empuje horizontal"
+      },
+      "2013699461": {
+        "name": "Flexiones en el suelo",
+        "description": "Ejercicio de empuje del tren superior en el suelo.",
+        "tutorial": [
+          "Empieza en plancha alta con las manos algo más separadas que los hombros.",
+          "Flexiona los codos para bajar el pecho manteniendo el cuerpo alineado.",
+          "Empuja el suelo para volver a la posición inicial."
+        ],
+        "primary_muscle_details": [
+          "Pectoral mayor"
+        ],
+        "secondary_muscle_details": [
+          "Tríceps braquial",
+          "Deltoides anteriores",
+          "Serrato anterior",
+          "Abdominales"
+        ],
+        "movement_detail": "Empuje horizontal"
+      },
+      "2105873979": {
+        "name": "Zancadas alternas hacia delante",
+        "description": "Zancadas alternas hacia delante con peso corporal.",
+        "tutorial": [
+          "Empieza de pie con los pies juntos o separados al ancho de las caderas.",
+          "Da un paso hacia delante y flexiona ambas rodillas, manteniendo el pie delantero apoyado.",
+          "Empuja con el pie delantero para volver; alterna los lados con control."
+        ],
+        "primary_muscle_details": [
+          "Cuádriceps",
+          "Glúteo mayor"
+        ],
+        "secondary_muscle_details": [
+          "Isquiotibiales",
+          "Pantorrillas",
+          "Glúteo medio",
+          "Aductores de cadera",
+          "Abdominales"
+        ],
+        "movement_detail": "Zancada hacia delante alterna"
+      }
+    }
+  }
+}

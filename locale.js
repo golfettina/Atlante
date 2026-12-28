@@ -1,0 +1,81 @@
+const supported=['en','it','es'];
+const chooseLocale=()=>{const requested=new URLSearchParams(location.search).get('lang');if(supported.includes(requested))return requested;try{const saved=localStorage.getItem('atlante-locale');if(supported.includes(saved))return saved;}catch{}return (navigator.languages||[navigator.language]).map(s=>s.split('-')[0]).find(s=>supported.includes(s))||'en'};
+const locale=chooseLocale(); document.documentElement.lang=locale; try{localStorage.setItem('atlante-locale',locale)}catch{}
+const t=(en,it,es)=>locale==='it'?it:locale==='es'?es:en;
+const catalogPath=locale==='en'?'catalog.json':'locales/'+locale+'/catalog.json';
+const dict={};
+const addTranslation=(en,it,es)=>dict[en]=[it,es];
+[
+['Developers','Sviluppatori','Desarrolladores'],
+['OPEN EXERCISE LIBRARY · WORK IN PROGRESS','LIBRERIA APERTA DI ESERCIZI · IN SVILUPPO','BIBLIOTECA ABIERTA DE EJERCICIOS · EN DESARROLLO'],
+['Movement,','Il movimento,','El movimiento,'],['made visible','in primo piano','hecho visible'],
+['Free Full HD exercise videos, animated in Blender. Understand the movement, see the muscles, build something better.','Video gratuiti di esercizi in Full HD, animati in Blender. Scopri il movimento, riconosci i muscoli, crea qualcosa di migliore.','Vídeos gratuitos de ejercicios en Full HD, animados en Blender. Comprende el movimiento, identifica los músculos y crea algo mejor.'],
+['Download all 22 videos + data ↓','Scarica tutti i 22 video + dati ↓','Descarga los 22 vídeos + datos ↓'],
+['Blender demo ↗','Demo Blender ↗','Demo de Blender ↗'],['Integrate in your app ↗','Integra nella tua app ↗','Integra en tu app ↗'],
+['Available exercises','Esercizi disponibili','Ejercicios disponibles'],['Planned library','Esercizi previsti','Ejercicios previstos'],['Free','Gratis','Gratis'],['CC BY 4.0 videos','Video CC BY 4.0','Vídeos CC BY 4.0'],
+['BROWSE THE CURRENT COLLECTION','ESPLORA LA COLLEZIONE ATTUALE','EXPLORA LA COLECCIÓN ACTUAL'],['Exercise library','Libreria esercizi','Biblioteca de ejercicios'],
+['Search','Cerca','Buscar'],['Exercise, muscle, equipment…','Esercizio, muscolo, attrezzatura…','Ejercicio, músculo, material…'],
+['Primary muscle','Muscolo principale','Músculo principal'],['Secondary muscle','Muscolo secondario','Músculo secundario'],['Equipment','Attrezzatura','Material'],['All','Tutti','Todos'],
+['BUILD YOUR COLLECTION','CREA LA TUA COLLEZIONE','CREA TU COLECCIÓN'],['Create your exercise pack','Crea il tuo pacchetto di esercizi','Crea tu paquete de ejercicios'],
+['Choose manually, add exercises by muscle, or get a random selection. Every MP4 is free.','Scegli manualmente, aggiungi esercizi per muscolo o attrezzatura, oppure usa una selezione casuale. Ogni MP4 è gratuito.','Elige manualmente, añade ejercicios por músculo o material, o usa una selección aleatoria. Todos los MP4 son gratuitos.'],
+['10+ sources','10+ sorgenti','10+ archivos fuente'],['100 sources','100 sorgenti','100 archivos fuente'],['Coming soon','Prossimamente','Próximamente'],
+['Source pack size','Dimensione del pacchetto sorgenti','Tamaño del paquete de archivos fuente'],['Selected paid sources toward pack','Sorgenti a pagamento selezionati per il pacchetto','Archivos fuente de pago seleccionados para el paquete'],
+['Selection method','Metodo di selezione','Método de selección'],['Manual','Manuale','Manual'],['By muscle','Per muscolo','Por músculo'],['By equipment','Per attrezzatura','Por material'],['Random','Casuale','Aleatorio'],
+['Use the Select checkbox on any exercise. Change filters freely; your previous selections are kept.','Usa la casella Seleziona su un esercizio. Puoi cambiare i filtri senza perdere le selezioni già fatte.','Marca la casilla Seleccionar de cada ejercicio. Puedes cambiar los filtros sin perder tus selecciones.'],
+['Add all visible exercises','Aggiungi tutti gli esercizi visibili','Añadir todos los ejercicios visibles'],
+['Muscle role','Ruolo del muscolo','Función muscular'],['Primary or secondary','Principale o secondario','Principal o secundario'],['Primary only','Solo principale','Solo principal'],['Secondary only','Solo secondario','Solo secundario'],
+['Choose one or more muscle groups','Scegli uno o più gruppi muscolari','Elige uno o más grupos musculares'],['Also match chosen equipment','Filtra anche per attrezzatura scelta','Filtrar también por el material elegido'],['Add matching exercises','Aggiungi esercizi corrispondenti','Añadir ejercicios coincidentes'],['Clear muscles','Azzera muscoli','Borrar músculos'],
+['Choose categories or individual equipment. Any selected category or equipment can match; optionally combine with your muscle choices.','Scegli categorie o attrezzi specifici. È sufficiente una corrispondenza; se vuoi, combina con i muscoli scelti.','Elige categorías o material concreto. Basta una coincidencia; si quieres, combina con los músculos seleccionados.'],
+['Choose one or more equipment types','Scegli uno o più tipi di attrezzatura','Elige uno o varios tipos de material'],['Also match chosen muscles','Filtra anche per muscoli scelti','Filtrar también por los músculos elegidos'],['Clear equipment','Azzera attrezzatura','Borrar material'],
+['Random packs contain distinct available paid sources. A shuffle replaces the current selection; no hidden exercises are added when using a restricted scope.','I pacchetti casuali contengono sorgenti a pagamento disponibili e distinti. Una nuova estrazione sostituisce la selezione; con filtri attivi non vengono aggiunti esercizi fuori dall’ambito scelto.','Los paquetes aleatorios contienen archivos fuente de pago disponibles y distintos. Un nuevo sorteo reemplaza la selección; con filtros no se añaden ejercicios fuera del ámbito elegido.'],
+['Random from','Estrai da','Elegir al azar de'],['All available paid sources','Tutti i sorgenti a pagamento disponibili','Todos los archivos fuente de pago disponibles'],['Current gallery filters','Filtri attuali della galleria','Filtros actuales de la galería'],['Chosen muscle groups','Gruppi muscolari scelti','Grupos musculares elegidos'],['Chosen equipment','Attrezzatura scelta','Material elegido'],['Chosen muscles + equipment','Muscoli + attrezzatura scelti','Músculos + material elegidos'],
+['Selected exercises','Esercizi selezionati','Ejercicios seleccionados'],['Clear selection','Azzera selezione','Borrar selección'],['Download selection JSON','Scarica JSON della selezione','Descargar JSON de la selección'],
+['View selected Blender sources on Payhip ↗','Vedi i sorgenti Blender scelti su Payhip ↗','Ver los archivos Blender elegidos en Payhip ↗'],
+['The free Blender demo is not counted toward paid packs. 100-source pack: coming soon.','La demo Blender gratuita non conta nei pacchetti a pagamento. Pacchetto da 100 sorgenti: prossimamente.','La demo gratuita de Blender no cuenta para los paquetes de pago. Paquete de 100 archivos fuente: próximamente.'],
+['Select','Seleziona','Seleccionar'],['Primary muscles','Muscoli principali','Músculos principales'],['Secondary muscles','Muscoli secondari','Músculos secundarios'],
+['How to perform','Come eseguire','Cómo realizarlo'],['General illustration, not individualized coaching.','Illustrazione generale, non allenamento personalizzato.','Ilustración general, no entrenamiento personalizado.'],
+['Download MP4','Scarica MP4','Descargar MP4'],['Exercise metadata JSON ↓','Dati esercizio JSON ↓','Datos del ejercicio JSON ↓'],['Optional paid Blender source ↗','Sorgente Blender facoltativo a pagamento ↗','Archivo Blender opcional de pago ↗'],['Free Blender demo ↓','Demo Blender gratuita ↓','Demo gratuita de Blender ↓'],['Not listed','Non indicati','No indicados'],['No secondary groups listed in the dataset','Nessun gruppo secondario indicato nel dataset','No se indican grupos secundarios en el conjunto de datos'],
+['No matching exercises.','Nessun esercizio corrispondente.','No hay ejercicios coincidentes.'],['EDITABLE BLENDER FILES','FILE BLENDER MODIFICABILI','ARCHIVOS BLENDER EDITABLES'],['Make it your own.','Personalizzali.','Hazlos tuyos.'],
+['One free source example includes the bench press animation, scene, camera and the shared assets needed for this exercise. All 22 videos have a matching editable Blender source. The bench press sample is free; the other 21 are available separately through the','Il sorgente di esempio gratuito include l’animazione della panca piana, la scena, la camera e le risorse condivise. Tutti i 22 video hanno un sorgente Blender modificabile. L’esempio è gratuito; gli altri 21 sono disponibili separatamente nello','El archivo fuente de ejemplo gratuito incluye la animación del press de banca, la escena, la cámara y los recursos compartidos. Los 22 vídeos tienen un archivo Blender editable. El ejemplo es gratuito; los otros 21 están disponibles por separado en la'],
+['Atlante store','store Atlante','tienda Atlante'],['to support the project. The 100-exercise and complete-library packs are coming soon, not available for purchase. Every MP4 remains free.','per sostenere il progetto. I pacchetti da 100 esercizi e della libreria completa arriveranno in futuro e non sono acquistabili. Ogni MP4 resta gratuito.','para apoyar el proyecto. Los paquetes de 100 ejercicios y de la biblioteca completa llegarán más adelante y no están a la venta. Todos los MP4 siguen siendo gratuitos.'],
+['Atlante by','Atlante di','Atlante de'],['JSON catalog','Catalogo JSON','Catálogo JSON'],['Credits & attribution','Crediti e attribuzione','Créditos y atribución'],['Classification review','Revisione anatomica','Revisión anatómica'],['Primary anatomy','Anatomia principale','Anatomía principal'],['Secondary anatomy','Anatomia secondaria','Anatomía secundaria'],['Movement','Movimento','Movimiento'],['No distinct secondary target identified','Nessun bersaglio secondario distinto individuato','No se identificó un objetivo secundario distinto'],
+['Illustrative 3D demonstrations, not measured muscle activation or personalized exercise advice. In development: 22 available, 900+ planned.','Dimostrazioni 3D illustrative, non misurazioni dell’attivazione muscolare né consigli personalizzati. In sviluppo: 22 disponibili, 900+ previsti.','Demostraciones 3D ilustrativas, no mediciones de activación muscular ni asesoramiento personalizado. En desarrollo: 22 disponibles, más de 900 previstos.'],
+['Adductors','Adduttori','Aductores'],['Back','Dorsali','Espalda'],['Biceps','Bicipiti','Bíceps'],['Calves','Polpacci','Pantorrillas'],['Chest','Pettorali','Pectorales'],['Core','Core','Zona media'],['Forearms','Avambracci','Antebrazos'],['Glutes','Glutei','Glúteos'],['Hamstrings','Ischiocrurali','Isquiotibiales'],['Lower Back','Zona lombare','Zona lumbar'],['Quadriceps','Quadricipiti','Cuádriceps'],['Shoulders','Spalle','Hombros'],['Trapezius','Trapezio','Trapecio'],['Triceps','Tricipiti','Tríceps'],
+['Barbell','Bilanciere','Barra'],['Bench','Panca','Banco'],['Bodyweight','Corpo libero','Peso corporal'],['Cable machine','Macchina ai cavi','Máquina de poleas'],['Dumbbells','Manubri','Mancuernas'],['Free weights','Pesi liberi','Pesas libres'],['Leg extension machine','Macchina leg extension','Máquina de extensión de piernas'],['Leg press machine','Pressa per gambe','Prensa de piernas'],['Machine','Macchinario','Máquina'],['Pull-up bar','Sbarra per trazioni','Barra de dominadas']
+].forEach(row=>addTranslation(...row));
+function translated(s){const trimmed=s.trim(), pair=dict[trimmed]; if(locale==='en'||!pair)return s;return s.replace(trimmed,pair[locale==='it'?0:1]);}
+function translateStatic(){if(locale==='en')return;
+ document.querySelectorAll('option:not([value])').forEach(el=>el.value=el.textContent);
+ const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode(n){return n.parentElement.closest('script,style,.card h3,.card details ol,.card .tags')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});
+ while(walker.nextNode()){const n=walker.currentNode;n.nodeValue=translated(n.nodeValue);}
+ document.querySelectorAll('[placeholder],[aria-label],[title]').forEach(el=>['placeholder','aria-label','title'].forEach(attr=>{if(el.hasAttribute(attr))el.setAttribute(attr,translated(el.getAttribute(attr)));}));
+}
+const localeElement=document.createElement('select');localeElement.id='language';localeElement.setAttribute('aria-label',t('Language','Lingua','Idioma'));
+for(const [val,label] of [['en','EN'],['it','IT'],['es','ES']]){const opt=document.createElement('option');opt.value=val;opt.textContent=label;opt.selected=val===locale;localeElement.append(opt)}
+document.querySelector('.navlinks')?.append(localeElement);
+localeElement.addEventListener('change',()=>{try{localStorage.setItem('atlante-locale',localeElement.value);sessionStorage.setItem('atlante-selection',JSON.stringify([...document.querySelectorAll('.card .pick:checked')].map(e=>e.closest('.card').dataset.id)))}catch{}const url=new URL(location.href);url.searchParams.set('lang',localeElement.value);location.assign(url)});
+document.title=t('Atlante — Exercise library','Atlante — Libreria esercizi','Atlante — Biblioteca de ejercicios');
+translateStatic();
+for(const link of document.querySelectorAll('a[href="developers/"]'))link.href=locale==='en'?'developers/':'developers/'+locale+'/';
+document.querySelector('footer a[href="catalog.json"]').href=catalogPath;
+const downloadAll=document.querySelector('.hero-actions .primary');
+downloadAll.href='https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-'+locale+'.zip';
+const cardList=[...document.querySelectorAll('.card')];
+try{const picks=JSON.parse(sessionStorage.getItem('atlante-selection')||'[]');for(const c of cardList)c.querySelector('.pick').checked=picks.includes(c.dataset.id);sessionStorage.removeItem('atlante-selection')}catch{}
+if(locale!=='en') {
+ fetch(catalogPath).then(r=>{if(!r.ok)throw Error('catalog');return r.json()}).then(data=>{
+ for(const selector of ['#primary','#secondary','#equipment']){document.querySelectorAll(selector+' option[value]').forEach(opt=>{const key=opt.value;const labels=selector==='#equipment'?data.labels?.equipment:data.labels?.muscles;if(key&&labels?.[key])opt.textContent=labels[key]})}for(const input of document.querySelectorAll('.muscle-pick,.equipment-pick')){const labels=input.classList.contains('muscle-pick')?data.labels?.muscles:data.labels?.equipment;if(labels?.[input.value])input.nextElementSibling.textContent=labels[input.value]}
+ for(const card of cardList){const e=data.exercises.find(x=>x.id===Number(card.dataset.id));if(!e?.localized)continue;const l=e.localized;
+ card.querySelector('h3').textContent=l.name;card.querySelector('.exercise-description').textContent=l.description;card.querySelector('.pick').setAttribute('aria-label',t('Select','Seleziona','Seleccionar')+' '+l.name);card.querySelector('video').setAttribute('aria-label',l.name);
+ card.querySelectorAll('.primary-tag').forEach((el,i)=>el.textContent=l.primary_muscles[i]||el.textContent);
+ card.querySelectorAll('.secondary-tag').forEach((el,i)=>el.textContent=l.secondary_muscles[i]||el.textContent);
+ card.querySelectorAll('.equipment-tag').forEach((el,i)=>el.textContent=l.equipment[i]||el.textContent);
+ const eq=[...card.querySelectorAll('.label')].at(-1);eq.textContent=t('Equipment','Attrezzatura','Material')+' · '+l.equipment_category;
+ card.querySelector('.primary-anatomy').textContent=l.primary_muscle_details.join(', ');card.querySelector('.secondary-anatomy').textContent=l.secondary_muscle_details.join(', ')||t('No distinct secondary target identified','Nessun bersaglio secondario distinto individuato','No se identificó un objetivo secundario distinto');card.querySelector('.movement-detail').textContent=l.movement_detail;
+ card.querySelectorAll('details li').forEach((el,i)=>el.textContent=l.tutorial[i]||el.textContent);
+ const link=card.querySelector('a[href$="metadata.json"]');link.href=new URL(e.metadata_file,new URL(catalogPath,location.href)).href;
+ card.dataset.search+=' '+[l.name,l.description,...l.primary_muscles,...l.secondary_muscles,...l.equipment,l.equipment_category].join(' ').toLowerCase();
+ }
+ if(typeof update==='function')update();
+ }).catch(()=>{console.warn('Atlante locale metadata unavailable');});
+}

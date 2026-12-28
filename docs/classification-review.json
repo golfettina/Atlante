@@ -1,0 +1,861 @@
+{
+  "rubric": "Primary = main training targets/dynamic prime movers; secondary = material synergists and stabilizers. Source links independently reviewed; not muscle activation measurements.",
+  "records": [
+    {
+      "id": 2105873979,
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings",
+        "Calves",
+        "Glutes",
+        "Adductors",
+        "Core"
+      ],
+      "primary_detail": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_detail": [
+        "Hamstrings",
+        "Calves",
+        "Gluteus medius",
+        "Hip adductors",
+        "Abdominals"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "category": "Bodyweight",
+      "pattern": [
+        "Lunge"
+      ],
+      "movement": "Alternating forward lunge",
+      "difficulty": "beginner",
+      "observed": "Alternating unloaded forward steps, lowering rear knee then returning.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/18591759/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4641539/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3396299/"
+      ],
+      "rationale": "Lead knee and hip extensors perform the movement; secondary muscles assist balance and trunk stabilization.",
+      "identity": "alternating-bodyweight-forward-lunge"
+    },
+    {
+      "id": 1426416667,
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Adductors",
+        "Hamstrings",
+        "Lower Back",
+        "Core",
+        "Calves"
+      ],
+      "primary_detail": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_detail": [
+        "Hip adductors",
+        "Hamstrings",
+        "Erector spinae",
+        "Abdominals",
+        "Calves"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight plates"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Squat"
+      ],
+      "movement": "Bilateral squat",
+      "difficulty": "intermediate",
+      "observed": "Loaded bar rests on shoulder/back; no rack visible.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4262933/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357260/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593473/"
+      ],
+      "rationale": "Knee and hip extension; glute and thigh training demand supported by studies.",
+      "identity": "barbell-back-squat"
+    },
+    {
+      "id": 269517035,
+      "primary": [
+        "Glutes",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondary": [
+        "Lower Back",
+        "Trapezius",
+        "Forearms",
+        "Core"
+      ],
+      "primary_detail": [
+        "Gluteus maximus",
+        "Hamstrings",
+        "Quadriceps"
+      ],
+      "secondary_detail": [
+        "Erector spinae",
+        "Trapezius",
+        "Forearm grip muscles",
+        "Abdominals"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight plates"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Hinge"
+      ],
+      "movement": "Hip hinge with knee extension",
+      "difficulty": "intermediate",
+      "observed": "Straight bar moves from floor to standing, hip-dominant with modest knee flexion; not sumo or a top-start Romanian variation.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7046193/",
+        "https://pubmed.ncbi.nlm.nih.gov/28151780/"
+      ],
+      "rationale": "Hip and knee extensors generate movement; heavily loaded spinal erectors stabilize the trunk. EMG studies disagree on activation order.",
+      "identity": "barbell-deadlift-from-floor"
+    },
+    {
+      "id": 1889479275,
+      "primary": [
+        "Chest"
+      ],
+      "secondary": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "primary_detail": [
+        "Pectoralis major"
+      ],
+      "secondary_detail": [
+        "Triceps brachii",
+        "Anterior deltoids"
+      ],
+      "equipment": [
+        "Barbell",
+        "Bench",
+        "Weight plates"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Push"
+      ],
+      "movement": "Horizontal push",
+      "difficulty": "intermediate",
+      "observed": "Flat supine bench press with loaded bar, overhand grip, feet planted.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/28170449/",
+        "https://pubmed.ncbi.nlm.nih.gov/25799093/"
+      ],
+      "rationale": "Pectoral target; triceps are dynamic elbow extensors and anterior deltoids assist shoulder flexion.",
+      "identity": "barbell-flat-bench-press"
+    },
+    {
+      "id": 1421278780,
+      "primary": [
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings",
+        "Lower Back",
+        "Quadriceps",
+        "Core"
+      ],
+      "primary_detail": [
+        "Gluteus maximus"
+      ],
+      "secondary_detail": [
+        "Hamstrings",
+        "Erector spinae",
+        "Quadriceps",
+        "Abdominals"
+      ],
+      "equipment": [
+        "Barbell",
+        "Weight plates",
+        "Bench"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Hinge"
+      ],
+      "movement": "Horizontal hip extension",
+      "difficulty": "intermediate",
+      "observed": "Upper back on bench, barbell over hip crease, hips rise/fall.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6544005/",
+        "https://pubmed.ncbi.nlm.nih.gov/26214739/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10593473/"
+      ],
+      "rationale": "Gluteus maximus is the target; other muscles assist force transfer and stabilization.",
+      "identity": "bench-supported-barbell-hip-thrust"
+    },
+    {
+      "id": 1345902449,
+      "primary": [
+        "Core"
+      ],
+      "secondary": [
+        "Core",
+        "Hip Flexors"
+      ],
+      "primary_detail": [
+        "External obliques",
+        "Internal obliques"
+      ],
+      "secondary_detail": [
+        "Rectus abdominis",
+        "Transversus abdominis",
+        "Hip flexors"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "category": "Bodyweight",
+      "pattern": [
+        "Core",
+        "Rotation"
+      ],
+      "movement": "Trunk rotation",
+      "difficulty": "intermediate",
+      "observed": "Seated bodyweight Russian twist, feet elevated, knees bent, torso reclined.",
+      "sources": [
+        "https://www.nasm.org/resource-center/exercise-library/russian-twist",
+        "https://www.acefitness.org/resources/pros/expert-articles/4935/10-exercises-for-rock-hard-abs/",
+        "https://health.clevelandclinic.org/desk-exercises"
+      ],
+      "rationale": "Obliques rotate the trunk; other abdominals stabilize the reclined trunk and hip flexors hold the feet elevated.",
+      "identity": "bodyweight-seated-russian-twist-feet-raised"
+    },
+    {
+      "id": 1619892959,
+      "primary": [
+        "Chest"
+      ],
+      "secondary": [
+        "Triceps",
+        "Shoulders"
+      ],
+      "primary_detail": [
+        "Pectoralis major"
+      ],
+      "secondary_detail": [
+        "Triceps brachii",
+        "Anterior deltoids"
+      ],
+      "equipment": [
+        "Dumbbells",
+        "Bench"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Push"
+      ],
+      "movement": "Horizontal push",
+      "difficulty": "intermediate",
+      "observed": "Flat supine press with two dumbbells lowered to chest and pressed up.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/15903389/",
+        "https://pubmed.ncbi.nlm.nih.gov/21225489/"
+      ],
+      "rationale": "Pectorals target the horizontal push; triceps extend elbows and anterior deltoids assist.",
+      "identity": "dumbbell-flat-bench-press"
+    },
+    {
+      "id": 361745107,
+      "primary": [
+        "Core"
+      ],
+      "secondary": [
+        "Glutes",
+        "Quadriceps",
+        "Shoulders",
+        "Serratus",
+        "Lower Back"
+      ],
+      "primary_detail": [
+        "Rectus abdominis",
+        "Internal obliques",
+        "External obliques",
+        "Transversus abdominis"
+      ],
+      "secondary_detail": [
+        "Gluteus maximus",
+        "Quadriceps",
+        "Anterior deltoids",
+        "Serratus anterior",
+        "Erector spinae"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "category": "Bodyweight",
+      "pattern": [
+        "Core"
+      ],
+      "movement": "Isometric trunk anti-extension",
+      "difficulty": "intermediate",
+      "observed": "Forearm and toe-supported static plank, straight body.",
+      "sources": [
+        "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/",
+        "https://pubmed.ncbi.nlm.nih.gov/38217576/",
+        "https://pubmed.ncbi.nlm.nih.gov/34072905/"
+      ],
+      "rationale": "Abdominal anti-extension demand; legs and shoulders stabilize the body; ACE categorizes full plank intermediate.",
+      "identity": "forearm-toe-supported-plank"
+    },
+    {
+      "id": 693774276,
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Calves",
+        "Hamstrings",
+        "Adductors",
+        "Shoulders",
+        "Core"
+      ],
+      "primary_detail": [
+        "Quadriceps",
+        "Gluteus medius",
+        "Gluteus maximus"
+      ],
+      "secondary_detail": [
+        "Calves",
+        "Hamstrings",
+        "Hip adductors",
+        "Deltoids",
+        "Abdominals"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "category": "Bodyweight",
+      "pattern": [
+        "Cardio",
+        "Plyometric"
+      ],
+      "movement": "Full-body plyometric jumps",
+      "difficulty": "beginner",
+      "observed": "Coordinated leg opening and closing with bilateral arms raised overhead.",
+      "sources": [
+        "https://www.nasm.org/resource-center/exercise-library/jumping-jacks"
+      ],
+      "rationale": "NASM identifies quads and glutes as targets and other muscles as contributors; aerobic exercise, not isolated hypertrophy.",
+      "identity": "full-body-jumping-jack"
+    },
+    {
+      "id": 1857163227,
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "primary_detail": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_detail": [
+        "Hamstrings",
+        "Calves"
+      ],
+      "equipment": [
+        "Leg press machine",
+        "Weight plates"
+      ],
+      "category": "Machine",
+      "pattern": [
+        "Squat"
+      ],
+      "movement": "Bilateral inclined leg press",
+      "difficulty": "beginner",
+      "observed": "Reclined fixed seat, both feet on angled plate-loaded sled.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7369968/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9112713/",
+        "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/leg-press/vid-20084684?reDate=22032017"
+      ],
+      "rationale": "Quadriceps and hip extensors generate motion; relative contributions vary with foot position/depth.",
+      "identity": "inclined-plate-loaded-leg-press"
+    },
+    {
+      "id": 1191123342,
+      "primary": [
+        "Quadriceps"
+      ],
+      "secondary": [],
+      "primary_detail": [
+        "Quadriceps"
+      ],
+      "secondary_detail": [],
+      "equipment": [
+        "Leg extension machine"
+      ],
+      "category": "Machine",
+      "pattern": [
+        "Isolation"
+      ],
+      "movement": "Knee extension",
+      "difficulty": "beginner",
+      "observed": "Seated machine shin roller driven by knee extension.",
+      "sources": [
+        "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/knee-extension/vid-20084686",
+        "https://pubmed.ncbi.nlm.nih.gov/18975260/"
+      ],
+      "rationale": "Quadriceps extend knee; no material secondary training target identified.",
+      "identity": "seated-machine-knee-extension"
+    },
+    {
+      "id": 1546882234,
+      "primary": [
+        "Back",
+        "Trapezius"
+      ],
+      "secondary": [
+        "Shoulders",
+        "Biceps",
+        "Forearms",
+        "Back",
+        "Upper Arm Flexors"
+      ],
+      "primary_detail": [
+        "Latissimus dorsi",
+        "Middle trapezius",
+        "Rhomboids"
+      ],
+      "secondary_detail": [
+        "Posterior deltoids",
+        "Biceps brachii",
+        "Brachialis",
+        "Brachioradialis",
+        "Teres major"
+      ],
+      "equipment": [
+        "Cable machine",
+        "Neutral-grip V handle"
+      ],
+      "category": "Machine",
+      "pattern": [
+        "Pull"
+      ],
+      "movement": "Horizontal pull",
+      "difficulty": "beginner",
+      "observed": "Seated selectorized low cable row, close neutral grip toward abdomen.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/15228624/",
+        "https://pubmed.ncbi.nlm.nih.gov/24947920/",
+        "https://pubmed.ncbi.nlm.nih.gov/42647355/"
+      ],
+      "rationale": "Latissimus and scapular retractors drive the horizontal pull; elbow flexors and posterior deltoids assist.",
+      "identity": "seated-neutral-grip-cable-row"
+    },
+    {
+      "id": 1463948521,
+      "primary": [
+        "Back"
+      ],
+      "secondary": [
+        "Biceps",
+        "Forearms",
+        "Back",
+        "Trapezius",
+        "Shoulders",
+        "Upper Arm Flexors"
+      ],
+      "primary_detail": [
+        "Latissimus dorsi"
+      ],
+      "secondary_detail": [
+        "Biceps brachii",
+        "Brachialis",
+        "Brachioradialis",
+        "Teres major",
+        "Middle/lower trapezius",
+        "Rhomboids",
+        "Posterior deltoids"
+      ],
+      "equipment": [
+        "Cable machine",
+        "Lat pulldown bar"
+      ],
+      "category": "Machine",
+      "pattern": [
+        "Pull"
+      ],
+      "movement": "Vertical pull",
+      "difficulty": "beginner",
+      "observed": "Seated wide overhand bar pulled in front of face toward chest, rear three-quarter view limits exact grip verification.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20543740/",
+        "https://pubmed.ncbi.nlm.nih.gov/15228624/",
+        "https://pubmed.ncbi.nlm.nih.gov/40981044/",
+        "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/"
+      ],
+      "rationale": "Lat target; elbow flexors, scapular retractors and posterior shoulder assist.",
+      "identity": "seated-overhand-front-lat-pulldown"
+    },
+    {
+      "id": 479593932,
+      "primary": [
+        "Forearms"
+      ],
+      "secondary": [
+        "Forearms"
+      ],
+      "primary_detail": [
+        "Flexor carpi radialis",
+        "Flexor carpi ulnaris"
+      ],
+      "secondary_detail": [
+        "Flexor digitorum superficialis",
+        "Flexor digitorum profundus",
+        "Palmaris longus"
+      ],
+      "equipment": [
+        "Dumbbells",
+        "Bench"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Isolation"
+      ],
+      "movement": "Wrist flexion",
+      "difficulty": "beginner",
+      "observed": "Seated palms-up dumbbell wrist flexion, forearms supported on thighs.",
+      "sources": [
+        "https://www.kentcht.nhs.uk/leaflet/wrist-strength/",
+        "https://www.ncbi.nlm.nih.gov/books/NBK534779/"
+      ],
+      "rationale": "Wrist flexors generate movement; finger flexors contribute gripping and wrist flexion. All are forearm muscles.",
+      "identity": "seated-supinated-dumbbell-wrist-curl"
+    },
+    {
+      "id": 2013699461,
+      "primary": [
+        "Chest"
+      ],
+      "secondary": [
+        "Triceps",
+        "Shoulders",
+        "Serratus",
+        "Core"
+      ],
+      "primary_detail": [
+        "Pectoralis major"
+      ],
+      "secondary_detail": [
+        "Triceps brachii",
+        "Anterior deltoids",
+        "Serratus anterior",
+        "Abdominals"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "category": "Bodyweight",
+      "pattern": [
+        "Push"
+      ],
+      "movement": "Horizontal push",
+      "difficulty": "intermediate",
+      "observed": "Standard toe-supported floor push-up, hands flat, elbow flexion/extension.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/20664364/",
+        "https://pubmed.ncbi.nlm.nih.gov/35599715/",
+        "https://pubmed.ncbi.nlm.nih.gov/25419894/",
+        "https://pubmed.ncbi.nlm.nih.gov/26488636/"
+      ],
+      "rationale": "Pectoral target with elbow extension, scapular stabilization, and abdominal bracing.",
+      "identity": "standard-floor-push-up"
+    },
+    {
+      "id": 954661016,
+      "primary": [
+        "Biceps"
+      ],
+      "secondary": [
+        "Upper Arm Flexors",
+        "Forearms"
+      ],
+      "primary_detail": [
+        "Biceps brachii"
+      ],
+      "secondary_detail": [
+        "Brachialis",
+        "Brachioradialis"
+      ],
+      "equipment": [
+        "Dumbbells"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Isolation"
+      ],
+      "movement": "Elbow flexion",
+      "difficulty": "beginner",
+      "observed": "Standing synchronized supinated curls, elbows near torso.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/24150552/",
+        "https://pubmed.ncbi.nlm.nih.gov/30013836/",
+        "https://pubmed.ncbi.nlm.nih.gov/7570586/"
+      ],
+      "rationale": "Biceps flex the elbow with brachialis and brachioradialis contributing; the broader upper-arm group overlaps.",
+      "identity": "standing-bilateral-dumbbell-biceps-curl"
+    },
+    {
+      "id": 1697873279,
+      "primary": [
+        "Shoulders"
+      ],
+      "secondary": [
+        "Shoulders",
+        "Trapezius",
+        "Serratus"
+      ],
+      "primary_detail": [
+        "Lateral deltoids"
+      ],
+      "secondary_detail": [
+        "Supraspinatus",
+        "Upper trapezius",
+        "Serratus anterior"
+      ],
+      "equipment": [
+        "Dumbbells"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Isolation"
+      ],
+      "movement": "Shoulder abduction",
+      "difficulty": "beginner",
+      "observed": "Bilateral lateral raises to shoulder height, elbows nearly straight.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/32824894/",
+        "https://pubmed.ncbi.nlm.nih.gov/19625195/",
+        "https://pubmed.ncbi.nlm.nih.gov/26614421/"
+      ],
+      "rationale": "Middle deltoid is the target; supraspinatus assists abduction and scapular rotators support scapular motion. Serratus anterior is a separate scapular muscle, not a pectoral muscle.",
+      "identity": "standing-dumbbell-lateral-raise"
+    },
+    {
+      "id": 660383683,
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Adductors",
+        "Hamstrings",
+        "Core",
+        "Lower Back",
+        "Calves",
+        "Forearms"
+      ],
+      "primary_detail": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_detail": [
+        "Hip adductors",
+        "Hamstrings",
+        "Abdominals",
+        "Erector spinae",
+        "Calves",
+        "Forearm grip muscles"
+      ],
+      "equipment": [
+        "Dumbbells"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Squat"
+      ],
+      "movement": "Bilateral squat",
+      "difficulty": "beginner",
+      "observed": "Two dumbbells at sides, hips and knees bend; not goblet or shoulder-rack variant.",
+      "sources": [
+        "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/squat/vid-20084682",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357260/"
+      ],
+      "rationale": "Knee and hip extensors drive squat; loaded grip/trunk support.",
+      "identity": "standing-dumbbell-squat-weights-at-sides"
+    },
+    {
+      "id": 1154858304,
+      "primary": [
+        "Shoulders"
+      ],
+      "secondary": [
+        "Triceps",
+        "Trapezius",
+        "Serratus",
+        "Core"
+      ],
+      "primary_detail": [
+        "Anterior deltoids",
+        "Lateral deltoids"
+      ],
+      "secondary_detail": [
+        "Triceps brachii",
+        "Trapezius",
+        "Serratus anterior",
+        "Abdominals"
+      ],
+      "equipment": [
+        "Dumbbells"
+      ],
+      "category": "Free weights",
+      "pattern": [
+        "Push"
+      ],
+      "movement": "Vertical push",
+      "difficulty": "intermediate",
+      "observed": "Standing bilateral strict shoulder press without leg drive.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/23096062/",
+        "https://pubmed.ncbi.nlm.nih.gov/21877146/",
+        "https://www.acefitness.org/resources/pros/expert-articles/9074/smart-shoulder-solutions-an-evidence-based-approach-to-training-the-deltoids/"
+      ],
+      "rationale": "Deltoids drive press; triceps extend elbows, scapular upward rotators and core stabilize.",
+      "identity": "standing-strict-dumbbell-overhead-press"
+    },
+    {
+      "id": 1263451175,
+      "primary": [
+        "Core"
+      ],
+      "secondary": [
+        "Core"
+      ],
+      "primary_detail": [
+        "Rectus abdominis"
+      ],
+      "secondary_detail": [
+        "External obliques",
+        "Internal obliques"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "category": "Bodyweight",
+      "pattern": [
+        "Core"
+      ],
+      "movement": "Trunk flexion",
+      "difficulty": "beginner",
+      "observed": "Supine floor crunch with grounded feet, bent knees, shoulders lift; not full sit-up.",
+      "sources": [
+        "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/abdominal-crunch/vid-20084664",
+        "https://pubmed.ncbi.nlm.nih.gov/21088553/"
+      ],
+      "rationale": "Rectus abdominis flexes trunk with oblique assistance, not primarily hip flexors.",
+      "identity": "supine-bent-knee-crunch"
+    },
+    {
+      "id": 1553172173,
+      "primary": [
+        "Back"
+      ],
+      "secondary": [
+        "Biceps",
+        "Forearms",
+        "Trapezius",
+        "Shoulders",
+        "Back",
+        "Upper Arm Flexors"
+      ],
+      "primary_detail": [
+        "Latissimus dorsi"
+      ],
+      "secondary_detail": [
+        "Biceps brachii",
+        "Brachialis",
+        "Brachioradialis",
+        "Middle/lower trapezius",
+        "Posterior deltoids",
+        "Teres major",
+        "Rhomboids"
+      ],
+      "equipment": [
+        "Pull-up bar",
+        "Bodyweight"
+      ],
+      "category": "Bodyweight",
+      "pattern": [
+        "Pull"
+      ],
+      "movement": "Vertical pull",
+      "difficulty": "advanced",
+      "observed": "Unassisted hanging pull-up with visually pronated grip, shoulder-width or somewhat wider.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+        "https://pubmed.ncbi.nlm.nih.gov/28011412/",
+        "https://pubmed.ncbi.nlm.nih.gov/32715526/",
+        "https://pubmed.ncbi.nlm.nih.gov/28828073/"
+      ],
+      "rationale": "Lat target with elbow flexion and scapular control; advanced for an unassisted full-body pull.",
+      "identity": "unassisted-pronated-grip-pull-up"
+    },
+    {
+      "id": 509539567,
+      "primary": [
+        "Quadriceps",
+        "Glutes"
+      ],
+      "secondary": [
+        "Adductors",
+        "Hamstrings",
+        "Core",
+        "Lower Back",
+        "Calves"
+      ],
+      "primary_detail": [
+        "Quadriceps",
+        "Gluteus maximus"
+      ],
+      "secondary_detail": [
+        "Hip adductors",
+        "Hamstrings",
+        "Abdominals",
+        "Erector spinae",
+        "Calves"
+      ],
+      "equipment": [
+        "Bodyweight"
+      ],
+      "category": "Bodyweight",
+      "pattern": [
+        "Squat"
+      ],
+      "movement": "Bilateral squat",
+      "difficulty": "beginner",
+      "observed": "Unloaded squat, both feet grounded.",
+      "sources": [
+        "https://www.mayoclinic.org/healthy-lifestyle/fitness/multimedia/squat/vid-20084663",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10886318/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357260/"
+      ],
+      "rationale": "Unloaded bilateral knee and hip extension; stabilizers provide balance and posture.",
+      "identity": "unloaded-standing-squat"
+    }
+  ]
+}

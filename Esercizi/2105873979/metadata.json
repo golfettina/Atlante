@@ -1,0 +1,68 @@
+{
+  "id": 2105873979,
+  "slug": "alternating-bodyweight-forward-lunge",
+  "name": "Forward lunge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Glutes",
+    "Adductors",
+    "Core"
+  ],
+  "video": "Esercizi/2105873979/2105873979.mp4",
+  "thumbnail": "Esercizi/2105873979/2105873979.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "frames": 224,
+  "sha256": "c896c1b22ba8df4653362270957da0b658c1fb2983258516240d5fdae2b7ddee",
+  "description": "An alternating forward lunge using body weight.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/t298J"
+  },
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Start upright with feet together or hip-width apart.",
+    "Step forward and bend both knees, keeping the front foot grounded.",
+    "Push through the front foot to return; alternate sides with control."
+  ],
+  "movement_pattern": [
+    "Lunge"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "2105873979",
+    "slug": "alternating-bodyweight-forward-lunge",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-2105873979"
+  },
+  "metadata_file": "Esercizi/2105873979/metadata.json",
+  "primary_muscle_details": [
+    "Quadriceps",
+    "Gluteus maximus"
+  ],
+  "secondary_muscle_details": [
+    "Hamstrings",
+    "Calves",
+    "Gluteus medius",
+    "Hip adductors",
+    "Abdominals"
+  ],
+  "movement_detail": "Alternating forward lunge"
+}

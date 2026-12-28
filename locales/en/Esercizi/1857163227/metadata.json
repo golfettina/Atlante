@@ -1,0 +1,105 @@
+{
+  "id": 1857163227,
+  "slug": "inclined-plate-loaded-leg-press",
+  "name": "Machine leg press",
+  "equipment": [
+    "Leg press machine",
+    "Weight plates"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "video": "../../Esercizi/1857163227/1857163227.mp4",
+  "thumbnail": "../../Esercizi/1857163227/1857163227.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.033,
+  "frames": 181,
+  "sha256": "b77577f354766040a86ba1a4d870e0ec51c07c5454651258e1f21a87566a5d21",
+  "description": "A leg press performed on an inclined resistance machine.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/k5PNe"
+  },
+  "equipment_taxonomy": [
+    "Leg press machine",
+    "Weight plates"
+  ],
+  "tutorial": [
+    "Sit with your back and pelvis supported; place both feet securely on the platform.",
+    "Release safeties as instructed and lower the platform by bending hips and knees.",
+    "Press through the feet without forcefully locking knees; re-engage safeties when finished."
+  ],
+  "movement_pattern": [
+    "Squat"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Machine",
+  "metadata_source": {
+    "id": "1857163227",
+    "slug": "inclined-plate-loaded-leg-press",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1857163227",
+    "localization": "Original reviewed English labels and tutorials."
+  },
+  "metadata_file": "Esercizi/1857163227/metadata.json",
+  "primary_muscle_details": [
+    "Quadriceps",
+    "Gluteus maximus"
+  ],
+  "secondary_muscle_details": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "movement_detail": "Bilateral inclined leg press",
+  "locale": "en",
+  "localized": {
+    "name": "Machine leg press",
+    "description": "A leg press performed on an inclined resistance machine.",
+    "tutorial": [
+      "Sit with your back and pelvis supported; place both feet securely on the platform.",
+      "Release safeties as instructed and lower the platform by bending hips and knees.",
+      "Press through the feet without forcefully locking knees; re-engage safeties when finished."
+    ],
+    "primary_muscle_details": [
+      "Quadriceps",
+      "Gluteus maximus"
+    ],
+    "secondary_muscle_details": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "movement_detail": "Bilateral inclined leg press",
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Leg press machine",
+      "Weight plates"
+    ],
+    "equipment_taxonomy": [
+      "Leg press machine",
+      "Weight plates"
+    ],
+    "movement_pattern": [
+      "Squat"
+    ],
+    "equipment_category": "Machine",
+    "difficulty": "beginner"
+  }
+}

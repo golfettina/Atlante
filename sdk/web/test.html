@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><title>Atlante SDK tests</title><video id="video" muted></video><pre id="result">PENDING</pre>
+<script type="module">
+import { ExerciseLibrary, ExercisePlayer } from './atlante.mjs';
+const result=document.querySelector('#result');
+function check(yes,name){if(!yes)throw Error(name)}
+try {
+ const library=await ExerciseLibrary.load('../../catalog.json');
+ check(library.exercises.length===22,'catalog count');
+ const exercise=library.get(1619892959); check(exercise===library.get('dumbbell-flat-bench-press'),'ID/slug');
+ check(exercise.primary_muscles[0]==='Chest'&&exercise.secondary_muscles.includes('Triceps'),'muscles');
+ check(exercise.tutorial.length===3,'tutorial');
+ check(library.filter({primary:['Chest'],equipment:['Dumbbells']}).map(e=>e.id).join(',')==='1619892959','intersection');
+ check(library.filter({secondary:'Triceps'}).includes(exercise),'secondary');
+ check(library.filter({equipment:'Machine'}).some(e=>e.id===1191123342),'machine');
+ check(library.videoURL(exercise).endsWith('/Esercizi/1619892959/1619892959.mp4'),'video URL');
+ check(library.metadataURL(exercise).endsWith('/Esercizi/1619892959/metadata.json'),'metadata URL');
+ const metadata=await fetch(library.metadataURL(exercise)).then(r=>r.json());check(metadata.id===1619892959,'metadata fetch');
+ const video=document.querySelector('#video'), player=new ExercisePlayer(video,library);
+ const loaded = new Promise((resolve,reject)=>{video.addEventListener('loadedmetadata',resolve,{once:true});video.addEventListener('error',()=>reject(Error('video load')),{once:true});});
+ player.load(1619892959);player.speed=.75;
+ check(video.loop&&video.muted&&video.playbackRate===.75,'player options');
+ await loaded;check(video.videoWidth===1920&&video.videoHeight===1080,'real decoded Full HD video metadata');
+ player.dispose();check(!video.hasAttribute('src'),'dispose');
+ try { player.load(-1);throw Error('missing failure'); } catch(e) {check(e.message.includes('Unknown'),'missing handling');}
+ result.textContent='ATLANTE_WEB_TEST_PASS';
+} catch(error){result.textContent='ATLANTE_WEB_TEST_FAIL '+error.message}
+</script>

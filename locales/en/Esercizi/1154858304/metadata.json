@@ -1,0 +1,107 @@
+{
+  "id": 1154858304,
+  "slug": "standing-strict-dumbbell-overhead-press",
+  "name": "Standing dumbbell press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius",
+    "Serratus",
+    "Core"
+  ],
+  "video": "../../Esercizi/1154858304/1154858304.mp4",
+  "thumbnail": "../../Esercizi/1154858304/1154858304.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.533,
+  "frames": 256,
+  "sha256": "69e851b459ff81d5605375f59e12039a5a504fd28420e92450cbbd85e161bb43",
+  "description": "A standing shoulder press using a dumbbell in each hand.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/VmT1u"
+  },
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "tutorial": [
+    "Stand with feet stable and dumbbells near shoulder height.",
+    "Brace your trunk and press both weights overhead in a comfortable path.",
+    "Lower to shoulder height without excessive back arching."
+  ],
+  "movement_pattern": [
+    "Push"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "1154858304",
+    "slug": "standing-strict-dumbbell-overhead-press",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1154858304",
+    "localization": "Original reviewed English labels and tutorials."
+  },
+  "metadata_file": "Esercizi/1154858304/metadata.json",
+  "primary_muscle_details": [
+    "Anterior deltoids",
+    "Lateral deltoids"
+  ],
+  "secondary_muscle_details": [
+    "Triceps brachii",
+    "Trapezius",
+    "Serratus anterior",
+    "Abdominals"
+  ],
+  "movement_detail": "Vertical push",
+  "locale": "en",
+  "localized": {
+    "name": "Standing dumbbell press",
+    "description": "A standing shoulder press using a dumbbell in each hand.",
+    "tutorial": [
+      "Stand with feet stable and dumbbells near shoulder height.",
+      "Brace your trunk and press both weights overhead in a comfortable path.",
+      "Lower to shoulder height without excessive back arching."
+    ],
+    "primary_muscle_details": [
+      "Anterior deltoids",
+      "Lateral deltoids"
+    ],
+    "secondary_muscle_details": [
+      "Triceps brachii",
+      "Trapezius",
+      "Serratus anterior",
+      "Abdominals"
+    ],
+    "movement_detail": "Vertical push",
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Trapezius",
+      "Serratus",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ],
+    "equipment_taxonomy": [
+      "Dumbbells"
+    ],
+    "movement_pattern": [
+      "Push"
+    ],
+    "equipment_category": "Free weights",
+    "difficulty": "intermediate"
+  }
+}

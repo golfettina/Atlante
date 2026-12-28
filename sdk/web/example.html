@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Atlante developer example</title><style>body{font:16px system-ui;max-width:760px;margin:2rem auto;padding:0 1rem;color:#17201d}video{display:block;width:100%;aspect-ratio:16/9;background:#eee}select{font:inherit;padding:.5rem;max-width:100%;margin-bottom:1rem}a{color:inherit}</style></head>
+<body><h1>Atlante video SDK</h1><p>Choose an exercise to play its free video.</p><label>Exercise <select id="exercise" disabled></select></label><p role="status" id="status">Loading catalog…</p><video id="player"></video><h2 id="name"></h2><p id="muscles"></p><ol id="tutorial"></ol><p>Atlante by <a href="https://github.com/golfettina/Atlante">golfettina</a>. <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md">Credits &amp; attribution</a>.</p>
+<script type="module">
+import { ExerciseLibrary, ExercisePlayer } from './atlante.mjs';
+const status=document.getElementById('status'), select=document.getElementById('exercise'), video=document.getElementById('player');
+try {
+ const library=await ExerciseLibrary.load('../../catalog.json');
+ const player=new ExercisePlayer(video,library);
+ function show(id){const e=player.load(id);document.getElementById('name').textContent=e.name;document.getElementById('muscles').textContent='Primary: '+e.primary_muscles.join(', ')+' · Secondary: '+(e.secondary_muscles.join(', ')||'Not listed')+' · Equipment: '+e.equipment.join(', ');document.getElementById('tutorial').replaceChildren(...e.tutorial.map(text=>{const li=document.createElement('li');li.textContent=text;return li;}));}
+ for(const e of library.exercises)select.add(new Option(e.name,String(e.id)));
+ select.disabled=false;select.addEventListener('change',()=>show(select.value));video.addEventListener('error',()=>status.textContent='Video unavailable. Check your connection or asset path.');show(select.value);status.textContent=library.exercises.length+' exercises available';
+} catch(error){status.textContent=error.message;}
+</script></body></html>

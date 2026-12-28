@@ -1,0 +1,113 @@
+{
+  "id": 1421278780,
+  "slug": "bench-supported-barbell-hip-thrust",
+  "name": "Barbell hip thrust",
+  "equipment": [
+    "Barbell",
+    "Weight plates",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back",
+    "Quadriceps",
+    "Core"
+  ],
+  "video": "../../Esercizi/1421278780/1421278780.mp4",
+  "thumbnail": "../../Esercizi/1421278780/1421278780.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.333,
+  "frames": 130,
+  "sha256": "f9343f58a589802c9b3e8be1630ea6994333c41a79e7db53e28cf9d495fd68ad",
+  "description": "A hip extension exercise with a barbell and a bench supporting the upper back.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/T9zGy"
+  },
+  "equipment_taxonomy": [
+    "Barbell",
+    "Weight plates",
+    "Bench"
+  ],
+  "tutorial": [
+    "Position your upper back against a stable bench with a padded bar over the hips.",
+    "Press through your feet to extend the hips while keeping ribs and pelvis controlled.",
+    "Lower the hips smoothly instead of arching the lower back."
+  ],
+  "movement_pattern": [
+    "Hinge"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "1421278780",
+    "slug": "bench-supported-barbell-hip-thrust",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1421278780",
+    "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+  },
+  "metadata_file": "Esercizi/1421278780/metadata.json",
+  "primary_muscle_details": [
+    "Gluteus maximus"
+  ],
+  "secondary_muscle_details": [
+    "Hamstrings",
+    "Erector spinae",
+    "Quadriceps",
+    "Abdominals"
+  ],
+  "movement_detail": "Horizontal hip extension",
+  "locale": "it",
+  "localized": {
+    "name": "Hip thrust con bilanciere e panca",
+    "description": "Estensione delle anche con bilanciere e panca a sostegno della parte alta della schiena.",
+    "tutorial": [
+      "Appoggia la parte alta della schiena su una panca stabile e posiziona un bilanciere imbottito sulle anche.",
+      "Spingi attraverso i piedi per estendere le anche, mantenendo gabbia toracica e bacino sotto controllo.",
+      "Abbassa le anche dolcemente senza inarcare la zona lombare."
+    ],
+    "primary_muscle_details": [
+      "Grande gluteo"
+    ],
+    "secondary_muscle_details": [
+      "Ischiocrurali",
+      "Erettori spinali",
+      "Quadricipiti",
+      "Addominali"
+    ],
+    "movement_detail": "Estensione orizzontale dell'anca",
+    "primary_muscles": [
+      "Glutei"
+    ],
+    "secondary_muscles": [
+      "Ischiocrurali",
+      "Lombari",
+      "Quadricipiti",
+      "Core"
+    ],
+    "equipment": [
+      "Bilanciere",
+      "Dischi",
+      "Panca"
+    ],
+    "equipment_taxonomy": [
+      "Bilanciere",
+      "Dischi",
+      "Panca"
+    ],
+    "movement_pattern": [
+      "Cerniera d'anca"
+    ],
+    "equipment_category": "Pesi liberi",
+    "difficulty": "Intermedio"
+  }
+}

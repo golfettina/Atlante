@@ -1,0 +1,103 @@
+{
+  "id": 479593932,
+  "slug": "seated-supinated-dumbbell-wrist-curl",
+  "name": "Dumbbell wrist curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "video": "../../Esercizi/479593932/479593932.mp4",
+  "thumbnail": "../../Esercizi/479593932/479593932.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.067,
+  "frames": 152,
+  "sha256": "1abccfde5027a3af845d2f008f8ef30b591ebafb68e493951639ed58361ad851",
+  "description": "A seated wrist curl using dumbbells with the forearms supported.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/TjrNS"
+  },
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "tutorial": [
+    "Sit with your forearms supported on your thighs or a bench and palms up.",
+    "Move only at the wrists, curling the dumbbells upward.",
+    "Lower slowly without forcing the wrist into an uncomfortable range."
+  ],
+  "movement_pattern": [
+    "Isolation"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "479593932",
+    "slug": "seated-supinated-dumbbell-wrist-curl",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-479593932",
+    "localization": "Original reviewed English labels and tutorials."
+  },
+  "metadata_file": "Esercizi/479593932/metadata.json",
+  "primary_muscle_details": [
+    "Flexor carpi radialis",
+    "Flexor carpi ulnaris"
+  ],
+  "secondary_muscle_details": [
+    "Flexor digitorum superficialis",
+    "Flexor digitorum profundus",
+    "Palmaris longus"
+  ],
+  "movement_detail": "Wrist flexion",
+  "locale": "en",
+  "localized": {
+    "name": "Dumbbell wrist curl",
+    "description": "A seated wrist curl using dumbbells with the forearms supported.",
+    "tutorial": [
+      "Sit with your forearms supported on your thighs or a bench and palms up.",
+      "Move only at the wrists, curling the dumbbells upward.",
+      "Lower slowly without forcing the wrist into an uncomfortable range."
+    ],
+    "primary_muscle_details": [
+      "Flexor carpi radialis",
+      "Flexor carpi ulnaris"
+    ],
+    "secondary_muscle_details": [
+      "Flexor digitorum superficialis",
+      "Flexor digitorum profundus",
+      "Palmaris longus"
+    ],
+    "movement_detail": "Wrist flexion",
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ],
+    "equipment_taxonomy": [
+      "Dumbbells",
+      "Bench"
+    ],
+    "movement_pattern": [
+      "Isolation"
+    ],
+    "equipment_category": "Free weights",
+    "difficulty": "beginner"
+  }
+}

@@ -1,0 +1,14 @@
+.DS_Store
+*.blend1
+*.blend2
+renders/
+Atlante_M01.blend
+
+*.blend
+*.zip
+.build/
+.swiftpm/
+DerivedData/
+android/.gradle/
+android/**/build/
+android/local.properties

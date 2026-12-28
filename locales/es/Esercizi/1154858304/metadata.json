@@ -1,0 +1,107 @@
+{
+  "id": 1154858304,
+  "slug": "standing-strict-dumbbell-overhead-press",
+  "name": "Standing dumbbell press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius",
+    "Serratus",
+    "Core"
+  ],
+  "video": "../../Esercizi/1154858304/1154858304.mp4",
+  "thumbnail": "../../Esercizi/1154858304/1154858304.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.533,
+  "frames": 256,
+  "sha256": "69e851b459ff81d5605375f59e12039a5a504fd28420e92450cbbd85e161bb43",
+  "description": "A standing shoulder press using a dumbbell in each hand.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/VmT1u"
+  },
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "tutorial": [
+    "Stand with feet stable and dumbbells near shoulder height.",
+    "Brace your trunk and press both weights overhead in a comfortable path.",
+    "Lower to shoulder height without excessive back arching."
+  ],
+  "movement_pattern": [
+    "Push"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "1154858304",
+    "slug": "standing-strict-dumbbell-overhead-press",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1154858304",
+    "localization": "Nombres y categorías anatómicas traducidos de forma independiente al español; descripciones y tutoriales originales de Atlante."
+  },
+  "metadata_file": "Esercizi/1154858304/metadata.json",
+  "primary_muscle_details": [
+    "Anterior deltoids",
+    "Lateral deltoids"
+  ],
+  "secondary_muscle_details": [
+    "Triceps brachii",
+    "Trapezius",
+    "Serratus anterior",
+    "Abdominals"
+  ],
+  "movement_detail": "Vertical push",
+  "locale": "es",
+  "localized": {
+    "name": "Press de hombros de pie con mancuernas",
+    "description": "Press de hombros de pie con una mancuerna en cada mano.",
+    "tutorial": [
+      "Ponte de pie con una base estable y las mancuernas cerca de la altura de los hombros.",
+      "Estabiliza el tronco y empuja ambas pesas por encima de la cabeza en una trayectoria cómoda.",
+      "Baja hasta la altura de los hombros sin arquear excesivamente la espalda."
+    ],
+    "primary_muscle_details": [
+      "Deltoides anteriores",
+      "Deltoides laterales"
+    ],
+    "secondary_muscle_details": [
+      "Tríceps braquial",
+      "Trapecio",
+      "Serrato anterior",
+      "Abdominales"
+    ],
+    "movement_detail": "Empuje vertical",
+    "primary_muscles": [
+      "Hombros"
+    ],
+    "secondary_muscles": [
+      "Tríceps",
+      "Trapecio",
+      "Serrato anterior",
+      "Zona media"
+    ],
+    "equipment": [
+      "Mancuernas"
+    ],
+    "equipment_taxonomy": [
+      "Mancuernas"
+    ],
+    "movement_pattern": [
+      "Empuje"
+    ],
+    "equipment_category": "Pesas libres",
+    "difficulty": "Intermedio"
+  }
+}

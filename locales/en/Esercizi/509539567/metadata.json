@@ -1,0 +1,113 @@
+{
+  "id": 509539567,
+  "slug": "unloaded-standing-squat",
+  "name": "Bodyweight squat",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Core",
+    "Lower Back",
+    "Calves"
+  ],
+  "video": "../../Esercizi/509539567/509539567.mp4",
+  "thumbnail": "../../Esercizi/509539567/509539567.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.8,
+  "frames": 264,
+  "sha256": "25596120a786cf39785f0fd94e726c74564fed496a59218e6fa7be6c1e20dda8",
+  "description": "A squat without external weights.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/83VOm"
+  },
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Stand with feet comfortably apart and toes slightly outward.",
+    "Bend hips and knees, keeping heels down and knees aligned with toes.",
+    "Drive through the feet to stand upright."
+  ],
+  "movement_pattern": [
+    "Squat"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "509539567",
+    "slug": "unloaded-standing-squat",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-509539567",
+    "localization": "Original reviewed English labels and tutorials."
+  },
+  "metadata_file": "Esercizi/509539567/metadata.json",
+  "primary_muscle_details": [
+    "Quadriceps",
+    "Gluteus maximus"
+  ],
+  "secondary_muscle_details": [
+    "Hip adductors",
+    "Hamstrings",
+    "Abdominals",
+    "Erector spinae",
+    "Calves"
+  ],
+  "movement_detail": "Bilateral squat",
+  "locale": "en",
+  "localized": {
+    "name": "Bodyweight squat",
+    "description": "A squat without external weights.",
+    "tutorial": [
+      "Stand with feet comfortably apart and toes slightly outward.",
+      "Bend hips and knees, keeping heels down and knees aligned with toes.",
+      "Drive through the feet to stand upright."
+    ],
+    "primary_muscle_details": [
+      "Quadriceps",
+      "Gluteus maximus"
+    ],
+    "secondary_muscle_details": [
+      "Hip adductors",
+      "Hamstrings",
+      "Abdominals",
+      "Erector spinae",
+      "Calves"
+    ],
+    "movement_detail": "Bilateral squat",
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Adductors",
+      "Hamstrings",
+      "Core",
+      "Lower Back",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "equipment_taxonomy": [
+      "Bodyweight"
+    ],
+    "movement_pattern": [
+      "Squat"
+    ],
+    "equipment_category": "Bodyweight",
+    "difficulty": "beginner"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": 1619892959,
+  "slug": "dumbbell-flat-bench-press",
+  "name": "Dumbbell bench press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "video": "../../Esercizi/1619892959/1619892959.mp4",
+  "thumbnail": "../../Esercizi/1619892959/1619892959.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.6,
+  "frames": 288,
+  "sha256": "b1f602fe7fb9ce8354f4230e0d5a34b3703cdb7d6658a491d6371199ee27216f",
+  "description": "A horizontal pressing exercise performed with dumbbells on a flat bench.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/DsC4j"
+  },
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "tutorial": [
+    "Lie on the bench holding dumbbells over the chest, feet supported.",
+    "Lower the weights on either side under control with wrists aligned.",
+    "Press up evenly and avoid colliding the dumbbells."
+  ],
+  "movement_pattern": [
+    "Push"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "1619892959",
+    "slug": "dumbbell-flat-bench-press",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1619892959",
+    "localization": "Nombres y categorías anatómicas traducidos de forma independiente al español; descripciones y tutoriales originales de Atlante."
+  },
+  "metadata_file": "Esercizi/1619892959/metadata.json",
+  "primary_muscle_details": [
+    "Pectoralis major"
+  ],
+  "secondary_muscle_details": [
+    "Triceps brachii",
+    "Anterior deltoids"
+  ],
+  "movement_detail": "Horizontal push",
+  "locale": "es",
+  "localized": {
+    "name": "Press de banca plano con mancuernas",
+    "description": "Press horizontal con mancuernas en banco plano.",
+    "tutorial": [
+      "Túmbate en el banco con las mancuernas sobre el pecho y los pies apoyados.",
+      "Baja las pesas a ambos lados de forma controlada, manteniendo las muñecas alineadas.",
+      "Empuja hacia arriba de forma uniforme sin que choquen las mancuernas."
+    ],
+    "primary_muscle_details": [
+      "Pectoral mayor"
+    ],
+    "secondary_muscle_details": [
+      "Tríceps braquial",
+      "Deltoides anteriores"
+    ],
+    "movement_detail": "Empuje horizontal",
+    "primary_muscles": [
+      "Pectorales"
+    ],
+    "secondary_muscles": [
+      "Tríceps",
+      "Hombros"
+    ],
+    "equipment": [
+      "Mancuernas",
+      "Banco"
+    ],
+    "equipment_taxonomy": [
+      "Mancuernas",
+      "Banco"
+    ],
+    "movement_pattern": [
+      "Empuje"
+    ],
+    "equipment_category": "Pesas libres",
+    "difficulty": "Intermedio"
+  }
+}

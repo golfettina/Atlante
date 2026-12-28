@@ -1,0 +1,70 @@
+{
+  "id": 693774276,
+  "slug": "full-body-jumping-jack",
+  "name": "Jumping jack",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Hamstrings",
+    "Adductors",
+    "Shoulders",
+    "Core"
+  ],
+  "video": "Esercizi/693774276/693774276.mp4",
+  "thumbnail": "Esercizi/693774276/693774276.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.8,
+  "frames": 264,
+  "sha256": "a76399b6f956fad390952f2d2904367cf52ef763ee7c8bccbfcead79f2f86de7",
+  "description": "A jumping exercise combining sideward leg movements and arm raises.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/gxfkR"
+  },
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Stand upright with feet together and arms at your sides.",
+    "Jump feet apart as you raise arms overhead, landing softly.",
+    "Jump back to the starting stance; keep the rhythm comfortable."
+  ],
+  "movement_pattern": [
+    "Cardio",
+    "Plyometric"
+  ],
+  "difficulty": "beginner",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "693774276",
+    "slug": "full-body-jumping-jack",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-693774276"
+  },
+  "metadata_file": "Esercizi/693774276/metadata.json",
+  "primary_muscle_details": [
+    "Quadriceps",
+    "Gluteus medius",
+    "Gluteus maximus"
+  ],
+  "secondary_muscle_details": [
+    "Calves",
+    "Hamstrings",
+    "Hip adductors",
+    "Deltoids",
+    "Abdominals"
+  ],
+  "movement_detail": "Full-body plyometric jumps"
+}

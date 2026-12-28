@@ -1,0 +1,117 @@
+{
+  "id": 1426416667,
+  "slug": "barbell-back-squat",
+  "name": "Barbell squat",
+  "equipment": [
+    "Barbell",
+    "Weight plates"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Hamstrings",
+    "Lower Back",
+    "Core",
+    "Calves"
+  ],
+  "video": "../../Esercizi/1426416667/1426416667.mp4",
+  "thumbnail": "../../Esercizi/1426416667/1426416667.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.733,
+  "frames": 232,
+  "sha256": "e3a0ea6b1ec9e00b7dfea9854c6f21b3ff0138ca13fca0a6feb18e6cb5109619",
+  "description": "A squat with a barbell supported across the shoulders.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/Sc8ZG"
+  },
+  "equipment_taxonomy": [
+    "Barbell",
+    "Weight plates"
+  ],
+  "tutorial": [
+    "Set the bar securely across the upper back; stand with feet at a comfortable width.",
+    "Bend hips and knees together; keep feet grounded and knees tracking over toes.",
+    "Push through the floor to stand; use rack safeties and a manageable load."
+  ],
+  "movement_pattern": [
+    "Squat"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "1426416667",
+    "slug": "barbell-back-squat",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1426416667",
+    "localization": "Original reviewed English labels and tutorials."
+  },
+  "metadata_file": "Esercizi/1426416667/metadata.json",
+  "primary_muscle_details": [
+    "Quadriceps",
+    "Gluteus maximus"
+  ],
+  "secondary_muscle_details": [
+    "Hip adductors",
+    "Hamstrings",
+    "Erector spinae",
+    "Abdominals",
+    "Calves"
+  ],
+  "movement_detail": "Bilateral squat",
+  "locale": "en",
+  "localized": {
+    "name": "Barbell squat",
+    "description": "A squat with a barbell supported across the shoulders.",
+    "tutorial": [
+      "Set the bar securely across the upper back; stand with feet at a comfortable width.",
+      "Bend hips and knees together; keep feet grounded and knees tracking over toes.",
+      "Push through the floor to stand; use rack safeties and a manageable load."
+    ],
+    "primary_muscle_details": [
+      "Quadriceps",
+      "Gluteus maximus"
+    ],
+    "secondary_muscle_details": [
+      "Hip adductors",
+      "Hamstrings",
+      "Erector spinae",
+      "Abdominals",
+      "Calves"
+    ],
+    "movement_detail": "Bilateral squat",
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Adductors",
+      "Hamstrings",
+      "Lower Back",
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell",
+      "Weight plates"
+    ],
+    "equipment_taxonomy": [
+      "Barbell",
+      "Weight plates"
+    ],
+    "movement_pattern": [
+      "Squat"
+    ],
+    "equipment_category": "Free weights",
+    "difficulty": "intermediate"
+  }
+}

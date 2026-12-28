@@ -1,0 +1,104 @@
+{
+  "id": 1889479275,
+  "slug": "barbell-flat-bench-press",
+  "name": "Barbell bench press",
+  "equipment": [
+    "Barbell",
+    "Bench",
+    "Weight plates"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "video": "../../Esercizi/1889479275/1889479275.mp4",
+  "thumbnail": "../../Esercizi/1889479275/1889479275.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "frames": 200,
+  "sha256": "a22825d1ce0a473e599b41f4e6cf2134ff011ca90ae9ea1845edb0fc4953292b",
+  "description": "A horizontal barbell press on a flat bench.",
+  "source": {
+    "availability": "free_sample",
+    "download": "https://github.com/golfettina/Atlante/releases/download/v0.1.0/Atlante-bench-press-Blender-demo.zip"
+  },
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Weight plates"
+  ],
+  "tutorial": [
+    "Lie on a flat bench with feet planted; grip the bar evenly.",
+    "Lower the bar under control toward your chest, elbows comfortably angled.",
+    "Press back up without bouncing; use safeties or a spotter."
+  ],
+  "movement_pattern": [
+    "Push"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Free weights",
+  "metadata_source": {
+    "id": "1889479275",
+    "slug": "barbell-flat-bench-press",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-1889479275",
+    "localization": "Nomi e categorie anatomiche tradotti indipendentemente in italiano; descrizioni e tutorial originali Atlante."
+  },
+  "metadata_file": "Esercizi/1889479275/metadata.json",
+  "primary_muscle_details": [
+    "Pectoralis major"
+  ],
+  "secondary_muscle_details": [
+    "Triceps brachii",
+    "Anterior deltoids"
+  ],
+  "movement_detail": "Horizontal push",
+  "locale": "it",
+  "localized": {
+    "name": "Panca piana con bilanciere",
+    "description": "Distensioni orizzontali con bilanciere su panca piana.",
+    "tutorial": [
+      "Sdraiati sulla panca con i piedi ben appoggiati; impugna il bilanciere in modo simmetrico.",
+      "Abbassa il bilanciere verso il petto in modo controllato, con i gomiti a un’angolazione comoda.",
+      "Spingi verso l’alto senza rimbalzi; usa le barre di sicurezza o fatti assistere."
+    ],
+    "primary_muscle_details": [
+      "Grande pettorale"
+    ],
+    "secondary_muscle_details": [
+      "Tricipite brachiale",
+      "Deltoidi anteriori"
+    ],
+    "movement_detail": "Spinta orizzontale",
+    "primary_muscles": [
+      "Pettorali"
+    ],
+    "secondary_muscles": [
+      "Tricipiti",
+      "Spalle"
+    ],
+    "equipment": [
+      "Bilanciere",
+      "Panca",
+      "Dischi"
+    ],
+    "equipment_taxonomy": [
+      "Bilanciere",
+      "Panca",
+      "Dischi"
+    ],
+    "movement_pattern": [
+      "Spinta"
+    ],
+    "equipment_category": "Pesi liberi",
+    "difficulty": "Intermedio"
+  }
+}

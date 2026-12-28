@@ -1,0 +1,105 @@
+{
+  "id": 2013699461,
+  "slug": "standard-floor-push-up",
+  "name": "Push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Serratus",
+    "Core"
+  ],
+  "video": "../../Esercizi/2013699461/2013699461.mp4",
+  "thumbnail": "../../Esercizi/2013699461/2013699461.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "frames": 224,
+  "sha256": "8a9bf3177640cb10bd6111362da2e8fdc5508b33aaf1211703811cb8898e3cf4",
+  "description": "A floor-based upper-body pressing exercise.",
+  "source": {
+    "availability": "paid_pack_available",
+    "download": null,
+    "purchase_url": "https://payhip.com/b/VNvwW"
+  },
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "tutorial": [
+    "Start in a high plank with hands slightly wider than shoulders.",
+    "Bend elbows to lower the chest while maintaining a straight body line.",
+    "Press the floor away to return to the start."
+  ],
+  "movement_pattern": [
+    "Push"
+  ],
+  "difficulty": "intermediate",
+  "equipment_category": "Bodyweight",
+  "metadata_source": {
+    "id": "2013699461",
+    "slug": "standard-floor-push-up",
+    "attribution_url": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Independent visual/anatomical review and Atlante-defined exercise identity. See attribution for historical provenance and limitations.",
+    "classification_review": "https://github.com/golfettina/Atlante/blob/main/docs/classification-review.md#exercise-2013699461",
+    "localization": "Nombres y categorías anatómicas traducidos de forma independiente al español; descripciones y tutoriales originales de Atlante."
+  },
+  "metadata_file": "Esercizi/2013699461/metadata.json",
+  "primary_muscle_details": [
+    "Pectoralis major"
+  ],
+  "secondary_muscle_details": [
+    "Triceps brachii",
+    "Anterior deltoids",
+    "Serratus anterior",
+    "Abdominals"
+  ],
+  "movement_detail": "Horizontal push",
+  "locale": "es",
+  "localized": {
+    "name": "Flexiones en el suelo",
+    "description": "Ejercicio de empuje del tren superior en el suelo.",
+    "tutorial": [
+      "Empieza en plancha alta con las manos algo más separadas que los hombros.",
+      "Flexiona los codos para bajar el pecho manteniendo el cuerpo alineado.",
+      "Empuja el suelo para volver a la posición inicial."
+    ],
+    "primary_muscle_details": [
+      "Pectoral mayor"
+    ],
+    "secondary_muscle_details": [
+      "Tríceps braquial",
+      "Deltoides anteriores",
+      "Serrato anterior",
+      "Abdominales"
+    ],
+    "movement_detail": "Empuje horizontal",
+    "primary_muscles": [
+      "Pectorales"
+    ],
+    "secondary_muscles": [
+      "Tríceps",
+      "Hombros",
+      "Serrato anterior",
+      "Zona media"
+    ],
+    "equipment": [
+      "Peso corporal"
+    ],
+    "equipment_taxonomy": [
+      "Peso corporal"
+    ],
+    "movement_pattern": [
+      "Empuje"
+    ],
+    "equipment_category": "Peso corporal",
+    "difficulty": "Intermedio"
+  }
+}
