@@ -14,7 +14,10 @@ Vídeos Full HD gratuitos · grupos musculares resaltados · archivos fuente edi
 
 [Guía para desarrolladores](https://golfettina.github.io/Atlante/developers/es/) · [Catálogo JSON en español](locales/es/catalog.json) · [Descarga los vídeos](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-es.zip)
 
-**EN DESARROLLO** · **22 ejercicios disponibles** · más de 900 previstos · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+**EN DESARROLLO** · **711 ejercicios en catálogo · 22 vídeos disponibles** · más de 900 previstos · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+
+[Índice preliminar de ejercicios (689 sin vídeo)](preview/es.json)
 
 </div>
 

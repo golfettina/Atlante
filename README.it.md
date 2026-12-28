@@ -14,7 +14,10 @@ Video Full HD gratuiti · gruppi muscolari evidenziati · sorgenti Blender modif
 
 [Guida per sviluppatori](https://golfettina.github.io/Atlante/developers/it/) · [Catalogo JSON in italiano](locales/it/catalog.json) · [Scarica i video](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-it.zip)
 
-**IN SVILUPPO** · **22 esercizi disponibili** · oltre 900 previsti · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+**IN SVILUPPO** · **711 esercizi a catalogo · 22 video disponibili** · oltre 900 previsti · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+
+[Indice preliminare degli esercizi (689 senza video)](preview/it.json)
 
 </div>
 
