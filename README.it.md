@@ -4,6 +4,10 @@
 
 <img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: animazioni 3D originali di distensioni su panca, alzate laterali e leg extension; 22 esercizi disponibili, oltre 900 previsti, MP4 gratuiti">
 
+<a href="https://golfettina.github.io/Atlante/?lang=it"><img src="docs/assets/website-button-it.svg" width="370" alt="APRI IL SITO ATLANTE"></a>
+
+**[Esplora la libreria e scarica i video gratuiti ↗](https://golfettina.github.io/Atlante/?lang=it)**
+
 # Atlante
 
 **Una libreria di animazioni 3D di esercizi in crescita, realizzate con Blender.**

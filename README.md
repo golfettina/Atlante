@@ -4,6 +4,10 @@
 
 <img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: original 3D exercise animations showing dumbbell bench press, lateral raise and leg extension; 22 available, 900+ roadmap, free MP4s">
 
+<a href="https://golfettina.github.io/Atlante/?lang=en"><img src="docs/assets/website-button-en.svg" width="370" alt="OPEN ATLANTE WEBSITE"></a>
+
+**[Explore the exercise library and download free videos ↗](https://golfettina.github.io/Atlante/?lang=en)**
+
 # Atlante
 
 **A growing library of 3D exercise animations, built in Blender.**
