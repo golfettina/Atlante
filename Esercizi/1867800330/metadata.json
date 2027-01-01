@@ -1,0 +1,56 @@
+{
+  "id": 1867800330,
+  "slug": "angelo-di-neve-inverso-da-proni",
+  "name": "Reverse Snow Angel",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Glutes",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1867800330.glb",
+    "bytes": 1420884,
+    "duration": 9.5,
+    "sha256": "d7266a91b0a0c7622220d33a4c0635f026449c99a401ab6956b1cb826e4830ba"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Glutes",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1867800330/1867800330.mp4",
+  "thumbnail": "Esercizi/1867800330/1867800330.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.5,
+  "bytes": 1067473,
+  "sha256": "347c03a7e1cc184f40a1ccaf3a9379b2b9d3feae185bb1c08659d43bec306b39",
+  "metadata_file": "Esercizi/1867800330/metadata.json"
+}

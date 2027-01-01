@@ -1,0 +1,53 @@
+{
+  "id": 242440511,
+  "slug": "crunch-obliquo-in-sospensione",
+  "name": "Hanging Oblique Side Crunch",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/242440511.glb",
+    "bytes": 1361756,
+    "duration": 10.0,
+    "sha256": "08d01f4fded59b830fb82e8decb723cbc09497edf79edbcff069ed0c922f3c67"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/242440511/242440511.mp4",
+  "thumbnail": "Esercizi/242440511/242440511.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 10,
+  "bytes": 758400,
+  "sha256": "31c9a978e686fb04cdd85784391ae04fe0b30fce2ecf1aec451da02bc4826889",
+  "metadata_file": "Esercizi/242440511/metadata.json"
+}

@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: original 3D exercise animations showing dumbbell bench press, lateral raise and leg extension; 22 available, 900+ roadmap, free MP4s">
+<img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: original 3D exercise animations showing dumbbell bench press, lateral raise and leg extension; 1,116 available, 1,116 interactive GLBs, free MP4s">
 
 <a href="https://golfettina.github.io/Atlante/?lang=en"><img src="docs/assets/website-button-en.svg" width="370" alt="Visit Atlante website"></a>
 
@@ -12,16 +12,16 @@
 
 Free full-HD video · highlighted muscle groups · optional editable Blender sources
 
-[Developer guide](https://golfettina.github.io/Atlante/developers/) · [Free videos](#exercise-library) · [Download collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2) · [Catalog JSON](catalog.json)
+[Developer guide](https://golfettina.github.io/Atlante/developers/) · [Free videos](#exercise-library) · [Download original 22-file SDK collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2) · [Catalog JSON](catalog.json)
 
-**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 1102 Full HD videos available** · [CC BY 4.0](LICENSE)
+**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 1116 Full HD videos available** · [CC BY 4.0](LICENSE)
 
-[Free video manifest — English](videos/en.json) · [Italiano](videos/it.json) · [Español](videos/es.json). The manifests list all 1102 completed MP4s, IDs, direct video/thumbnail paths and checksums. The original 22 have independently reviewed classifications; the additional 1080 have preliminary project-registry metadata. The 22-record SDK catalog and original source packs remain unchanged.
+[Free video manifest — English](videos/en.json) · [Italiano](videos/it.json) · [Español](videos/es.json). The manifests list all 1116 completed MP4s, IDs, direct video/thumbnail paths and checksums. The original 22 have independently reviewed classifications; the additional 1094 have preliminary project-registry metadata. The 22-record SDK catalog and original source packs remain unchanged.
 
 **[GLB manifest (JSON)](https://golfettina.github.io/Atlante/models3d.json) · [Browse GLB asset branch](https://github.com/golfettina/Atlante/tree/atlante-3d-assets/models) · [Interactive 3D integration guide](https://golfettina.github.io/Atlante/developers/#glb)**
 
 
-[Additional exercise index (1,094 entries, including 14 awaiting MP4)](preview/en.json)
+[Additional exercise index (1,094 entries, all with MP4)](preview/en.json)
 
 </div>
 
@@ -33,7 +33,7 @@ Developing a fitness app is hard enough without having to assemble hundreds of i
 
 Each exercise is animated in Blender with an anatomically styled 3D character and muscle highlights. Every finished MP4 is free. Editable Blender source files are optional: the barbell bench press is provided as a free example, and additional exercise-source packs are available separately in the [unified Blender source store](https://golfettina.github.io/Atlante/pack100/?lang=en&target=10) to support the creation of new animations.
 
-> **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 1102 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 1080 have preliminary classification. A further 14 videos are still in preparation.
+> **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 1116 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 1094 have preliminary classification. All 1,116 videos and models are available.
 
 ## Interactive 3D models (GLB)
 
@@ -133,7 +133,7 @@ For a local app, download only the MP4s you need and use the native player. For 
 
 ## Roadmap
 
-- Expand the catalog toward 900+ gym and bodyweight movements.
+- Completed: publish 1,116 gym and bodyweight exercise videos and interactive GLBs.
 - Review motion quality and equipment contact exercise by exercise.
 - Add more languages, richer metadata, and previews as the collection grows.
 - Publish new batches with changelogs as they are ready.

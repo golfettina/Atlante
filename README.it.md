@@ -2,7 +2,7 @@
 
 [English](README.md) · **Italiano** · [Español](README.es.md)
 
-<img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: animazioni 3D originali di distensioni su panca, alzate laterali e leg extension; 22 esercizi disponibili, oltre 900 previsti, MP4 gratuiti">
+<img src="docs/assets/atlante-banner.png" width="100%" alt="Atlante: animazioni 3D originali di distensioni su panca, alzate laterali e leg extension; 1.116 esercizi e modelli GLB disponibili, MP4 gratuiti">
 
 <a href="https://golfettina.github.io/Atlante/?lang=it"><img src="docs/assets/website-button-it.svg" width="370" alt="Apri il sito Atlante"></a>
 
@@ -12,22 +12,22 @@
 
 Video Full HD gratuiti · gruppi muscolari evidenziati · sorgenti Blender modificabili facoltativi
 
-[Guida per sviluppatori](https://golfettina.github.io/Atlante/developers/it/) · [Catalogo JSON in italiano](locales/it/catalog.json) · [Scarica i video](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-it.zip)
+[Guida per sviluppatori](https://golfettina.github.io/Atlante/developers/it/) · [Catalogo JSON in italiano](locales/it/catalog.json) · [Scarica i 22 video del catalogo SDK originale](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-it.zip)
 
-**IN SVILUPPO** · **1.116 esercizi 3D interattivi · 1102 video Full HD disponibili** · [CC BY 4.0](LICENSE)
+**IN SVILUPPO** · **1.116 esercizi 3D interattivi · 1116 video Full HD disponibili** · [CC BY 4.0](LICENSE)
 
-[Indice dei video gratuiti — Italiano](videos/it.json) · [English](videos/en.json) · [Español](videos/es.json). Include tutti gli 1102 MP4 completati, ID, percorsi e checksum. I 22 originali hanno classificazioni revisionate; gli altri 1080 hanno metadati preliminari del registro. Il catalogo SDK dei 22 e i pacchetti sorgente rimangono invariati.
+[Indice dei video gratuiti — Italiano](videos/it.json) · [English](videos/en.json) · [Español](videos/es.json). Include tutti gli 1116 MP4 completati, ID, percorsi e checksum. I 22 originali hanno classificazioni revisionate; gli altri 1094 hanno metadati preliminari del registro. Il catalogo SDK dei 22 e i pacchetti sorgente rimangono invariati.
 
 **[Manifest dei GLB (JSON)](https://golfettina.github.io/Atlante/models3d.json) · [Sfoglia il ramo dei GLB](https://github.com/golfettina/Atlante/tree/atlante-3d-assets/models) · [Guida all’integrazione 3D interattiva](https://golfettina.github.io/Atlante/developers/it/#glb)**
 
 
-[Indice degli esercizi aggiuntivi (1.094 voci, di cui 14 in attesa di MP4)](preview/it.json)
+[Indice degli esercizi aggiuntivi (1.094 voci, tutte con MP4)](preview/it.json)
 
 </div>
 
 ## Cos’è Atlante
 
-Atlante offre una libreria visiva coerente a chi sviluppa app di fitness, crea contenuti o progetta interfacce. Ogni esercizio è animato in Blender con un personaggio 3D e con i gruppi muscolari evidenziati. Ogni MP4 pubblicato è gratuito. Sono già disponibili 1.116 modelli GLB e 1102 video MP4; gli altri 14 video sono in preparazione.
+Atlante offre una libreria visiva coerente a chi sviluppa app di fitness, crea contenuti o progetta interfacce. Ogni esercizio è animato in Blender con un personaggio 3D e con i gruppi muscolari evidenziati. Ogni MP4 pubblicato è gratuito. Sono già disponibili 1.116 modelli GLB e 1116 video MP4.
 
 ## Modelli 3D interattivi (GLB)
 
@@ -85,7 +85,7 @@ Tutti i video MP4 e le anteprime GLB interattive restano gratuiti. Prova la [dem
 
 ## Sviluppo e feedback
 
-- Ampliare la libreria fino a oltre 900 esercizi.
+- Completato: pubblicare 1.116 video di esercizi e modelli GLB interattivi.
 - Verificare movimento, contatto con l’attrezzatura e qualità delle animazioni.
 - Aggiungere nuovi video, traduzioni e metadati.
 

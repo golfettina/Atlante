@@ -1,0 +1,56 @@
+{
+  "id": 2049201444,
+  "slug": "rematore-haney-al-multipower",
+  "name": "Smith Machine Haney Row",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Back",
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2049201444.glb",
+    "bytes": 1353808,
+    "duration": 9.2,
+    "sha256": "f0e5370cc0bca48b37dd627f3b8f246d3e2965b7a9871582b5fc691ce4a8980c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Back",
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/2049201444/2049201444.mp4",
+  "thumbnail": "Esercizi/2049201444/2049201444.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.2,
+  "bytes": 760254,
+  "sha256": "3aca65c43c71c81974b48c0bea916162b1813584dc1565388821142d2b41b964",
+  "metadata_file": "Esercizi/2049201444/metadata.json"
+}

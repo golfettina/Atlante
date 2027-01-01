@@ -1,0 +1,52 @@
+{
+  "id": 1438017661,
+  "slug": "distensione-con-kettlebell-capovolto-bottoms-up",
+  "name": "Bottoms-Up Kettlebell Press",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1438017661.glb",
+    "bytes": 1377332,
+    "duration": 9.5667,
+    "sha256": "06ffeb643f16eb68106bd291862a06aa507fe281e3a949e20ec5b1330e3ea7b8"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1438017661/1438017661.mp4",
+  "thumbnail": "Esercizi/1438017661/1438017661.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.567,
+  "bytes": 355250,
+  "sha256": "123ec9c024351435f090e87e3448a14902db13bc87038bfad983c13610b892a3",
+  "metadata_file": "Esercizi/1438017661/metadata.json"
+}

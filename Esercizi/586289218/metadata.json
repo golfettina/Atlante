@@ -1,0 +1,52 @@
+{
+  "id": 586289218,
+  "slug": "ponte-a-leva-lunga-con-marcia-alternata-dei-talloni",
+  "name": "Long-Lever Bridge With Alternating Heel March",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/586289218.glb",
+    "bytes": 1403044,
+    "duration": 9.6667,
+    "sha256": "abafd0a2a111fa8be2bae0c293a331279de2aedcbebfea9be14f66a958c3244d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/586289218/586289218.mp4",
+  "thumbnail": "Esercizi/586289218/586289218.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.667,
+  "bytes": 921881,
+  "sha256": "083b5e9a9ccc9b68397807ab1f069bd9db5a27c17d378c1d06d03140e7fdb41a",
+  "metadata_file": "Esercizi/586289218/metadata.json"
+}

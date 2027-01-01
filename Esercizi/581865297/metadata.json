@@ -1,0 +1,54 @@
+{
+  "id": 581865297,
+  "slug": "test-del-salto-incrociato-a-una-gamba",
+  "name": "Crossover Hop Test",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/581865297.glb",
+    "bytes": 1321080,
+    "duration": 9.2,
+    "sha256": "6fb372a1265599db70f49b851eded748abe942a41584de4bdd0292454bb13276"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/581865297/581865297.mp4",
+  "thumbnail": "Esercizi/581865297/581865297.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.2,
+  "bytes": 804401,
+  "sha256": "59486a20468a11c49f87bc461a4bcbd553f985fc1db80d412a2e57d72fca1791",
+  "metadata_file": "Esercizi/581865297/metadata.json"
+}

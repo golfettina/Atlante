@@ -1,0 +1,54 @@
+{
+  "id": 227496736,
+  "slug": "tocchi-con-la-mano-in-posizione-di-piegamento",
+  "name": "Hand Taps in Push-Up Position (adapted CKCUEST)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/227496736.glb",
+    "bytes": 1410468,
+    "duration": 8.8333,
+    "sha256": "7fc45b34c2dbc141f84bb11e91aa78c40dad822445bb2c53ffee41eb35f2d6da"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/227496736/227496736.mp4",
+  "thumbnail": "Esercizi/227496736/227496736.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.834,
+  "bytes": 2061955,
+  "sha256": "7a6fc6c2412f153a3316431699f231fd5a96269d4e3fbd16f46f504483d97f68",
+  "metadata_file": "Esercizi/227496736/metadata.json"
+}

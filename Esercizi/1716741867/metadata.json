@@ -1,0 +1,55 @@
+{
+  "id": 1716741867,
+  "slug": "dip-zavorrato-alle-parallele",
+  "name": "Weighted Dip",
+  "equipment": [
+    "Parallel bars",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Parallel bars",
+    "Weight plates"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1716741867.glb",
+    "bytes": 1369620,
+    "duration": 9.7333,
+    "sha256": "1c03e023e5fe2e55c1b683e1edea47989ad41d03c12e25b17ce792c9e8f7dd18"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Parallel bars",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1716741867/1716741867.mp4",
+  "thumbnail": "Esercizi/1716741867/1716741867.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.734,
+  "bytes": 636893,
+  "sha256": "e0455b4320e282e7cdd19679e587ade2dad5f97aaeff6b380cd3240cd55e5ad4",
+  "metadata_file": "Esercizi/1716741867/metadata.json"
+}

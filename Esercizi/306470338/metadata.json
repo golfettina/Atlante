@@ -1,0 +1,60 @@
+{
+  "id": 306470338,
+  "slug": "trazione-negativa",
+  "name": "Negative Pull-Up",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/306470338.glb",
+    "bytes": 1324256,
+    "duration": 9.3333,
+    "sha256": "59b5eae9513d5863ca2011227165337aa5d11c002e4e722537b8ce980c11c586"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/306470338/306470338.mp4",
+  "thumbnail": "Esercizi/306470338/306470338.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.334,
+  "bytes": 468057,
+  "sha256": "4ee32b88fc93799f368e9f1be6bad9d67c9064bf952f2866cb00067ce5396f1b",
+  "metadata_file": "Esercizi/306470338/metadata.json"
+}

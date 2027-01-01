@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "es",
-  "count": 1102,
+  "count": 1116,
   "reviewed_count": 22,
-  "preliminary_count": 1080,
+  "preliminary_count": 1094,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -2094,6 +2094,21 @@
       "bytes": 930925
     },
     {
+      "id": 242440511,
+      "slug": "crunch-obliquo-in-sospensione",
+      "name": "Crunch oblicuo en suspensión",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/242440511/242440511.mp4",
+      "thumbnail": "../Esercizi/242440511/242440511.jpg",
+      "metadata_file": "../Esercizi/242440511/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 10,
+      "fps": 30.0,
+      "sha256": "31c9a978e686fb04cdd85784391ae04fe0b30fce2ecf1aec451da02bc4826889",
+      "bytes": 758400
+    },
+    {
       "id": 294758890,
       "slug": "cuban-press-con-manubri",
       "name": "Cuban press con mancuernas",
@@ -3337,6 +3352,21 @@
       "fps": 30.0,
       "sha256": "67d913548c896a339f2d571099a5c91ee810e783445ccaf91880a8617b9df29e",
       "bytes": 217260
+    },
+    {
+      "id": 306470338,
+      "slug": "trazione-negativa",
+      "name": "Dominada negativa",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/306470338/306470338.mp4",
+      "thumbnail": "../Esercizi/306470338/306470338.jpg",
+      "metadata_file": "../Esercizi/306470338/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.334,
+      "fps": 30,
+      "sha256": "4ee32b88fc93799f368e9f1be6bad9d67c9064bf952f2866cb00067ce5396f1b",
+      "bytes": 468057
     },
     {
       "id": 797563600,
@@ -6654,6 +6684,21 @@
       "bytes": 630593
     },
     {
+      "id": 631811848,
+      "slug": "leg-extension-con-manubrio-tra-i-piedi",
+      "name": "Extensión de rodillas con mancuerna entre los pies",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/631811848/631811848.mp4",
+      "thumbnail": "../Esercizi/631811848/631811848.jpg",
+      "metadata_file": "../Esercizi/631811848/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.2,
+      "fps": 30.0,
+      "sha256": "41b5fc0d69f0b5412882fbe2c665f5673640f0a1202aecda9893defb4d981bfa",
+      "bytes": 991101
+    },
+    {
       "id": 860069618,
       "slug": "estensioni-dei-tricipiti-con-bilanciere-a-presa-neutra",
       "name": "Extensión de tríceps con barra de agarre neutro",
@@ -7929,6 +7974,21 @@
       "bytes": 194512
     },
     {
+      "id": 1716741867,
+      "slug": "dip-zavorrato-alle-parallele",
+      "name": "Fondos con lastre en paralelas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1716741867/1716741867.mp4",
+      "thumbnail": "../Esercizi/1716741867/1716741867.jpg",
+      "metadata_file": "../Esercizi/1716741867/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.734,
+      "fps": 30.0,
+      "sha256": "e0455b4320e282e7cdd19679e587ade2dad5f97aaeff6b380cd3240cd55e5ad4",
+      "bytes": 636893
+    },
+    {
       "id": 1656594896,
       "slug": "dip-coreane-su-barra-dietro-il-corpo",
       "name": "Fondos coreanos en barra detrás del cuerpo",
@@ -8062,6 +8122,21 @@
       "fps": 30.0,
       "sha256": "910cea8f76f35bba90e20f0a7a069d464def51d287fb4a8d30576e7ff346fa8c",
       "bytes": 433489
+    },
+    {
+      "id": 985926909,
+      "slug": "dip-negativo-alle-parallele",
+      "name": "Fondos negativos en paralelas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/985926909/985926909.mp4",
+      "thumbnail": "../Esercizi/985926909/985926909.jpg",
+      "metadata_file": "../Esercizi/985926909/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.667,
+      "fps": 30.0,
+      "sha256": "e158e447d689e56d9416b9041baba038b1dc6613cf1d007c270951b9905b51f5",
+      "bytes": 720359
     },
     {
       "id": 679363005,
@@ -9142,6 +9217,21 @@
       "fps": 30,
       "sha256": "d239095764cd2a703543ec812d156d0babbb94f9f2ad1498fcdb6c1f825df716",
       "bytes": 1054844
+    },
+    {
+      "id": 1433287109,
+      "slug": "mobilita-dei-polsi-in-posizione-di-preghiera",
+      "name": "Movilidad de muñeca en posición de oración",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1433287109/1433287109.mp4",
+      "thumbnail": "../Esercizi/1433287109/1433287109.jpg",
+      "metadata_file": "../Esercizi/1433287109/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.734,
+      "fps": 30.0,
+      "sha256": "f1573904d1c0404b44aec79fb66beab3afaab5d4455ce73763b76968f6566482",
+      "bytes": 393675
     },
     {
       "id": 2045654881,
@@ -10479,6 +10569,21 @@
       "bytes": 242231
     },
     {
+      "id": 1438017661,
+      "slug": "distensione-con-kettlebell-capovolto-bottoms-up",
+      "name": "Press con pesa rusa invertida",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1438017661/1438017661.mp4",
+      "thumbnail": "../Esercizi/1438017661/1438017661.jpg",
+      "metadata_file": "../Esercizi/1438017661/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.567,
+      "fps": 30.0,
+      "sha256": "123ec9c024351435f090e87e3448a14902db13bc87038bfad983c13610b892a3",
+      "bytes": 355250
+    },
+    {
       "id": 1406233074,
       "slug": "panca-piana-al-collo-con-bilanciere",
       "name": "Press de banca al cuello con barra",
@@ -11784,6 +11889,21 @@
       "bytes": 738887
     },
     {
+      "id": 581865297,
+      "slug": "test-del-salto-incrociato-a-una-gamba",
+      "name": "Prueba de salto cruzado a una pierna",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/581865297/581865297.mp4",
+      "thumbnail": "../Esercizi/581865297/581865297.jpg",
+      "metadata_file": "../Esercizi/581865297/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.2,
+      "fps": 30,
+      "sha256": "59486a20468a11c49f87bc461a4bcbd553f985fc1db80d412a2e57d72fca1791",
+      "bytes": 804401
+    },
+    {
       "id": 1146390545,
       "slug": "test-di-thomas-per-l-estensione-dell-anca",
       "name": "Prueba de Thomas para l'extensión de cadera",
@@ -11857,6 +11977,21 @@
       "fps": 30,
       "sha256": "8c6dd56b6080c7711091c5710b5fa04117969e22e7eb340d1d0e0878876f3790",
       "bytes": 276815
+    },
+    {
+      "id": 1863823909,
+      "slug": "test-y-balance-dell-arto-superiore",
+      "name": "Prueba Y-Balance del miembro superior",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1863823909/1863823909.mp4",
+      "thumbnail": "../Esercizi/1863823909/1863823909.jpg",
+      "metadata_file": "../Esercizi/1863823909/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.4,
+      "fps": 30,
+      "sha256": "e281d763b3fd1bb1d4592c961ee40cc4216606ef7c5d6655c384650ef9364675",
+      "bytes": 920428
     },
     {
       "id": 849987052,
@@ -11977,6 +12112,21 @@
       "fps": 30.0,
       "sha256": "f7d20b79346607cc4701932dea279082e95023182f7fdbd82347e0c5184546f5",
       "bytes": 515809
+    },
+    {
+      "id": 586289218,
+      "slug": "ponte-a-leva-lunga-con-marcia-alternata-dei-talloni",
+      "name": "Puente de palanca larga con marcha alterna de talones",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/586289218/586289218.mp4",
+      "thumbnail": "../Esercizi/586289218/586289218.jpg",
+      "metadata_file": "../Esercizi/586289218/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.667,
+      "fps": 30.0,
+      "sha256": "083b5e9a9ccc9b68397807ab1f069bd9db5a27c17d378c1d06d03140e7fdb41a",
+      "bytes": 921881
     },
     {
       "id": 1914696056,
@@ -12922,6 +13072,21 @@
       "fps": 30,
       "sha256": "fa2e45c52b48ec55ba4f98dfd5a7bf5b2f3d71f819cfa20946455b9c64f249d6",
       "bytes": 950095
+    },
+    {
+      "id": 2049201444,
+      "slug": "rematore-haney-al-multipower",
+      "name": "Remo Haney en máquina Smith",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2049201444/2049201444.mp4",
+      "thumbnail": "../Esercizi/2049201444/2049201444.jpg",
+      "metadata_file": "../Esercizi/2049201444/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.2,
+      "fps": 30.0,
+      "sha256": "3aca65c43c71c81974b48c0bea916162b1813584dc1565388821142d2b41b964",
+      "bytes": 760254
     },
     {
       "id": 1619749165,
@@ -15294,6 +15459,21 @@
       "bytes": 602238
     },
     {
+      "id": 25459063,
+      "slug": "tenuta-in-posizione-di-front-rack",
+      "name": "Sostén en posición frontal de barra",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/25459063/25459063.mp4",
+      "thumbnail": "../Esercizi/25459063/25459063.jpg",
+      "metadata_file": "../Esercizi/25459063/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.8,
+      "fps": 30,
+      "sha256": "cf11953bcb9ea04a6c7b751553041c2298df08af3b08c95cec47176a22d3dceb",
+      "bytes": 368295
+    },
+    {
       "id": 895313588,
       "slug": "tenuta-a-w-da-proni",
       "name": "Sostén en W boca abajo",
@@ -15787,6 +15967,21 @@
       "fps": 30.0,
       "sha256": "3c9590e3b6b86eb4dc01f1a8c0c0ba13556f690c5036f08e3c86a735cc5ba73a",
       "bytes": 511126
+    },
+    {
+      "id": 227496736,
+      "slug": "tocchi-con-la-mano-in-posizione-di-piegamento",
+      "name": "Toques de mano en posición de flexión",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/227496736/227496736.mp4",
+      "thumbnail": "../Esercizi/227496736/227496736.jpg",
+      "metadata_file": "../Esercizi/227496736/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.834,
+      "fps": 30.0,
+      "sha256": "7a6fc6c2412f153a3316431699f231fd5a96269d4e3fbd16f46f504483d97f68",
+      "bytes": 2061955
     },
     {
       "id": 338090478,
@@ -16537,6 +16732,21 @@
       "fps": 30.0,
       "sha256": "43bfb1c80d7c332aed5df129dc0c5cfd3d9979acaa205c338ba9301b7cf7e51f",
       "bytes": 504307
+    },
+    {
+      "id": 1867800330,
+      "slug": "angelo-di-neve-inverso-da-proni",
+      "name": "Ángeles de nieve inversos boca abajo",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1867800330/1867800330.mp4",
+      "thumbnail": "../Esercizi/1867800330/1867800330.jpg",
+      "metadata_file": "../Esercizi/1867800330/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 9.5,
+      "fps": 30,
+      "sha256": "347c03a7e1cc184f40a1ccaf3a9379b2b9d3feae185bb1c08659d43bec306b39",
+      "bytes": 1067473
     }
   ]
 }

@@ -1,0 +1,53 @@
+{
+  "id": 631811848,
+  "slug": "leg-extension-con-manubrio-tra-i-piedi",
+  "name": "Dumbbell Leg Extension",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/631811848.glb",
+    "bytes": 1372040,
+    "duration": 9.2,
+    "sha256": "11768fd167fd091b52410e1a4683743eeba36e7aabc15e570c73b24a58b8ccac"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/631811848/631811848.mp4",
+  "thumbnail": "Esercizi/631811848/631811848.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.2,
+  "bytes": 991101,
+  "sha256": "41b5fc0d69f0b5412882fbe2c665f5673640f0a1202aecda9893defb4d981bfa",
+  "metadata_file": "Esercizi/631811848/metadata.json"
+}

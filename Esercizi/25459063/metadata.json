@@ -1,0 +1,54 @@
+{
+  "id": 25459063,
+  "slug": "tenuta-in-posizione-di-front-rack",
+  "name": "Front Rack Position (bar in front of the shoulders)",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/25459063.glb",
+    "bytes": 1456096,
+    "duration": 9.8,
+    "sha256": "7f355958daf6ccfe1f8dcee858f7be5eaf1de2727d2da35d1803a63f0681308a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/25459063/25459063.mp4",
+  "thumbnail": "Esercizi/25459063/25459063.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.8,
+  "bytes": 368295,
+  "sha256": "cf11953bcb9ea04a6c7b751553041c2298df08af3b08c95cec47176a22d3dceb",
+  "metadata_file": "Esercizi/25459063/metadata.json"
+}

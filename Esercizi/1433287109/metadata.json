@@ -1,0 +1,49 @@
+{
+  "id": 1433287109,
+  "slug": "mobilita-dei-polsi-in-posizione-di-preghiera",
+  "name": "Wrist Flexion / Extension Mobility (prayer position)",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1433287109.glb",
+    "bytes": 1403688,
+    "duration": 8.7333,
+    "sha256": "d8db2e8020f44218fd651730cec0be8d5af8e82077ee429efedd9e9d5f62116c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1433287109/1433287109.mp4",
+  "thumbnail": "Esercizi/1433287109/1433287109.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.734,
+  "bytes": 393675,
+  "sha256": "f1573904d1c0404b44aec79fb66beab3afaab5d4455ce73763b76968f6566482",
+  "metadata_file": "Esercizi/1433287109/metadata.json"
+}
