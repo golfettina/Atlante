@@ -1,0 +1,52 @@
+{
+  "id": 1300843467,
+  "slug": "alzate-circolari-con-manubri-in-piedi",
+  "name": "Dumbbell standing around world",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1300843467.glb",
+    "bytes": 1407780,
+    "duration": 4.5,
+    "sha256": "0b8b15de11653f553ca84495304d452fc5e339ed321764a45b21fe7c9e8064ae"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/1300843467/1300843467.mp4",
+  "thumbnail": "Esercizi/1300843467/1300843467.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 422702,
+  "sha256": "62e792077078cfa17593ec6a5c7d5ab79b43ee2ab7425e1c5c4f8bdd6625b20e",
+  "metadata_file": "Esercizi/1300843467/metadata.json"
+}

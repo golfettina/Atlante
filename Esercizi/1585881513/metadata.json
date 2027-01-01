@@ -1,0 +1,52 @@
+{
+  "id": 1585881513,
+  "slug": "verticale-sulle-mani",
+  "name": "Handstand",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1585881513.glb",
+    "bytes": 1407112,
+    "duration": 4.5,
+    "sha256": "84321392ed87e44218a384d1cc7d55c79bfc1749535f4276a613f899d3df6483"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1585881513/1585881513.mp4",
+  "thumbnail": "Esercizi/1585881513/1585881513.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 521132,
+  "sha256": "f91f2e3a29c65340852a4253488770e659a6e1d7f28a5d4bbdd15767fa328d78",
+  "metadata_file": "Esercizi/1585881513/metadata.json"
+}

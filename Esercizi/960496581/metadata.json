@@ -1,0 +1,60 @@
+{
+  "id": 960496581,
+  "slug": "girata-alternata-con-un-manubrio",
+  "name": "Alternating Dumbbell Clean",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Trapezius",
+    "Forearms",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/960496581.glb",
+    "bytes": 1443740,
+    "duration": 4.7333,
+    "sha256": "7e3fd6e871d76fbaf1752fc8b2e452518d82b6eee4b9a08cdc7e55d3ce721d82"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Trapezius",
+      "Forearms",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/960496581/960496581.mp4",
+  "thumbnail": "Esercizi/960496581/960496581.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.734,
+  "bytes": 784894,
+  "sha256": "b6f7c9c348b859b809b6a0c38899dff431da3033638e68d71139f0109ff02ac0",
+  "metadata_file": "Esercizi/960496581/metadata.json"
+}

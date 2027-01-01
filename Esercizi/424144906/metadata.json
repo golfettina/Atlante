@@ -1,0 +1,54 @@
+{
+  "id": 424144906,
+  "slug": "a-skip-a-basso-impatto",
+  "name": "Crisp Low-Impact A-Skips",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/424144906.glb",
+    "bytes": 1400612,
+    "duration": 4.6667,
+    "sha256": "94b5ff8e49e84949c2fc945574ab1e183575332124b47064a6cb6c4f034486a3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/424144906/424144906.mp4",
+  "thumbnail": "Esercizi/424144906/424144906.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.667,
+  "bytes": 901135,
+  "sha256": "8af3b084c1364e9976a833d4e7fdc648f00db11daf8b756351472a40d011aa5e",
+  "metadata_file": "Esercizi/424144906/metadata.json"
+}

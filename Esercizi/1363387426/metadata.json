@@ -1,0 +1,56 @@
+{
+  "id": 1363387426,
+  "slug": "passi-del-pugile-boxer-shuffle",
+  "name": "Boxer Shuffle",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1363387426.glb",
+    "bytes": 1400440,
+    "duration": 4.6667,
+    "sha256": "efd83114911b74bd2ddde873840da9fd9fad559999ca686bfdeb794ef0320448"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1363387426/1363387426.mp4",
+  "thumbnail": "Esercizi/1363387426/1363387426.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.667,
+  "bytes": 494383,
+  "sha256": "01ca1b77b1ecc396470244d583650054325acffc82433845a1cc527fb1aac640",
+  "metadata_file": "Esercizi/1363387426/metadata.json"
+}

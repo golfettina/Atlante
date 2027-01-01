@@ -1,0 +1,61 @@
+{
+  "id": 1119759596,
+  "slug": "lancio-rotazionale-della-palla-medica-al-muro",
+  "name": "Rotational Medicine Ball Throw",
+  "equipment": [
+    "Medicine ball",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Medicine ball",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Core",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Adductors",
+    "Quadriceps",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1119759596.glb",
+    "bytes": 1338076,
+    "duration": 4.6667,
+    "sha256": "49c76a648ded7cd02eed512981021521840a29900bbfebf189cd3a688fe5e183"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Adductors",
+      "Quadriceps",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Medicine ball",
+      "Wall"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1119759596/1119759596.mp4",
+  "thumbnail": "Esercizi/1119759596/1119759596.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.667,
+  "bytes": 600933,
+  "sha256": "182e70c23e59eb8aee1ed55134fd067bc61bc677562169803deccb91c8dad7c6",
+  "metadata_file": "Esercizi/1119759596/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1423949905,
+  "slug": "colpi-di-mazza-sul-pneumatico",
+  "name": "Sledge hammer",
+  "equipment": [
+    "Sledgehammer"
+  ],
+  "equipment_taxonomy": [
+    "Sledgehammer"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1423949905.glb",
+    "bytes": 1447568,
+    "duration": 4.5,
+    "sha256": "c722663147a2112c8a28365def45323e8ffed69b86be59a921dfd47a4c0369d5"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Sledgehammer"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1423949905/1423949905.mp4",
+  "thumbnail": "Esercizi/1423949905/1423949905.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 331656,
+  "sha256": "902b1b2ffb17130916f538eb3f1422c385f62bc68dda8f60125c87d1cf7f3598",
+  "metadata_file": "Esercizi/1423949905/metadata.json"
+}

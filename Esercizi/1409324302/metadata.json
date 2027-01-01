@@ -1,0 +1,50 @@
+{
+  "id": 1409324302,
+  "slug": "curl-e-shoulder-press-con-manubri-da-seduto",
+  "name": "Dumbbell seated biceps curl to shoulder press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1409324302.glb",
+    "bytes": 1388080,
+    "duration": 4.5,
+    "sha256": "6d226b6bfe2e595518172dd5c5d3340baf77550d27ecdace625f22c6461dc312"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1409324302/1409324302.mp4",
+  "thumbnail": "Esercizi/1409324302/1409324302.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 453017,
+  "sha256": "9c7d5fe3cf4c51734c05aba72e4f7ed49d1f0c98cb7cfa4bcd7c90d538d6456c",
+  "metadata_file": "Esercizi/1409324302/metadata.json"
+}

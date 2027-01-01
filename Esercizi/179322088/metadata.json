@@ -1,0 +1,52 @@
+{
+  "id": 179322088,
+  "slug": "curl-a-martello-alternato-e-shoulder-press-con-manubri",
+  "name": "Dumbbell standing alternate hammer curl and press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/179322088.glb",
+    "bytes": 1409740,
+    "duration": 4.5,
+    "sha256": "756c2d64d81e7ccefae9e0a81ed5a27f8189349a71471cf10e8998a6decb9cfd"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/179322088/179322088.mp4",
+  "thumbnail": "Esercizi/179322088/179322088.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 297333,
+  "sha256": "62fae4ffd53d36036c6187b4e5e660746dc0c965f873439ae6ba2c6f464132d7",
+  "metadata_file": "Esercizi/179322088/metadata.json"
+}

@@ -1,13 +1,28 @@
 {
   "project": "Atlante",
   "locale": "it",
-  "count": 982,
+  "count": 995,
   "reviewed_count": 22,
-  "preliminary_count": 960,
+  "preliminary_count": 973,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
   "exercises": [
+    {
+      "id": 424144906,
+      "slug": "a-skip-a-basso-impatto",
+      "name": "A-skip a basso impatto",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/424144906/424144906.mp4",
+      "thumbnail": "../Esercizi/424144906/424144906.jpg",
+      "metadata_file": "../Esercizi/424144906/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.667,
+      "fps": 30,
+      "sha256": "8af3b084c1364e9976a833d4e7fdc648f00db11daf8b756351472a40d011aa5e",
+      "bytes": 901135
+    },
     {
       "id": 991909092,
       "slug": "ab-wheel-in-ginocchio",
@@ -112,6 +127,21 @@
       "fps": 30,
       "sha256": "127730287be31d645f028934998c32bd0b3e3ea07c0f3062d3a22f80c1e26b98",
       "bytes": 419081
+    },
+    {
+      "id": 1215552568,
+      "slug": "abduzione-delle-anche-da-seduti-con-elastico",
+      "name": "Abduzione delle anche da seduti con elastico",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1215552568/1215552568.mp4",
+      "thumbnail": "../Esercizi/1215552568/1215552568.jpg",
+      "metadata_file": "../Esercizi/1215552568/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.6,
+      "fps": 30,
+      "sha256": "1433289085b5eb612f96e5c025ad77f84e86d566b13b2dfe1591c20d7842e3e5",
+      "bytes": 463178
     },
     {
       "id": 1206395643,
@@ -1012,6 +1042,21 @@
       "fps": 30.0,
       "sha256": "627538552e8671aa8967131a4a7b72eeffbb26babbefb7e07d43edcab2ac63f3",
       "bytes": 253717
+    },
+    {
+      "id": 1300843467,
+      "slug": "alzate-circolari-con-manubri-in-piedi",
+      "name": "Alzate circolari con manubri in piedi",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1300843467/1300843467.mp4",
+      "thumbnail": "../Esercizi/1300843467/1300843467.jpg",
+      "metadata_file": "../Esercizi/1300843467/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "62e792077078cfa17593ec6a5c7d5ab79b43ee2ab7425e1c5c4f8bdd6625b20e",
+      "bytes": 422702
     },
     {
       "id": 1004278485,
@@ -2649,6 +2694,21 @@
       "bytes": 494818
     },
     {
+      "id": 1423949905,
+      "slug": "colpi-di-mazza-sul-pneumatico",
+      "name": "Colpi di mazza sul pneumatico",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1423949905/1423949905.mp4",
+      "thumbnail": "../Esercizi/1423949905/1423949905.jpg",
+      "metadata_file": "../Esercizi/1423949905/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "902b1b2ffb17130916f538eb3f1422c385f62bc68dda8f60125c87d1cf7f3598",
+      "bytes": 331656
+    },
+    {
       "id": 445243451,
       "slug": "compressioni-della-fitball-tra-le-braccia",
       "name": "Compressioni della fitball tra le braccia",
@@ -3279,6 +3339,21 @@
       "bytes": 1376091
     },
     {
+      "id": 179322088,
+      "slug": "curl-a-martello-alternato-e-shoulder-press-con-manubri",
+      "name": "Curl a martello alternato e shoulder press con manubri",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/179322088/179322088.mp4",
+      "thumbnail": "../Esercizi/179322088/179322088.jpg",
+      "metadata_file": "../Esercizi/179322088/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "62fae4ffd53d36036c6187b4e5e660746dc0c965f873439ae6ba2c6f464132d7",
+      "bytes": 297333
+    },
+    {
       "id": 581282888,
       "slug": "curl-a-martello-con-manubri-in-piedi",
       "name": "Curl a martello con manubri in piedi",
@@ -3787,6 +3862,21 @@
       "fps": 30.0,
       "sha256": "03990c5279d5701db911ff19099a85c01dc718ab88696aef8dd2a89dc4a9b16a",
       "bytes": 227274
+    },
+    {
+      "id": 1409324302,
+      "slug": "curl-e-shoulder-press-con-manubri-da-seduto",
+      "name": "Curl e shoulder press con manubri da seduto",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1409324302/1409324302.mp4",
+      "thumbnail": "../Esercizi/1409324302/1409324302.jpg",
+      "metadata_file": "../Esercizi/1409324302/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "9c7d5fe3cf4c51734c05aba72e4f7ed49d1f0c98cb7cfa4bcd7c90d538d6456c",
+      "bytes": 453017
     },
     {
       "id": 1935345862,
@@ -6204,6 +6294,21 @@
       "bytes": 640171
     },
     {
+      "id": 960496581,
+      "slug": "girata-alternata-con-un-manubrio",
+      "name": "Girata alternata con un manubrio",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/960496581/960496581.mp4",
+      "thumbnail": "../Esercizi/960496581/960496581.jpg",
+      "metadata_file": "../Esercizi/960496581/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.734,
+      "fps": 30.0,
+      "sha256": "b6f7c9c348b859b809b6a0c38899dff431da3033638e68d71139f0109ff02ac0",
+      "bytes": 784894
+    },
+    {
       "id": 655527781,
       "slug": "girata-dalla-sospensione",
       "name": "Girata dalla sospensione",
@@ -6952,6 +7057,21 @@
       "fps": 30,
       "sha256": "91393a3ced5d8ee8ea054399bd1180c75152f150671fe2dff2a0058dfaa4bf07",
       "bytes": 381521
+    },
+    {
+      "id": 1119759596,
+      "slug": "lancio-rotazionale-della-palla-medica-al-muro",
+      "name": "Lancio rotazionale della palla medica al muro",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1119759596/1119759596.mp4",
+      "thumbnail": "../Esercizi/1119759596/1119759596.jpg",
+      "metadata_file": "../Esercizi/1119759596/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.667,
+      "fps": 30,
+      "sha256": "182e70c23e59eb8aee1ed55134fd067bc61bc677562169803deccb91c8dad7c6",
+      "bytes": 600933
     },
     {
       "id": 1742145493,
@@ -7869,6 +7989,21 @@
       "bytes": 234858
     },
     {
+      "id": 1363387426,
+      "slug": "passi-del-pugile-boxer-shuffle",
+      "name": "Passi del pugile (boxer shuffle)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1363387426/1363387426.mp4",
+      "thumbnail": "../Esercizi/1363387426/1363387426.jpg",
+      "metadata_file": "../Esercizi/1363387426/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.667,
+      "fps": 30,
+      "sha256": "01ca1b77b1ecc396470244d583650054325acffc82433845a1cc527fb1aac640",
+      "bytes": 494383
+    },
+    {
       "id": 669496347,
       "slug": "passo-indietro-con-braccia-sopra-la-testa",
       "name": "Passo indietro con braccia sopra la testa",
@@ -8422,6 +8557,21 @@
       "fps": 30,
       "sha256": "90b1fef1266187059d637cf4ebe71e335f4c2d2e14dc8ae1d215ab05e4276c68",
       "bytes": 648823
+    },
+    {
+      "id": 456156382,
+      "slug": "pike-push-up-con-piedi-rialzati",
+      "name": "Pike push-up con piedi rialzati",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/456156382/456156382.mp4",
+      "thumbnail": "../Esercizi/456156382/456156382.jpg",
+      "metadata_file": "../Esercizi/456156382/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.567,
+      "fps": 30,
+      "sha256": "b2a3a721cc1afcefe8b3a69b09699f920ef918279b64f10e9a2b526ed120b6f0",
+      "bytes": 503711
     },
     {
       "id": 1125214016,
@@ -10912,6 +11062,21 @@
       "fps": 30,
       "sha256": "25a595f044d1c9a7fb7e5d9d8a89a155e9cc3cec7a9e8433c614d96b011524b3",
       "bytes": 346948
+    },
+    {
+      "id": 595890370,
+      "slug": "slanci-laterali-della-gamba",
+      "name": "Slanci laterali della gamba",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/595890370/595890370.mp4",
+      "thumbnail": "../Esercizi/595890370/595890370.jpg",
+      "metadata_file": "../Esercizi/595890370/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.634,
+      "fps": 30,
+      "sha256": "c861394c2ffcd4a5cef2074a2484a7275fe125c645b2b44989c6ba9c818e9a38",
+      "bytes": 464830
     },
     {
       "id": 765151717,
@@ -13599,6 +13764,21 @@
       "bytes": 725475
     },
     {
+      "id": 10084162,
+      "slug": "swing-con-manubrio",
+      "name": "Swing con manubrio",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/10084162/10084162.mp4",
+      "thumbnail": "../Esercizi/10084162/10084162.jpg",
+      "metadata_file": "../Esercizi/10084162/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.7,
+      "fps": 30,
+      "sha256": "58e699eccb0069f5bfc07e5af66e7b972d09ce83e6211b34f406fc10960dd95c",
+      "bytes": 564614
+    },
+    {
       "id": 1299692811,
       "slug": "tate-press-con-manubri",
       "name": "Tate press con manubri",
@@ -14542,6 +14722,21 @@
       "fps": 30,
       "sha256": "6796288f82f2286d1f143180b79aa5ce0747cfc3fb0c645ade1e412ebfd23a61",
       "bytes": 848456
+    },
+    {
+      "id": 1585881513,
+      "slug": "verticale-sulle-mani",
+      "name": "Verticale sulle mani",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1585881513/1585881513.mp4",
+      "thumbnail": "../Esercizi/1585881513/1585881513.jpg",
+      "metadata_file": "../Esercizi/1585881513/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "f91f2e3a29c65340852a4253488770e659a6e1d7f28a5d4bbdd15767fa328d78",
+      "bytes": 521132
     },
     {
       "id": 1823048279,

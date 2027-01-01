@@ -1,0 +1,58 @@
+{
+  "id": 10084162,
+  "slug": "swing-con-manubrio",
+  "name": "Dumbbell Swing",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Forearms",
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/10084162.glb",
+    "bytes": 1428364,
+    "duration": 4.7,
+    "sha256": "c7c4aff7c736e684d61216d3ad309891541020c83c756afa9aab9979ec4861a6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Forearms",
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/10084162/10084162.mp4",
+  "thumbnail": "Esercizi/10084162/10084162.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.7,
+  "bytes": 564614,
+  "sha256": "58e699eccb0069f5bfc07e5af66e7b972d09ce83e6211b34f406fc10960dd95c",
+  "metadata_file": "Esercizi/10084162/metadata.json"
+}

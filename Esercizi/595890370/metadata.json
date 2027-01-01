@@ -1,0 +1,53 @@
+{
+  "id": 595890370,
+  "slug": "slanci-laterali-della-gamba",
+  "name": "Side-to-Side Dynamic Leg Swings",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/595890370.glb",
+    "bytes": 1314504,
+    "duration": 4.6333,
+    "sha256": "010f925b6d834d76abba30bd553ac1c8138eec9b3ba574dd4ab2854f78c3f53e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/595890370/595890370.mp4",
+  "thumbnail": "Esercizi/595890370/595890370.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.634,
+  "bytes": 464830,
+  "sha256": "c861394c2ffcd4a5cef2074a2484a7275fe125c645b2b44989c6ba9c818e9a38",
+  "metadata_file": "Esercizi/595890370/metadata.json"
+}

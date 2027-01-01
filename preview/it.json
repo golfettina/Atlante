@@ -46080,8 +46080,8 @@
         "Forearms"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -46103,7 +46103,16 @@
         ]
       },
       "movement_type": "Movimento di spalle e scapole",
-      "description": "Movimento delle spalle o delle scapole. La direzione e l’attrezzatura sono indicate dalla variante."
+      "description": "Movimento delle spalle o delle scapole. La direzione e l’attrezzatura sono indicate dalla variante.",
+      "video": "Esercizi/1300843467/1300843467.mp4",
+      "thumbnail": "Esercizi/1300843467/1300843467.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.5,
+      "bytes": 422702,
+      "sha256": "62e792077078cfa17593ec6a5c7d5ab79b43ee2ab7425e1c5c4f8bdd6625b20e",
+      "metadata_file": "Esercizi/1300843467/metadata.json"
     },
     {
       "id": 1186801717,
@@ -47797,8 +47806,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47820,7 +47829,16 @@
         ]
       },
       "movement_type": "Flessione del gomito",
-      "description": "Esercizio di flessione del gomito; attrezzatura, presa e appoggio distinguono questa variante di curl."
+      "description": "Esercizio di flessione del gomito; attrezzatura, presa e appoggio distinguono questa variante di curl.",
+      "video": "Esercizi/179322088/179322088.mp4",
+      "thumbnail": "Esercizi/179322088/179322088.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.5,
+      "bytes": 297333,
+      "sha256": "62fae4ffd53d36036c6187b4e5e660746dc0c965f873439ae6ba2c6f464132d7",
+      "metadata_file": "Esercizi/179322088/metadata.json"
     },
     {
       "id": 1409324302,
@@ -47839,8 +47857,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47861,7 +47879,16 @@
         ]
       },
       "movement_type": "Flessione del gomito",
-      "description": "Esercizio di flessione del gomito; attrezzatura, presa e appoggio distinguono questa variante di curl."
+      "description": "Esercizio di flessione del gomito; attrezzatura, presa e appoggio distinguono questa variante di curl.",
+      "video": "Esercizi/1409324302/1409324302.mp4",
+      "thumbnail": "Esercizi/1409324302/1409324302.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.5,
+      "bytes": 453017,
+      "sha256": "9c7d5fe3cf4c51734c05aba72e4f7ed49d1f0c98cb7cfa4bcd7c90d538d6456c",
+      "metadata_file": "Esercizi/1409324302/metadata.json"
     },
     {
       "id": 1651940078,
@@ -48949,8 +48976,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -48972,7 +48999,16 @@
         ]
       },
       "movement_type": "Dimostrazione del movimento",
-      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione."
+      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione.",
+      "video": "Esercizi/1585881513/1585881513.mp4",
+      "thumbnail": "Esercizi/1585881513/1585881513.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.5,
+      "bytes": 521132,
+      "sha256": "f91f2e3a29c65340852a4253488770e659a6e1d7f28a5d4bbdd15767fa328d78",
+      "metadata_file": "Esercizi/1585881513/metadata.json"
     },
     {
       "id": 1412342650,
@@ -49091,8 +49127,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49114,7 +49150,16 @@
         ]
       },
       "movement_type": "Condizionamento dinamico",
-      "description": "Movimento dinamico che richiede produzione di forza o atterraggio coordinato. La sequenza esatta sarà mostrata nella dimostrazione."
+      "description": "Movimento dinamico che richiede produzione di forza o atterraggio coordinato. La sequenza esatta sarà mostrata nella dimostrazione.",
+      "video": "Esercizi/1423949905/1423949905.mp4",
+      "thumbnail": "Esercizi/1423949905/1423949905.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.5,
+      "bytes": 331656,
+      "sha256": "902b1b2ffb17130916f538eb3f1422c385f62bc68dda8f60125c87d1cf7f3598",
+      "metadata_file": "Esercizi/1423949905/metadata.json"
     },
     {
       "id": 1388582861,
@@ -52179,8 +52224,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -52206,7 +52251,16 @@
         ]
       },
       "movement_type": "Dimostrazione del movimento",
-      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione."
+      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione.",
+      "video": "Esercizi/960496581/960496581.mp4",
+      "thumbnail": "Esercizi/960496581/960496581.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 4.734,
+      "bytes": 784894,
+      "sha256": "b6f7c9c348b859b809b6a0c38899dff431da3033638e68d71139f0109ff02ac0",
+      "metadata_file": "Esercizi/960496581/metadata.json"
     },
     {
       "id": 360003440,
@@ -52625,8 +52679,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -52650,7 +52704,16 @@
         ]
       },
       "movement_type": "Condizionamento dinamico",
-      "description": "Movimento dinamico che richiede produzione di forza o atterraggio coordinato. La sequenza esatta sarà mostrata nella dimostrazione."
+      "description": "Movimento dinamico che richiede produzione di forza o atterraggio coordinato. La sequenza esatta sarà mostrata nella dimostrazione.",
+      "video": "Esercizi/1363387426/1363387426.mp4",
+      "thumbnail": "Esercizi/1363387426/1363387426.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.667,
+      "bytes": 494383,
+      "sha256": "01ca1b77b1ecc396470244d583650054325acffc82433845a1cc527fb1aac640",
+      "metadata_file": "Esercizi/1363387426/metadata.json"
     },
     {
       "id": 588453824,
@@ -52903,8 +52966,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -52927,7 +52990,16 @@
         ]
       },
       "movement_type": "Dimostrazione del movimento",
-      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione."
+      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione.",
+      "video": "Esercizi/424144906/424144906.mp4",
+      "thumbnail": "Esercizi/424144906/424144906.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.667,
+      "bytes": 901135,
+      "sha256": "8af3b084c1364e9976a833d4e7fdc648f00db11daf8b756351472a40d011aa5e",
+      "metadata_file": "Esercizi/424144906/metadata.json"
     },
     {
       "id": 581865297,
@@ -53223,8 +53295,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -53249,7 +53321,16 @@
         ]
       },
       "movement_type": "Movimento di anca (hip hinge)",
-      "description": "Movimento basato sulla flessione e sull’estensione dell’anca. Carico, appoggio ed escursione dipendono dalla variante indicata."
+      "description": "Movimento basato sulla flessione e sull’estensione dell’anca. Carico, appoggio ed escursione dipendono dalla variante indicata.",
+      "video": "Esercizi/10084162/10084162.mp4",
+      "thumbnail": "Esercizi/10084162/10084162.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.7,
+      "bytes": 564614,
+      "sha256": "58e699eccb0069f5bfc07e5af66e7b972d09ce83e6211b34f406fc10960dd95c",
+      "metadata_file": "Esercizi/10084162/metadata.json"
     },
     {
       "id": 456681599,
@@ -53314,8 +53395,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -53340,7 +53421,16 @@
         ]
       },
       "movement_type": "Dimostrazione del movimento",
-      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione."
+      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione.",
+      "video": "Esercizi/456156382/456156382.mp4",
+      "thumbnail": "Esercizi/456156382/456156382.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.567,
+      "bytes": 503711,
+      "sha256": "b2a3a721cc1afcefe8b3a69b09699f920ef918279b64f10e9a2b526ed120b6f0",
+      "metadata_file": "Esercizi/456156382/metadata.json"
     },
     {
       "id": 745346935,
@@ -55265,8 +55355,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -55292,7 +55382,16 @@
         ]
       },
       "movement_type": "Condizionamento dinamico",
-      "description": "Movimento dinamico che richiede produzione di forza o atterraggio coordinato. La sequenza esatta sarà mostrata nella dimostrazione."
+      "description": "Movimento dinamico che richiede produzione di forza o atterraggio coordinato. La sequenza esatta sarà mostrata nella dimostrazione.",
+      "video": "Esercizi/1119759596/1119759596.mp4",
+      "thumbnail": "Esercizi/1119759596/1119759596.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.667,
+      "bytes": 600933,
+      "sha256": "182e70c23e59eb8aee1ed55134fd067bc61bc677562169803deccb91c8dad7c6",
+      "metadata_file": "Esercizi/1119759596/metadata.json"
     },
     {
       "id": 1215552568,
@@ -55311,8 +55410,8 @@
       ],
       "secondary_muscles": [],
       "secondary_classification": "not_specified",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -55332,7 +55431,16 @@
         ]
       },
       "movement_type": "Abduzione / adduzione dell’anca",
-      "description": "Movimento della coscia in allontanamento o avvicinamento alla linea mediana, secondo la variante indicata."
+      "description": "Movimento della coscia in allontanamento o avvicinamento alla linea mediana, secondo la variante indicata.",
+      "video": "Esercizi/1215552568/1215552568.mp4",
+      "thumbnail": "Esercizi/1215552568/1215552568.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.6,
+      "bytes": 463178,
+      "sha256": "1433289085b5eb612f96e5c025ad77f84e86d566b13b2dfe1591c20d7842e3e5",
+      "metadata_file": "Esercizi/1215552568/metadata.json"
     },
     {
       "id": 572982175,
@@ -55628,8 +55736,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -55651,7 +55759,16 @@
         ]
       },
       "movement_type": "Dimostrazione del movimento",
-      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione."
+      "description": "Osserva il modello animato per vedere il movimento e l’attrezzatura di questa variante. Il tutorial completo è in preparazione.",
+      "video": "Esercizi/595890370/595890370.mp4",
+      "thumbnail": "Esercizi/595890370/595890370.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 4.634,
+      "bytes": 464830,
+      "sha256": "c861394c2ffcd4a5cef2074a2484a7275fe125c645b2b44989c6ba9c818e9a38",
+      "metadata_file": "Esercizi/595890370/metadata.json"
     },
     {
       "id": 1891413671,
@@ -57468,5 +57585,5 @@
     }
   ],
   "provenance": "Project production registry; preliminary factual movement/equipment/muscle classification, not a verified video or a rights determination. See ATTRIBUTION.md.",
-  "media_count": 960
+  "media_count": 973
 }

@@ -1,0 +1,59 @@
+{
+  "id": 456156382,
+  "slug": "pike-push-up-con-piedi-rialzati",
+  "name": "Elevated Pike Push-Up",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/456156382.glb",
+    "bytes": 1375848,
+    "duration": 4.5667,
+    "sha256": "c98a99caf07f98fac0874c9008028e9c4a6985a66679cf3ec3845be42e8dd1ef"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/456156382/456156382.mp4",
+  "thumbnail": "Esercizi/456156382/456156382.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.567,
+  "bytes": 503711,
+  "sha256": "b2a3a721cc1afcefe8b3a69b09699f920ef918279b64f10e9a2b526ed120b6f0",
+  "metadata_file": "Esercizi/456156382/metadata.json"
+}
