@@ -1,0 +1,58 @@
+{
+  "id": 193274721,
+  "slug": "squat-con-mani-dietro-la-testa",
+  "name": "Prisoner Squat",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Adductors",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/193274721.glb",
+    "bytes": 1393404,
+    "duration": 6.2667,
+    "sha256": "a4fb22cf5bad81d2feb82db61e5f399b2fd45aae09b46f98227baaefff565d84"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Adductors",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/193274721/193274721.mp4",
+  "thumbnail": "Esercizi/193274721/193274721.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.84,
+  "duration_seconds": 6.267,
+  "bytes": 874339,
+  "sha256": "2e66fe0fcc0ad6830eb672e56a3dedfdfb7cb3ecc3385beb1d46fd5765fc946e",
+  "metadata_file": "Esercizi/193274721/metadata.json"
+}

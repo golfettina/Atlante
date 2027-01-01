@@ -1,0 +1,55 @@
+{
+  "id": 272238933,
+  "slug": "tenuta-di-hip-thrust-a-gambe-tese",
+  "name": "Straight Leg Hip Thrust Hold",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/272238933.glb",
+    "bytes": 1339936,
+    "duration": 6.2667,
+    "sha256": "ab341fe442266d3a7bfa4679effe93211b0da1750f2dff5128c1a6e705968d64"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/272238933/272238933.mp4",
+  "thumbnail": "Esercizi/272238933/272238933.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.267,
+  "bytes": 415752,
+  "sha256": "8d634026da3503df35ea6875821de767551d7f4ee9752e883c31ffddeb6fd69b",
+  "metadata_file": "Esercizi/272238933/metadata.json"
+}

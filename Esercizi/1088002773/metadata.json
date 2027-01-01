@@ -1,0 +1,54 @@
+{
+  "id": 1088002773,
+  "slug": "stacco-rumeno-in-posizione-b-stance-a-corpo-libero",
+  "name": "B-Stance RDL",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1088002773.glb",
+    "bytes": 1397196,
+    "duration": 6.4,
+    "sha256": "4ddb3dfc8abe208c60909d2b57e54a3e39eedd8250baa535b7d8e45e59c4568c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/1088002773/1088002773.mp4",
+  "thumbnail": "Esercizi/1088002773/1088002773.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.4,
+  "bytes": 653358,
+  "sha256": "9c221ab3fd8f132703b5e112db97c38f8ba4e763b21f9c9519610a583154a0fa",
+  "metadata_file": "Esercizi/1088002773/metadata.json"
+}

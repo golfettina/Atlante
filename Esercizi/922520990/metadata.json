@@ -1,0 +1,50 @@
+{
+  "id": 922520990,
+  "slug": "rotazione-del-busto-con-bastone-a-busto-flesso",
+  "name": "Bent Over Broomstick Twist",
+  "equipment": [
+    "Exercise stick"
+  ],
+  "equipment_taxonomy": [
+    "Exercise stick"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/922520990.glb",
+    "bytes": 1304748,
+    "duration": 6.5,
+    "sha256": "9abe1f6ba382b1adcaa6d399ca40e903561c58b76cc44869dda06f39a9a3c3ef"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Exercise stick"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/922520990/922520990.mp4",
+  "thumbnail": "Esercizi/922520990/922520990.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.5,
+  "bytes": 504404,
+  "sha256": "1f4988c4380de9fcc6b8e195d9099b14367c2672cda412d57ea310ae1bfa0f98",
+  "metadata_file": "Esercizi/922520990/metadata.json"
+}

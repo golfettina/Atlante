@@ -1,0 +1,52 @@
+{
+  "id": 51740103,
+  "slug": "rollout-sulla-fitball",
+  "name": "Stability-Ball Rollout",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/51740103.glb",
+    "bytes": 1386316,
+    "duration": 6.6,
+    "sha256": "9348b0f79f48951a6f87bd0d4d567402b24b0530eb31c28b4a2b0d393a12d6b8"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/51740103/51740103.mp4",
+  "thumbnail": "Esercizi/51740103/51740103.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.6,
+  "bytes": 1176909,
+  "sha256": "47d5f8eaf121f584b8326cfa8e5cf67a1122fbeb5519af42b6d1717f70485805",
+  "metadata_file": "Esercizi/51740103/metadata.json"
+}

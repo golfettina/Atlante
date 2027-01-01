@@ -1,0 +1,56 @@
+{
+  "id": 1257721607,
+  "slug": "affondo-indietro-con-kettlebell-in-rack",
+  "name": "Kettlebell Racked Reverse Lunge",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1257721607.glb",
+    "bytes": 1395752,
+    "duration": 6.5667,
+    "sha256": "53b52caa6074633a2abe91e13bf9ce689d1a6663f3b845b3f5bec2df37ff59f6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1257721607/1257721607.mp4",
+  "thumbnail": "Esercizi/1257721607/1257721607.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.567,
+  "bytes": 714365,
+  "sha256": "8147ecbb51d83c3208b9a8907785b2854ba08ab8777e1f27efa1ea9f1fd1a1f9",
+  "metadata_file": "Esercizi/1257721607/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 636435238,
+  "slug": "pseudo-planche-push-up",
+  "name": "Pseudo Planche Push-Up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/636435238.glb",
+    "bytes": 1393032,
+    "duration": 6.5333,
+    "sha256": "cfb11f2d4186941431770cf42aae0fd25e019771e5a553ffab60c5aa291982a9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/636435238/636435238.mp4",
+  "thumbnail": "Esercizi/636435238/636435238.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.534,
+  "bytes": 1131933,
+  "sha256": "dabaa0d2018a8347bbcb2186d9f6e0936e75064e3d10048c7bc96c578f839657",
+  "metadata_file": "Esercizi/636435238/metadata.json"
+}

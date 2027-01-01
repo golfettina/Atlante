@@ -1,0 +1,46 @@
+{
+  "id": 1309686483,
+  "slug": "tenuta-in-sit-up",
+  "name": "Sit-Up Hold (abdominal endurance)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1309686483.glb",
+    "bytes": 1389084,
+    "duration": 6.3333,
+    "sha256": "03b302ba054efd604a79a103a5e7236cd3106d73fc140301baf75c472a0d24c8"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1309686483/1309686483.mp4",
+  "thumbnail": "Esercizi/1309686483/1309686483.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.683,
+  "duration_seconds": 6.334,
+  "bytes": 602238,
+  "sha256": "cbe39a99bc7e9b5d6a83857af6eb5e40f0ce4b41fefc01bc0985a22b1efb9c06",
+  "metadata_file": "Esercizi/1309686483/metadata.json"
+}

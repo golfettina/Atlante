@@ -1,0 +1,50 @@
+{
+  "id": 1123683557,
+  "slug": "test-di-compressione-degli-adduttori-a-ginocchia-tese",
+  "name": "Adductor Squeeze Test, Knees Extended",
+  "equipment": [
+    "Medicine ball"
+  ],
+  "equipment_taxonomy": [
+    "Medicine ball"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1123683557.glb",
+    "bytes": 1373876,
+    "duration": 6.1333,
+    "sha256": "60ad1c4e4adab868dcacfd634d4d8c8689ca4fdd6b99e047459904eeb379a796"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Medicine ball"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1123683557/1123683557.mp4",
+  "thumbnail": "Esercizi/1123683557/1123683557.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.134,
+  "bytes": 310810,
+  "sha256": "e78e475a61a9370817dafa13220c485d411f6be2b73484ff6838247b8cdc278c",
+  "metadata_file": "Esercizi/1123683557/metadata.json"
+}

@@ -1,0 +1,53 @@
+{
+  "id": 833638676,
+  "slug": "sit-up-sulla-panca-a-45-per-iperestensioni",
+  "name": "Hyperextension Bench Sit Up",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/833638676.glb",
+    "bytes": 1376048,
+    "duration": 6.5,
+    "sha256": "5b76a1a4b6597907cefaac9046612555856b8aac869f4beab24d49e653be9ea2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/833638676/833638676.mp4",
+  "thumbnail": "Esercizi/833638676/833638676.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.5,
+  "bytes": 519626,
+  "sha256": "5f3348ccdf6208d8691b4fa9f3532a6dfaabac2006d0ab07718b8aa3d28047c3",
+  "metadata_file": "Esercizi/833638676/metadata.json"
+}

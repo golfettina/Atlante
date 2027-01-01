@@ -1,0 +1,57 @@
+{
+  "id": 1424280555,
+  "slug": "dip-alla-sbarra-dritta",
+  "name": "Straight-Bar Dip",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1424280555.glb",
+    "bytes": 1340792,
+    "duration": 6.5,
+    "sha256": "389ff608cb5c012ef93033edc0fce43672ec727a46b5076d69f041d12622feb7"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1424280555/1424280555.mp4",
+  "thumbnail": "Esercizi/1424280555/1424280555.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.691,
+  "duration_seconds": 6.5,
+  "bytes": 448597,
+  "sha256": "2f535f0eaec817ceeabd08fb4f012990ed092348bbe6804be73f84cd02032fe3",
+  "metadata_file": "Esercizi/1424280555/metadata.json"
+}

@@ -1,0 +1,49 @@
+{
+  "id": 327368007,
+  "slug": "allungamento-della-parte-posteriore-della-spalla-al-muro",
+  "name": "Posterior Shoulder Flexibility (horizontal adduction against a wall)",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/327368007.glb",
+    "bytes": 1322944,
+    "duration": 6.5,
+    "sha256": "c5a3165302829ce737256931c9ec54722e8bb4627b7663127c5526c28a20e3b5"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/327368007/327368007.mp4",
+  "thumbnail": "Esercizi/327368007/327368007.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.5,
+  "bytes": 367717,
+  "sha256": "f5ac51120de07c0fbbfb2fcb340e01da583c188a1feb0e496e6f5535827fbe17",
+  "metadata_file": "Esercizi/327368007/metadata.json"
+}

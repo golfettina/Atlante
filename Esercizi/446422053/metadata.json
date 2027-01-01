@@ -1,0 +1,55 @@
+{
+  "id": 446422053,
+  "slug": "discesa-da-rialzo-basso-con-atterraggio-su-una-gamba",
+  "name": "Low Step Drop-Landing to Single-Leg Stick",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/446422053.glb",
+    "bytes": 1408336,
+    "duration": 6.5667,
+    "sha256": "fa2fcd480e4567a694d45ee53db3399cdc09864ad40c3be9d36e573f43bd33be"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/446422053/446422053.mp4",
+  "thumbnail": "Esercizi/446422053/446422053.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.567,
+  "bytes": 643258,
+  "sha256": "1714b6a344706b8a826cf98814a46e3e91524b31d606af35e517875133965b1a",
+  "metadata_file": "Esercizi/446422053/metadata.json"
+}

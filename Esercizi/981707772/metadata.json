@@ -1,0 +1,54 @@
+{
+  "id": 981707772,
+  "slug": "tenuta-a-due-mani-con-elastico-simulazione-redini",
+  "name": "Two-Handed Resistance Band Hold (rein simulation)",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Trapezius",
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/981707772.glb",
+    "bytes": 1295916,
+    "duration": 6.4,
+    "sha256": "96b1d79fc74c65f9fd0da7e3c2a63cbc5d788ee0564c761bfe4c801328b3610a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Trapezius",
+      "Biceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/981707772/981707772.mp4",
+  "thumbnail": "Esercizi/981707772/981707772.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.4,
+  "bytes": 242555,
+  "sha256": "8c7416d3a61b30c344e71da72e2a9abcdee98e7088870dc10b1857f2cc558b1f",
+  "metadata_file": "Esercizi/981707772/metadata.json"
+}
