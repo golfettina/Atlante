@@ -314,3 +314,6 @@ summary:focus-visible, .choose:focus-within {outline:3px solid var(--accent);out
 
 .preview-video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#f2f4f2;border-radius:6px;margin:9px 0}
 .preview-video-actions{margin:0 0 12px}.preview-video-download{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-size:13px;font-weight:650;text-align:center;text-decoration:none}.preview-video-download:hover{background:#e5e9e3}
+
+/* Eligible cart coupon: explicit before external checkout. */
+.coupon-notice{margin:0 0 14px;padding:14px;border:2px solid #65b77c;border-radius:12px;background:rgba(101,183,124,.12);display:grid;gap:10px}.coupon-notice[hidden]{display:none}.coupon-notice strong{font-size:15px;line-height:1.35}.coupon-code-row{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}.coupon-code-row code{font-size:18px;font-weight:800;letter-spacing:.08em;border:1px dashed currentColor;border-radius:7px;padding:7px 10px}.coupon-code-row button{min-height:36px;padding:6px 12px}.coupon-notice p{font-size:13px;line-height:1.45;margin:0}.coupon-notice #coupon-status:empty{display:none}.coupon-notice #coupon-status{font-weight:600}

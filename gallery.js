@@ -57,6 +57,9 @@ for(const button of document.querySelectorAll('.play-video')){
  v.addEventListener('ended',()=>{button.hidden=false;v.controls=false;});
  v.addEventListener('pause',()=>{if(v.currentTime===0){button.hidden=false;v.controls=false;}});
 }
+let couponCopied=false,couponCopyFailed=false;
+function couponFeedback(ok){$('coupon-status').textContent=ok?t('Copied! Paste it into the coupon field at checkout.','Copiato! Incollalo nel campo coupon al pagamento.','¡Copiado! Pégalo en el campo cupón al pagar.'):t('Copy ATLANTE10 manually before continuing.','Copia manualmente ATLANTE10 prima di continuare.','Copia ATLANTE10 manualmente antes de continuar.');couponCopied=ok;}
+async function copyCoupon(){let ok=false;try{await navigator.clipboard.writeText('ATLANTE10');ok=true}catch(_){const el=document.createElement('textarea');el.value='ATLANTE10';el.style.position='fixed';el.style.opacity='0';document.body.appendChild(el);el.select();try{ok=document.execCommand('copy')}catch(_){}el.remove()}couponFeedback(ok);return ok;}
 function selection(){
  const chosen=selected(),paid=selectedPaid(),n=paid.length,discount=n>=10,total=n*(discount?1:3),hiddenChosen=chosen.filter(c=>c.hidden).length;
  $('nav-cart-count').textContent=n; $('cart-title').textContent=t(`${n} Blender file${n===1?'':'s'}`,`${n} sorgenti`,`${n} archivos Blender`);if(n>lastCartCount&&!smallScreen()&&cartPanel.hidden)setCartOpen(true);lastCartCount=n;
@@ -68,6 +71,12 @@ function selection(){
  const status=$('selection-summary');status.textContent=notice;status.hidden=!notice;clearTimeout(noticeTimer);if(notice)noticeTimer=setTimeout(()=>{notice='';status.textContent='';status.hidden=true},4500);
  const url=new URL('https://payhip.com/buy');paid.forEach(c=>url.searchParams.append('cart_links[]',new URL(c.dataset.paid).pathname.split('/').pop()));
  $('source-selection').href=n?url.href:'#selection';$('source-selection').setAttribute('aria-disabled',String(!n));
+ $('coupon-notice').hidden=!discount;
+ $('coupon-kicker').textContent=t('Your discount: €1 per Blender file','Il tuo sconto: €1 per file Blender','Tu descuento: 1 € por archivo Blender');
+ $('coupon-copy').textContent=t('Copy code','Copia codice','Copiar código');
+ $('coupon-instructions').textContent=t('IMPORTANT: paste this code into the coupon field on Payhip and press Apply before paying.','IMPORTANTE: incolla questo codice nel campo coupon su Payhip e premi Applica prima di pagare.','IMPORTANTE: pega este código en el campo cupón de Payhip y pulsa Aplicar antes de pagar.');
+ $('source-selection').textContent=discount?t('Copy coupon & go to checkout ↗','Copia coupon e vai al pagamento ↗','Copiar cupón e ir al pago ↗'):t('Checkout on Payhip ↗','Vai al pagamento su Payhip ↗','Pagar en Payhip ↗');
+ if(!discount){couponCopied=false;couponCopyFailed=false;$('coupon-status').textContent='';}
  $('coupon').textContent=!n?t('Add Blender files to continue.','Aggiungi file Blender per proseguire.','Añade archivos Blender para continuar.'):discount?t('Enter ATLANTE10 at Payhip checkout for this subtotal. Buy all selected files together. Taxes may apply.','Inserisci ATLANTE10 al checkout Payhip per ottenere questo subtotale. Acquista tutti i file insieme. Eventuali imposte escluse.','Introduce ATLANTE10 al pagar en Payhip para obtener este subtotal. Compra todos los archivos juntos. Impuestos no incluidos.'):t('€3 per file. Taxes may apply.','€3 a file. Eventuali imposte escluse.','3 € por archivo. Impuestos no incluidos.');
  $('dock-count').textContent=t(`${n} Blender file${n===1?'':'s'} in cart`,`${n} file Blender nel carrello`,`${n} archivos Blender en la cesta`);$('dock-total').textContent='€'+total;
  $('dock-detail').textContent=discount?t('With ATLANTE10 at checkout','Con ATLANTE10 al checkout','Con ATLANTE10 al pagar'):t(`${10-n} more for the bundle discount`,`Altri ${10-n} per lo sconto pacchetto`,`${10-n} más para el descuento`);
@@ -79,7 +88,8 @@ function selection(){
  if($('restrict-muscles').checked&&!muscleChoices().length)$('equipment-count').textContent=t('Choose muscle groups in By muscle to combine filters.','Scegli i gruppi in Per muscolo per combinare i filtri.','Elige los grupos en Por músculo para combinar filtros.');
  $('random-availability').textContent=scope.length<target?t(`Only ${scope.length} eligible paid source${scope.length===1?' is':'s are'} available in this scope. Choose another scope or add exercises manually.`,`Solo ${scope.length} sorgenti a pagamento disponibili qui. Cambia ambito o aggiungi esercizi manualmente.`,`Solo hay ${scope.length} archivos fuente de pago disponibles aquí. Cambia el ámbito o añade ejercicios manualmente.`):t(`${scope.length} eligible paid sources available. Random selects ${target} distinct sources.`,`${scope.length} sorgenti a pagamento disponibili. L’estrazione sceglie ${target} sorgenti distinti.`,`${scope.length} archivos fuente de pago disponibles. El sorteo elige ${target} archivos distintos.`);$('random').disabled=scope.length<target;$('random').textContent=(paid.length===target?t('Shuffle ','Riestrai ','Volver a sortear '):t('Random ','Casuali ','Aleatorios '))+target;$('fill-random').disabled=!left||remaining<left;$('fill-random').textContent=t(`Fill to ${target} sources`,`Completa fino a ${target} sorgenti`,`Completar hasta ${target} archivos`);
 }
-$('source-selection').addEventListener('click',e=>{if(!selectedPaid().length)e.preventDefault()});
+$('coupon-copy').addEventListener('click',()=>copyCoupon());
+$('source-selection').addEventListener('click',async e=>{const n=selectedPaid().length;if(!n){e.preventDefault();return}if(n<10)return;if(e.ctrlKey||e.metaKey||e.shiftKey){void copyCoupon();return}e.preventDefault();const url=e.currentTarget.href;if(couponCopyFailed||await copyCoupon()){window.location.assign(url);}else{couponCopyFailed=true;$('source-selection').textContent=t('Continue to checkout ↗','Continua al pagamento ↗','Continuar al pago ↗');}});
 cards.forEach(c=>c.querySelector('.pick').addEventListener('change',()=>{notice='';selection()}));
 document.querySelectorAll('.mode').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
 $('add-visible').addEventListener('click',()=>add(visible(),t('current filters','filtri attuali','filtros actuales')));
