@@ -1,0 +1,54 @@
+{
+  "id": 1909848982,
+  "slug": "piegamenti-in-verticale",
+  "name": "Handstand push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1909848982.glb",
+    "bytes": 1370508,
+    "duration": 3.0,
+    "sha256": "a31b28dfaaf09703b2a27641e0c663916e3435667a46f0474d472d3115546507"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1909848982/1909848982.mp4",
+  "thumbnail": "Esercizi/1909848982/1909848982.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 166488,
+  "sha256": "dadaed2a560824aa61e6c3f32a787a0e2133e9faeb26fcc4dd13c306757a585d",
+  "metadata_file": "Esercizi/1909848982/metadata.json"
+}

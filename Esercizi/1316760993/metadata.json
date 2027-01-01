@@ -1,0 +1,53 @@
+{
+  "id": 1316760993,
+  "slug": "stretching-dei-polpacci-con-appoggio-al-muro",
+  "name": "Calf stretch with hands against wall",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1316760993.glb",
+    "bytes": 1297792,
+    "duration": 3.0,
+    "sha256": "68287fabf04d2cd59a1834a4fd4221f358377ba67ff91bd1b0fd6854629becc2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1316760993/1316760993.mp4",
+  "thumbnail": "Esercizi/1316760993/1316760993.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 130429,
+  "sha256": "d0ed1774d2e192353c1f606eeb0107c4929ec323e3384092ce612e6f97659efd",
+  "metadata_file": "Esercizi/1316760993/metadata.json"
+}

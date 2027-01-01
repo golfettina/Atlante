@@ -1,0 +1,50 @@
+{
+  "id": 1796924335,
+  "slug": "stretching-dei-quadricipiti-sul-fianco",
+  "name": "Lying (side) quads stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1796924335.glb",
+    "bytes": 1392008,
+    "duration": 3.0,
+    "sha256": "3d969ec78014275fb453e91ebb940e9cc20f2cc672e2a8a1ecca73eaed9e6327"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1796924335/1796924335.mp4",
+  "thumbnail": "Esercizi/1796924335/1796924335.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 1063451,
+  "sha256": "4bd0199dd9b4ee85d751017ae6bdc6206d78f344e54c45d329a920e3afe542d4",
+  "metadata_file": "Esercizi/1796924335/metadata.json"
+}

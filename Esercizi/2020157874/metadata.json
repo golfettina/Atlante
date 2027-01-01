@@ -1,0 +1,50 @@
+{
+  "id": 2020157874,
+  "slug": "squat-e-curl-con-manubri",
+  "name": "Dumbbell biceps curl squat",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2020157874.glb",
+    "bytes": 1424536,
+    "duration": 3.0,
+    "sha256": "9045222832d878f44f246c629d5e5fedc569e464ebb14873d00553219b8b435a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/2020157874/2020157874.mp4",
+  "thumbnail": "Esercizi/2020157874/2020157874.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 484558,
+  "sha256": "98e6bb8a0110a8549dc5914738345a68b95f85841572dd477bc60ed20ea32572",
+  "metadata_file": "Esercizi/2020157874/metadata.json"
+}

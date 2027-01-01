@@ -1,0 +1,50 @@
+{
+  "id": 364822053,
+  "slug": "stretching-dei-glutei-da-seduto",
+  "name": "Seated glute stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/364822053.glb",
+    "bytes": 1394712,
+    "duration": 3.0,
+    "sha256": "96c98a46219ef50b9d2b6ebca694d71deac23ed4310ab6f2419cfbdab216e608"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/364822053/364822053.mp4",
+  "thumbnail": "Esercizi/364822053/364822053.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 514796,
+  "sha256": "2a419be9b2be0466ae3d16d3cd0b21b52edde4d1e0bd35a2d859f11f377ce748",
+  "metadata_file": "Esercizi/364822053/metadata.json"
+}

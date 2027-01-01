@@ -1,0 +1,52 @@
+{
+  "id": 2086037224,
+  "slug": "flessioni-del-busto-con-tocco-dei-piedi",
+  "name": "Standing Toe Touch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2086037224.glb",
+    "bytes": 1384776,
+    "duration": 3.0,
+    "sha256": "6d775dc465c7124cebd1bed6dd38c1faab24fbd26c16b8972ebbe6c302bb0d80"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/2086037224/2086037224.mp4",
+  "thumbnail": "Esercizi/2086037224/2086037224.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 282312,
+  "sha256": "2b5bf60bf9f73bbc8b2828f521caa0bc433424c0bb5175453334a42376f5b4b1",
+  "metadata_file": "Esercizi/2086037224/metadata.json"
+}

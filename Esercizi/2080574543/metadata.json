@@ -1,0 +1,52 @@
+{
+  "id": 2080574543,
+  "slug": "affondi-e-curl-con-manubri-con-slancio-da-bowling",
+  "name": "Dumbbell Biceps Curl Lunge With Bowling Motion",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2080574543.glb",
+    "bytes": 1419696,
+    "duration": 3.0,
+    "sha256": "04d73637fafca55a987043d2ba486856493e4b160f9d0c3b5a80b8e09c4de23b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/2080574543/2080574543.mp4",
+  "thumbnail": "Esercizi/2080574543/2080574543.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 504307,
+  "sha256": "43bfb1c80d7c332aed5df129dc0c5cfd3d9979acaa205c338ba9301b7cf7e51f",
+  "metadata_file": "Esercizi/2080574543/metadata.json"
+}

@@ -14,9 +14,9 @@ Free full-HD video · highlighted muscle groups · optional editable Blender sou
 
 [Developer guide](https://golfettina.github.io/Atlante/developers/) · [Free videos](#exercise-library) · [Download collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2) · [Catalog JSON](catalog.json)
 
-**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 887 Full HD videos available** · [CC BY 4.0](LICENSE)
+**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 938 Full HD videos available** · [CC BY 4.0](LICENSE)
 
-[Free video manifest — English](videos/en.json) · [Italiano](videos/it.json) · [Español](videos/es.json). The manifests list all 887 completed MP4s, IDs, direct video/thumbnail paths and checksums. The original 22 have independently reviewed classifications; the additional 865 have preliminary project-registry metadata. The 22-record SDK catalog and original source packs remain unchanged.
+[Free video manifest — English](videos/en.json) · [Italiano](videos/it.json) · [Español](videos/es.json). The manifests list all 938 completed MP4s, IDs, direct video/thumbnail paths and checksums. The original 22 have independently reviewed classifications; the additional 916 have preliminary project-registry metadata. The 22-record SDK catalog and original source packs remain unchanged.
 
 [Interactive GLB model manifest](models3d.json) — 1,116 models, animation duration and checksums.
 
@@ -33,7 +33,7 @@ Developing a fitness app is hard enough without having to assemble hundreds of i
 
 Each exercise is animated in Blender with an anatomically styled 3D character and muscle highlights. Every finished MP4 is free. Editable Blender source files are optional: the barbell bench press is provided as a free example, and additional exercise-source packs are available separately in the [Atlante store](https://payhip.com/AtlanteRender) to support the creation of new animations.
 
-> **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 887 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 865 have preliminary classification. A further 229 videos are still in preparation.
+> **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 938 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 916 have preliminary classification. A further 178 videos are still in preparation.
 
 ## Use Atlante in your app
 

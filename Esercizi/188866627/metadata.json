@@ -1,0 +1,54 @@
+{
+  "id": 188866627,
+  "slug": "arrampicata-alla-corda",
+  "name": "Rope climb",
+  "equipment": [
+    "Rope"
+  ],
+  "equipment_taxonomy": [
+    "Rope"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/188866627.glb",
+    "bytes": 1216832,
+    "duration": 3.0,
+    "sha256": "bc7a74995151876a3225da828e438afbb12ebcb24ff2b25dbff6e6afd62f5036"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Rope"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/188866627/188866627.mp4",
+  "thumbnail": "Esercizi/188866627/188866627.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 121881,
+  "sha256": "207a839f30cf4126f8f7acca716a1c6df02336c1bcb8ff62e150619bfc5361ca",
+  "metadata_file": "Esercizi/188866627/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1412342650,
+  "slug": "cicloergometro-a-braccia",
+  "name": "Hands bike",
+  "equipment": [
+    "Arm ergometer"
+  ],
+  "equipment_taxonomy": [
+    "Arm ergometer"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1412342650.glb",
+    "bytes": 1356816,
+    "duration": 3.0,
+    "sha256": "edf4fa93984d0d8e13b3d3b37ea6b0bc0471b80236400e10a561bbeeb47f71ea"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Arm ergometer"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1412342650/1412342650.mp4",
+  "thumbnail": "Esercizi/1412342650/1412342650.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 398999,
+  "sha256": "3cc480a456f1704e155657a2d375f7910d140dab6494e67726b87ebd0e419554",
+  "metadata_file": "Esercizi/1412342650/metadata.json"
+}

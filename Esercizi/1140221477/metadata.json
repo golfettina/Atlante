@@ -1,0 +1,50 @@
+{
+  "id": 1140221477,
+  "slug": "stretching-di-femorali-e-polpacci-in-piedi-con-cinghia",
+  "name": "Standing hamstring and calf stretch with strap",
+  "equipment": [
+    "Rope"
+  ],
+  "equipment_taxonomy": [
+    "Rope"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1140221477.glb",
+    "bytes": 1392160,
+    "duration": 3.0,
+    "sha256": "b700b9af3b7627b8c01c370a9c82e1f485bda10ec07ac8a6ec7c3ea12c0d9cb2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves"
+    ],
+    "equipment": [
+      "Rope"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1140221477/1140221477.mp4",
+  "thumbnail": "Esercizi/1140221477/1140221477.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 238380,
+  "sha256": "6815383d2fc8e0f119c55bf94f681b004eb30eba3bbc0abb5174d9ab17dd0921",
+  "metadata_file": "Esercizi/1140221477/metadata.json"
+}

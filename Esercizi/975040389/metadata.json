@@ -1,0 +1,55 @@
+{
+  "id": 975040389,
+  "slug": "stretching-dei-pettorali-su-fitball-con-assistenza",
+  "name": "Assisted seated pectoralis major stretch with stability ball",
+  "equipment": [
+    "Partner assistance",
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Partner assistance",
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/975040389.glb",
+    "bytes": 2640684,
+    "duration": 3.0,
+    "sha256": "5b8539a4e424a71260266a806233e07224412f26d1e0c0ffc8246138a3ebf2cd"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Partner assistance",
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/975040389/975040389.mp4",
+  "thumbnail": "Esercizi/975040389/975040389.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 421432,
+  "sha256": "5b7baf915cc52819da1ceb77212c8c11a72de0dafb36b28ab641e5a8556fbdef",
+  "metadata_file": "Esercizi/975040389/metadata.json"
+}

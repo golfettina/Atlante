@@ -46971,8 +46971,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -46994,7 +46994,16 @@
         ]
       },
       "movement_type": "Rotación articular",
-      "description": "Movimiento de rotación controlada de la articulación indicada. El material y la posición corporal definen la variante."
+      "description": "Movimiento de rotación controlada de la articulación indicada. El material y la posición corporal definen la variante.",
+      "video": "Esercizi/703173859/703173859.mp4",
+      "thumbnail": "Esercizi/703173859/703173859.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 126615,
+      "sha256": "586fca3d1b8f40e8e65736c8b3e30ef5e0fb05a9a162d64fe4a21df584e70f81",
+      "metadata_file": "Esercizi/703173859/metadata.json"
     },
     {
       "id": 330041977,
@@ -47016,8 +47025,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47039,7 +47048,16 @@
         ]
       },
       "movement_type": "Extensión de codo",
-      "description": "Movimiento de extensión de codo centrado en los tríceps; la posición del brazo y la resistencia dependen de la variante."
+      "description": "Movimiento de extensión de codo centrado en los tríceps; la posición del brazo y la resistencia dependen de la variante.",
+      "video": "Esercizi/330041977/330041977.mp4",
+      "thumbnail": "Esercizi/330041977/330041977.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 210744,
+      "sha256": "d8dfd94952ee87b38a855bd82ca65291390bf8170c16f3515a414d58590d17d6",
+      "metadata_file": "Esercizi/330041977/metadata.json"
     },
     {
       "id": 902721197,
@@ -47060,8 +47078,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47083,7 +47101,16 @@
         ]
       },
       "movement_type": "Bisagra de cadera",
-      "description": "Movimiento basado en flexionar y extender la cadera. La carga, el apoyo y el recorrido dependen de la variante indicada."
+      "description": "Movimiento basado en flexionar y extender la cadera. La carga, el apoyo y el recorrido dependen de la variante indicada.",
+      "video": "Esercizi/902721197/902721197.mp4",
+      "thumbnail": "Esercizi/902721197/902721197.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 413244,
+      "sha256": "2411b9ce139a6de6ae75d1533b44682a703db0edb0a867d24c338fa6d023e65e",
+      "metadata_file": "Esercizi/902721197/metadata.json"
     },
     {
       "id": 1255178486,
@@ -47104,8 +47131,8 @@
         "Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47127,7 +47154,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1255178486/1255178486.mp4",
+      "thumbnail": "Esercizi/1255178486/1255178486.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 275310,
+      "sha256": "d8b15f90f9eb858c650e6f6d9c4f74465a85cf013154356128fb42d2db17c18e",
+      "metadata_file": "Esercizi/1255178486/metadata.json"
     },
     {
       "id": 1852103410,
@@ -47148,8 +47184,8 @@
         "Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47171,7 +47207,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1852103410/1852103410.mp4",
+      "thumbnail": "Esercizi/1852103410/1852103410.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 269210,
+      "sha256": "b13a57fad47abefc11688aff588700d68fcef0f028164949083122e344efb44b",
+      "metadata_file": "Esercizi/1852103410/metadata.json"
     },
     {
       "id": 1229922689,
@@ -47192,8 +47237,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47215,7 +47260,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1229922689/1229922689.mp4",
+      "thumbnail": "Esercizi/1229922689/1229922689.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 235220,
+      "sha256": "1b5fa336fbd9393509f3d09b21f3ab57e219163d244a7fd5e7418c950d0aba50",
+      "metadata_file": "Esercizi/1229922689/metadata.json"
     },
     {
       "id": 1147866485,
@@ -47238,8 +47292,8 @@
         "Trapezius"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47262,7 +47316,16 @@
         ]
       },
       "movement_type": "Movimiento de hombros y escápulas",
-      "description": "Movimiento de hombros o escápulas. La dirección y el material se indican en la variante."
+      "description": "Movimiento de hombros o escápulas. La dirección y el material se indican en la variante.",
+      "video": "Esercizi/1147866485/1147866485.mp4",
+      "thumbnail": "Esercizi/1147866485/1147866485.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 150064,
+      "sha256": "487a9a88105056967a5ca750e3a0a1f3dd1323c2f7ebbb0b3a207c78500a916c",
+      "metadata_file": "Esercizi/1147866485/metadata.json"
     },
     {
       "id": 1244084666,
@@ -47331,8 +47394,8 @@
         "Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47355,7 +47418,16 @@
         ]
       },
       "movement_type": "Tracción del tren superior",
-      "description": "Movimiento de tracción del tren superior que involucra la cintura escapular. El agarre, los apoyos y la dirección distinguen la variante."
+      "description": "Movimiento de tracción del tren superior que involucra la cintura escapular. El agarre, los apoyos y la dirección distinguen la variante.",
+      "video": "Esercizi/964204179/964204179.mp4",
+      "thumbnail": "Esercizi/964204179/964204179.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 310200,
+      "sha256": "52d8e5a8dfa18eef0c63851f717ac425512ae70266024ac8b38c6905108423ab",
+      "metadata_file": "Esercizi/964204179/metadata.json"
     },
     {
       "id": 70445697,
@@ -47376,8 +47448,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47399,7 +47471,16 @@
         ]
       },
       "movement_type": "Tracción del tren superior",
-      "description": "Movimiento de tracción del tren superior que involucra la cintura escapular. El agarre, los apoyos y la dirección distinguen la variante."
+      "description": "Movimiento de tracción del tren superior que involucra la cintura escapular. El agarre, los apoyos y la dirección distinguen la variante.",
+      "video": "Esercizi/70445697/70445697.mp4",
+      "thumbnail": "Esercizi/70445697/70445697.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 268667,
+      "sha256": "32e09221eb0957d8ecc0cbd066ddcd473337b85c4d4ef793bd20cebc5f7fcd9c",
+      "metadata_file": "Esercizi/70445697/metadata.json"
     },
     {
       "id": 1666314803,
@@ -47462,8 +47543,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47485,7 +47566,16 @@
         ]
       },
       "movement_type": "Movimiento unilateral de piernas",
-      "description": "Movimiento del tren inferior centrado en una pierna cada vez, con control de cadera, rodilla y equilibrio."
+      "description": "Movimiento del tren inferior centrado en una pierna cada vez, con control de cadera, rodilla y equilibrio.",
+      "video": "Esercizi/1557490618/1557490618.mp4",
+      "thumbnail": "Esercizi/1557490618/1557490618.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 452568,
+      "sha256": "69c86857ed60c49778226ace72f7265f0f58a3c7970d0c4b72b79181ebceaf15",
+      "metadata_file": "Esercizi/1557490618/metadata.json"
     },
     {
       "id": 2080574543,
@@ -47505,8 +47595,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47528,7 +47618,16 @@
         ]
       },
       "movement_type": "Movimiento unilateral de piernas",
-      "description": "Movimiento del tren inferior centrado en una pierna cada vez, con control de cadera, rodilla y equilibrio."
+      "description": "Movimiento del tren inferior centrado en una pierna cada vez, con control de cadera, rodilla y equilibrio.",
+      "video": "Esercizi/2080574543/2080574543.mp4",
+      "thumbnail": "Esercizi/2080574543/2080574543.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 504307,
+      "sha256": "43bfb1c80d7c332aed5df129dc0c5cfd3d9979acaa205c338ba9301b7cf7e51f",
+      "metadata_file": "Esercizi/2080574543/metadata.json"
     },
     {
       "id": 937011220,
@@ -47683,8 +47782,8 @@
         "Chest"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47706,7 +47805,16 @@
         ]
       },
       "movement_type": "Movimiento de hombros y escápulas",
-      "description": "Movimiento de hombros o escápulas. La dirección y el material se indican en la variante."
+      "description": "Movimiento de hombros o escápulas. La dirección y el material se indican en la variante.",
+      "video": "Esercizi/1651940078/1651940078.mp4",
+      "thumbnail": "Esercizi/1651940078/1651940078.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 404908,
+      "sha256": "c795dfb4eb82bc22d9f6c543683e35f3bd0ababac23710d7282a83a2c43ed88e",
+      "metadata_file": "Esercizi/1651940078/metadata.json"
     },
     {
       "id": 2020157874,
@@ -47725,8 +47833,8 @@
         "Forearms"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47747,7 +47855,16 @@
         ]
       },
       "movement_type": "Flexión de codo",
-      "description": "Ejercicio de flexión de codo; el material, el agarre y el apoyo distinguen esta variante de curl."
+      "description": "Ejercicio de flexión de codo; el material, el agarre y el apoyo distinguen esta variante de curl.",
+      "video": "Esercizi/2020157874/2020157874.mp4",
+      "thumbnail": "Esercizi/2020157874/2020157874.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 484558,
+      "sha256": "98e6bb8a0110a8549dc5914738345a68b95f85841572dd477bc60ed20ea32572",
+      "metadata_file": "Esercizi/2020157874/metadata.json"
     },
     {
       "id": 246501006,
@@ -47770,8 +47887,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47795,7 +47912,16 @@
         ]
       },
       "movement_type": "Movimiento unilateral de piernas",
-      "description": "Movimiento del tren inferior centrado en una pierna cada vez, con control de cadera, rodilla y equilibrio."
+      "description": "Movimiento del tren inferior centrado en una pierna cada vez, con control de cadera, rodilla y equilibrio.",
+      "video": "Esercizi/246501006/246501006.mp4",
+      "thumbnail": "Esercizi/246501006/246501006.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 397040,
+      "sha256": "04bc3bed81e7b5c674c06a5cfa95906e551a9c1b690836cff4b39ae26c0ec8a3",
+      "metadata_file": "Esercizi/246501006/metadata.json"
     },
     {
       "id": 188866627,
@@ -47816,8 +47942,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -47840,7 +47966,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/188866627/188866627.mp4",
+      "thumbnail": "Esercizi/188866627/188866627.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 121881,
+      "sha256": "207a839f30cf4126f8f7acca716a1c6df02336c1bcb8ff62e150619bfc5361ca",
+      "metadata_file": "Esercizi/188866627/metadata.json"
     },
     {
       "id": 1276773222,
@@ -48177,8 +48312,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -48201,7 +48336,16 @@
         ]
       },
       "movement_type": "Empuje del tren superior",
-      "description": "Ejercicio de empuje del tren superior que involucra hombro y codo. El ángulo y el material dependen de la variante."
+      "description": "Ejercicio de empuje del tren superior que involucra hombro y codo. El ángulo y el material dependen de la variante.",
+      "video": "Esercizi/1656533420/1656533420.mp4",
+      "thumbnail": "Esercizi/1656533420/1656533420.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 411479,
+      "sha256": "e7aa9f525e8c4c22a6cecc5554277d006b3fb09923232b1eecd5b800a3dd0124",
+      "metadata_file": "Esercizi/1656533420/metadata.json"
     },
     {
       "id": 1909848982,
@@ -48222,8 +48366,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -48246,7 +48390,16 @@
         ]
       },
       "movement_type": "Empuje del tren superior",
-      "description": "Ejercicio de empuje del tren superior que involucra hombro y codo. El ángulo y el material dependen de la variante."
+      "description": "Ejercicio de empuje del tren superior que involucra hombro y codo. El ángulo y el material dependen de la variante.",
+      "video": "Esercizi/1909848982/1909848982.mp4",
+      "thumbnail": "Esercizi/1909848982/1909848982.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 166488,
+      "sha256": "dadaed2a560824aa61e6c3f32a787a0e2133e9faeb26fcc4dd13c306757a585d",
+      "metadata_file": "Esercizi/1909848982/metadata.json"
     },
     {
       "id": 1100895151,
@@ -48583,8 +48736,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -48607,7 +48760,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1343909123/1343909123.mp4",
+      "thumbnail": "Esercizi/1343909123/1343909123.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 233007,
+      "sha256": "89d40225fa905de563e1537a2cd1008268d9d220388fcd6719b48de4810a5ee4",
+      "metadata_file": "Esercizi/1343909123/metadata.json"
     },
     {
       "id": 257862576,
@@ -48627,8 +48789,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -48650,7 +48812,16 @@
         ]
       },
       "movement_type": "Empuje del tren superior",
-      "description": "Ejercicio de empuje del tren superior que involucra hombro y codo. El ángulo y el material dependen de la variante."
+      "description": "Ejercicio de empuje del tren superior que involucra hombro y codo. El ángulo y el material dependen de la variante.",
+      "video": "Esercizi/257862576/257862576.mp4",
+      "thumbnail": "Esercizi/257862576/257862576.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 285885,
+      "sha256": "169b5fd62735f604397b5086aa269db320e3f963df9618d6a9a8398ca7d8fc32",
+      "metadata_file": "Esercizi/257862576/metadata.json"
     },
     {
       "id": 1585881513,
@@ -48713,8 +48884,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -48736,7 +48907,16 @@
         ]
       },
       "movement_type": "Acondicionamiento dinámico",
-      "description": "Movimiento dinámico que requiere producir fuerza o aterrizar de forma coordinada. La secuencia exacta se mostrará en la demostración."
+      "description": "Movimiento dinámico que requiere producir fuerza o aterrizar de forma coordinada. La secuencia exacta se mostrará en la demostración.",
+      "video": "Esercizi/1412342650/1412342650.mp4",
+      "thumbnail": "Esercizi/1412342650/1412342650.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 398999,
+      "sha256": "3cc480a456f1704e155657a2d375f7910d140dab6494e67726b87ebd0e419554",
+      "metadata_file": "Esercizi/1412342650/metadata.json"
     },
     {
       "id": 156526241,
@@ -48890,8 +49070,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -48912,7 +49092,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/38440045/38440045.mp4",
+      "thumbnail": "Esercizi/38440045/38440045.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 164164,
+      "sha256": "f6fc8e5fa5421fc6fb4a948c67fd59ef59e80be8622c7811eac53b3ecafc5fee",
+      "metadata_file": "Esercizi/38440045/metadata.json"
     },
     {
       "id": 1380928157,
@@ -48932,8 +49121,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -48955,7 +49144,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1380928157/1380928157.mp4",
+      "thumbnail": "Esercizi/1380928157/1380928157.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 309148,
+      "sha256": "af331778e193c20a722f167dc555759ad3d57797d6ce3969be5807f861c0a996",
+      "metadata_file": "Esercizi/1380928157/metadata.json"
     },
     {
       "id": 975040389,
@@ -48977,8 +49175,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49001,7 +49199,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/975040389/975040389.mp4",
+      "thumbnail": "Esercizi/975040389/975040389.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 421432,
+      "sha256": "5b7baf915cc52819da1ceb77212c8c11a72de0dafb36b28ab641e5a8556fbdef",
+      "metadata_file": "Esercizi/975040389/metadata.json"
     },
     {
       "id": 20352257,
@@ -49020,8 +49227,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49042,7 +49249,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/20352257/20352257.mp4",
+      "thumbnail": "Esercizi/20352257/20352257.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 118469,
+      "sha256": "5996b5c96f06b6ab5977a7e03aa4f2e88f59da69b367afcc26cc0d8d311593b0",
+      "metadata_file": "Esercizi/20352257/metadata.json"
     },
     {
       "id": 1409293221,
@@ -49062,8 +49278,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49085,7 +49301,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1409293221/1409293221.mp4",
+      "thumbnail": "Esercizi/1409293221/1409293221.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 344387,
+      "sha256": "ea25334eb716215b6ac272894290855eb0125b2472fb84cb4c70b7619ffa576b",
+      "metadata_file": "Esercizi/1409293221/metadata.json"
     },
     {
       "id": 1832059411,
@@ -49104,8 +49329,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49126,7 +49351,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1832059411/1832059411.mp4",
+      "thumbnail": "Esercizi/1832059411/1832059411.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 391835,
+      "sha256": "450f1f65054f4bdce30ded7cfa4b444edf8ef506c70d144a4d3003a24432bb0e",
+      "metadata_file": "Esercizi/1832059411/metadata.json"
     },
     {
       "id": 1386674253,
@@ -49145,8 +49379,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49167,7 +49401,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1386674253/1386674253.mp4",
+      "thumbnail": "Esercizi/1386674253/1386674253.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 337277,
+      "sha256": "2a59774eba1e72a881d00a780f9888265bcd0f5dbaefbf610a55bb8221aef2ea",
+      "metadata_file": "Esercizi/1386674253/metadata.json"
     },
     {
       "id": 112195912,
@@ -49187,8 +49430,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49210,7 +49453,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/112195912/112195912.mp4",
+      "thumbnail": "Esercizi/112195912/112195912.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 773590,
+      "sha256": "8a0b7b48b2a172a689c1142c0e8944faaf82188f166266df53e98496f9959ce5",
+      "metadata_file": "Esercizi/112195912/metadata.json"
     },
     {
       "id": 1743642099,
@@ -49230,8 +49482,8 @@
         "Feet"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49253,7 +49505,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1743642099/1743642099.mp4",
+      "thumbnail": "Esercizi/1743642099/1743642099.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 548390,
+      "sha256": "26e8008e6f351734bc501b5dc5d5b5e629f57e8d2e2ee4c9df67a517b504269d",
+      "metadata_file": "Esercizi/1743642099/metadata.json"
     },
     {
       "id": 1198733797,
@@ -49272,8 +49533,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49294,7 +49555,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1198733797/1198733797.mp4",
+      "thumbnail": "Esercizi/1198733797/1198733797.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 955979,
+      "sha256": "5a796c84859a4ca51f184419d436198783caaf84ae19eea877b43f963025818a",
+      "metadata_file": "Esercizi/1198733797/metadata.json"
     },
     {
       "id": 1613332914,
@@ -49314,8 +49584,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49337,7 +49607,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1613332914/1613332914.mp4",
+      "thumbnail": "Esercizi/1613332914/1613332914.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 552397,
+      "sha256": "38af68fee1f4ee099f11c3943caaac3d12c16efc7ddef44b4a8bb2c0268eded0",
+      "metadata_file": "Esercizi/1613332914/metadata.json"
     },
     {
       "id": 1140221477,
@@ -49356,8 +49635,8 @@
         "Calves"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49378,7 +49657,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1140221477/1140221477.mp4",
+      "thumbnail": "Esercizi/1140221477/1140221477.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 238380,
+      "sha256": "6815383d2fc8e0f119c55bf94f681b004eb30eba3bbc0abb5174d9ab17dd0921",
+      "metadata_file": "Esercizi/1140221477/metadata.json"
     },
     {
       "id": 793588610,
@@ -49398,8 +49686,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49421,7 +49709,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/793588610/793588610.mp4",
+      "thumbnail": "Esercizi/793588610/793588610.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 445487,
+      "sha256": "8423d78893cd86dee3591b3a72ba856855d7cb1c92e303e7838f6f44ea9a04b2",
+      "metadata_file": "Esercizi/793588610/metadata.json"
     },
     {
       "id": 835588313,
@@ -49438,8 +49735,8 @@
       ],
       "secondary_muscles": [],
       "secondary_classification": "not_specified",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49458,7 +49755,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/835588313/835588313.mp4",
+      "thumbnail": "Esercizi/835588313/835588313.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 144316,
+      "sha256": "a644e4c3045d3e8e4a07171b3ab2b6f18194a721292fa9400373b0bcc1bbb03d",
+      "metadata_file": "Esercizi/835588313/metadata.json"
     },
     {
       "id": 839066670,
@@ -49478,8 +49784,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49501,7 +49807,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/839066670/839066670.mp4",
+      "thumbnail": "Esercizi/839066670/839066670.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 219586,
+      "sha256": "47d55228a320701cef1687968e152e0f4ecfa2b2708d8f052e00391a7a185243",
+      "metadata_file": "Esercizi/839066670/metadata.json"
     },
     {
       "id": 1089629810,
@@ -49521,8 +49836,8 @@
         "Calves"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49544,7 +49859,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1089629810/1089629810.mp4",
+      "thumbnail": "Esercizi/1089629810/1089629810.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 709395,
+      "sha256": "939c10e44efde44b89d315d602a0934f054d954fbccc58048ff436d6f24055dc",
+      "metadata_file": "Esercizi/1089629810/metadata.json"
     },
     {
       "id": 1585052564,
@@ -49654,8 +49978,8 @@
         "Calves"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49677,7 +50001,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/2086037224/2086037224.mp4",
+      "thumbnail": "Esercizi/2086037224/2086037224.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 282312,
+      "sha256": "2b5bf60bf9f73bbc8b2828f521caa0bc433424c0bb5175453334a42376f5b4b1",
+      "metadata_file": "Esercizi/2086037224/metadata.json"
     },
     {
       "id": 1227703640,
@@ -49744,8 +50077,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49769,7 +50102,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/669496347/669496347.mp4",
+      "thumbnail": "Esercizi/669496347/669496347.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 248202,
+      "sha256": "d85c866cb69b63f29bd558a2b828f77ea5a46cfdb31e0f936a15217121acfd9c",
+      "metadata_file": "Esercizi/669496347/metadata.json"
     },
     {
       "id": 2094146812,
@@ -49788,8 +50130,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49810,7 +50152,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/2094146812/2094146812.mp4",
+      "thumbnail": "Esercizi/2094146812/2094146812.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 471204,
+      "sha256": "eaa64fab2ff6c576c2bddda84927c929e7b48d1b00e1707a944cd67838fb3a1d",
+      "metadata_file": "Esercizi/2094146812/metadata.json"
     },
     {
       "id": 802200420,
@@ -49830,8 +50181,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49853,7 +50204,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/802200420/802200420.mp4",
+      "thumbnail": "Esercizi/802200420/802200420.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 893184,
+      "sha256": "8d4449b800173e1a9f51c75361ac098c27c0e1c2e2014c41e4bf1a752b82a6a9",
+      "metadata_file": "Esercizi/802200420/metadata.json"
     },
     {
       "id": 708023597,
@@ -49872,8 +50232,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49894,7 +50254,16 @@
         ]
       },
       "movement_type": "Rotación articular",
-      "description": "Movimiento de rotación controlada de la articulación indicada. El material y la posición corporal definen la variante."
+      "description": "Movimiento de rotación controlada de la articulación indicada. El material y la posición corporal definen la variante.",
+      "video": "Esercizi/708023597/708023597.mp4",
+      "thumbnail": "Esercizi/708023597/708023597.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 333415,
+      "sha256": "e2340ff5aae09d169642af66c77ae33577e50776f907307f18c6a41049ba89df",
+      "metadata_file": "Esercizi/708023597/metadata.json"
     },
     {
       "id": 549957496,
@@ -49914,8 +50283,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49937,7 +50306,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/549957496/549957496.mp4",
+      "thumbnail": "Esercizi/549957496/549957496.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 519738,
+      "sha256": "07452253cba5cc4904b18fb4a5c6b16879547ebde89d6e53347ee6bb44d07756",
+      "metadata_file": "Esercizi/549957496/metadata.json"
     },
     {
       "id": 1166107655,
@@ -49957,8 +50335,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -49980,7 +50358,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1166107655/1166107655.mp4",
+      "thumbnail": "Esercizi/1166107655/1166107655.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 493791,
+      "sha256": "f9b2ea5d121be307efc23e46291ede76b1739ab53a19671ad64658390aabe0be",
+      "metadata_file": "Esercizi/1166107655/metadata.json"
     },
     {
       "id": 2032261022,
@@ -49999,8 +50386,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50021,7 +50408,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/2032261022/2032261022.mp4",
+      "thumbnail": "Esercizi/2032261022/2032261022.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 457429,
+      "sha256": "46aba74af0860646becb0a93a8a62a51972010ee3692322d3e95d87fb1f87e51",
+      "metadata_file": "Esercizi/2032261022/metadata.json"
     },
     {
       "id": 364822053,
@@ -50040,8 +50436,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50062,7 +50458,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/364822053/364822053.mp4",
+      "thumbnail": "Esercizi/364822053/364822053.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 514796,
+      "sha256": "2a419be9b2be0466ae3d16d3cd0b21b52edde4d1e0bd35a2d859f11f377ce748",
+      "metadata_file": "Esercizi/364822053/metadata.json"
     },
     {
       "id": 1316760993,
@@ -50083,8 +50488,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50106,7 +50511,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1316760993/1316760993.mp4",
+      "thumbnail": "Esercizi/1316760993/1316760993.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 130429,
+      "sha256": "d0ed1774d2e192353c1f606eeb0107c4929ec323e3384092ce612e6f97659efd",
+      "metadata_file": "Esercizi/1316760993/metadata.json"
     },
     {
       "id": 1659278719,
@@ -50125,8 +50539,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50147,7 +50561,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1659278719/1659278719.mp4",
+      "thumbnail": "Esercizi/1659278719/1659278719.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 671358,
+      "sha256": "9a4a8207dffb503d7923acddaed3305e870809bf583d6d60e48fc3f66bcf279d",
+      "metadata_file": "Esercizi/1659278719/metadata.json"
     },
     {
       "id": 1784576439,
@@ -50167,8 +50590,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50190,7 +50613,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1784576439/1784576439.mp4",
+      "thumbnail": "Esercizi/1784576439/1784576439.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 154603,
+      "sha256": "c12bded40baad98aa69f708fbb8a0534113ff995259a8d5fc7183469abb2d90b",
+      "metadata_file": "Esercizi/1784576439/metadata.json"
     },
     {
       "id": 151594510,
@@ -50210,8 +50642,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50233,7 +50665,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/151594510/151594510.mp4",
+      "thumbnail": "Esercizi/151594510/151594510.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 709546,
+      "sha256": "921ab1c713914d361780ad158e5896adbc57d2b561f7da7aae8fac0d1cf6e0b0",
+      "metadata_file": "Esercizi/151594510/metadata.json"
     },
     {
       "id": 1796924335,
@@ -50252,8 +50693,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50274,7 +50715,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/1796924335/1796924335.mp4",
+      "thumbnail": "Esercizi/1796924335/1796924335.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 1063451,
+      "sha256": "4bd0199dd9b4ee85d751017ae6bdc6206d78f344e54c45d329a920e3afe542d4",
+      "metadata_file": "Esercizi/1796924335/metadata.json"
     },
     {
       "id": 1297299404,
@@ -50381,8 +50831,8 @@
         "Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50404,7 +50854,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/560577897/560577897.mp4",
+      "thumbnail": "Esercizi/560577897/560577897.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 239321,
+      "sha256": "b1ef08394fbef2dcb72ee7aa0959b2ee813d317124906d1a431f846a9b6d65a5",
+      "metadata_file": "Esercizi/560577897/metadata.json"
     },
     {
       "id": 569396965,
@@ -56613,5 +57072,5 @@
     }
   ],
   "provenance": "Project production registry; preliminary factual movement/equipment/muscle classification, not a verified video or a rights determination. See ATTRIBUTION.md.",
-  "media_count": 865
+  "media_count": 916
 }

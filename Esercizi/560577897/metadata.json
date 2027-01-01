@@ -1,0 +1,52 @@
+{
+  "id": 560577897,
+  "slug": "stretching-del-deltoide-posteriore",
+  "name": "Rear deltoid stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/560577897.glb",
+    "bytes": 1384972,
+    "duration": 3.0,
+    "sha256": "93edd645aa3b142e445f7508a3e7d82922d465249f27326bf63470dfcee30ca3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/560577897/560577897.mp4",
+  "thumbnail": "Esercizi/560577897/560577897.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 239321,
+  "sha256": "b1ef08394fbef2dcb72ee7aa0959b2ee813d317124906d1a431f846a9b6d65a5",
+  "metadata_file": "Esercizi/560577897/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 549957496,
+  "slug": "stretching-a-croce-con-torsione-delle-gambe",
+  "name": "Iron cross stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/549957496.glb",
+    "bytes": 1379924,
+    "duration": 3.0,
+    "sha256": "38c62fff4153d0911d35c7a0edf07dd0c4b31099eacd852fb7efe2fed530822d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/549957496/549957496.mp4",
+  "thumbnail": "Esercizi/549957496/549957496.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 519738,
+  "sha256": "07452253cba5cc4904b18fb4a5c6b16879547ebde89d6e53347ee6bb44d07756",
+  "metadata_file": "Esercizi/549957496/metadata.json"
+}

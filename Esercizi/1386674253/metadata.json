@@ -1,0 +1,50 @@
+{
+  "id": 1386674253,
+  "slug": "stretching-di-glutei-e-piriforme-con-assistenza",
+  "name": "Assisted lying gluteus and piriformis stretch",
+  "equipment": [
+    "Partner assistance"
+  ],
+  "equipment_taxonomy": [
+    "Partner assistance"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1386674253.glb",
+    "bytes": 2689236,
+    "duration": 3.0,
+    "sha256": "fc5a12f267928adcf62e7a41bcf9f662e630e94fc667fb3d91f1350e634ee53f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Partner assistance"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1386674253/1386674253.mp4",
+  "thumbnail": "Esercizi/1386674253/1386674253.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 337277,
+  "sha256": "2a59774eba1e72a881d00a780f9888265bcd0f5dbaefbf610a55bb8221aef2ea",
+  "metadata_file": "Esercizi/1386674253/metadata.json"
+}

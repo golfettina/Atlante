@@ -1,0 +1,52 @@
+{
+  "id": 1409293221,
+  "slug": "stretching-dei-quadricipiti-da-prono-con-assistenza",
+  "name": "Assisted prone lying quads stretch",
+  "equipment": [
+    "Partner assistance"
+  ],
+  "equipment_taxonomy": [
+    "Partner assistance"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1409293221.glb",
+    "bytes": 2681444,
+    "duration": 3.0,
+    "sha256": "1837398dedc0e4a7ee197f5cb660c6d4d7f7c057c8de3973950077aef0c34907"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Partner assistance"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1409293221/1409293221.mp4",
+  "thumbnail": "Esercizi/1409293221/1409293221.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 344387,
+  "sha256": "ea25334eb716215b6ac272894290855eb0125b2472fb84cb4c70b7619ffa576b",
+  "metadata_file": "Esercizi/1409293221/metadata.json"
+}

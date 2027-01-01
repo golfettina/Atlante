@@ -1,0 +1,52 @@
+{
+  "id": 839066670,
+  "slug": "circonduzioni-delle-ginocchia",
+  "name": "Circles knee stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/839066670.glb",
+    "bytes": 1381536,
+    "duration": 3.0,
+    "sha256": "a349acc15c03eab7afb6c8995ebaf1a1db4e7e7830ac4fbc77361727bbc737f4"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/839066670/839066670.mp4",
+  "thumbnail": "Esercizi/839066670/839066670.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 219586,
+  "sha256": "47d55228a320701cef1687968e152e0f4ecfa2b2708d8f052e00391a7a185243",
+  "metadata_file": "Esercizi/839066670/metadata.json"
+}

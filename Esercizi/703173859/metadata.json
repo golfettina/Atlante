@@ -1,0 +1,53 @@
+{
+  "id": 703173859,
+  "slug": "curl-dei-polsi-dietro-la-schiena-al-multipower",
+  "name": "Smith standing back wrist curl",
+  "equipment": [
+    "Smith machine"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/703173859.glb",
+    "bytes": 1311264,
+    "duration": 3.0,
+    "sha256": "3059993b0d3b8909f2ce89cd36590a3ce959945be338cff22a5bb35462013941"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Triceps"
+    ],
+    "equipment": [
+      "Smith machine"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/703173859/703173859.mp4",
+  "thumbnail": "Esercizi/703173859/703173859.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 126615,
+  "sha256": "586fca3d1b8f40e8e65736c8b3e30ef5e0fb05a9a162d64fe4a21df584e70f81",
+  "metadata_file": "Esercizi/703173859/metadata.json"
+}

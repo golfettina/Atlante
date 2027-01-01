@@ -1,0 +1,50 @@
+{
+  "id": 708023597,
+  "slug": "rotazioni-della-colonna-da-seduto",
+  "name": "Spine twist",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/708023597.glb",
+    "bytes": 1378516,
+    "duration": 3.0,
+    "sha256": "355a5ae7dcb4827b817f41621c3f1d48f0c701018757ca86ec69b1d140bb531b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/708023597/708023597.mp4",
+  "thumbnail": "Esercizi/708023597/708023597.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 333415,
+  "sha256": "e2340ff5aae09d169642af66c77ae33577e50776f907307f18c6a41049ba89df",
+  "metadata_file": "Esercizi/708023597/metadata.json"
+}

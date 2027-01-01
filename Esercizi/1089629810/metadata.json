@@ -1,0 +1,52 @@
+{
+  "id": 1089629810,
+  "slug": "flessione-in-avanti-da-seduto-a-gambe-divaricate",
+  "name": "Seated wide angle pose sequence",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1089629810.glb",
+    "bytes": 1397012,
+    "duration": 3.0,
+    "sha256": "f532d43bc3c745d977c69f5b27299c810373dc92e128e726ab3f0fd6f998978a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1089629810/1089629810.mp4",
+  "thumbnail": "Esercizi/1089629810/1089629810.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 709395,
+  "sha256": "939c10e44efde44b89d315d602a0934f054d954fbccc58048ff436d6f24055dc",
+  "metadata_file": "Esercizi/1089629810/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 112195912,
+  "slug": "stretching-dei-femorali-da-supino-con-cintura",
+  "name": "Reclining big toe pose with rope",
+  "equipment": [
+    "Rope"
+  ],
+  "equipment_taxonomy": [
+    "Rope"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/112195912.glb",
+    "bytes": 1398220,
+    "duration": 3.0,
+    "sha256": "63041d1336d81949372e8952a14a99ac7365ca3884003c77722d27041a3dfb1b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Glutes"
+    ],
+    "equipment": [
+      "Rope"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/112195912/112195912.mp4",
+  "thumbnail": "Esercizi/112195912/112195912.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 773590,
+  "sha256": "8a0b7b48b2a172a689c1142c0e8944faaf82188f166266df53e98496f9959ce5",
+  "metadata_file": "Esercizi/112195912/metadata.json"
+}

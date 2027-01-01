@@ -1,0 +1,53 @@
+{
+  "id": 1852103410,
+  "slug": "lento-dietro-in-piedi-al-multipower",
+  "name": "Smith standing behind head military press",
+  "equipment": [
+    "Smith machine"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1852103410.glb",
+    "bytes": 1312708,
+    "duration": 3.0,
+    "sha256": "d064d572b7d7fea72ece55899cb06671a6529ab77ce0ece0772f8e412ff4f5f6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Back"
+    ],
+    "equipment": [
+      "Smith machine"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1852103410/1852103410.mp4",
+  "thumbnail": "Esercizi/1852103410/1852103410.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 269210,
+  "sha256": "b13a57fad47abefc11688aff588700d68fcef0f028164949083122e344efb44b",
+  "metadata_file": "Esercizi/1852103410/metadata.json"
+}

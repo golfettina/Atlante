@@ -1,0 +1,52 @@
+{
+  "id": 151594510,
+  "slug": "stretching-dei-quadricipiti-in-quadrupedia",
+  "name": "All fours squad stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/151594510.glb",
+    "bytes": 1395036,
+    "duration": 3.0,
+    "sha256": "3c527f6383c40e34ee27db8bc0a5e421249ba9658f0f9d745969d51bec3f0f23"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/151594510/151594510.mp4",
+  "thumbnail": "Esercizi/151594510/151594510.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 709546,
+  "sha256": "921ab1c713914d361780ad158e5896adbc57d2b561f7da7aae8fac0d1cf6e0b0",
+  "metadata_file": "Esercizi/151594510/metadata.json"
+}

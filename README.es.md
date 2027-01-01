@@ -14,9 +14,9 @@ Vídeos Full HD gratuitos · grupos musculares resaltados · archivos fuente edi
 
 [Guía para desarrolladores](https://golfettina.github.io/Atlante/developers/es/) · [Catálogo JSON en español](locales/es/catalog.json) · [Descarga los vídeos](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-es.zip)
 
-**EN DESARROLLO** · **1.116 ejercicios 3D interactivos · 887 vídeos Full HD disponibles** · [CC BY 4.0](LICENSE)
+**EN DESARROLLO** · **1.116 ejercicios 3D interactivos · 938 vídeos Full HD disponibles** · [CC BY 4.0](LICENSE)
 
-[Índice de vídeos gratuitos — Español](videos/es.json) · [English](videos/en.json) · [Italiano](videos/it.json). Incluye los 887 MP4 completados, identificadores, rutas y checksums. Los 22 originales tienen clasificaciones revisadas; los 865 adicionales tienen metadatos preliminares. El catálogo SDK de 22 ejercicios y los paquetes fuente originales se mantienen.
+[Índice de vídeos gratuitos — Español](videos/es.json) · [English](videos/en.json) · [Italiano](videos/it.json). Incluye los 938 MP4 completados, identificadores, rutas y checksums. Los 22 originales tienen clasificaciones revisadas; los 916 adicionales tienen metadatos preliminares. El catálogo SDK de 22 ejercicios y los paquetes fuente originales se mantienen.
 
 [Manifiesto de modelos GLB interactivos](models3d.json) — 1.116 modelos, duración y sumas de verificación.
 

@@ -1,0 +1,53 @@
+{
+  "id": 1255178486,
+  "slug": "lento-dietro-da-seduto-al-multipower",
+  "name": "Smith behind neck press",
+  "equipment": [
+    "Smith machine"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1255178486.glb",
+    "bytes": 1358164,
+    "duration": 3.0,
+    "sha256": "22d72c435d83e88949f3e8e657c02ba83f4acc51b4b0ed2d43ef791254867b9d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Back"
+    ],
+    "equipment": [
+      "Smith machine"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1255178486/1255178486.mp4",
+  "thumbnail": "Esercizi/1255178486/1255178486.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 275310,
+  "sha256": "d8b15f90f9eb858c650e6f6d9c4f74465a85cf013154356128fb42d2db17c18e",
+  "metadata_file": "Esercizi/1255178486/metadata.json"
+}

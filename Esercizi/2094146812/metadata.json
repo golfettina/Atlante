@@ -1,0 +1,50 @@
+{
+  "id": 2094146812,
+  "slug": "posizione-della-farfalla",
+  "name": "Butterfly yoga pose",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2094146812.glb",
+    "bytes": 1383048,
+    "duration": 3.0,
+    "sha256": "1a8c4023a5c3fe0b7d9c6b97f14e34b047e527d7df04cccc909ef32b0de8f30c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/2094146812/2094146812.mp4",
+  "thumbnail": "Esercizi/2094146812/2094146812.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 471204,
+  "sha256": "eaa64fab2ff6c576c2bddda84927c929e7b48d1b00e1707a944cd67838fb3a1d",
+  "metadata_file": "Esercizi/2094146812/metadata.json"
+}

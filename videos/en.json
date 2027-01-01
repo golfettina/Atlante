@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "en",
-  "count": 887,
+  "count": 938,
   "reviewed_count": 22,
-  "preliminary_count": 865,
+  "preliminary_count": 916,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -97,6 +97,21 @@
       "fps": 29.592,
       "sha256": "8ce0f5b069bf887bd3bd04b6c64e1c92d45543692cfa2fe15d7634b257c057ef",
       "bytes": 733821
+    },
+    {
+      "id": 151594510,
+      "slug": "stretching-dei-quadricipiti-in-quadrupedia",
+      "name": "All fours squad stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/151594510/151594510.mp4",
+      "thumbnail": "../Esercizi/151594510/151594510.jpg",
+      "metadata_file": "../Esercizi/151594510/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "921ab1c713914d361780ad158e5896adbc57d2b561f7da7aae8fac0d1cf6e0b0",
+      "bytes": 709546
     },
     {
       "id": 252473766,
@@ -262,6 +277,96 @@
       "fps": 30.0,
       "sha256": "5da47a075942655da50a36769466b61a4704b69824ae132508ad561ad2a900b6",
       "bytes": 194512
+    },
+    {
+      "id": 20352257,
+      "slug": "stretching-dei-polpacci-da-sdraiato-con-assistenza",
+      "name": "Assisted lying calves stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/20352257/20352257.mp4",
+      "thumbnail": "../Esercizi/20352257/20352257.jpg",
+      "metadata_file": "../Esercizi/20352257/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "5996b5c96f06b6ab5977a7e03aa4f2e88f59da69b367afcc26cc0d8d311593b0",
+      "bytes": 118469
+    },
+    {
+      "id": 38440045,
+      "slug": "stretching-dei-glutei-da-sdraiato-con-assistenza",
+      "name": "Assisted lying glutes stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/38440045/38440045.mp4",
+      "thumbnail": "../Esercizi/38440045/38440045.jpg",
+      "metadata_file": "../Esercizi/38440045/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "f6fc8e5fa5421fc6fb4a948c67fd59ef59e80be8622c7811eac53b3ecafc5fee",
+      "bytes": 164164
+    },
+    {
+      "id": 1386674253,
+      "slug": "stretching-di-glutei-e-piriforme-con-assistenza",
+      "name": "Assisted lying gluteus and piriformis stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1386674253/1386674253.mp4",
+      "thumbnail": "../Esercizi/1386674253/1386674253.jpg",
+      "metadata_file": "../Esercizi/1386674253/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "2a59774eba1e72a881d00a780f9888265bcd0f5dbaefbf610a55bb8221aef2ea",
+      "bytes": 337277
+    },
+    {
+      "id": 1409293221,
+      "slug": "stretching-dei-quadricipiti-da-prono-con-assistenza",
+      "name": "Assisted prone lying quads stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1409293221/1409293221.mp4",
+      "thumbnail": "../Esercizi/1409293221/1409293221.jpg",
+      "metadata_file": "../Esercizi/1409293221/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "ea25334eb716215b6ac272894290855eb0125b2472fb84cb4c70b7619ffa576b",
+      "bytes": 344387
+    },
+    {
+      "id": 1832059411,
+      "slug": "stretching-del-retto-femorale-da-prono-con-assistenza",
+      "name": "Assisted prone rectus femoris stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1832059411/1832059411.mp4",
+      "thumbnail": "../Esercizi/1832059411/1832059411.jpg",
+      "metadata_file": "../Esercizi/1832059411/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "450f1f65054f4bdce30ded7cfa4b444edf8ef506c70d144a4d3003a24432bb0e",
+      "bytes": 391835
+    },
+    {
+      "id": 975040389,
+      "slug": "stretching-dei-pettorali-su-fitball-con-assistenza",
+      "name": "Assisted seated pectoralis major stretch with stability ball",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/975040389/975040389.mp4",
+      "thumbnail": "../Esercizi/975040389/975040389.jpg",
+      "metadata_file": "../Esercizi/975040389/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "5b7baf915cc52819da1ceb77212c8c11a72de0dafb36b28ab641e5a8556fbdef",
+      "bytes": 421432
     },
     {
       "id": 1403862001,
@@ -907,6 +1012,21 @@
       "fps": 30,
       "sha256": "f98d6e0cbc386390d1d0ddc663bedb1016c32610c010d9de7d4116536472e845",
       "bytes": 286201
+    },
+    {
+      "id": 964204179,
+      "slug": "squat-e-rematore-con-elastico",
+      "name": "Band squat row",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/964204179/964204179.mp4",
+      "thumbnail": "../Esercizi/964204179/964204179.jpg",
+      "metadata_file": "../Esercizi/964204179/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "52d8e5a8dfa18eef0c63851f717ac425512ae70266024ac8b38c6905108423ab",
+      "bytes": 310200
     },
     {
       "id": 1053325627,
@@ -2109,6 +2229,21 @@
       "bytes": 767392
     },
     {
+      "id": 1380928157,
+      "slug": "stretching-dei-pettorali-con-mani-dietro-la-testa-e-partner",
+      "name": "Behind head chest stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1380928157/1380928157.mp4",
+      "thumbnail": "../Esercizi/1380928157/1380928157.jpg",
+      "metadata_file": "../Esercizi/1380928157/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "af331778e193c20a722f167dc555759ad3d57797d6ce3969be5807f861c0a996",
+      "bytes": 309148
+    },
+    {
       "id": 1440386591,
       "slug": "scrollate-a-30-con-bilanciere-dietro-la-schiena",
       "name": "Behind-the-back barbell shrug at 30°",
@@ -2752,6 +2887,21 @@
       "fps": 30,
       "sha256": "341e5365f8af6241a2014270c0a512a438cbaa76fd37abf639d5812862dd418e",
       "bytes": 946997
+    },
+    {
+      "id": 2094146812,
+      "slug": "posizione-della-farfalla",
+      "name": "Butterfly yoga pose",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2094146812/2094146812.mp4",
+      "thumbnail": "../Esercizi/2094146812/2094146812.jpg",
+      "metadata_file": "../Esercizi/2094146812/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "eaa64fab2ff6c576c2bddda84927c929e7b48d1b00e1707a944cd67838fb3a1d",
+      "bytes": 471204
     },
     {
       "id": 2093750714,
@@ -3519,6 +3669,21 @@
       "bytes": 212106
     },
     {
+      "id": 70445697,
+      "slug": "squat-e-rematore-al-cavo-con-corda",
+      "name": "Cable squat row (with rope attachment)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/70445697/70445697.mp4",
+      "thumbnail": "../Esercizi/70445697/70445697.jpg",
+      "metadata_file": "../Esercizi/70445697/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "32e09221eb0957d8ecc0cbd066ddcd473337b85c4d4ef793bd20cebc5f7fcd9c",
+      "bytes": 268667
+    },
+    {
       "id": 691753419,
       "slug": "calf-raise-in-piedi-al-cavo-su-rialzo",
       "name": "Cable standing calf raise",
@@ -3729,6 +3894,36 @@
       "bytes": 382633
     },
     {
+      "id": 1316760993,
+      "slug": "stretching-dei-polpacci-con-appoggio-al-muro",
+      "name": "Calf stretch with hands against wall",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1316760993/1316760993.mp4",
+      "thumbnail": "../Esercizi/1316760993/1316760993.jpg",
+      "metadata_file": "../Esercizi/1316760993/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "d0ed1774d2e192353c1f606eeb0107c4929ec323e3384092ce612e6f97659efd",
+      "bytes": 130429
+    },
+    {
+      "id": 1198733797,
+      "slug": "stretching-del-polpaccio-con-corda",
+      "name": "Calf stretch with rope",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1198733797/1198733797.mp4",
+      "thumbnail": "../Esercizi/1198733797/1198733797.jpg",
+      "metadata_file": "../Esercizi/1198733797/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "5a796c84859a4ca51f184419d436198783caaf84ae19eea877b43f963025818a",
+      "bytes": 955979
+    },
+    {
       "id": 1005223285,
       "slug": "sollevamenti-delle-ginocchia-alla-stazione-con-schienale",
       "name": "Captain's Chair Knee Raise",
@@ -3817,6 +4012,21 @@
       "fps": 30,
       "sha256": "b0002b605236cdf6a3d19bad1ca030a7b2664f31e012a1977eb2ce81714b9bec",
       "bytes": 278081
+    },
+    {
+      "id": 839066670,
+      "slug": "circonduzioni-delle-ginocchia",
+      "name": "Circles knee stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/839066670/839066670.mp4",
+      "thumbnail": "../Esercizi/839066670/839066670.jpg",
+      "metadata_file": "../Esercizi/839066670/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "47d55228a320701cef1687968e152e0f4ecfa2b2708d8f052e00391a7a185243",
+      "bytes": 219586
     },
     {
       "id": 1341583907,
@@ -4357,6 +4567,36 @@
       "fps": 30,
       "sha256": "b1f602fe7fb9ce8354f4230e0d5a34b3703cdb7d6658a491d6371199ee27216f",
       "bytes": 1249391
+    },
+    {
+      "id": 2080574543,
+      "slug": "affondi-e-curl-con-manubri-con-slancio-da-bowling",
+      "name": "Dumbbell Biceps Curl Lunge With Bowling Motion",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2080574543/2080574543.mp4",
+      "thumbnail": "../Esercizi/2080574543/2080574543.jpg",
+      "metadata_file": "../Esercizi/2080574543/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "43bfb1c80d7c332aed5df129dc0c5cfd3d9979acaa205c338ba9301b7cf7e51f",
+      "bytes": 504307
+    },
+    {
+      "id": 2020157874,
+      "slug": "squat-e-curl-con-manubri",
+      "name": "Dumbbell biceps curl squat",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2020157874/2020157874.mp4",
+      "thumbnail": "../Esercizi/2020157874/2020157874.jpg",
+      "metadata_file": "../Esercizi/2020157874/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "98e6bb8a0110a8549dc5914738345a68b95f85841572dd477bc60ed20ea32572",
+      "bytes": 484558
     },
     {
       "id": 2006527312,
@@ -4929,6 +5169,21 @@
       "bytes": 133228
     },
     {
+      "id": 1651940078,
+      "slug": "squat-con-alzate-frontali-e-laterali-con-manubri",
+      "name": "Dumbbell iron cross",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1651940078/1651940078.mp4",
+      "thumbnail": "../Esercizi/1651940078/1651940078.jpg",
+      "metadata_file": "../Esercizi/1651940078/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "c795dfb4eb82bc22d9f6c543683e35f3bd0ababac23710d7282a83a2c43ed88e",
+      "bytes": 404908
+    },
+    {
       "id": 1079411982,
       "slug": "affondi-laterali-con-manubri",
       "name": "Dumbbell Lateral Lunge",
@@ -4972,6 +5227,21 @@
       "fps": 30,
       "sha256": "c22e57b0b3b4e54d68f28ec7949a5a2600fb35fc4fb20f071714e4ab829b8586",
       "bytes": 344945
+    },
+    {
+      "id": 1557490618,
+      "slug": "affondi-e-curl-con-manubri",
+      "name": "Dumbbell Lunge With Biceps Curl",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1557490618/1557490618.mp4",
+      "thumbnail": "../Esercizi/1557490618/1557490618.jpg",
+      "metadata_file": "../Esercizi/1557490618/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "69c86857ed60c49778226ace72f7265f0f58a3c7970d0c4b72b79181ebceaf15",
+      "bytes": 452568
     },
     {
       "id": 105060442,
@@ -5587,6 +5857,21 @@
       "fps": 30,
       "sha256": "5286fdb7042c846f619e01ee245bdb020d03c88f9d127adda1c1c02a36ca5912",
       "bytes": 390500
+    },
+    {
+      "id": 246501006,
+      "slug": "step-up-con-curl-e-ginocchio-sollevato-con-manubri",
+      "name": "Dumbbell Step Up Single Leg Balance With Biceps Curl",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/246501006/246501006.mp4",
+      "thumbnail": "../Esercizi/246501006/246501006.jpg",
+      "metadata_file": "../Esercizi/246501006/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "04bc3bed81e7b5c674c06a5cfa95906e551a9c1b690836cff4b39ae26c0ec8a3",
+      "bytes": 397040
     },
     {
       "id": 1141516976,
@@ -6309,6 +6594,21 @@
       "bytes": 91963
     },
     {
+      "id": 1343909123,
+      "slug": "sollevamenti-in-front-lever",
+      "name": "Front lever reps",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1343909123/1343909123.mp4",
+      "thumbnail": "../Esercizi/1343909123/1343909123.jpg",
+      "metadata_file": "../Esercizi/1343909123/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "89d40225fa905de563e1537a2cd1008268d9d220388fcd6719b48de4810a5ee4",
+      "bytes": 233007
+    },
+    {
       "id": 361745107,
       "slug": "forearm-toe-supported-plank",
       "name": "Front plank on elbows",
@@ -6412,6 +6712,21 @@
       "fps": 30,
       "sha256": "8915de7c205073bc6062ca1115ab40f8c2b52f56caff55e428282bd70eb5acb8",
       "bytes": 168595
+    },
+    {
+      "id": 1656533420,
+      "slug": "piegamenti-in-planche",
+      "name": "Full planche push-up",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1656533420/1656533420.mp4",
+      "thumbnail": "../Esercizi/1656533420/1656533420.jpg",
+      "metadata_file": "../Esercizi/1656533420/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "e7aa9f525e8c4c22a6cecc5554277d006b3fb09923232b1eecd5b800a3dd0124",
+      "bytes": 411479
     },
     {
       "id": 849987052,
@@ -6562,6 +6877,36 @@
       "fps": 30,
       "sha256": "6065b999b7aa15c88d76290cecf629037217d8c3871595484c43550e7774d20d",
       "bytes": 327894
+    },
+    {
+      "id": 1412342650,
+      "slug": "cicloergometro-a-braccia",
+      "name": "Hands bike",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1412342650/1412342650.mp4",
+      "thumbnail": "../Esercizi/1412342650/1412342650.jpg",
+      "metadata_file": "../Esercizi/1412342650/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "3cc480a456f1704e155657a2d375f7910d140dab6494e67726b87ebd0e419554",
+      "bytes": 398999
+    },
+    {
+      "id": 1909848982,
+      "slug": "piegamenti-in-verticale",
+      "name": "Handstand push-up",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1909848982/1909848982.mp4",
+      "thumbnail": "../Esercizi/1909848982/1909848982.jpg",
+      "metadata_file": "../Esercizi/1909848982/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "dadaed2a560824aa61e6c3f32a787a0e2133e9faeb26fcc4dd13c306757a585d",
+      "bytes": 166488
     },
     {
       "id": 655527781,
@@ -6819,6 +7164,21 @@
       "bytes": 396945
     },
     {
+      "id": 802200420,
+      "slug": "raccolta-delle-ginocchia-al-petto-da-sdraiato",
+      "name": "Hug knees to chest",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/802200420/802200420.mp4",
+      "thumbnail": "../Esercizi/802200420/802200420.jpg",
+      "metadata_file": "../Esercizi/802200420/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "8d4449b800173e1a9f51c75361ac098c27c0e1c2e2014c41e4bf1a752b82a6a9",
+      "bytes": 893184
+    },
+    {
       "id": 922127013,
       "slug": "impossible-dip-alle-parallele",
       "name": "Impossible dips",
@@ -6967,6 +7327,21 @@
       "fps": 30,
       "sha256": "a6229e3f020d84da35c873063bec9b6d32584d8022aada18f0cc013127f57365",
       "bytes": 241786
+    },
+    {
+      "id": 549957496,
+      "slug": "stretching-a-croce-con-torsione-delle-gambe",
+      "name": "Iron cross stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/549957496/549957496.mp4",
+      "thumbnail": "../Esercizi/549957496/549957496.jpg",
+      "metadata_file": "../Esercizi/549957496/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "07452253cba5cc4904b18fb4a5c6b16879547ebde89d6e53347ee6bb44d07756",
+      "bytes": 519738
     },
     {
       "id": 2104308294,
@@ -7689,6 +8064,21 @@
       "bytes": 687701
     },
     {
+      "id": 1166107655,
+      "slug": "stretching-dei-dorsali-in-ginocchio",
+      "name": "Kneeling lat stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1166107655/1166107655.mp4",
+      "thumbnail": "../Esercizi/1166107655/1166107655.jpg",
+      "metadata_file": "../Esercizi/1166107655/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "f9b2ea5d121be307efc23e46291ede76b1739ab53a19671ad64658390aabe0be",
+      "bytes": 493791
+    },
+    {
       "id": 1656594896,
       "slug": "dip-coreane-su-barra-dietro-il-corpo",
       "name": "Korean dips",
@@ -7884,6 +8274,21 @@
       "bytes": 278231
     },
     {
+      "id": 2032261022,
+      "slug": "stretching-dei-femorali-con-gamba-sollevata",
+      "name": "Leg up hamstring stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2032261022/2032261022.mp4",
+      "thumbnail": "../Esercizi/2032261022/2032261022.jpg",
+      "metadata_file": "../Esercizi/2032261022/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "46aba74af0860646becb0a93a8a62a51972010ee3692322d3e95d87fb1f87e51",
+      "bytes": 457429
+    },
+    {
       "id": 1364605583,
       "slug": "chest-press-inclinata-a-un-braccio-alla-macchina-a-leve",
       "name": "Lever Incline Single Arm Chest Press",
@@ -7987,6 +8392,21 @@
       "fps": 30,
       "sha256": "bbb37f275930cde4c7df3b98b80e94f32c26b265b4795431d2d4df30f5d69dbe",
       "bytes": 1117771
+    },
+    {
+      "id": 1796924335,
+      "slug": "stretching-dei-quadricipiti-sul-fianco",
+      "name": "Lying (side) quads stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1796924335/1796924335.mp4",
+      "thumbnail": "../Esercizi/1796924335/1796924335.jpg",
+      "metadata_file": "../Esercizi/1796924335/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "4bd0199dd9b4ee85d751017ae6bdc6206d78f344e54c45d329a920e3afe542d4",
+      "bytes": 1063451
     },
     {
       "id": 1377658894,
@@ -9039,6 +9459,21 @@
       "bytes": 657584
     },
     {
+      "id": 1743642099,
+      "slug": "stretching-dei-peronieri-da-seduto",
+      "name": "Peroneals stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1743642099/1743642099.mp4",
+      "thumbnail": "../Esercizi/1743642099/1743642099.jpg",
+      "metadata_file": "../Esercizi/1743642099/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "26e8008e6f351734bc501b5dc5d5b5e629f57e8d2e2ee4c9df67a517b504269d",
+      "bytes": 548390
+    },
+    {
       "id": 243137749,
       "slug": "piegamenti-a-v",
       "name": "Pike Push-Up",
@@ -9157,6 +9592,36 @@
       "fps": 30,
       "sha256": "386db811c8d8758abc11a1e942c6f5096306845246354012334f8f35c88a1166",
       "bytes": 813196
+    },
+    {
+      "id": 669496347,
+      "slug": "passo-indietro-con-braccia-sopra-la-testa",
+      "name": "Posterior step to overhead reach",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/669496347/669496347.mp4",
+      "thumbnail": "../Esercizi/669496347/669496347.jpg",
+      "metadata_file": "../Esercizi/669496347/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "d85c866cb69b63f29bd558a2b828f77ea5a46cfdb31e0f936a15217121acfd9c",
+      "bytes": 248202
+    },
+    {
+      "id": 1613332914,
+      "slug": "stretching-del-tibiale-posteriore-da-seduto",
+      "name": "Posterior tibialis stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1613332914/1613332914.mp4",
+      "thumbnail": "../Esercizi/1613332914/1613332914.jpg",
+      "metadata_file": "../Esercizi/1613332914/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "38af68fee1f4ee099f11c3943caaac3d12c16efc7ddef44b4a8bb2c0268eded0",
+      "bytes": 552397
     },
     {
       "id": 1417495647,
@@ -9474,6 +9939,36 @@
       "bytes": 469620
     },
     {
+      "id": 560577897,
+      "slug": "stretching-del-deltoide-posteriore",
+      "name": "Rear deltoid stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/560577897/560577897.mp4",
+      "thumbnail": "../Esercizi/560577897/560577897.jpg",
+      "metadata_file": "../Esercizi/560577897/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "b1ef08394fbef2dcb72ee7aa0959b2ee813d317124906d1a431f846a9b6d65a5",
+      "bytes": 239321
+    },
+    {
+      "id": 112195912,
+      "slug": "stretching-dei-femorali-da-supino-con-cintura",
+      "name": "Reclining big toe pose with rope",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/112195912/112195912.mp4",
+      "thumbnail": "../Esercizi/112195912/112195912.jpg",
+      "metadata_file": "../Esercizi/112195912/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "8a0b7b48b2a172a689c1142c0e8944faaf82188f166266df53e98496f9959ce5",
+      "bytes": 773590
+    },
+    {
       "id": 1036718539,
       "slug": "crunch-inverso",
       "name": "Reverse Crunch",
@@ -9667,6 +10162,21 @@
       "fps": 30,
       "sha256": "b7e035d4be76e84e623f59d301a10283660320229fe8e36dc37c7b73b88531cd",
       "bytes": 631295
+    },
+    {
+      "id": 188866627,
+      "slug": "arrampicata-alla-corda",
+      "name": "Rope climb",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/188866627/188866627.mp4",
+      "thumbnail": "../Esercizi/188866627/188866627.jpg",
+      "metadata_file": "../Esercizi/188866627/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "207a839f30cf4126f8f7acca716a1c6df02336c1bcb8ff62e150619bfc5361ca",
+      "bytes": 121881
     },
     {
       "id": 1301815579,
@@ -9864,6 +10374,21 @@
       "bytes": 213361
     },
     {
+      "id": 1659278719,
+      "slug": "stretching-dei-polpacci-da-seduto",
+      "name": "Seated Calf Stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1659278719/1659278719.mp4",
+      "thumbnail": "../Esercizi/1659278719/1659278719.jpg",
+      "metadata_file": "../Esercizi/1659278719/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "9a4a8207dffb503d7923acddaed3305e870809bf583d6d60e48fc3f66bcf279d",
+      "bytes": 671358
+    },
+    {
       "id": 499833093,
       "slug": "retrazione-cervicale-da-seduti",
       "name": "Seated Chin Tuck / Neck Retraction",
@@ -9892,6 +10417,21 @@
       "fps": 30,
       "sha256": "f7f93f2c002028a368bafedd9601f9f72181f99ca262d10237660e9938b3d7bb",
       "bytes": 535532
+    },
+    {
+      "id": 364822053,
+      "slug": "stretching-dei-glutei-da-seduto",
+      "name": "Seated glute stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/364822053/364822053.mp4",
+      "thumbnail": "../Esercizi/364822053/364822053.jpg",
+      "metadata_file": "../Esercizi/364822053/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "2a419be9b2be0466ae3d16d3cd0b21b52edde4d1e0bd35a2d859f11f377ce748",
+      "bytes": 514796
     },
     {
       "id": 985943251,
@@ -10057,6 +10597,21 @@
       "fps": 30,
       "sha256": "418bcb037e8608a8c2de376a1ab9bd634aab4c5fc70a3236733bdc6b8af68c20",
       "bytes": 284793
+    },
+    {
+      "id": 1089629810,
+      "slug": "flessione-in-avanti-da-seduto-a-gambe-divaricate",
+      "name": "Seated wide angle pose sequence",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1089629810/1089629810.mp4",
+      "thumbnail": "../Esercizi/1089629810/1089629810.jpg",
+      "metadata_file": "../Esercizi/1089629810/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "939c10e44efde44b89d315d602a0934f054d954fbccc58048ff436d6f24055dc",
+      "bytes": 709395
     },
     {
       "id": 21336214,
@@ -10839,6 +11394,66 @@
       "bytes": 491409
     },
     {
+      "id": 1255178486,
+      "slug": "lento-dietro-da-seduto-al-multipower",
+      "name": "Smith behind neck press",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1255178486/1255178486.mp4",
+      "thumbnail": "../Esercizi/1255178486/1255178486.jpg",
+      "metadata_file": "../Esercizi/1255178486/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "d8b15f90f9eb858c650e6f6d9c4f74465a85cf013154356128fb42d2db17c18e",
+      "bytes": 275310
+    },
+    {
+      "id": 902721197,
+      "slug": "good-morning-al-multipower-con-ginocchia-flesse",
+      "name": "Smith bent knee good morning",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/902721197/902721197.mp4",
+      "thumbnail": "../Esercizi/902721197/902721197.jpg",
+      "metadata_file": "../Esercizi/902721197/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "2411b9ce139a6de6ae75d1533b44682a703db0edb0a867d24c338fa6d023e65e",
+      "bytes": 413244
+    },
+    {
+      "id": 1229922689,
+      "slug": "sollevamento-del-bacino-con-gambe-tese-al-multipower",
+      "name": "Smith hip raise",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1229922689/1229922689.mp4",
+      "thumbnail": "../Esercizi/1229922689/1229922689.jpg",
+      "metadata_file": "../Esercizi/1229922689/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "1b5fa336fbd9393509f3d09b21f3ab57e219163d244a7fd5e7418c950d0aba50",
+      "bytes": 235220
+    },
+    {
+      "id": 1147866485,
+      "slug": "spinte-scapolari-su-panca-inclinata-al-multipower",
+      "name": "Smith incline shoulder raises",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1147866485/1147866485.mp4",
+      "thumbnail": "../Esercizi/1147866485/1147866485.jpg",
+      "metadata_file": "../Esercizi/1147866485/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "487a9a88105056967a5ca750e3a0a1f3dd1323c2f7ebbb0b3a207c78500a916c",
+      "bytes": 150064
+    },
+    {
       "id": 882148340,
       "slug": "leg-press-da-sdraiato-al-multipower",
       "name": "Smith leg press",
@@ -10974,6 +11589,21 @@
       "bytes": 522034
     },
     {
+      "id": 330041977,
+      "slug": "french-press-su-panca-inclinata-al-multipower",
+      "name": "Smith Machine Incline Triceps Extension",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/330041977/330041977.mp4",
+      "thumbnail": "../Esercizi/330041977/330041977.jpg",
+      "metadata_file": "../Esercizi/330041977/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "d8dfd94952ee87b38a855bd82ca65291390bf8170c16f3515a414d58590d17d6",
+      "bytes": 210744
+    },
+    {
       "id": 749326995,
       "slug": "affondi-al-multipower",
       "name": "Smith Machine Lunge",
@@ -11077,6 +11707,36 @@
       "fps": 30.0,
       "sha256": "c86207f65acfb85aaa59eb13ed7e348b670235a14736117dccae691641835062",
       "bytes": 174344
+    },
+    {
+      "id": 703173859,
+      "slug": "curl-dei-polsi-dietro-la-schiena-al-multipower",
+      "name": "Smith standing back wrist curl",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/703173859/703173859.mp4",
+      "thumbnail": "../Esercizi/703173859/703173859.jpg",
+      "metadata_file": "../Esercizi/703173859/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "586fca3d1b8f40e8e65736c8b3e30ef5e0fb05a9a162d64fe4a21df584e70f81",
+      "bytes": 126615
+    },
+    {
+      "id": 1852103410,
+      "slug": "lento-dietro-in-piedi-al-multipower",
+      "name": "Smith standing behind head military press",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1852103410/1852103410.mp4",
+      "thumbnail": "../Esercizi/1852103410/1852103410.jpg",
+      "metadata_file": "../Esercizi/1852103410/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "b13a57fad47abefc11688aff588700d68fcef0f028164949083122e344efb44b",
+      "bytes": 269210
     },
     {
       "id": 924107658,
@@ -11199,6 +11859,36 @@
       "bytes": 509340
     },
     {
+      "id": 793588610,
+      "slug": "allungamento-della-colonna-da-seduto",
+      "name": "Spine stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/793588610/793588610.mp4",
+      "thumbnail": "../Esercizi/793588610/793588610.jpg",
+      "metadata_file": "../Esercizi/793588610/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "8423d78893cd86dee3591b3a72ba856855d7cb1c92e303e7838f6f44ea9a04b2",
+      "bytes": 445487
+    },
+    {
+      "id": 708023597,
+      "slug": "rotazioni-della-colonna-da-seduto",
+      "name": "Spine twist",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/708023597/708023597.mp4",
+      "thumbnail": "../Esercizi/708023597/708023597.jpg",
+      "metadata_file": "../Esercizi/708023597/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "e2340ff5aae09d169642af66c77ae33577e50776f907307f18c6a41049ba89df",
+      "bytes": 333415
+    },
+    {
       "id": 2077207193,
       "slug": "spinta-in-divaricata-con-bilanciere",
       "name": "Split Jerk",
@@ -11319,6 +12009,21 @@
       "bytes": 547280
     },
     {
+      "id": 257862576,
+      "slug": "stalder-press",
+      "name": "Stalder press",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/257862576/257862576.mp4",
+      "thumbnail": "../Esercizi/257862576/257862576.jpg",
+      "metadata_file": "../Esercizi/257862576/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "169b5fd62735f604397b5086aa269db320e3f963df9618d6a9a8398ca7d8fc32",
+      "bytes": 285885
+    },
+    {
       "id": 1226912779,
       "slug": "distensioni-alternate-sopra-la-testa-in-piedi-con-manubri",
       "name": "Standing Alternating Dumbbell Press",
@@ -11394,6 +12099,21 @@
       "bytes": 305307
     },
     {
+      "id": 1784576439,
+      "slug": "stretching-dei-polpacci-in-piedi-al-muro",
+      "name": "Standing calves",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1784576439/1784576439.mp4",
+      "thumbnail": "../Esercizi/1784576439/1784576439.jpg",
+      "metadata_file": "../Esercizi/1784576439/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "c12bded40baad98aa69f708fbb8a0534113ff995259a8d5fc7183469abb2d90b",
+      "bytes": 154603
+    },
+    {
       "id": 1154858304,
       "slug": "standing-strict-dumbbell-overhead-press",
       "name": "Standing dumbbell press",
@@ -11407,6 +12127,21 @@
       "fps": 30,
       "sha256": "69e851b459ff81d5605375f59e12039a5a504fd28420e92450cbbd85e161bb43",
       "bytes": 526778
+    },
+    {
+      "id": 1140221477,
+      "slug": "stretching-di-femorali-e-polpacci-in-piedi-con-cinghia",
+      "name": "Standing hamstring and calf stretch with strap",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1140221477/1140221477.mp4",
+      "thumbnail": "../Esercizi/1140221477/1140221477.jpg",
+      "metadata_file": "../Esercizi/1140221477/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "6815383d2fc8e0f119c55bf94f681b004eb30eba3bbc0abb5174d9ab17dd0921",
+      "bytes": 238380
     },
     {
       "id": 1446741098,
@@ -11467,6 +12202,21 @@
       "fps": 30,
       "sha256": "7f7867c45001be3c9397aa6fecb56ec886a70bea34a179fb351850e0590127f1",
       "bytes": 92412
+    },
+    {
+      "id": 2086037224,
+      "slug": "flessioni-del-busto-con-tocco-dei-piedi",
+      "name": "Standing Toe Touch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2086037224/2086037224.mp4",
+      "thumbnail": "../Esercizi/2086037224/2086037224.jpg",
+      "metadata_file": "../Esercizi/2086037224/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "2b5bf60bf9f73bbc8b2828f521caa0bc433424c0bb5175453334a42376f5b4b1",
+      "bytes": 282312
     },
     {
       "id": 1135935194,
@@ -13237,6 +13987,21 @@
       "fps": 29.814,
       "sha256": "48bca5e041f589b059271c8cf92763834ec5c071fc05717dd88c0b3077022153",
       "bytes": 569383
+    },
+    {
+      "id": 835588313,
+      "slug": "circonduzioni-dei-polsi",
+      "name": "Wrist circles",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/835588313/835588313.mp4",
+      "thumbnail": "../Esercizi/835588313/835588313.jpg",
+      "metadata_file": "../Esercizi/835588313/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "a644e4c3045d3e8e4a07171b3ab2b6f18194a721292fa9400373b0bcc1bbb03d",
+      "bytes": 144316
     },
     {
       "id": 1087116852,

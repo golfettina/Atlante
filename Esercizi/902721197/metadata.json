@@ -1,0 +1,53 @@
+{
+  "id": 902721197,
+  "slug": "good-morning-al-multipower-con-ginocchia-flesse",
+  "name": "Smith bent knee good morning",
+  "equipment": [
+    "Smith machine"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/902721197.glb",
+    "bytes": 1315504,
+    "duration": 3.0,
+    "sha256": "4719069a7711cc2d06ff0b32eb3c732fce8933d7a97b5fa54c1a9b398adcbd87"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Smith machine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/902721197/902721197.mp4",
+  "thumbnail": "Esercizi/902721197/902721197.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 413244,
+  "sha256": "2411b9ce139a6de6ae75d1533b44682a703db0edb0a867d24c338fa6d023e65e",
+  "metadata_file": "Esercizi/902721197/metadata.json"
+}

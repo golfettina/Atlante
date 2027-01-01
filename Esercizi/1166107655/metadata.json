@@ -1,0 +1,52 @@
+{
+  "id": 1166107655,
+  "slug": "stretching-dei-dorsali-in-ginocchio",
+  "name": "Kneeling lat stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1166107655.glb",
+    "bytes": 1390444,
+    "duration": 3.0,
+    "sha256": "9707754f4c06a5cbe8c266c76003287c77bc3375a3e8df006044ff0c600dbcdb"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1166107655/1166107655.mp4",
+  "thumbnail": "Esercizi/1166107655/1166107655.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 493791,
+  "sha256": "f9b2ea5d121be307efc23e46291ede76b1739ab53a19671ad64658390aabe0be",
+  "metadata_file": "Esercizi/1166107655/metadata.json"
+}

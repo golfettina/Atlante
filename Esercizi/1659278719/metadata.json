@@ -1,0 +1,50 @@
+{
+  "id": 1659278719,
+  "slug": "stretching-dei-polpacci-da-seduto",
+  "name": "Seated Calf Stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1659278719.glb",
+    "bytes": 1395688,
+    "duration": 3.0,
+    "sha256": "3b09c6d6eb975e5225ea4c487aa71378f099b3f4a7617c0583b272d9fe61f455"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1659278719/1659278719.mp4",
+  "thumbnail": "Esercizi/1659278719/1659278719.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 671358,
+  "sha256": "9a4a8207dffb503d7923acddaed3305e870809bf583d6d60e48fc3f66bcf279d",
+  "metadata_file": "Esercizi/1659278719/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 793588610,
+  "slug": "allungamento-della-colonna-da-seduto",
+  "name": "Spine stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/793588610.glb",
+    "bytes": 1383488,
+    "duration": 3.0,
+    "sha256": "6cbd506d89651393043c4df0595bb3d5f5d9234fec77ad3f097ded41f0286a11"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/793588610/793588610.mp4",
+  "thumbnail": "Esercizi/793588610/793588610.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 445487,
+  "sha256": "8423d78893cd86dee3591b3a72ba856855d7cb1c92e303e7838f6f44ea9a04b2",
+  "metadata_file": "Esercizi/793588610/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1743642099,
+  "slug": "stretching-dei-peronieri-da-seduto",
+  "name": "Peroneals stretch",
+  "equipment": [
+    "Rope"
+  ],
+  "equipment_taxonomy": [
+    "Rope"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Ankles",
+    "Feet"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1743642099.glb",
+    "bytes": 1401168,
+    "duration": 3.0,
+    "sha256": "87810cda852e786b942c9dce51e2563e4c98856902309c926cb9a1b2f0667291"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Ankles",
+      "Feet"
+    ],
+    "equipment": [
+      "Rope"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1743642099/1743642099.mp4",
+  "thumbnail": "Esercizi/1743642099/1743642099.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 548390,
+  "sha256": "26e8008e6f351734bc501b5dc5d5b5e629f57e8d2e2ee4c9df67a517b504269d",
+  "metadata_file": "Esercizi/1743642099/metadata.json"
+}

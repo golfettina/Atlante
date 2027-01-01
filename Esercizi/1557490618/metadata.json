@@ -1,0 +1,52 @@
+{
+  "id": 1557490618,
+  "slug": "affondi-e-curl-con-manubri",
+  "name": "Dumbbell Lunge With Biceps Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1557490618.glb",
+    "bytes": 1415556,
+    "duration": 3.0,
+    "sha256": "020e40e625491e03b670e7c5760abb69b479efc771ad310f9ff2acf19d0c8ab9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1557490618/1557490618.mp4",
+  "thumbnail": "Esercizi/1557490618/1557490618.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 452568,
+  "sha256": "69c86857ed60c49778226ace72f7265f0f58a3c7970d0c4b72b79181ebceaf15",
+  "metadata_file": "Esercizi/1557490618/metadata.json"
+}

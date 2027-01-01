@@ -1,0 +1,54 @@
+{
+  "id": 1656533420,
+  "slug": "piegamenti-in-planche",
+  "name": "Full planche push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1656533420.glb",
+    "bytes": 1373728,
+    "duration": 3.0,
+    "sha256": "870257369971adefdf4795c23b74026174c84fe2bdb6494a7d7dabafe84d4bf7"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1656533420/1656533420.mp4",
+  "thumbnail": "Esercizi/1656533420/1656533420.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 411479,
+  "sha256": "e7aa9f525e8c4c22a6cecc5554277d006b3fb09923232b1eecd5b800a3dd0124",
+  "metadata_file": "Esercizi/1656533420/metadata.json"
+}

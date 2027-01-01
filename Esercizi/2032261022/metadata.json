@@ -1,0 +1,50 @@
+{
+  "id": 2032261022,
+  "slug": "stretching-dei-femorali-con-gamba-sollevata",
+  "name": "Leg up hamstring stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2032261022.glb",
+    "bytes": 1380708,
+    "duration": 3.0,
+    "sha256": "0731224da0ea9fdfee41c938657968a8c78796d809ff514609761abb0af6184d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/2032261022/2032261022.mp4",
+  "thumbnail": "Esercizi/2032261022/2032261022.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 457429,
+  "sha256": "46aba74af0860646becb0a93a8a62a51972010ee3692322d3e95d87fb1f87e51",
+  "metadata_file": "Esercizi/2032261022/metadata.json"
+}

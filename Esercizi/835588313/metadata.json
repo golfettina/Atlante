@@ -1,0 +1,46 @@
+{
+  "id": 835588313,
+  "slug": "circonduzioni-dei-polsi",
+  "name": "Wrist circles",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/835588313.glb",
+    "bytes": 1374212,
+    "duration": 3.0,
+    "sha256": "6c363ec98d35875ac5a6101ec10de81dc2250c4952898217e3cd34d069f34d2b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/835588313/835588313.mp4",
+  "thumbnail": "Esercizi/835588313/835588313.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 144316,
+  "sha256": "a644e4c3045d3e8e4a07171b3ab2b6f18194a721292fa9400373b0bcc1bbb03d",
+  "metadata_file": "Esercizi/835588313/metadata.json"
+}

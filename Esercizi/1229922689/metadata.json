@@ -1,0 +1,53 @@
+{
+  "id": 1229922689,
+  "slug": "sollevamento-del-bacino-con-gambe-tese-al-multipower",
+  "name": "Smith hip raise",
+  "equipment": [
+    "Smith machine"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1229922689.glb",
+    "bytes": 1311680,
+    "duration": 3.0,
+    "sha256": "c4c6b5a35052760b4a50b2f607505bc81b98d725c4cc7db0e348338dc8f43e39"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Smith machine"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1229922689/1229922689.mp4",
+  "thumbnail": "Esercizi/1229922689/1229922689.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 235220,
+  "sha256": "1b5fa336fbd9393509f3d09b21f3ab57e219163d244a7fd5e7418c950d0aba50",
+  "metadata_file": "Esercizi/1229922689/metadata.json"
+}

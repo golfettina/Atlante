@@ -1,0 +1,50 @@
+{
+  "id": 1832059411,
+  "slug": "stretching-del-retto-femorale-da-prono-con-assistenza",
+  "name": "Assisted prone rectus femoris stretch",
+  "equipment": [
+    "Partner assistance"
+  ],
+  "equipment_taxonomy": [
+    "Partner assistance"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1832059411.glb",
+    "bytes": 2677324,
+    "duration": 3.0,
+    "sha256": "eea9a70849fced30668fa79d4c8ec0de17cbc34c69c5eaa30c755fb820ebb336"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Partner assistance"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1832059411/1832059411.mp4",
+  "thumbnail": "Esercizi/1832059411/1832059411.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 391835,
+  "sha256": "450f1f65054f4bdce30ded7cfa4b444edf8ef506c70d144a4d3003a24432bb0e",
+  "metadata_file": "Esercizi/1832059411/metadata.json"
+}

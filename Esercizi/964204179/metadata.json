@@ -1,0 +1,54 @@
+{
+  "id": 964204179,
+  "slug": "squat-e-rematore-con-elastico",
+  "name": "Band squat row",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/964204179.glb",
+    "bytes": 1414700,
+    "duration": 3.0,
+    "sha256": "241a2ff3c8cf0e9d576cc77be18921a2ede892ba6e286697a1c993473e0508e9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Back"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/964204179/964204179.mp4",
+  "thumbnail": "Esercizi/964204179/964204179.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 310200,
+  "sha256": "52d8e5a8dfa18eef0c63851f717ac425512ae70266024ac8b38c6905108423ab",
+  "metadata_file": "Esercizi/964204179/metadata.json"
+}

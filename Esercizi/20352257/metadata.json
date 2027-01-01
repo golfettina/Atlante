@@ -1,0 +1,50 @@
+{
+  "id": 20352257,
+  "slug": "stretching-dei-polpacci-da-sdraiato-con-assistenza",
+  "name": "Assisted lying calves stretch",
+  "equipment": [
+    "Partner assistance"
+  ],
+  "equipment_taxonomy": [
+    "Partner assistance"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/20352257.glb",
+    "bytes": 2670028,
+    "duration": 3.0,
+    "sha256": "ffb75577ec54cd35a3a6e9324d493d7e8259bc9c08ce91f41b1a894d477244f2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Partner assistance"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/20352257/20352257.mp4",
+  "thumbnail": "Esercizi/20352257/20352257.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 118469,
+  "sha256": "5996b5c96f06b6ab5977a7e03aa4f2e88f59da69b367afcc26cc0d8d311593b0",
+  "metadata_file": "Esercizi/20352257/metadata.json"
+}

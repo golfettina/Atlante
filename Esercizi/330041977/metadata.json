@@ -1,0 +1,54 @@
+{
+  "id": 330041977,
+  "slug": "french-press-su-panca-inclinata-al-multipower",
+  "name": "Smith Machine Incline Triceps Extension",
+  "equipment": [
+    "Smith machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Bench",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/330041977.glb",
+    "bytes": 1354648,
+    "duration": 3.0,
+    "sha256": "d15453edccacfd896c7cbb2be72e40e2668f235a8c4b2fb4600318d791f7039e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Smith machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "video": "Esercizi/330041977/330041977.mp4",
+  "thumbnail": "Esercizi/330041977/330041977.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 210744,
+  "sha256": "d8dfd94952ee87b38a855bd82ca65291390bf8170c16f3515a414d58590d17d6",
+  "metadata_file": "Esercizi/330041977/metadata.json"
+}

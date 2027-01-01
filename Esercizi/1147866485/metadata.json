@@ -1,0 +1,56 @@
+{
+  "id": 1147866485,
+  "slug": "spinte-scapolari-su-panca-inclinata-al-multipower",
+  "name": "Smith incline shoulder raises",
+  "equipment": [
+    "Smith machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Bench",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Serratus anterior"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1147866485.glb",
+    "bytes": 1351452,
+    "duration": 3.0,
+    "sha256": "d4d93ee2029356bce1eac5e3b8311055a10475a6869ea087d50361ffe2592fd6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Serratus anterior"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Smith machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/1147866485/1147866485.mp4",
+  "thumbnail": "Esercizi/1147866485/1147866485.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 150064,
+  "sha256": "487a9a88105056967a5ca750e3a0a1f3dd1323c2f7ebbb0b3a207c78500a916c",
+  "metadata_file": "Esercizi/1147866485/metadata.json"
+}

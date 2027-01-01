@@ -1,0 +1,52 @@
+{
+  "id": 1380928157,
+  "slug": "stretching-dei-pettorali-con-mani-dietro-la-testa-e-partner",
+  "name": "Behind head chest stretch",
+  "equipment": [
+    "Partner assistance"
+  ],
+  "equipment_taxonomy": [
+    "Partner assistance"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1380928157.glb",
+    "bytes": 2698920,
+    "duration": 3.0,
+    "sha256": "4d77defdc0a3fd5aedb101a70f2750b1817b91e8658fc77b2f55b8803370a259"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Partner assistance"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1380928157/1380928157.mp4",
+  "thumbnail": "Esercizi/1380928157/1380928157.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 309148,
+  "sha256": "af331778e193c20a722f167dc555759ad3d57797d6ce3969be5807f861c0a996",
+  "metadata_file": "Esercizi/1380928157/metadata.json"
+}

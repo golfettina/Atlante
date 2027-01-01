@@ -1,0 +1,52 @@
+{
+  "id": 1613332914,
+  "slug": "stretching-del-tibiale-posteriore-da-seduto",
+  "name": "Posterior tibialis stretch",
+  "equipment": [
+    "Rope"
+  ],
+  "equipment_taxonomy": [
+    "Rope"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1613332914.glb",
+    "bytes": 1403264,
+    "duration": 3.0,
+    "sha256": "a1f93dfb415fe8d50baf4dbb861782782de96c726c55e26786d79793af8b2ab7"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Rope"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1613332914/1613332914.mp4",
+  "thumbnail": "Esercizi/1613332914/1613332914.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 552397,
+  "sha256": "38af68fee1f4ee099f11c3943caaac3d12c16efc7ddef44b4a8bb2c0268eded0",
+  "metadata_file": "Esercizi/1613332914/metadata.json"
+}

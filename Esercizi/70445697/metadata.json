@@ -1,0 +1,53 @@
+{
+  "id": 70445697,
+  "slug": "squat-e-rematore-al-cavo-con-corda",
+  "name": "Cable squat row (with rope attachment)",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/70445697.glb",
+    "bytes": 1371440,
+    "duration": 3.0,
+    "sha256": "5928dcca6dd7cbf3bc9f402d0abe7b6a9164184b75002a3bb6517bc280fa9fc0"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/70445697/70445697.mp4",
+  "thumbnail": "Esercizi/70445697/70445697.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 268667,
+  "sha256": "32e09221eb0957d8ecc0cbd066ddcd473337b85c4d4ef793bd20cebc5f7fcd9c",
+  "metadata_file": "Esercizi/70445697/metadata.json"
+}

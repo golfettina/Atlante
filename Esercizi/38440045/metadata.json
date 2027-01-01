@@ -1,0 +1,50 @@
+{
+  "id": 38440045,
+  "slug": "stretching-dei-glutei-da-sdraiato-con-assistenza",
+  "name": "Assisted lying glutes stretch",
+  "equipment": [
+    "Partner assistance"
+  ],
+  "equipment_taxonomy": [
+    "Partner assistance"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/38440045.glb",
+    "bytes": 1369184,
+    "duration": 3.0,
+    "sha256": "0d9f8914ab3be1751f01e6a7cb463cae1bb83c7e09846923e1ffb1d7e886d5b9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Partner assistance"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/38440045/38440045.mp4",
+  "thumbnail": "Esercizi/38440045/38440045.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 164164,
+  "sha256": "f6fc8e5fa5421fc6fb4a948c67fd59ef59e80be8622c7811eac53b3ecafc5fee",
+  "metadata_file": "Esercizi/38440045/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 257862576,
+  "slug": "stalder-press",
+  "name": "Stalder press",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/257862576.glb",
+    "bytes": 1373456,
+    "duration": 3.0,
+    "sha256": "51b2dd18baac08704aaa86b302e3326480ea5fb44e788d77e4521b69506d18eb"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/257862576/257862576.mp4",
+  "thumbnail": "Esercizi/257862576/257862576.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 285885,
+  "sha256": "169b5fd62735f604397b5086aa269db320e3f963df9618d6a9a8398ca7d8fc32",
+  "metadata_file": "Esercizi/257862576/metadata.json"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 246501006,
+  "slug": "step-up-con-curl-e-ginocchio-sollevato-con-manubri",
+  "name": "Dumbbell Step Up Single Leg Balance With Biceps Curl",
+  "equipment": [
+    "Dumbbells",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/246501006.glb",
+    "bytes": 1363332,
+    "duration": 3.0,
+    "sha256": "4316b86f5eea5a79f8f9a51b00b66e791e5f133f51977505bf3047401cdbe599"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/246501006/246501006.mp4",
+  "thumbnail": "Esercizi/246501006/246501006.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 397040,
+  "sha256": "04bc3bed81e7b5c674c06a5cfa95906e551a9c1b690836cff4b39ae26c0ec8a3",
+  "metadata_file": "Esercizi/246501006/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1651940078,
+  "slug": "squat-con-alzate-frontali-e-laterali-con-manubri",
+  "name": "Dumbbell iron cross",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1651940078.glb",
+    "bytes": 1418728,
+    "duration": 3.0,
+    "sha256": "64c1a76063f707fa27d322cae940500fb312542909c5a4f9944ea73d9dbd709f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Chest"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/1651940078/1651940078.mp4",
+  "thumbnail": "Esercizi/1651940078/1651940078.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 404908,
+  "sha256": "c795dfb4eb82bc22d9f6c543683e35f3bd0ababac23710d7282a83a2c43ed88e",
+  "metadata_file": "Esercizi/1651940078/metadata.json"
+}
