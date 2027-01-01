@@ -1,0 +1,50 @@
+{
+  "id": 864977336,
+  "slug": "v-sit-a-terra",
+  "name": "V-sit on floor",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/864977336.glb",
+    "bytes": 1394688,
+    "duration": 7.0,
+    "sha256": "9d9ffc9fed1e19c80a346c39d33646d1cec761bb08d5d4864582c637475acf42"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/864977336/864977336.mp4",
+  "thumbnail": "Esercizi/864977336/864977336.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7,
+  "bytes": 747937,
+  "sha256": "669dbb05cafd3690df269e7d8a7335db23dbae84be0e92e66d2851fb8f4a03b0",
+  "metadata_file": "Esercizi/864977336/metadata.json"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 464609705,
+  "slug": "tenuta-in-verticale-al-muro-schiena-al-muro",
+  "name": "Wall handstand hold (back to wall)",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/464609705.glb",
+    "bytes": 1313452,
+    "duration": 6.6667,
+    "sha256": "a95768820cfc687a73438a8fb75707c1f622e9dcfde3c9baa15fec19dba6ffde"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/464609705/464609705.mp4",
+  "thumbnail": "Esercizi/464609705/464609705.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 125911,
+  "sha256": "a524566af9f16dcb25ed92e46a43232433de8a09bd2ddf4891b5d8effde64ff3",
+  "metadata_file": "Esercizi/464609705/metadata.json"
+}

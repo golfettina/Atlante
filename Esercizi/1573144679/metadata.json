@@ -1,0 +1,57 @@
+{
+  "id": 1573144679,
+  "slug": "test-wall-angel",
+  "name": "Wall Angel Test",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1573144679.glb",
+    "bytes": 1318868,
+    "duration": 7.0,
+    "sha256": "d2322071d9915cb269dd0a5a40c713b17ec971109d67c51f46bd2c3090fdba65"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1573144679/1573144679.mp4",
+  "thumbnail": "Esercizi/1573144679/1573144679.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7,
+  "bytes": 276815,
+  "sha256": "8c6dd56b6080c7711091c5710b5fa04117969e22e7eb340d1d0e0878876f3790",
+  "metadata_file": "Esercizi/1573144679/metadata.json"
+}

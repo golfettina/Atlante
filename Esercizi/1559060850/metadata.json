@@ -1,0 +1,52 @@
+{
+  "id": 1559060850,
+  "slug": "pike-con-slider",
+  "name": "Slider Pike",
+  "equipment": [
+    "Slider"
+  ],
+  "equipment_taxonomy": [
+    "Slider"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1559060850.glb",
+    "bytes": 1412932,
+    "duration": 6.8,
+    "sha256": "d6f55ffc2aadc9c3437b89eebf3c19af99869ab45eb4e231e0f043836fd2631a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Slider"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1559060850/1559060850.mp4",
+  "thumbnail": "Esercizi/1559060850/1559060850.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.8,
+  "bytes": 1317576,
+  "sha256": "a85585283e561209344c91bfdf22bd7d7c17d191c2528861a7e50ecf84e37f6b",
+  "metadata_file": "Esercizi/1559060850/metadata.json"
+}

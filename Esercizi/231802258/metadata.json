@@ -1,0 +1,49 @@
+{
+  "id": 231802258,
+  "slug": "rotazioni-della-testa-da-supino-su-panca",
+  "name": "Neck Head Turns",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/231802258.glb",
+    "bytes": 1331948,
+    "duration": 6.8333,
+    "sha256": "7cdffd831a39f3206072174e88943e201e480bfda3354ae187717912d27e3a28"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Neck"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/231802258/231802258.mp4",
+  "thumbnail": "Esercizi/231802258/231802258.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.265,
+  "duration_seconds": 6.834,
+  "bytes": 295143,
+  "sha256": "7550ab8d3e5dfbb1750ba843a735358159c1585d734a9b69934794f9f0e5001e",
+  "metadata_file": "Esercizi/231802258/metadata.json"
+}

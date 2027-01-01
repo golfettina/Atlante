@@ -1,0 +1,50 @@
+{
+  "id": 1139441516,
+  "slug": "mobilita-di-flessione-dell-anca-da-supino",
+  "name": "Supine Hip Flexion Range of Motion",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1139441516.glb",
+    "bytes": 1389308,
+    "duration": 6.8,
+    "sha256": "7af956fc4af4377e5144cdbfcf873843dcbc6aca752bf145bde256119df1822e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1139441516/1139441516.mp4",
+  "thumbnail": "Esercizi/1139441516/1139441516.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.8,
+  "bytes": 798970,
+  "sha256": "60649461c1131e2e566261cb80aecb4228d56885a148509db8f6be5979af2f8d",
+  "metadata_file": "Esercizi/1139441516/metadata.json"
+}

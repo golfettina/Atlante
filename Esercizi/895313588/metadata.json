@@ -1,0 +1,52 @@
+{
+  "id": 895313588,
+  "slug": "tenuta-a-w-da-proni",
+  "name": "Prone W Hold (retraction + external rotation)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/895313588.glb",
+    "bytes": 1393496,
+    "duration": 7.2,
+    "sha256": "8ad71a5dab0bdc89b0a3ff2124c45b015d5c442c9ba1deb3796dbd24726a7e79"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/895313588/895313588.mp4",
+  "thumbnail": "Esercizi/895313588/895313588.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.2,
+  "bytes": 550504,
+  "sha256": "12653b5e54f411f3ddaf742e2dc4aa11d0a23e9abade1466fa51b6b8af131ebd",
+  "metadata_file": "Esercizi/895313588/metadata.json"
+}

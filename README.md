@@ -14,14 +14,14 @@ Free full-HD video · highlighted muscle groups · optional editable Blender sou
 
 [Developer guide](https://golfettina.github.io/Atlante/developers/) · [Free videos](#exercise-library) · [Download collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2) · [Catalog JSON](catalog.json)
 
-**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 1056 Full HD videos available** · [CC BY 4.0](LICENSE)
+**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 1066 Full HD videos available** · [CC BY 4.0](LICENSE)
 
-[Free video manifest — English](videos/en.json) · [Italiano](videos/it.json) · [Español](videos/es.json). The manifests list all 1056 completed MP4s, IDs, direct video/thumbnail paths and checksums. The original 22 have independently reviewed classifications; the additional 1034 have preliminary project-registry metadata. The 22-record SDK catalog and original source packs remain unchanged.
+[Free video manifest — English](videos/en.json) · [Italiano](videos/it.json) · [Español](videos/es.json). The manifests list all 1066 completed MP4s, IDs, direct video/thumbnail paths and checksums. The original 22 have independently reviewed classifications; the additional 1044 have preliminary project-registry metadata. The 22-record SDK catalog and original source packs remain unchanged.
 
 **[GLB manifest (JSON)](https://golfettina.github.io/Atlante/models3d.json) · [Browse GLB asset branch](https://github.com/golfettina/Atlante/tree/atlante-3d-assets/models) · [Interactive 3D integration guide](https://golfettina.github.io/Atlante/developers/#glb)**
 
 
-[Additional exercise index (1,094 entries, including 60 awaiting MP4)](preview/en.json)
+[Additional exercise index (1,094 entries, including 50 awaiting MP4)](preview/en.json)
 
 </div>
 
@@ -33,7 +33,7 @@ Developing a fitness app is hard enough without having to assemble hundreds of i
 
 Each exercise is animated in Blender with an anatomically styled 3D character and muscle highlights. Every finished MP4 is free. Editable Blender source files are optional: the barbell bench press is provided as a free example, and additional exercise-source packs are available separately in the [unified Blender source store](https://golfettina.github.io/Atlante/pack100/?lang=en&target=10) to support the creation of new animations.
 
-> **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 1056 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 1034 have preliminary classification. A further 60 videos are still in preparation.
+> **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 1066 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 1044 have preliminary classification. A further 50 videos are still in preparation.
 
 ## Interactive 3D models (GLB)
 

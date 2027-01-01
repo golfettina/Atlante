@@ -1,0 +1,57 @@
+{
+  "id": 1238308082,
+  "slug": "trazioni-commando",
+  "name": "Commando Pull-Up",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1238308082.glb",
+    "bytes": 1342848,
+    "duration": 6.9,
+    "sha256": "76589458f9a76d70d8e50dae90dac26620fb088e9e579ec02da2348793feb3cc"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/1238308082/1238308082.mp4",
+  "thumbnail": "Esercizi/1238308082/1238308082.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.9,
+  "bytes": 665533,
+  "sha256": "b07019a0b61cb66dbec523863425401423a43b3261ebc52636254d766d79dd5e",
+  "metadata_file": "Esercizi/1238308082/metadata.json"
+}

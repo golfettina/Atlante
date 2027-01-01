@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "en",
-  "count": 1056,
+  "count": 1066,
   "reviewed_count": 22,
-  "preliminary_count": 1034,
+  "preliminary_count": 1044,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -2709,6 +2709,21 @@
       "bytes": 344078
     },
     {
+      "id": 1419787427,
+      "slug": "curl-a-corpo-libero-sotto-la-sbarra-del-rack",
+      "name": "Bodyweight Curl",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1419787427/1419787427.mp4",
+      "thumbnail": "../Esercizi/1419787427/1419787427.jpg",
+      "metadata_file": "../Esercizi/1419787427/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.9,
+      "fps": 30.0,
+      "sha256": "bc676b2534e2510bed885184e586b2bce3bfa32db73e2d84062b4872ae2b1026",
+      "bytes": 550423
+    },
+    {
       "id": 376929566,
       "slug": "stacco-da-terra-a-corpo-libero",
       "name": "Bodyweight Deadlift",
@@ -4402,6 +4417,21 @@
       "fps": 30,
       "sha256": "2245d012a7c2411a001c28cf89c7e3e7ed5c4e4c7f0669fa6caf97904e4a584c",
       "bytes": 411932
+    },
+    {
+      "id": 1238308082,
+      "slug": "trazioni-commando",
+      "name": "Commando Pull-Up",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1238308082/1238308082.mp4",
+      "thumbnail": "../Esercizi/1238308082/1238308082.jpg",
+      "metadata_file": "../Esercizi/1238308082/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.9,
+      "fps": 30,
+      "sha256": "b07019a0b61cb66dbec523863425401423a43b3261ebc52636254d766d79dd5e",
+      "bytes": 665533
     },
     {
       "id": 1551972876,
@@ -10104,6 +10134,21 @@
       "bytes": 257150
     },
     {
+      "id": 231802258,
+      "slug": "rotazioni-della-testa-da-supino-su-panca",
+      "name": "Neck Head Turns",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/231802258/231802258.mp4",
+      "thumbnail": "../Esercizi/231802258/231802258.jpg",
+      "metadata_file": "../Esercizi/231802258/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.834,
+      "fps": 29.265,
+      "sha256": "7550ab8d3e5dfbb1750ba843a735358159c1585d734a9b69934794f9f0e5001e",
+      "bytes": 295143
+    },
+    {
       "id": 489037233,
       "slug": "distensioni-su-panca-piana-con-manubri-a-presa-neutra",
       "name": "Neutral-Grip Dumbbell Bench Press",
@@ -10717,6 +10762,21 @@
       "fps": 30,
       "sha256": "79ac62f91ce2dbdf532ae8ee47c592843b6e11e2dd1d791d4b8263f6f4552e59",
       "bytes": 464506
+    },
+    {
+      "id": 895313588,
+      "slug": "tenuta-a-w-da-proni",
+      "name": "Prone W Hold (retraction + external rotation)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/895313588/895313588.mp4",
+      "thumbnail": "../Esercizi/895313588/895313588.jpg",
+      "metadata_file": "../Esercizi/895313588/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.2,
+      "fps": 30,
+      "sha256": "12653b5e54f411f3ddaf742e2dc4aa11d0a23e9abade1466fa51b6b8af131ebd",
+      "bytes": 550504
     },
     {
       "id": 376897979,
@@ -11859,6 +11919,21 @@
       "bytes": 284793
     },
     {
+      "id": 428028045,
+      "slug": "test-di-rotazione-toracica-da-seduti",
+      "name": "Seated Trunk Rotation (thoracic rotation range)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/428028045/428028045.mp4",
+      "thumbnail": "../Esercizi/428028045/428028045.jpg",
+      "metadata_file": "../Esercizi/428028045/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.734,
+      "fps": 30,
+      "sha256": "0ef42a222e52572c7489a5c5e32eb2b26d15bac4134b15890ee9c178a446d1c4",
+      "bytes": 738887
+    },
+    {
       "id": 1089629810,
       "slug": "flessione-in-avanti-da-seduto-a-gambe-divaricate",
       "name": "Seated wide angle pose sequence",
@@ -12847,6 +12922,21 @@
       "fps": 30.0,
       "sha256": "b942e73b152ab9e856cf26638452f5e72bd2be7a4a098b085de55d315efb1964",
       "bytes": 1069987
+    },
+    {
+      "id": 1559060850,
+      "slug": "pike-con-slider",
+      "name": "Slider Pike",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1559060850/1559060850.mp4",
+      "thumbnail": "../Esercizi/1559060850/1559060850.jpg",
+      "metadata_file": "../Esercizi/1559060850/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.8,
+      "fps": 30.0,
+      "sha256": "a85585283e561209344c91bfdf22bd7d7c17d191c2528861a7e50ecf84e37f6b",
+      "bytes": 1317576
     },
     {
       "id": 1911492693,
@@ -14077,6 +14167,21 @@
       "fps": 29.623,
       "sha256": "6fe9e2fb1f5832292aaf02d5654b3b8ed05a31d71a5039188c2312110912bc54",
       "bytes": 906554
+    },
+    {
+      "id": 1139441516,
+      "slug": "mobilita-di-flessione-dell-anca-da-supino",
+      "name": "Supine Hip Flexion Range of Motion",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1139441516/1139441516.mp4",
+      "thumbnail": "../Esercizi/1139441516/1139441516.jpg",
+      "metadata_file": "../Esercizi/1139441516/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.8,
+      "fps": 30.0,
+      "sha256": "60649461c1131e2e566261cb80aecb4228d56885a148509db8f6be5979af2f8d",
+      "bytes": 798970
     },
     {
       "id": 516138636,
@@ -15339,6 +15444,21 @@
       "bytes": 147617
     },
     {
+      "id": 864977336,
+      "slug": "v-sit-a-terra",
+      "name": "V-sit on floor",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/864977336/864977336.mp4",
+      "thumbnail": "../Esercizi/864977336/864977336.jpg",
+      "metadata_file": "../Esercizi/864977336/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7,
+      "fps": 30,
+      "sha256": "669dbb05cafd3690df269e7d8a7335db23dbae84be0e92e66d2851fb8f4a03b0",
+      "bytes": 747937
+    },
+    {
       "id": 1747268721,
       "slug": "chiusure-a-v-a-ginocchia-flesse",
       "name": "V-Up",
@@ -15429,6 +15549,21 @@
       "bytes": 543596
     },
     {
+      "id": 1573144679,
+      "slug": "test-wall-angel",
+      "name": "Wall Angel Test",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1573144679/1573144679.mp4",
+      "thumbnail": "../Esercizi/1573144679/1573144679.jpg",
+      "metadata_file": "../Esercizi/1573144679/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7,
+      "fps": 30,
+      "sha256": "8c6dd56b6080c7711091c5710b5fa04117969e22e7eb340d1d0e0878876f3790",
+      "bytes": 276815
+    },
+    {
       "id": 1669033986,
       "slug": "wall-ball",
       "name": "Wall Ball",
@@ -15442,6 +15577,21 @@
       "fps": 30,
       "sha256": "0214d71483867fa1d6eddc36918db6f1e07816f07508898678a57333835766b6",
       "bytes": 240532
+    },
+    {
+      "id": 464609705,
+      "slug": "tenuta-in-verticale-al-muro-schiena-al-muro",
+      "name": "Wall handstand hold (back to wall)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/464609705/464609705.mp4",
+      "thumbnail": "../Esercizi/464609705/464609705.jpg",
+      "metadata_file": "../Esercizi/464609705/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.667,
+      "fps": 30,
+      "sha256": "a524566af9f16dcb25ed92e46a43232433de8a09bd2ddf4891b5d8effde64ff3",
+      "bytes": 125911
     },
     {
       "id": 1926449046,

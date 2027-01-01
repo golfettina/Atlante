@@ -1,0 +1,55 @@
+{
+  "id": 1419787427,
+  "slug": "curl-a-corpo-libero-sotto-la-sbarra-del-rack",
+  "name": "Bodyweight Curl",
+  "equipment": [
+    "Barbell",
+    "Squat rack"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Squat rack"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1419787427.glb",
+    "bytes": 1369352,
+    "duration": 6.9,
+    "sha256": "b37f92aa5712596f3e565a5d33ba63721374aa7228804bc7f81a125a9153b0f3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Barbell",
+      "Squat rack"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1419787427/1419787427.mp4",
+  "thumbnail": "Esercizi/1419787427/1419787427.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.9,
+  "bytes": 550423,
+  "sha256": "bc676b2534e2510bed885184e586b2bce3bfa32db73e2d84062b4872ae2b1026",
+  "metadata_file": "Esercizi/1419787427/metadata.json"
+}

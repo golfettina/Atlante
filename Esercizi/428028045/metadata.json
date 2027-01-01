@@ -1,0 +1,55 @@
+{
+  "id": 428028045,
+  "slug": "test-di-rotazione-toracica-da-seduti",
+  "name": "Seated Trunk Rotation (thoracic rotation range)",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/428028045.glb",
+    "bytes": 1423648,
+    "duration": 6.7333,
+    "sha256": "74bba8879023b7afc7878995b5ff8038c3dc6b256e2f780cca5a3fc59d5baf4c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/428028045/428028045.mp4",
+  "thumbnail": "Esercizi/428028045/428028045.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.734,
+  "bytes": 738887,
+  "sha256": "0ef42a222e52572c7489a5c5e32eb2b26d15bac4134b15890ee9c178a446d1c4",
+  "metadata_file": "Esercizi/428028045/metadata.json"
+}
