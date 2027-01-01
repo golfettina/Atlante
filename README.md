@@ -18,14 +18,14 @@ Free full-HD video · highlighted muscle groups · optional editable Blender sou
 
 [Free video manifest — English](videos/en.json) · [Italiano](videos/it.json) · [Español](videos/es.json). The manifests list all 938 completed MP4s, IDs, direct video/thumbnail paths and checksums. The original 22 have independently reviewed classifications; the additional 916 have preliminary project-registry metadata. The 22-record SDK catalog and original source packs remain unchanged.
 
-[Interactive GLB model manifest](models3d.json) — 1,116 models, animation duration and checksums.
+**[GLB manifest (JSON)](https://golfettina.github.io/Atlante/models3d.json) · [Browse GLB asset branch](https://github.com/golfettina/Atlante/tree/atlante-3d-assets/models) · [Interactive 3D integration guide](https://golfettina.github.io/Atlante/developers/#glb)**
 
 
-[Interactive exercise index (1,094 with 3D and without MP4)](preview/en.json)
+[Additional exercise index (1,094 entries, including 178 awaiting MP4)](preview/en.json)
 
 </div>
 
-**Jump to:** [Integration](#use-atlante-in-your-app) · [Exercise library](#exercise-library) · [Quick start](#quick-start) · [Roadmap](#roadmap) · [Licensing](#licensing)
+**Jump to:** [Interactive 3D (GLB)](#interactive-3d-models-glb) · [Integration](#use-atlante-in-your-app) · [Exercise library](#exercise-library) · [Quick start](#quick-start) · [Roadmap](#roadmap) · [Licensing](#licensing)
 
 ## The idea
 
@@ -34,6 +34,33 @@ Developing a fitness app is hard enough without having to assemble hundreds of i
 Each exercise is animated in Blender with an anatomically styled 3D character and muscle highlights. Every finished MP4 is free. Editable Blender source files are optional: the barbell bench press is provided as a free example, and additional exercise-source packs are available separately in the [Atlante store](https://payhip.com/AtlanteRender) to support the creation of new animations.
 
 > **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 938 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 916 have preliminary classification. A further 178 videos are still in preparation.
+
+## Interactive 3D models (GLB)
+
+The 1,116 optimized animated GLB models are available directly from the asset branch, independently of MP4 videos and optional editable Blender sources.
+
+- **[GLB manifest (JSON)](https://golfettina.github.io/Atlante/models3d.json)** · [Browse GLB asset branch](https://github.com/golfettina/Atlante/tree/atlante-3d-assets/models)
+- [Direct GLB example: dumbbell bench press](https://raw.githubusercontent.com/golfettina/Atlante/53d021688c5167e6ff06df60eaf746cce610006e/models/1619892959.glb)
+- [Interactive 3D integration guide](https://golfettina.github.io/Atlante/developers/#glb) · [Open the 3D gallery](https://golfettina.github.io/Atlante/?lang=en#gallery)
+
+Use the current Atlante exercise ID as the key in the manifest. Each entry supplies the authoritative exact URL, size in bytes, animation duration (seconds) and SHA-256. Do not construct URLs or assume the branch name because corrected assets may be pinned to immutable commits. The exercise JSON catalogs use the same IDs.
+
+```js
+const index = await fetch('https://golfettina.github.io/Atlante/models3d.json').then(r => {
+  if (!r.ok) throw new Error('GLB index unavailable');
+  return r.json();
+});
+const id = '1619892959';
+const model = index.models[id];
+if (!model) throw new Error('Unknown exercise ID');
+console.log(model.url, model.bytes, model.duration, model.sha256);
+```
+
+The existing Web, Swift and Android SDK players play pre-rendered MP4 videos. Interactive 3D is a separate GLB format with skeletal animation, materials and muscle colors; use a compatible 3D renderer for rotation during playback.
+
+For iOS / Android, the existing AtlanteKit and AAR are MP4 players, not GLB engines. To use the interactive models, embed a WebGL viewer in a WebView or integrate a native glTF 2.0 renderer that explicitly supports Meshopt compression, skeletal/morph animations and vertex colors. Native GLB rendering has not been validated by this project.
+
+Original Atlante assets and the catalog are licensed CC BY 4.0; give credit, link the license and indicate changes. See attribution and scope limitations. Editable Blender source packs are separate. [CC BY 4.0](LICENSE) · [Attribution](ATTRIBUTION.md).
 
 ## Use Atlante in your app
 
@@ -45,7 +72,7 @@ Each exercise is animated in Blender with an anatomically styled 3D character an
 | iOS / macOS | [Swift Package — AtlanteKit](Package.swift) | iOS 15 / macOS 12 |
 | Android | [Compiled AAR](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-Android-0.3.0.aar) · [Kotlin source](android/) · native VideoView / Compose interop | API 23 |
 
-Atlante renders animations in Blender ahead of time; its player plays **MP4** video, not interactive 3D meshes. Camera rotation, alternate body models and live muscle isolation are not provided. Playback speed is adjustable with standard web and native controls.
+The existing SDK players use MP4. To render a rotatable animated model, use the separate GLB library described above. Alternate body models and live muscle isolation are not provided. Playback speed is adjustable with standard web and native controls.
 
 [**Full developer tutorial (Web, React, SwiftUI, Android, offline, API)**](https://golfettina.github.io/Atlante/developers/)
 
@@ -78,7 +105,7 @@ The [independent classification review](docs/classification-review.md) records t
 
 [**Browse the complete searchable catalog →**](https://golfettina.github.io/Atlante/#gallery) · [Machine-readable catalog](catalog.json) · [Free download collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2)
 
-Every published exercise includes a free MP4, thumbnail, original tutorial, primary and secondary muscles, and equipment. For an example, see [Dumbbell bench press](Esercizi/1619892959/metadata.json) or [Leg extension](Esercizi/1191123342/metadata.json). Find every exercise in the searchable gallery rather than scrolling through a growing table here.
+The 22 reviewed SDK exercises include a free MP4, thumbnail, original tutorial, primary and secondary muscles, and equipment. The other published videos have preliminary metadata; all 1,116 models are available as GLBs. For an example, see [Dumbbell bench press](Esercizi/1619892959/metadata.json) or [Leg extension](Esercizi/1191123342/metadata.json). Find every exercise in the searchable gallery rather than scrolling through a growing table here.
 
 ## Quick start
 

@@ -18,20 +18,47 @@ Vídeos Full HD gratuitos · grupos musculares resaltados · archivos fuente edi
 
 [Índice de vídeos gratuitos — Español](videos/es.json) · [English](videos/en.json) · [Italiano](videos/it.json). Incluye los 938 MP4 completados, identificadores, rutas y checksums. Los 22 originales tienen clasificaciones revisadas; los 916 adicionales tienen metadatos preliminares. El catálogo SDK de 22 ejercicios y los paquetes fuente originales se mantienen.
 
-[Manifiesto de modelos GLB interactivos](models3d.json) — 1.116 modelos, duración y sumas de verificación.
+**[Manifiesto GLB (JSON)](https://golfettina.github.io/Atlante/models3d.json) · [Explorar la rama de modelos GLB](https://github.com/golfettina/Atlante/tree/atlante-3d-assets/models) · [Guía de integración 3D interactiva](https://golfettina.github.io/Atlante/developers/es/#glb)**
 
 
-[Índice de ejercicios interactivos (1.094 con 3D y sin MP4)](preview/es.json)
+[Índice de ejercicios adicionales (1.094 entradas, 178 pendientes de MP4)](preview/es.json)
 
 </div>
 
 ## ¿Qué es Atlante?
 
-Atlante ofrece una biblioteca visual coherente a quienes desarrollan aplicaciones de fitness, diseñan interfaces o crean contenidos. Cada ejercicio se anima con Blender, utilizando un personaje 3D y resaltando los grupos musculares. Todos los MP4 publicados son gratuitos. Los más de 900 ejercicios son el objetivo del proyecto, no la cantidad ya disponible.
+Atlante ofrece una biblioteca visual coherente a quienes desarrollan aplicaciones de fitness, diseñan interfaces o crean contenidos. Cada ejercicio se anima con Blender, utilizando un personaje 3D y resaltando los grupos musculares. Todos los MP4 publicados son gratuitos. Ya hay disponibles 1.116 modelos GLB y 938 vídeos MP4; los otros 178 vídeos están en preparación.
+
+## Modelos 3D interactivos (GLB)
+
+Los 1.116 modelos GLB animados y optimizados están disponibles directamente en la rama de recursos, independientemente de los vídeos MP4 y los archivos fuente de Blender editables opcionales.
+
+- **[Manifiesto GLB (JSON)](https://golfettina.github.io/Atlante/models3d.json)** · [Explorar la rama de modelos GLB](https://github.com/golfettina/Atlante/tree/atlante-3d-assets/models)
+- [Ejemplo GLB directo: press de banca con mancuernas](https://raw.githubusercontent.com/golfettina/Atlante/53d021688c5167e6ff06df60eaf746cce610006e/models/1619892959.glb)
+- [Guía de integración 3D interactiva](https://golfettina.github.io/Atlante/developers/es/#glb) · [Abrir la galería 3D](https://golfettina.github.io/Atlante/?lang=es#gallery)
+
+Usa el ID actual del ejercicio Atlante como clave en el manifiesto. Cada entrada indica la URL exacta, el tamaño en bytes, la duración de la animación en segundos y la suma SHA-256. No construyas las URL manualmente: los archivos corregidos pueden estar fijados a commits inmutables. Los catálogos de ejercicios utilizan los mismos ID.
+
+```js
+const index = await fetch('https://golfettina.github.io/Atlante/models3d.json').then(r => {
+  if (!r.ok) throw new Error('GLB index unavailable');
+  return r.json();
+});
+const id = '1619892959';
+const model = index.models[id];
+if (!model) throw new Error('Unknown exercise ID');
+console.log(model.url, model.bytes, model.duration, model.sha256);
+```
+
+Los SDK de Web, Swift y Android existentes reproducen MP4 prerenderizados. El formato GLB interactivo es independiente: contiene animación esquelética, materiales y colores musculares; utiliza un motor 3D compatible para girar el modelo durante la ejecución.
+
+En iOS y Android, los SDK AtlanteKit y AAR existentes son reproductores MP4, no motores GLB. Para usar los modelos interactivos, incorpora un visor WebGL en una WebView o integra un renderizador glTF 2.0 nativo que admita explícitamente la compresión Meshopt, la animación esquelética y morph y los colores de vértices. El proyecto no ha validado la reproducción GLB nativa.
+
+Los recursos originales de Atlante y el catálogo se publican bajo CC BY 4.0: atribuye la autoría, enlaza la licencia e indica los cambios. Consulta las condiciones de atribución y su alcance. Los paquetes de archivos editables de Blender son independientes. [CC BY 4.0](LICENSE) · [Attribution](ATTRIBUTION.md).
 
 ## Integra Atlante en tu aplicación
 
-El catálogo no requiere claves de API ni cuentas. Cada ejercicio publicado incluye vídeo, vista previa, descripción, músculos principales y secundarios, equipamiento y una guía original en tres pasos. Los vídeos son MP4 prerenderizados, no modelos 3D interactivos en tiempo real.
+El catálogo SDK de 22 ejercicios revisados no requiere claves de API ni cuentas. Cada entrada de ese catálogo incluye vídeo, vista previa, descripción, músculos principales y secundarios, equipamiento y una guía original en tres pasos. Los demás vídeos publicados tienen metadatos preliminares. Los SDK existentes reproducen vídeos MP4. Para un modelo animado que se pueda girar, utiliza la biblioteca GLB independiente descrita arriba. No se ofrecen modelos corporales alternativos ni aislamiento muscular en tiempo real.
 
 | Plataforma | Biblioteca y reproductor | Requisitos mínimos |
 |:--|:--|:--|
