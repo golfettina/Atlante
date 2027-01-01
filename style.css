@@ -317,3 +317,8 @@ summary:focus-visible, .choose:focus-within {outline:3px solid var(--accent);out
 
 /* Eligible cart coupon: explicit before external checkout. */
 .coupon-notice{margin:0 0 14px;padding:14px;border:2px solid #65b77c;border-radius:12px;background:rgba(101,183,124,.12);display:grid;gap:10px}.coupon-notice[hidden]{display:none}.coupon-notice strong{font-size:15px;line-height:1.35}.coupon-code-row{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}.coupon-code-row code{font-size:18px;font-weight:800;letter-spacing:.08em;border:1px dashed currentColor;border-radius:7px;padding:7px 10px}.coupon-code-row button{min-height:36px;padding:6px 12px}.coupon-notice p{font-size:13px;line-height:1.45;margin:0}.coupon-notice #coupon-status:empty{display:none}.coupon-notice #coupon-status{font-weight:600}
+
+/* Registry cards share the reviewed-card layout; only unavailable media differs. */
+.registry-card .card-actions:empty{display:none}.registry-card .card-actions .download:only-child{grid-column:1/-1}.pending-media{aspect-ratio:16/9;display:grid;place-items:center;background:#e6e6e6}.pending-media-state{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--muted);font-size:12px;font-weight:650;text-align:center;padding:30px 12px 12px}.pending-media-state svg{width:44px;height:44px;color:#7a877d}.pending-media .video-free{font-size:9px}
+
+#coupon-copy.copied{background:#e3eee3;color:#285534;border-color:#94b399;font-weight:750}

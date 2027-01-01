@@ -51,14 +51,18 @@ for(const id of ['dock-count','dock-review'])$(id).addEventListener('click',e=>{
 window.addEventListener('resize',()=>setCartOpen(!cartPanel.hidden));
 function updateDock(){const rect=$('source-selection').getBoundingClientRect();const checkoutVisible=!cartPanel.hidden&&rect.top>=0&&rect.bottom<=window.innerHeight-16;$('cart-dock').hidden=!selectedPaid().length||checkoutVisible||(!cartPanel.hidden&&smallScreen());}
 window.addEventListener('scroll',updateDock,{passive:true});
-for(const button of document.querySelectorAll('.play-video')){
- const v=button.closest('.card-media').querySelector('video');
+// Shared by reviewed and dynamically loaded exercise cards.
+window.bindAtlanteVideo=button=>{
+ const v=button.closest('.card-media')?.querySelector('video');if(!v)return;
  button.addEventListener('click',()=>{v.controls=true;button.hidden=true;v.play().catch(()=>{button.hidden=false;v.controls=true});});
  v.addEventListener('ended',()=>{button.hidden=false;v.controls=false;});
  v.addEventListener('pause',()=>{if(v.currentTime===0){button.hidden=false;v.controls=false;}});
-}
-let couponCopied=false,couponCopyFailed=false;
-function couponFeedback(ok){$('coupon-status').textContent=ok?t('Copied! Paste it into the coupon field at checkout.','Copiato! Incollalo nel campo coupon al pagamento.','¡Copiado! Pégalo en el campo cupón al pagar.'):t('Copy ATLANTE10 manually before continuing.','Copia manualmente ATLANTE10 prima di continuare.','Copia ATLANTE10 manualmente antes de continuar.');couponCopied=ok;}
+ v.addEventListener('play',()=>{for(const other of document.querySelectorAll('video'))if(other!==v)other.pause()});
+};
+for(const button of document.querySelectorAll('.play-video'))window.bindAtlanteVideo(button);
+let couponCopied=false,couponCopyFailed=false,couponFeedbackTimer=null;
+function resetCouponButton(){clearTimeout(couponFeedbackTimer);couponFeedbackTimer=null;const button=$('coupon-copy');button.classList.remove('copied');button.textContent=t('Copy code','Copia codice','Copiar c\u00f3digo');}
+function couponFeedback(ok){$('coupon-status').textContent=ok?t('Copied! Paste it into the coupon field at checkout.','Copiato! Incollalo nel campo coupon al pagamento.','¡Copiado! Pégalo en el campo cupón al pagar.'):t('Copy ATLANTE10 manually before continuing.','Copia manualmente ATLANTE10 prima di continuare.','Copia ATLANTE10 manualmente antes de continuar.');couponCopied=ok;resetCouponButton();if(ok){const button=$('coupon-copy');button.classList.add('copied');button.textContent=t('\u2713 Copied','\u2713 Copiato','\u2713 Copiado');couponFeedbackTimer=setTimeout(resetCouponButton,2600);}}
 async function copyCoupon(){let ok=false;try{await navigator.clipboard.writeText('ATLANTE10');ok=true}catch(_){const el=document.createElement('textarea');el.value='ATLANTE10';el.style.position='fixed';el.style.opacity='0';document.body.appendChild(el);el.select();try{ok=document.execCommand('copy')}catch(_){}el.remove()}couponFeedback(ok);return ok;}
 function selection(){
  const chosen=selected(),paid=selectedPaid(),n=paid.length,discount=n>=10,total=n*(discount?1:3),hiddenChosen=chosen.filter(c=>c.hidden).length;
@@ -73,10 +77,10 @@ function selection(){
  $('source-selection').href=n?url.href:'#selection';$('source-selection').setAttribute('aria-disabled',String(!n));
  $('coupon-notice').hidden=!discount;
  $('coupon-kicker').textContent=t('Your discount: €1 per Blender file','Il tuo sconto: €1 per file Blender','Tu descuento: 1 € por archivo Blender');
- $('coupon-copy').textContent=t('Copy code','Copia codice','Copiar código');
+ if(!couponFeedbackTimer)resetCouponButton();
  $('coupon-instructions').textContent=t('IMPORTANT: paste this code into the coupon field on Payhip and press Apply before paying.','IMPORTANTE: incolla questo codice nel campo coupon su Payhip e premi Applica prima di pagare.','IMPORTANTE: pega este código en el campo cupón de Payhip y pulsa Aplicar antes de pagar.');
  $('source-selection').textContent=discount?t('Copy coupon & go to checkout ↗','Copia coupon e vai al pagamento ↗','Copiar cupón e ir al pago ↗'):t('Checkout on Payhip ↗','Vai al pagamento su Payhip ↗','Pagar en Payhip ↗');
- if(!discount){couponCopied=false;couponCopyFailed=false;$('coupon-status').textContent='';}
+ if(!discount){couponCopied=false;couponCopyFailed=false;resetCouponButton();$('coupon-status').textContent='';}
  $('coupon').textContent=!n?t('Add Blender files to continue.','Aggiungi file Blender per proseguire.','Añade archivos Blender para continuar.'):discount?t('Enter ATLANTE10 at Payhip checkout for this subtotal. Buy all selected files together. Taxes may apply.','Inserisci ATLANTE10 al checkout Payhip per ottenere questo subtotale. Acquista tutti i file insieme. Eventuali imposte escluse.','Introduce ATLANTE10 al pagar en Payhip para obtener este subtotal. Compra todos los archivos juntos. Impuestos no incluidos.'):t('€3 per file. Taxes may apply.','€3 a file. Eventuali imposte escluse.','3 € por archivo. Impuestos no incluidos.');
  $('dock-count').textContent=t(`${n} Blender file${n===1?'':'s'} in cart`,`${n} file Blender nel carrello`,`${n} archivos Blender en la cesta`);$('dock-total').textContent='€'+total;
  $('dock-detail').textContent=discount?t('With ATLANTE10 at checkout','Con ATLANTE10 al checkout','Con ATLANTE10 al pagar'):t(`${10-n} more for the bundle discount`,`Altri ${10-n} per lo sconto pacchetto`,`${10-n} más para el descuento`);
