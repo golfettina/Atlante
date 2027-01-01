@@ -1,0 +1,52 @@
+{
+  "id": 1666314803,
+  "slug": "affondi-avanti-ed-estensioni-dei-tricipiti-con-manubri",
+  "name": "Dumbbell forward lunge triceps extension",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1666314803.glb",
+    "bytes": 1421428,
+    "duration": 4.5,
+    "sha256": "419247e4b757bb0f5a5fca1ce4b9a1f247f3875cc214e120cea736af4425f6ef"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1666314803/1666314803.mp4",
+  "thumbnail": "Esercizi/1666314803/1666314803.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 509939,
+  "sha256": "a189d47717ec23cc1555fcc61319a1549c9678bd325fefc45c81bc7ebc7362b0",
+  "metadata_file": "Esercizi/1666314803/metadata.json"
+}

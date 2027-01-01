@@ -1,0 +1,54 @@
+{
+  "id": 1385450102,
+  "slug": "strappo-a-un-braccio-con-kettlebell",
+  "name": "Kettlebell Single-Arm Snatch",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Forearms",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1385450102.glb",
+    "bytes": 1381452,
+    "duration": 4.5,
+    "sha256": "b40ed2bf94b1fa33d09d8a89af2381140cb5b25415b0d16af4eb0b94af764299"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Forearms",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1385450102/1385450102.mp4",
+  "thumbnail": "Esercizi/1385450102/1385450102.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 441394,
+  "sha256": "4300290d1bbb73d8b003586a9b9d837c8704ad04c0ed06baff4623f50ad52941",
+  "metadata_file": "Esercizi/1385450102/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 609827954,
+  "slug": "saltelli-pogo-a-una-gamba",
+  "name": "Single-leg pogo hops",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Tibialis Anterior"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/609827954.glb",
+    "bytes": 1398440,
+    "duration": 4.2667,
+    "sha256": "c99a6aeac19aa1ae6b9dcb3700105127874f99d41a64788f1dd5aa08509771cf"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Tibialis Anterior"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/609827954/609827954.mp4",
+  "thumbnail": "Esercizi/609827954/609827954.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.267,
+  "bytes": 375281,
+  "sha256": "d3a112d4274fcc38b75cfb8152162438cf47d47af743f89a587b36a743eca95e",
+  "metadata_file": "Esercizi/609827954/metadata.json"
+}

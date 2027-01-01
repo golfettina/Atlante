@@ -1,0 +1,52 @@
+{
+  "id": 697001516,
+  "slug": "camminata-dei-piedi-verso-le-mani-dal-plank",
+  "name": "Inchworm with feet walking toward hands",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/697001516.glb",
+    "bytes": 1387756,
+    "duration": 4.5,
+    "sha256": "04b0889011a575982c925ae19452b002d012146fc7f2838cf72fe07add48a0cc"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/697001516/697001516.mp4",
+  "thumbnail": "Esercizi/697001516/697001516.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 668633,
+  "sha256": "74a5f4a5012130d5d5852e55224ea92dadfd3936706cd1ba192548cf03f29bd7",
+  "metadata_file": "Esercizi/697001516/metadata.json"
+}

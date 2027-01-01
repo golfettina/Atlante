@@ -1,0 +1,56 @@
+{
+  "id": 1908557582,
+  "slug": "camminata-con-kettlebell-in-rack",
+  "name": "Kettlebell Racked Carry",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Shoulders",
+    "Trapezius",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1908557582.glb",
+    "bytes": 1382216,
+    "duration": 4.1333,
+    "sha256": "9e9a83352ff8c47c65460210be1ef0c4f1111332d7425fdcfda4d488e0f92bef"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Shoulders",
+      "Trapezius",
+      "Glutes"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1908557582/1908557582.mp4",
+  "thumbnail": "Esercizi/1908557582/1908557582.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.512,
+  "duration_seconds": 4.134,
+  "bytes": 507761,
+  "sha256": "1cad017ac9576be8de8ac607a2b8b666feda46058285c04039047fa0d9785250",
+  "metadata_file": "Esercizi/1908557582/metadata.json"
+}

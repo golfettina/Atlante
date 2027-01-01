@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "es",
-  "count": 963,
+  "count": 982,
   "reviewed_count": 22,
-  "preliminary_count": 941,
+  "preliminary_count": 960,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -549,6 +549,21 @@
       "bytes": 827040
     },
     {
+      "id": 1385450102,
+      "slug": "strappo-a-un-braccio-con-kettlebell",
+      "name": "Arrancada a un brazo con pesa rusa",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1385450102/1385450102.mp4",
+      "thumbnail": "../Esercizi/1385450102/1385450102.jpg",
+      "metadata_file": "../Esercizi/1385450102/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "4300290d1bbb73d8b003586a9b9d837c8704ad04c0ed06baff4623f50ad52941",
+      "bytes": 441394
+    },
+    {
       "id": 482058389,
       "slug": "strappo-con-bilanciere",
       "name": "Arrancada con barra",
@@ -562,6 +577,21 @@
       "fps": 30,
       "sha256": "831f0269fbc279c54b4da7c5b0c3c5ce8f809adc9106879948ff22194bfff874",
       "bytes": 1549490
+    },
+    {
+      "id": 131480352,
+      "slug": "strappo-con-due-kettlebell",
+      "name": "Arrancada con dos pesas rusas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/131480352/131480352.mp4",
+      "thumbnail": "../Esercizi/131480352/131480352.jpg",
+      "metadata_file": "../Esercizi/131480352/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30.0,
+      "sha256": "1a9dc24e4300ce8b26a4c66c5f15c050a3561559d57fc72b54ab9ab0ffd91148",
+      "bytes": 527239
     },
     {
       "id": 929143412,
@@ -772,6 +802,21 @@
       "fps": 30,
       "sha256": "25a595f044d1c9a7fb7e5d9d8a89a155e9cc3cec7a9e8433c614d96b011524b3",
       "bytes": 346948
+    },
+    {
+      "id": 1204436827,
+      "slug": "hollow-rock",
+      "name": "Balanceos en posición hollow",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1204436827/1204436827.mp4",
+      "thumbnail": "../Esercizi/1204436827/1204436827.jpg",
+      "metadata_file": "../Esercizi/1204436827/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.467,
+      "fps": 30,
+      "sha256": "83f3806603a2f974f17b161a61a6a6de6ff4b79235611e41cfea375c4033aee3",
+      "bytes": 754792
     },
     {
       "id": 465078751,
@@ -999,6 +1044,21 @@
       "bytes": 414735
     },
     {
+      "id": 2088317085,
+      "slug": "good-morning-alla-macchina-squat",
+      "name": "Buenos días en máquina de sentadillas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2088317085/2088317085.mp4",
+      "thumbnail": "../Esercizi/2088317085/2088317085.jpg",
+      "metadata_file": "../Esercizi/2088317085/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.467,
+      "fps": 30.0,
+      "sha256": "083fc9fcc735796e20c17b36818cd6c1551839cc71b4715388880b53e0a32d00",
+      "bytes": 705094
+    },
+    {
       "id": 902721197,
       "slug": "good-morning-al-multipower-con-ginocchia-flesse",
       "name": "Buenos días en máquina Smith con rodillas flexionadas",
@@ -1102,6 +1162,36 @@
       "fps": 30.0,
       "sha256": "e12d4a6f57616abb7c39af165d4c342fd1544c5a1ef9d3371cb722fd7d98cbef",
       "bytes": 542226
+    },
+    {
+      "id": 1908557582,
+      "slug": "camminata-con-kettlebell-in-rack",
+      "name": "Caminata con pesa rusa en posición rack",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1908557582/1908557582.mp4",
+      "thumbnail": "../Esercizi/1908557582/1908557582.jpg",
+      "metadata_file": "../Esercizi/1908557582/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.134,
+      "fps": 29.512,
+      "sha256": "1cad017ac9576be8de8ac607a2b8b666feda46058285c04039047fa0d9785250",
+      "bytes": 507761
+    },
+    {
+      "id": 697001516,
+      "slug": "camminata-dei-piedi-verso-le-mani-dal-plank",
+      "name": "Caminata de pies hacia las manos desde plancha",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/697001516/697001516.mp4",
+      "thumbnail": "../Esercizi/697001516/697001516.jpg",
+      "metadata_file": "../Esercizi/697001516/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "74a5f4a5012130d5d5852e55224ea92dadfd3936706cd1ba192548cf03f29bd7",
+      "bytes": 668633
     },
     {
       "id": 608113529,
@@ -1717,6 +1807,21 @@
       "fps": 30.0,
       "sha256": "9550b4f4ddb45b16e6617a3aee96ed766902a34f45b440ad461119f7dbfccde7",
       "bytes": 387740
+    },
+    {
+      "id": 486161534,
+      "slug": "crunch-laterale-in-squat-al-muro",
+      "name": "Crunch lateral en sentadilla contra pared",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/486161534/486161534.mp4",
+      "thumbnail": "../Esercizi/486161534/486161534.jpg",
+      "metadata_file": "../Esercizi/486161534/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "003d0dd16803311949ef4fde421eac6cd1548b46b63903ec0420bcbad642bb6d",
+      "bytes": 248349
     },
     {
       "id": 294758890,
@@ -6849,6 +6954,21 @@
       "bytes": 936074
     },
     {
+      "id": 969038805,
+      "slug": "piegamenti-hindu",
+      "name": "Flexiones hindúes",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/969038805/969038805.mp4",
+      "thumbnail": "../Esercizi/969038805/969038805.jpg",
+      "metadata_file": "../Esercizi/969038805/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "d6c1874671d172ccd22da11ac6696446b1b015df12a572a7f09a41a3d6aa6e83",
+      "bytes": 762677
+    },
+    {
       "id": 368818100,
       "slug": "flessioni-laterali-del-busto-con-due-manubri",
       "name": "Flexiones laterales del torso con dos mancuernas",
@@ -6982,6 +7102,21 @@
       "fps": 30,
       "sha256": "939c10e44efde44b89d315d602a0934f054d954fbccc58048ff436d6f24055dc",
       "bytes": 709395
+    },
+    {
+      "id": 129056689,
+      "slug": "piegamenti-con-passaggio-in-plank-laterale",
+      "name": "Flexión con transición a plancha lateral",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/129056689/129056689.mp4",
+      "thumbnail": "../Esercizi/129056689/129056689.jpg",
+      "metadata_file": "../Esercizi/129056689/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30.0,
+      "sha256": "47b0029553ebf9d8b63da9833281f6b35d5a517254cc7c22a97ab881a044e83c",
+      "bytes": 471270
     },
     {
       "id": 88492868,
@@ -7524,6 +7659,21 @@
       "bytes": 970450
     },
     {
+      "id": 830798865,
+      "slug": "inversione-del-corpo-agli-anelli",
+      "name": "Inversión del cuerpo en anillas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/830798865/830798865.mp4",
+      "thumbnail": "../Esercizi/830798865/830798865.jpg",
+      "metadata_file": "../Esercizi/830798865/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "81f90d90c622ce795ff73fa62b11f9e1e68b0ada1b6b446154ffbbb2346cecbd",
+      "bytes": 383870
+    },
+    {
       "id": 1200189626,
       "slug": "tenuta-di-due-dischi-a-una-mano",
       "name": "Isometría de dos discos con una mano",
@@ -8002,6 +8152,21 @@
       "fps": 30.0,
       "sha256": "40061137db7d18b92e3e88b72be3826ae4c199c0595cae1c31ea5ac1b3de9507",
       "bytes": 947408
+    },
+    {
+      "id": 871616515,
+      "slug": "tergicristalli-in-sospensione",
+      "name": "Limpiaparabrisas en suspensión",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/871616515/871616515.mp4",
+      "thumbnail": "../Esercizi/871616515/871616515.jpg",
+      "metadata_file": "../Esercizi/871616515/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3.634,
+      "fps": 30,
+      "sha256": "4009f78b833a15bcb76f334ff247ed84208120b7fb00e90aa6bbbb96365d2433",
+      "bytes": 351005
     },
     {
       "id": 1174059667,
@@ -10509,6 +10674,21 @@
       "bytes": 515809
     },
     {
+      "id": 1914696056,
+      "slug": "ponte-per-ischiocrurali-a-leva-lunga-su-una-gamba",
+      "name": "Puente femoral de palanca larga a una pierna",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1914696056/1914696056.mp4",
+      "thumbnail": "../Esercizi/1914696056/1914696056.jpg",
+      "metadata_file": "../Esercizi/1914696056/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3.834,
+      "fps": 30,
+      "sha256": "de7eb303b23b50ef1f12cf15de4e8e87cc882ea8c7ea07d3c92e31d84e2258aa",
+      "bytes": 663130
+    },
+    {
       "id": 842675553,
       "slug": "pull-through-con-elastico",
       "name": "Pull-through con banda elástica",
@@ -11919,6 +12099,21 @@
       "bytes": 512315
     },
     {
+      "id": 1093711196,
+      "slug": "torsioni-delle-gambe-da-sdraiato-a-ginocchia-piegate",
+      "name": "Rotación de piernas tumbado con rodillas flexionadas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1093711196/1093711196.mp4",
+      "thumbnail": "../Esercizi/1093711196/1093711196.jpg",
+      "metadata_file": "../Esercizi/1093711196/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "f868f58f504b101ec0d3fc4641026683c69a08dc08967a60f47252b8d705924d",
+      "bytes": 505588
+    },
+    {
       "id": 571719725,
       "slug": "torsioni-del-busto-al-cavo",
       "name": "Rotación de tronco en polea",
@@ -12369,6 +12564,36 @@
       "bytes": 1436162
     },
     {
+      "id": 609827954,
+      "slug": "saltelli-pogo-a-una-gamba",
+      "name": "Saltos de tobillo a una pierna",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/609827954/609827954.mp4",
+      "thumbnail": "../Esercizi/609827954/609827954.jpg",
+      "metadata_file": "../Esercizi/609827954/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.267,
+      "fps": 30,
+      "sha256": "d3a112d4274fcc38b75cfb8152162438cf47d47af743f89a587b36a743eca95e",
+      "bytes": 375281
+    },
+    {
+      "id": 1760563855,
+      "slug": "salti-allindietro",
+      "name": "Saltos hacia atrás",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1760563855/1760563855.mp4",
+      "thumbnail": "../Esercizi/1760563855/1760563855.jpg",
+      "metadata_file": "../Esercizi/1760563855/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "f5a50dd0b989d1d0d0de210a6711f1728b49607e753e4970421e4db5cf3014b9",
+      "bytes": 323801
+    },
+    {
       "id": 1275883958,
       "slug": "balzi-in-avanti-a-una-gamba",
       "name": "Saltos hacia delante a una pierna",
@@ -12817,6 +13042,21 @@
       "fps": 30,
       "sha256": "8c112ffe1b52f567033e7a3ee798fca1ef73352f6fd7dcdad78ab395df172ca8",
       "bytes": 229258
+    },
+    {
+      "id": 909516431,
+      "slug": "squat-jump-con-bilanciere",
+      "name": "Sentadilla con salto y barra",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/909516431/909516431.mp4",
+      "thumbnail": "../Esercizi/909516431/909516431.jpg",
+      "metadata_file": "../Esercizi/909516431/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "6eeaa093d0745f772c9864b693b1d755ecf186f408242378b54e0760672cb508",
+      "bytes": 523351
     },
     {
       "id": 1212331812,
@@ -13779,6 +14019,21 @@
       "bytes": 1160571
     },
     {
+      "id": 320993839,
+      "slug": "tirata-alta-con-manubri",
+      "name": "Tirón alto con mancuernas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/320993839/320993839.mp4",
+      "thumbnail": "../Esercizi/320993839/320993839.jpg",
+      "metadata_file": "../Esercizi/320993839/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3.934,
+      "fps": 30,
+      "sha256": "628921ff6afbe67845d7475b4c8abbdf334d64f0c5b3f514327adaaa37abdb67",
+      "bytes": 498935
+    },
+    {
       "id": 1618484034,
       "slug": "tirate-alte-sumo-con-kettlebell",
       "name": "Tirón alto sumo con pesa rusa",
@@ -13792,6 +14047,21 @@
       "fps": 30.0,
       "sha256": "3a644210be36fb07fe879444d54075f963dd84b4e9fee086e02898fa942e0e2f",
       "bytes": 369707
+    },
+    {
+      "id": 21802481,
+      "slug": "trazione-dell-arciere-con-elastico-in-piedi",
+      "name": "Tirón de arquero con banda de pie",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/21802481/21802481.mp4",
+      "thumbnail": "../Esercizi/21802481/21802481.jpg",
+      "metadata_file": "../Esercizi/21802481/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "a46559d8f3b8260f237bf9fe14621d9185fcb8df176e7d09d09731674f3518cf",
+      "bytes": 419286
     },
     {
       "id": 1746865377,
@@ -14002,6 +14272,21 @@
       "fps": 29.814,
       "sha256": "48bca5e041f589b059271c8cf92763834ec5c071fc05717dd88c0b3077022153",
       "bytes": 569383
+    },
+    {
+      "id": 1666314803,
+      "slug": "affondi-avanti-ed-estensioni-dei-tricipiti-con-manubri",
+      "name": "Zancadas adelante y extensión de tríceps con mancuernas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1666314803/1666314803.mp4",
+      "thumbnail": "../Esercizi/1666314803/1666314803.jpg",
+      "metadata_file": "../Esercizi/1666314803/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 4.5,
+      "fps": 30,
+      "sha256": "a189d47717ec23cc1555fcc61319a1549c9678bd325fefc45c81bc7ebc7362b0",
+      "bytes": 509939
     },
     {
       "id": 1287899834,

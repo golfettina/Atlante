@@ -1,0 +1,54 @@
+{
+  "id": 320993839,
+  "slug": "tirata-alta-con-manubri",
+  "name": "Dumbbell High Pull",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/320993839.glb",
+    "bytes": 1418320,
+    "duration": 3.9333,
+    "sha256": "ae612ba57d587523a0927a9210e0d1a53b716e485efd69e26d0fbb1ad508d5b1"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/320993839/320993839.mp4",
+  "thumbnail": "Esercizi/320993839/320993839.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.934,
+  "bytes": 498935,
+  "sha256": "628921ff6afbe67845d7475b4c8abbdf334d64f0c5b3f514327adaaa37abdb67",
+  "metadata_file": "Esercizi/320993839/metadata.json"
+}

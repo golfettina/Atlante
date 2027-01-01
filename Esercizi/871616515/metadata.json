@@ -1,0 +1,55 @@
+{
+  "id": 871616515,
+  "slug": "tergicristalli-in-sospensione",
+  "name": "Hanging Windshield Wipers",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/871616515.glb",
+    "bytes": 1333692,
+    "duration": 3.6333,
+    "sha256": "61474509facefda63c2d9cfeefc1e70773db600e6ed04916656e4572bf752b6f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Back"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/871616515/871616515.mp4",
+  "thumbnail": "Esercizi/871616515/871616515.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.634,
+  "bytes": 351005,
+  "sha256": "4009f78b833a15bcb76f334ff247ed84208120b7fb00e90aa6bbbb96365d2433",
+  "metadata_file": "Esercizi/871616515/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 21802481,
+  "slug": "trazione-dell-arciere-con-elastico-in-piedi",
+  "name": "Standing archer",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/21802481.glb",
+    "bytes": 1398340,
+    "duration": 4.5,
+    "sha256": "77fb004515af29cb741f17d08b109c87cf0a2f84122d3a8fa90798107ef9dc32"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/21802481/21802481.mp4",
+  "thumbnail": "Esercizi/21802481/21802481.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 419286,
+  "sha256": "a46559d8f3b8260f237bf9fe14621d9185fcb8df176e7d09d09731674f3518cf",
+  "metadata_file": "Esercizi/21802481/metadata.json"
+}

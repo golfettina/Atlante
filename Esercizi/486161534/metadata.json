@@ -1,0 +1,49 @@
+{
+  "id": 486161534,
+  "slug": "crunch-laterale-in-squat-al-muro",
+  "name": "Seated side crunch (wall)",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/486161534.glb",
+    "bytes": 1310540,
+    "duration": 4.5,
+    "sha256": "c2fda29784d585227e191623d67edb5bd1660f8222e8bfea28c1768732e608f3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/486161534/486161534.mp4",
+  "thumbnail": "Esercizi/486161534/486161534.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 248349,
+  "sha256": "003d0dd16803311949ef4fde421eac6cd1548b46b63903ec0420bcbad642bb6d",
+  "metadata_file": "Esercizi/486161534/metadata.json"
+}

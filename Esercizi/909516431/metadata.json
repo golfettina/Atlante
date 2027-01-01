@@ -1,0 +1,54 @@
+{
+  "id": 909516431,
+  "slug": "squat-jump-con-bilanciere",
+  "name": "Barbell jump squat",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/909516431.glb",
+    "bytes": 1436212,
+    "duration": 4.5,
+    "sha256": "951a00694b8dee697992661c92878abb32103719f66abe902d3b9faa93757ce2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/909516431/909516431.mp4",
+  "thumbnail": "Esercizi/909516431/909516431.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 523351,
+  "sha256": "6eeaa093d0745f772c9864b693b1d755ecf186f408242378b54e0760672cb508",
+  "metadata_file": "Esercizi/909516431/metadata.json"
+}

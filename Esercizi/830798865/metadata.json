@@ -1,0 +1,55 @@
+{
+  "id": 830798865,
+  "slug": "inversione-del-corpo-agli-anelli",
+  "name": "Elevator",
+  "equipment": [
+    "Bodyweight",
+    "Gymnastic rings"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Gymnastic rings"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/830798865.glb",
+    "bytes": 1420592,
+    "duration": 4.5,
+    "sha256": "e20df1cb6e4b7f0bcfceb994fc1a660751a3c00c0ab7d266f8ff069432d6d884"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Gymnastic rings"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/830798865/830798865.mp4",
+  "thumbnail": "Esercizi/830798865/830798865.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 383870,
+  "sha256": "81f90d90c622ce795ff73fa62b11f9e1e68b0ada1b6b446154ffbbb2346cecbd",
+  "metadata_file": "Esercizi/830798865/metadata.json"
+}

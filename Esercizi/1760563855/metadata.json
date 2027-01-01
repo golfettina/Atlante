@@ -1,0 +1,54 @@
+{
+  "id": 1760563855,
+  "slug": "salti-allindietro",
+  "name": "Backward jump",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1760563855.glb",
+    "bytes": 1404188,
+    "duration": 4.5,
+    "sha256": "5e6c9a780b2082b69694dc911e22d10d6cb5b9678f145d7b974e8b4cc1519aac"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1760563855/1760563855.mp4",
+  "thumbnail": "Esercizi/1760563855/1760563855.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 323801,
+  "sha256": "f5a50dd0b989d1d0d0de210a6711f1728b49607e753e4970421e4db5cf3014b9",
+  "metadata_file": "Esercizi/1760563855/metadata.json"
+}

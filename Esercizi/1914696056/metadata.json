@@ -1,0 +1,52 @@
+{
+  "id": 1914696056,
+  "slug": "ponte-per-ischiocrurali-a-leva-lunga-su-una-gamba",
+  "name": "Single-Leg Long-Lever Hamstring Bridge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1914696056.glb",
+    "bytes": 1395552,
+    "duration": 3.8333,
+    "sha256": "d8b44508fb60ff6e1d04933b7efa31cf074811e0c1b0ea65813ee353a7134aea"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/1914696056/1914696056.mp4",
+  "thumbnail": "Esercizi/1914696056/1914696056.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.834,
+  "bytes": 663130,
+  "sha256": "de7eb303b23b50ef1f12cf15de4e8e87cc882ea8c7ea07d3c92e31d84e2258aa",
+  "metadata_file": "Esercizi/1914696056/metadata.json"
+}

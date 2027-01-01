@@ -1,0 +1,54 @@
+{
+  "id": 1204436827,
+  "slug": "hollow-rock",
+  "name": "Hollow Rocks",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1204436827.glb",
+    "bytes": 1391580,
+    "duration": 4.4667,
+    "sha256": "e47100b071711bba879ee27921e68df6f1dd6fc7e820f6917da7ac838d1d8e6b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Adductors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1204436827/1204436827.mp4",
+  "thumbnail": "Esercizi/1204436827/1204436827.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.467,
+  "bytes": 754792,
+  "sha256": "83f3806603a2f974f17b161a61a6a6de6ff4b79235611e41cfea375c4033aee3",
+  "metadata_file": "Esercizi/1204436827/metadata.json"
+}

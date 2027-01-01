@@ -1,0 +1,54 @@
+{
+  "id": 129056689,
+  "slug": "piegamenti-con-passaggio-in-plank-laterale",
+  "name": "Push-up to side plank",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/129056689.glb",
+    "bytes": 1393752,
+    "duration": 4.5,
+    "sha256": "6232b74a81e3045a97fc7f8a0f5930d421c2d1cce067f0f08610f54dc67ed0e3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/129056689/129056689.mp4",
+  "thumbnail": "Esercizi/129056689/129056689.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.5,
+  "bytes": 471270,
+  "sha256": "47b0029553ebf9d8b63da9833281f6b35d5a517254cc7c22a97ab881a044e83c",
+  "metadata_file": "Esercizi/129056689/metadata.json"
+}

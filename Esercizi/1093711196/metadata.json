@@ -1,0 +1,52 @@
+{
+  "id": 1093711196,
+  "slug": "torsioni-delle-gambe-da-sdraiato-a-ginocchia-piegate",
+  "name": "Bent Knee Lying Twist",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Hip Flexors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1093711196.glb",
+    "bytes": 1390260,
+    "duration": 4.5,
+    "sha256": "522d1a8dbce587e3bed91db3c477af12c96a94c01e9d5744da33f85a3edbe2bc"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1093711196/1093711196.mp4",
+  "thumbnail": "Esercizi/1093711196/1093711196.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 505588,
+  "sha256": "f868f58f504b101ec0d3fc4641026683c69a08dc08967a60f47252b8d705924d",
+  "metadata_file": "Esercizi/1093711196/metadata.json"
+}
