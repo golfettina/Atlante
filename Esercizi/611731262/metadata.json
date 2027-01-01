@@ -1,0 +1,56 @@
+{
+  "id": 611731262,
+  "slug": "passi-alternati-avanti-e-indietro",
+  "name": "Back and forth step",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Cardiovascular system"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/611731262.glb",
+    "bytes": 1414056,
+    "duration": 5.0,
+    "sha256": "cdf7ce9e5fef2eda25f80f3dfe2e1d8fcc6121c037a023ddd653773315f59541"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Cardiovascular system"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Glutes",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/611731262/611731262.mp4",
+  "thumbnail": "Esercizi/611731262/611731262.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 545835,
+  "sha256": "d03f02630ca22c52ac38f2a1138e4bb7d32c823565a09349c2d5f6f056fda0a5",
+  "metadata_file": "Esercizi/611731262/metadata.json"
+}

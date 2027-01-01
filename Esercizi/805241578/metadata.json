@@ -1,0 +1,52 @@
+{
+  "id": 805241578,
+  "slug": "girata-e-slancio-a-un-braccio-con-kettlebell",
+  "name": "Kettlebell Single-Arm Clean And Jerk",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/805241578.glb",
+    "bytes": 1378700,
+    "duration": 5.0,
+    "sha256": "09f388bb8e2bf3938d7a3ab7361bb72b07522c4f6e6fa056cc7d2b1e96a7bfee"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/805241578/805241578.mp4",
+  "thumbnail": "Esercizi/805241578/805241578.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5,
+  "bytes": 494642,
+  "sha256": "0330b39073de94def24ac56fcc6509f2c8630dd2332a5f88b34e9f5227b1e912",
+  "metadata_file": "Esercizi/805241578/metadata.json"
+}

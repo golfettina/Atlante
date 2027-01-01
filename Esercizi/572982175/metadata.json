@@ -1,0 +1,55 @@
+{
+  "id": 572982175,
+  "slug": "good-morning-da-seduti-con-bilanciere",
+  "name": "Seated Barbell Good Morning",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/572982175.glb",
+    "bytes": 1371768,
+    "duration": 5.0333,
+    "sha256": "5d6ba16fa103bf966ad4790997da795afa3bbb7cafb3e775c0080ce529ac5634"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/572982175/572982175.mp4",
+  "thumbnail": "Esercizi/572982175/572982175.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 669899,
+  "sha256": "f60bc5c360ebd263dbf68ff1591c0474aea4b340c6346fc81e82a6ad31fdf385",
+  "metadata_file": "Esercizi/572982175/metadata.json"
+}

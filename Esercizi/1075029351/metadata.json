@@ -1,0 +1,54 @@
+{
+  "id": 1075029351,
+  "slug": "jumping-jack-a-passi-laterali",
+  "name": "Cardio Step Out Jacks",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1075029351.glb",
+    "bytes": 1402640,
+    "duration": 5.0333,
+    "sha256": "b27a234bf6754a9324101a79aa58b2e7721e8a94b5ea02dafdf387af81831525"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1075029351/1075029351.mp4",
+  "thumbnail": "Esercizi/1075029351/1075029351.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.034,
+  "bytes": 447617,
+  "sha256": "f64bc23650f474339d1da9269bcad5cc8f47b1b2df0e8ca663c594cf95066d59",
+  "metadata_file": "Esercizi/1075029351/metadata.json"
+}

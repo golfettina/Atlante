@@ -1,0 +1,58 @@
+{
+  "id": 230287198,
+  "slug": "swing-con-kettlebell-a-un-braccio",
+  "name": "Single-Arm Kettlebell Swing",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Lower Back",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/230287198.glb",
+    "bytes": 1399692,
+    "duration": 4.9,
+    "sha256": "3530416a6ee1eb6f7f21f61939c7c25465959a2c2aa5c634001694cb1865e402"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Lower Back",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/230287198/230287198.mp4",
+  "thumbnail": "Esercizi/230287198/230287198.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.9,
+  "bytes": 909743,
+  "sha256": "57db220370f3caaa11674aa6b8addf5b455cf0d1376ea7525baa4f7c56780207",
+  "metadata_file": "Esercizi/230287198/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 422006928,
+  "slug": "salti-a-forbice",
+  "name": "Scissor Jumps",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Cardiovascular system"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/422006928.glb",
+    "bytes": 1390452,
+    "duration": 5.0,
+    "sha256": "be5693117e422a7f7e1e7bda0a725a1d86701be5faa26156fefcb1333f4d5c5b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Cardiovascular system"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/422006928/422006928.mp4",
+  "thumbnail": "Esercizi/422006928/422006928.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 401622,
+  "sha256": "0f83080910b4fe9e5a5a418fdeef46a99702b44d095cdb1f8e4500411794445e",
+  "metadata_file": "Esercizi/422006928/metadata.json"
+}

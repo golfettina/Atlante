@@ -1,0 +1,54 @@
+{
+  "id": 51832587,
+  "slug": "ponte-per-glutei-con-marcia",
+  "name": "Marching Glute Bridge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/51832587.glb",
+    "bytes": 1381120,
+    "duration": 4.9333,
+    "sha256": "a1b0ba354fd9c19651b3c1b3e89c20bd18b5c6f72ba38d776d6e4e0c3b794ec3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/51832587/51832587.mp4",
+  "thumbnail": "Esercizi/51832587/51832587.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.934,
+  "bytes": 755440,
+  "sha256": "8bcf43238184bd5bcbd64160a6e4c1b8728c97a1cd159bb15a672be277e2b9de",
+  "metadata_file": "Esercizi/51832587/metadata.json"
+}

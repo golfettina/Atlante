@@ -1,0 +1,55 @@
+{
+  "id": 1020110919,
+  "slug": "piegamenti-pliometrici-tra-due-panche-con-sovraccarico",
+  "name": "Weighted drop push up",
+  "equipment": [
+    "Weight plates",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1020110919.glb",
+    "bytes": 1359344,
+    "duration": 5.0,
+    "sha256": "571a41ff584c9070301473789b1d37236adbb4d9048c28d291896e8d44cf9904"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Weight plates",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1020110919/1020110919.mp4",
+  "thumbnail": "Esercizi/1020110919/1020110919.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5,
+  "bytes": 670415,
+  "sha256": "8004b667bcd136b4aeca64879df777a702e45223e4fb58c5edc7768e8107a9dd",
+  "metadata_file": "Esercizi/1020110919/metadata.json"
+}

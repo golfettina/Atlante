@@ -1,0 +1,54 @@
+{
+  "id": 831122078,
+  "slug": "saltelli-a-gambe-divaricate",
+  "name": "Astride Jumps",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Cardiovascular system"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/831122078.glb",
+    "bytes": 1395240,
+    "duration": 5.0,
+    "sha256": "e294e4ebd1bd1e0f6caae4fdee7f742c10f122b2859f1061a7638440bf744e4c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Cardiovascular system"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/831122078/831122078.mp4",
+  "thumbnail": "Esercizi/831122078/831122078.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 481813,
+  "sha256": "a35ff3d68db9924077d87aed23b13076a491daf88d3e36518dc795c3d981c151",
+  "metadata_file": "Esercizi/831122078/metadata.json"
+}

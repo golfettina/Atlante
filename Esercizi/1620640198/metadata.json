@@ -1,0 +1,54 @@
+{
+  "id": 1620640198,
+  "slug": "l-sit-a-terra",
+  "name": "Floor L-Sit",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1620640198.glb",
+    "bytes": 1386356,
+    "duration": 4.8,
+    "sha256": "373b50a887157cf352ab612adb212a4795b6777f7ef89d1c8fbde63e1c4ade72"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1620640198/1620640198.mp4",
+  "thumbnail": "Esercizi/1620640198/1620640198.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.8,
+  "bytes": 201539,
+  "sha256": "bdee22aa32ef238b587ac9739824c1a5b16e5b572d6d7c19ea9f01efaadd740d",
+  "metadata_file": "Esercizi/1620640198/metadata.json"
+}

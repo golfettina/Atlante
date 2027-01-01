@@ -1,0 +1,56 @@
+{
+  "id": 156526241,
+  "slug": "passi-alternati-dello-sciatore",
+  "name": "Ski step",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Cardiovascular system"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/156526241.glb",
+    "bytes": 1396288,
+    "duration": 5.0,
+    "sha256": "975b53fd46e56c0214abd2cc64eae36360c0609b54207aebefa28338f03141d5"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Cardiovascular system"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Glutes",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/156526241/156526241.mp4",
+  "thumbnail": "Esercizi/156526241/156526241.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 639453,
+  "sha256": "782c7bcfa95f4da4f6868824ee319a0e1a17c75fdaa01ed1dad12432b73f2f58",
+  "metadata_file": "Esercizi/156526241/metadata.json"
+}

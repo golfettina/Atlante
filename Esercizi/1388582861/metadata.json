@@ -1,0 +1,54 @@
+{
+  "id": 1388582861,
+  "slug": "ribaltamento-dello-pneumatico",
+  "name": "Tire flip",
+  "equipment": [
+    "Tire"
+  ],
+  "equipment_taxonomy": [
+    "Tire"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1388582861.glb",
+    "bytes": 1467772,
+    "duration": 5.0,
+    "sha256": "29d7010a8bdbec681e1e11b96571f441605662a563bdafc6264de6e00ecf591a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Core"
+    ],
+    "equipment": [
+      "Tire"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1388582861/1388582861.mp4",
+  "thumbnail": "Esercizi/1388582861/1388582861.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 1547085,
+  "sha256": "a93c6bcbd1234079e08980bf862aa915bfbaca7f09ac71d2df1f6ddad72d5d78",
+  "metadata_file": "Esercizi/1388582861/metadata.json"
+}

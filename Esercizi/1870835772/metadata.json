@@ -1,0 +1,52 @@
+{
+  "id": 1870835772,
+  "slug": "alzata-da-inginocchiato-con-slancio-del-disco",
+  "name": "Weighted kneeling step with swing",
+  "equipment": [
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1870835772.glb",
+    "bytes": 1424820,
+    "duration": 5.0,
+    "sha256": "0a590cd5304dd088e486771a98bb3906a8e0d34db8f4974b31ac988adc0ffbef"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1870835772/1870835772.mp4",
+  "thumbnail": "Esercizi/1870835772/1870835772.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5,
+  "bytes": 818826,
+  "sha256": "5f934d43fe2a5abdee4e14f6948719655c874e63920270df2c64d5b6397058c3",
+  "metadata_file": "Esercizi/1870835772/metadata.json"
+}

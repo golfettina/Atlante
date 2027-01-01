@@ -1,0 +1,56 @@
+{
+  "id": 1571420861,
+  "slug": "front-squat-con-due-kettlebell-in-rack",
+  "name": "Kettlebell Front (Racked) Squat",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1571420861.glb",
+    "bytes": 1388428,
+    "duration": 4.8,
+    "sha256": "202e8203e0101c4dd3e31710ec62aeda18c363f3195d8b8e8575f80128046951"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1571420861/1571420861.mp4",
+  "thumbnail": "Esercizi/1571420861/1571420861.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.8,
+  "bytes": 833436,
+  "sha256": "84d94b7d577bf39584687cf9db5d1698579f129e21ea54de0bf8af7c70e8c910",
+  "metadata_file": "Esercizi/1571420861/metadata.json"
+}

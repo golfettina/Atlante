@@ -1,0 +1,54 @@
+{
+  "id": 2048408424,
+  "slug": "nuotatore-a-terra-con-sollevamenti-alternati",
+  "name": "Swimmer Kicks",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2048408424.glb",
+    "bytes": 1396768,
+    "duration": 5.0,
+    "sha256": "59cf475b97a6e532c4fe1c135d3aef9cf53a2ccf0ddc56b046aef42bce62663d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/2048408424/2048408424.mp4",
+  "thumbnail": "Esercizi/2048408424/2048408424.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5,
+  "bytes": 528421,
+  "sha256": "2e8058faf69fc52d4a57381c3729f4e7c493ab6c99c11abb988858d3c00b303c",
+  "metadata_file": "Esercizi/2048408424/metadata.json"
+}

@@ -1,0 +1,59 @@
+{
+  "id": 745346935,
+  "slug": "sospensione-a-braccia-piegate",
+  "name": "Flexed-Arm Hang (chin above the bar)",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Trapezius",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/745346935.glb",
+    "bytes": 1327908,
+    "duration": 5.0667,
+    "sha256": "e13ce24ba184ebb88252adc0de1f9750679a7e0c40ab82f464071474fc8167ee"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Trapezius",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/745346935/745346935.mp4",
+  "thumbnail": "Esercizi/745346935/745346935.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.067,
+  "bytes": 91466,
+  "sha256": "0c5856ec0e61a4ca024c302cc20611509450d16c7c3f6cb28b910fb7b95f60e7",
+  "metadata_file": "Esercizi/745346935/metadata.json"
+}

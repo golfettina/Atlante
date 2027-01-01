@@ -1,0 +1,54 @@
+{
+  "id": 1819200345,
+  "slug": "mezzi-piegamenti-delle-ginocchia-con-marcia",
+  "name": "Half Knee Bends",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Cardiovascular system"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1819200345.glb",
+    "bytes": 1394704,
+    "duration": 5.0,
+    "sha256": "eb7cefdf30d246a0454f9fb597e1e1073765fb1ad2bbf9f6593e9a0dfd2344b6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Cardiovascular system"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1819200345/1819200345.mp4",
+  "thumbnail": "Esercizi/1819200345/1819200345.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 427226,
+  "sha256": "17c33adad0f086c5facb6854052f516e7798028ddb1744dc42233ea9bfbddada",
+  "metadata_file": "Esercizi/1819200345/metadata.json"
+}

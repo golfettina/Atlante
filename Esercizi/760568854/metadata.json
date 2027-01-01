@@ -1,0 +1,54 @@
+{
+  "id": 760568854,
+  "slug": "plank-inverso-con-sollevamento-della-gamba",
+  "name": "Reverse plank with leg lift",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/760568854.glb",
+    "bytes": 1382940,
+    "duration": 5.0,
+    "sha256": "da10a62791d1e38140f955ed36f61d6f7061ecd842b0ff00e519d31acc9262d9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/760568854/760568854.mp4",
+  "thumbnail": "Esercizi/760568854/760568854.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 414791,
+  "sha256": "a30cba92a6501f6b0da932add583348a4538a514757a97889a0a9d861d212034",
+  "metadata_file": "Esercizi/760568854/metadata.json"
+}

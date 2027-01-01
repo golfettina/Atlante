@@ -1,0 +1,52 @@
+{
+  "id": 449885088,
+  "slug": "camminata-delle-mani-con-piegamento",
+  "name": "Inchworm with push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/449885088.glb",
+    "bytes": 1393164,
+    "duration": 5.0,
+    "sha256": "0561c5c9f012e512b7b20133367a0eca8e70c1f157723b3048a042f0623b825b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/449885088/449885088.mp4",
+  "thumbnail": "Esercizi/449885088/449885088.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5,
+  "bytes": 1272652,
+  "sha256": "7f33de5a53c7eb421783e1c9555361c4b170f8526daa98242c236d97dbd49ef2",
+  "metadata_file": "Esercizi/449885088/metadata.json"
+}

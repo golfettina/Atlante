@@ -1,0 +1,55 @@
+{
+  "id": 1927384358,
+  "slug": "rotazione-completa-alla-sbarra",
+  "name": "Swing 360",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Cardiovascular system"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1927384358.glb",
+    "bytes": 1299292,
+    "duration": 5.0,
+    "sha256": "69f499d21f3e3235ccf8456f577562259eccfdb129f3e60129622c014e59ead3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Cardiovascular system"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1927384358/1927384358.mp4",
+  "thumbnail": "Esercizi/1927384358/1927384358.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 534087,
+  "sha256": "8c042bfe216a47addb1ab120b2dd7211585e8b87d2a93016d1bf95951536422e",
+  "metadata_file": "Esercizi/1927384358/metadata.json"
+}
