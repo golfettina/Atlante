@@ -50743,8 +50743,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50765,7 +50765,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/1297299404/1297299404.mp4",
+      "thumbnail": "Esercizi/1297299404/1297299404.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 210402,
+      "sha256": "347f7db283d0264f579f27eed15df8e09262525ef13c8109403c026ff73da270",
+      "metadata_file": "Esercizi/1297299404/metadata.json"
     },
     {
       "id": 538439990,
@@ -50787,8 +50796,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50811,7 +50820,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/538439990/538439990.mp4",
+      "thumbnail": "Esercizi/538439990/538439990.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 154652,
+      "sha256": "d5ec3197c0ef2aba1531fec04d105510f9cfcc0c3f3f414d6ad5906ac0530d4e",
+      "metadata_file": "Esercizi/538439990/metadata.json"
     },
     {
       "id": 560577897,
@@ -50882,8 +50900,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50904,7 +50922,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/569396965/569396965.mp4",
+      "thumbnail": "Esercizi/569396965/569396965.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 279377,
+      "sha256": "4a75dca6ab40c4f5dea5605ae2679f456991025f6075f95991389e26b3842120",
+      "metadata_file": "Esercizi/569396965/metadata.json"
     },
     {
       "id": 2062678342,
@@ -50926,8 +50953,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50950,7 +50977,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/2062678342/2062678342.mp4",
+      "thumbnail": "Esercizi/2062678342/2062678342.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 329963,
+      "sha256": "668fa0c4d0cf200462e77dc35bd5f8e597eaa65c78d39d566b084cc59b902187",
+      "metadata_file": "Esercizi/2062678342/metadata.json"
     },
     {
       "id": 848887104,
@@ -50971,8 +51007,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -50994,7 +51030,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/848887104/848887104.mp4",
+      "thumbnail": "Esercizi/848887104/848887104.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 127500,
+      "sha256": "eb189c919ac3a269b0097ed4fc352cb8c085c88014a1686ec51d3a20ce36ce92",
+      "metadata_file": "Esercizi/848887104/metadata.json"
     },
     {
       "id": 482211202,
@@ -51013,8 +51058,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51035,7 +51080,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/482211202/482211202.mp4",
+      "thumbnail": "Esercizi/482211202/482211202.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 229702,
+      "sha256": "f8c3ccefa9d7945626565d281c974ba66b83721e1f9e7d4122a73c7eb895e57d",
+      "metadata_file": "Esercizi/482211202/metadata.json"
     },
     {
       "id": 1722047543,
@@ -51054,8 +51108,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51076,7 +51130,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/1722047543/1722047543.mp4",
+      "thumbnail": "Esercizi/1722047543/1722047543.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 147617,
+      "sha256": "4615464223d1c22e05059de7ba9935dc79374b33c6662f7d476bf446206c3110",
+      "metadata_file": "Esercizi/1722047543/metadata.json"
     },
     {
       "id": 150536683,
@@ -51096,8 +51159,8 @@
         "Chest"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51119,7 +51182,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/150536683/150536683.mp4",
+      "thumbnail": "Esercizi/150536683/150536683.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 282009,
+      "sha256": "2aa7d8eb12d8fef5526a84b4983989cfb33c1fd5d3a4022957779208587863ca",
+      "metadata_file": "Esercizi/150536683/metadata.json"
     },
     {
       "id": 647290714,
@@ -51139,8 +51211,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51162,7 +51234,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/647290714/647290714.mp4",
+      "thumbnail": "Esercizi/647290714/647290714.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 229096,
+      "sha256": "a9f7baf1b346da1c50b895117fc6980480e88350827670243eb8afd051a64d87",
+      "metadata_file": "Esercizi/647290714/metadata.json"
     },
     {
       "id": 1735058090,
@@ -51182,8 +51263,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51205,7 +51286,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/1735058090/1735058090.mp4",
+      "thumbnail": "Esercizi/1735058090/1735058090.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 126686,
+      "sha256": "44a3cabaab43d473f4189d10f29c0e4231fa69ce3c7e436e997a2455cadcdf2f",
+      "metadata_file": "Esercizi/1735058090/metadata.json"
     },
     {
       "id": 467873017,
@@ -51225,8 +51315,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51248,7 +51338,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/467873017/467873017.mp4",
+      "thumbnail": "Esercizi/467873017/467873017.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 569402,
+      "sha256": "7ab8002e6bc4e6e4605cc88e669e5351db8b5778bc75a70b021016c69a533859",
+      "metadata_file": "Esercizi/467873017/metadata.json"
     },
     {
       "id": 717185055,
@@ -51268,8 +51367,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51291,7 +51390,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/717185055/717185055.mp4",
+      "thumbnail": "Esercizi/717185055/717185055.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 466397,
+      "sha256": "f05e694b43bb31fdaff16d8ad023d642aab9b1137a3a3c37ddeb597fc9285758",
+      "metadata_file": "Esercizi/717185055/metadata.json"
     },
     {
       "id": 1801731674,
@@ -51311,8 +51419,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51334,7 +51442,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/1801731674/1801731674.mp4",
+      "thumbnail": "Esercizi/1801731674/1801731674.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 328566,
+      "sha256": "3f1911aa9d4baed69699f5cce84a8dac2e770eb0c98be1ef5f3d4742c0cf879b",
+      "metadata_file": "Esercizi/1801731674/metadata.json"
     },
     {
       "id": 476481600,
@@ -51354,8 +51471,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51377,7 +51494,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/476481600/476481600.mp4",
+      "thumbnail": "Esercizi/476481600/476481600.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 321187,
+      "sha256": "01488fbf3f64df8f199a078832d4df7a42be0f30bea31a930fb747d1b887a5cf",
+      "metadata_file": "Esercizi/476481600/metadata.json"
     },
     {
       "id": 643219918,
@@ -51397,8 +51523,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51420,7 +51546,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/643219918/643219918.mp4",
+      "thumbnail": "Esercizi/643219918/643219918.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 361809,
+      "sha256": "8e1d1cb2586659499eb3b74ac0dfdae61379befe506ce2acfea6313aa0ae8300",
+      "metadata_file": "Esercizi/643219918/metadata.json"
     },
     {
       "id": 588555693,
@@ -51440,8 +51575,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51463,7 +51598,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/588555693/588555693.mp4",
+      "thumbnail": "Esercizi/588555693/588555693.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 541578,
+      "sha256": "9204bd8b6a1d70f5c3e3f3c201e580406f15084372f215d157b11fdb60380419",
+      "metadata_file": "Esercizi/588555693/metadata.json"
     },
     {
       "id": 959291302,
@@ -51482,8 +51626,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51504,7 +51648,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/959291302/959291302.mp4",
+      "thumbnail": "Esercizi/959291302/959291302.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 223362,
+      "sha256": "0cc15939ad1898f2f8e65231237884f38412109b6874edfebf42b914a631838e",
+      "metadata_file": "Esercizi/959291302/metadata.json"
     },
     {
       "id": 286898792,
@@ -51524,8 +51677,8 @@
         "Hamstrings"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51547,7 +51700,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/286898792/286898792.mp4",
+      "thumbnail": "Esercizi/286898792/286898792.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 378580,
+      "sha256": "026db9cbc984f3d843b3d8c620bf1ad65eb5ad7f900103afeb1aad3886d778d0",
+      "metadata_file": "Esercizi/286898792/metadata.json"
     },
     {
       "id": 918527078,
@@ -51567,8 +51729,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51590,7 +51752,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/918527078/918527078.mp4",
+      "thumbnail": "Esercizi/918527078/918527078.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 448677,
+      "sha256": "7228a46e5f00365e1e6f264241537319693d91d1ec1d456b138b36540486b536",
+      "metadata_file": "Esercizi/918527078/metadata.json"
     },
     {
       "id": 181466598,
@@ -51610,8 +51781,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51633,7 +51804,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/181466598/181466598.mp4",
+      "thumbnail": "Esercizi/181466598/181466598.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 872877,
+      "sha256": "e6a21495c5deca2bbeaf714518934b3af3f4277b9a619ed178a8cf21c00c3227",
+      "metadata_file": "Esercizi/181466598/metadata.json"
     },
     {
       "id": 1874982572,
@@ -51653,8 +51833,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51676,7 +51856,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/1874982572/1874982572.mp4",
+      "thumbnail": "Esercizi/1874982572/1874982572.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3,
+      "bytes": 431198,
+      "sha256": "3c263ae2ad7ef95fb596f6953d9670140ca5a982236010cc8b6c483c17b62995",
+      "metadata_file": "Esercizi/1874982572/metadata.json"
     },
     {
       "id": 1822856485,
@@ -51696,8 +51885,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -51719,7 +51908,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/1822856485/1822856485.mp4",
+      "thumbnail": "Esercizi/1822856485/1822856485.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3,
+      "bytes": 433548,
+      "sha256": "0819483aed76e58e1cab836c62fe024bdc9d3cd1635ed2f2956eaf745d97a950",
+      "metadata_file": "Esercizi/1822856485/metadata.json"
     },
     {
       "id": 1417040337,
@@ -53361,8 +53559,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -53386,7 +53584,16 @@
         ]
       },
       "movement_type": "Hip hinge",
-      "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation."
+      "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+      "video": "Esercizi/122405837/122405837.mp4",
+      "thumbnail": "Esercizi/122405837/122405837.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3.534,
+      "bytes": 725475,
+      "sha256": "f42462f6fdd36fc8c7740e4402c2adf42401c5b39e37b66dc8d3de03f1350c5f",
+      "metadata_file": "Esercizi/122405837/metadata.json"
     },
     {
       "id": 242440511,
@@ -54444,8 +54651,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -54469,7 +54676,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/1292822107/1292822107.mp4",
+      "thumbnail": "Esercizi/1292822107/1292822107.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 3.334,
+      "bytes": 512678,
+      "sha256": "6e427a8d0c9b9ab78af73f78be2b679a310dff77b8b6d042e22ab5037261e5e2",
+      "metadata_file": "Esercizi/1292822107/metadata.json"
     },
     {
       "id": 609827954,
@@ -55523,8 +55739,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -55546,7 +55762,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/327932839/327932839.mp4",
+      "thumbnail": "Esercizi/327932839/327932839.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 3.4,
+      "bytes": 1069987,
+      "sha256": "b942e73b152ab9e856cf26638452f5e72bd2be7a4a098b085de55d315efb1964",
+      "metadata_file": "Esercizi/327932839/metadata.json"
     },
     {
       "id": 1559060850,
@@ -57072,5 +57297,5 @@
     }
   ],
   "provenance": "Project production registry; preliminary factual movement/equipment/muscle classification, not a verified video or a rights determination. See ATTRIBUTION.md.",
-  "media_count": 916
+  "media_count": 941
 }

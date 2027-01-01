@@ -1,0 +1,52 @@
+{
+  "id": 647290714,
+  "slug": "stretching-dinamico-dei-pettorali",
+  "name": "Dynamic Chest Stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/647290714.glb",
+    "bytes": 1374688,
+    "duration": 3.0,
+    "sha256": "466c33d6550faeff8268543daeb4046ff8df0255e8888b31b4989455b9d21835"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/647290714/647290714.mp4",
+  "thumbnail": "Esercizi/647290714/647290714.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 229096,
+  "sha256": "a9f7baf1b346da1c50b895117fc6980480e88350827670243eb8afd051a64d87",
+  "metadata_file": "Esercizi/647290714/metadata.json"
+}

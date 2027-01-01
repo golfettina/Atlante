@@ -1,0 +1,55 @@
+{
+  "id": 538439990,
+  "slug": "stretching-dei-tricipiti-sopra-la-testa-contro-il-muro",
+  "name": "Single-Arm Against Wall",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/538439990.glb",
+    "bytes": 1305596,
+    "duration": 3.0,
+    "sha256": "3f64025e2eeaf3eb9b6abc8896233912ecb0aff9484ca0ad995576826184abee"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/538439990/538439990.mp4",
+  "thumbnail": "Esercizi/538439990/538439990.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 154652,
+  "sha256": "d5ec3197c0ef2aba1531fec04d105510f9cfcc0c3f3f414d6ad5906ac0530d4e",
+  "metadata_file": "Esercizi/538439990/metadata.json"
+}

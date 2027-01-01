@@ -1,0 +1,53 @@
+{
+  "id": 848887104,
+  "slug": "stretching-del-polpaccio-in-spinta-contro-il-muro",
+  "name": "Calf push stretch with hands against wall",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/848887104.glb",
+    "bytes": 1298912,
+    "duration": 3.0,
+    "sha256": "292f3061c5f4a0ecee09610eb150e37e78f11ec9aa044fb9161f930607fe3292"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/848887104/848887104.mp4",
+  "thumbnail": "Esercizi/848887104/848887104.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 127500,
+  "sha256": "eb189c919ac3a269b0097ed4fc352cb8c085c88014a1686ec51d3a20ce36ce92",
+  "metadata_file": "Esercizi/848887104/metadata.json"
+}

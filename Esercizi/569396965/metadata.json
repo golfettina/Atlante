@@ -1,0 +1,50 @@
+{
+  "id": 569396965,
+  "slug": "stretching-del-piriforme-da-seduto",
+  "name": "Seated piriformis stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/569396965.glb",
+    "bytes": 1379436,
+    "duration": 3.0,
+    "sha256": "8b1f4ae3b13324b73de0d1de8ca19402399bb7791dfe9f5a0b6222f957e6f44a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/569396965/569396965.mp4",
+  "thumbnail": "Esercizi/569396965/569396965.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 279377,
+  "sha256": "4a75dca6ab40c4f5dea5605ae2679f456991025f6075f95991389e26b3842120",
+  "metadata_file": "Esercizi/569396965/metadata.json"
+}

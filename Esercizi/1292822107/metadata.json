@@ -1,0 +1,56 @@
+{
+  "id": 1292822107,
+  "slug": "plank-con-tocco-della-spalla",
+  "name": "Plank Shoulder Tap",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1292822107.glb",
+    "bytes": 1392248,
+    "duration": 3.3333,
+    "sha256": "e5bdbe53e1f1224f8bd551753ed6f03769b7c6e2c53ef76ff47eb0cf2251496a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Glutes",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1292822107/1292822107.mp4",
+  "thumbnail": "Esercizi/1292822107/1292822107.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 512678,
+  "sha256": "6e427a8d0c9b9ab78af73f78be2b679a310dff77b8b6d042e22ab5037261e5e2",
+  "metadata_file": "Esercizi/1292822107/metadata.json"
+}

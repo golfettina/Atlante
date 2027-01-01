@@ -1,0 +1,50 @@
+{
+  "id": 959291302,
+  "slug": "stretching-dei-tricipiti-da-seduto-su-fitball",
+  "name": "Exercise ball seated triceps stretch",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/959291302.glb",
+    "bytes": 1358332,
+    "duration": 3.0,
+    "sha256": "4ec34e8185e7de74e0343d1b24ede6a61bbcd3a6604f52722d4f95ca6a1513b3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/959291302/959291302.mp4",
+  "thumbnail": "Esercizi/959291302/959291302.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 223362,
+  "sha256": "0cc15939ad1898f2f8e65231237884f38412109b6874edfebf42b914a631838e",
+  "metadata_file": "Esercizi/959291302/metadata.json"
+}

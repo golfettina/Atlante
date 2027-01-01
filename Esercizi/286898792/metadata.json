@@ -1,0 +1,52 @@
+{
+  "id": 286898792,
+  "slug": "stretching-lombare-da-prono-su-fitball",
+  "name": "Exercise ball lower back stretch (pyramid)",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/286898792.glb",
+    "bytes": 1354360,
+    "duration": 3.0,
+    "sha256": "5481b3847c9ed4740aeab03b2cc7cc2fd4c58ce75e0d942e28f87a684c61a16e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/286898792/286898792.mp4",
+  "thumbnail": "Esercizi/286898792/286898792.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 378580,
+  "sha256": "026db9cbc984f3d843b3d8c620bf1ad65eb5ad7f900103afeb1aad3886d778d0",
+  "metadata_file": "Esercizi/286898792/metadata.json"
+}

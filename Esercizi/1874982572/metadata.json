@@ -1,0 +1,52 @@
+{
+  "id": 1874982572,
+  "slug": "stretching-dellanca-e-dei-dorsali-con-rullo",
+  "name": "Roller hip lat stretch",
+  "equipment": [
+    "Foam roller"
+  ],
+  "equipment_taxonomy": [
+    "Foam roller"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1874982572.glb",
+    "bytes": 1411484,
+    "duration": 3.0,
+    "sha256": "1d3016a19da0df507624f0a88dd643dde4c24c10b369cfaed52ac8a8bf7d8fdf"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Foam roller"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1874982572/1874982572.mp4",
+  "thumbnail": "Esercizi/1874982572/1874982572.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 431198,
+  "sha256": "3c263ae2ad7ef95fb596f6953d9670140ca5a982236010cc8b6c483c17b62995",
+  "metadata_file": "Esercizi/1874982572/metadata.json"
+}

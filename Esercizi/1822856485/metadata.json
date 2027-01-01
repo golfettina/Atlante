@@ -1,0 +1,52 @@
+{
+  "id": 1822856485,
+  "slug": "stretching-laterale-dei-dorsali-con-rullo",
+  "name": "Roller side lat stretch",
+  "equipment": [
+    "Foam roller"
+  ],
+  "equipment_taxonomy": [
+    "Foam roller"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1822856485.glb",
+    "bytes": 1403536,
+    "duration": 3.0,
+    "sha256": "de9288902f26ad26c4b508244d56e7c7366aac8a3e93060e89f42d82f53ad705"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Foam roller"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1822856485/1822856485.mp4",
+  "thumbnail": "Esercizi/1822856485/1822856485.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 433548,
+  "sha256": "0819483aed76e58e1cab836c62fe024bdc9d3cd1635ed2f2956eaf745d97a950",
+  "metadata_file": "Esercizi/1822856485/metadata.json"
+}

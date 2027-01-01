@@ -1,0 +1,56 @@
+{
+  "id": 122405837,
+  "slug": "swing-con-kettlebell-e-passaggio-di-mano",
+  "name": "Hand-to-Hand Kettlebell Swing",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Forearms",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/122405837.glb",
+    "bytes": 1386160,
+    "duration": 3.5333,
+    "sha256": "d5e6513bf60488eec6c199af75d6701b3c218e76bdd60d6dfb4a49fa4ca6f94d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Forearms",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/122405837/122405837.mp4",
+  "thumbnail": "Esercizi/122405837/122405837.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.534,
+  "bytes": 725475,
+  "sha256": "f42462f6fdd36fc8c7740e4402c2adf42401c5b39e37b66dc8d3de03f1350c5f",
+  "metadata_file": "Esercizi/122405837/metadata.json"
+}

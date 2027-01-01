@@ -1,0 +1,55 @@
+{
+  "id": 2062678342,
+  "slug": "stretching-del-polpaccio-con-piede-sulla-panca",
+  "name": "Standing calves calf stretch",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2062678342.glb",
+    "bytes": 1329812,
+    "duration": 3.0,
+    "sha256": "c542d08c44c4c80a553bed9162ca8dccbbc1bf5ab71b6c806fc3550136427134"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/2062678342/2062678342.mp4",
+  "thumbnail": "Esercizi/2062678342/2062678342.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 329963,
+  "sha256": "668fa0c4d0cf200462e77dc35bd5f8e597eaa65c78d39d566b084cc59b902187",
+  "metadata_file": "Esercizi/2062678342/metadata.json"
+}

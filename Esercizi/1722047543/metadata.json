@@ -1,0 +1,50 @@
+{
+  "id": 1722047543,
+  "slug": "stretching-della-parte-alta-della-schiena",
+  "name": "Upper back stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1722047543.glb",
+    "bytes": 1378740,
+    "duration": 3.0,
+    "sha256": "12da0f56c5bcc74ed25cc145e54d8817314b5df0c5055f76fbd18d19d136ce91"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1722047543/1722047543.mp4",
+  "thumbnail": "Esercizi/1722047543/1722047543.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 147617,
+  "sha256": "4615464223d1c22e05059de7ba9935dc79374b33c6662f7d476bf446206c3110",
+  "metadata_file": "Esercizi/1722047543/metadata.json"
+}

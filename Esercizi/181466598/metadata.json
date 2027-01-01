@@ -1,0 +1,52 @@
+{
+  "id": 181466598,
+  "slug": "stretching-della-schiena-con-ruote",
+  "name": "Roller back stretch",
+  "equipment": [
+    "Foam roller"
+  ],
+  "equipment_taxonomy": [
+    "Foam roller"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/181466598.glb",
+    "bytes": 1413672,
+    "duration": 3.0,
+    "sha256": "beb05b2890aaecd25e7df7317fb55b550eee14275370857efdcc4dca5745494f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Foam roller"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/181466598/181466598.mp4",
+  "thumbnail": "Esercizi/181466598/181466598.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 872877,
+  "sha256": "e6a21495c5deca2bbeaf714518934b3af3f4277b9a619ed178a8cf21c00c3227",
+  "metadata_file": "Esercizi/181466598/metadata.json"
+}

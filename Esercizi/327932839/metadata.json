@@ -1,0 +1,52 @@
+{
+  "id": 327932839,
+  "slug": "mountain-climber-con-slider",
+  "name": "Slider Mountain Climber",
+  "equipment": [
+    "Slider"
+  ],
+  "equipment_taxonomy": [
+    "Slider"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/327932839.glb",
+    "bytes": 1399560,
+    "duration": 3.4,
+    "sha256": "45251cf545d09a0ea7501a1c5ff32aef0468ea065e1fbe38d1d45b8e13041919"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Slider"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/327932839/327932839.mp4",
+  "thumbnail": "Esercizi/327932839/327932839.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.4,
+  "bytes": 1069987,
+  "sha256": "b942e73b152ab9e856cf26638452f5e72bd2be7a4a098b085de55d315efb1964",
+  "metadata_file": "Esercizi/327932839/metadata.json"
+}

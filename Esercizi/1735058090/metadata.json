@@ -1,0 +1,52 @@
+{
+  "id": 1735058090,
+  "slug": "stretching-lombare-da-seduto",
+  "name": "Seated lower back stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1735058090.glb",
+    "bytes": 1356204,
+    "duration": 3.0,
+    "sha256": "93a5e730c922113426de0359947e0d2e5782b0f70b1c866e92ea9df13f0daf54"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1735058090/1735058090.mp4",
+  "thumbnail": "Esercizi/1735058090/1735058090.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 126686,
+  "sha256": "44a3cabaab43d473f4189d10f29c0e4231fa69ce3c7e436e997a2455cadcdf2f",
+  "metadata_file": "Esercizi/1735058090/metadata.json"
+}

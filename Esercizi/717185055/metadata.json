@@ -1,0 +1,52 @@
+{
+  "id": 717185055,
+  "slug": "sollevamento-alternato-delle-braccia-su-fitball",
+  "name": "Exercise ball alternating arm ups",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/717185055.glb",
+    "bytes": 1355196,
+    "duration": 3.0,
+    "sha256": "207895acdac926ab50b24f0a03c00a19a8882d704e84457e11bffdfabcd58ed2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/717185055/717185055.mp4",
+  "thumbnail": "Esercizi/717185055/717185055.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 466397,
+  "sha256": "f05e694b43bb31fdaff16d8ad023d642aab9b1137a3a3c37ddeb597fc9285758",
+  "metadata_file": "Esercizi/717185055/metadata.json"
+}

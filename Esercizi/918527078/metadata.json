@@ -1,0 +1,52 @@
+{
+  "id": 918527078,
+  "slug": "scorrimenti-sullanca-con-rullo",
+  "name": "Roller hip stretch",
+  "equipment": [
+    "Foam roller"
+  ],
+  "equipment_taxonomy": [
+    "Foam roller"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/918527078.glb",
+    "bytes": 1415776,
+    "duration": 3.0,
+    "sha256": "bf5e7a2e2bf3a7b63512b26964d0bcc7c4a7ffb9e2bf190a2c9e923c11be0dac"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Foam roller"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/918527078/918527078.mp4",
+  "thumbnail": "Esercizi/918527078/918527078.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 448677,
+  "sha256": "7228a46e5f00365e1e6f264241537319693d91d1ec1d456b138b36540486b536",
+  "metadata_file": "Esercizi/918527078/metadata.json"
+}

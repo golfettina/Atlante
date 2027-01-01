@@ -1,0 +1,52 @@
+{
+  "id": 588555693,
+  "slug": "stretching-dei-pettorali-con-fitball",
+  "name": "Chest stretch with exercise ball",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/588555693.glb",
+    "bytes": 1356324,
+    "duration": 3.0,
+    "sha256": "0a20200e8a007228a1c04ba4b3cce4945a5a50f2b64c5eff0e7b18231a07a237"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/588555693/588555693.mp4",
+  "thumbnail": "Esercizi/588555693/588555693.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 541578,
+  "sha256": "9204bd8b6a1d70f5c3e3f3c201e580406f15084372f215d157b11fdb60380419",
+  "metadata_file": "Esercizi/588555693/metadata.json"
+}

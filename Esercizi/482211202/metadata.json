@@ -1,0 +1,50 @@
+{
+  "id": 482211202,
+  "slug": "stretching-del-tricipite-con-braccio-davanti-al-petto",
+  "name": "Triceps stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/482211202.glb",
+    "bytes": 1378228,
+    "duration": 3.0,
+    "sha256": "261298c9a24a8b3258e580d41693b2cc8a8d3638e3f9388fd0546b445a57f768"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/482211202/482211202.mp4",
+  "thumbnail": "Esercizi/482211202/482211202.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 229702,
+  "sha256": "f8c3ccefa9d7945626565d281c974ba66b83721e1f9e7d4122a73c7eb895e57d",
+  "metadata_file": "Esercizi/482211202/metadata.json"
+}

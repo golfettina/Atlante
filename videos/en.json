@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "en",
-  "count": 938,
+  "count": 963,
   "reviewed_count": 22,
-  "preliminary_count": 916,
+  "preliminary_count": 941,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -412,6 +412,21 @@
       "fps": 30,
       "sha256": "971da1c48fba74255f33a601c6ab27c03800398f33b3915867034ee4f187d553",
       "bytes": 98357
+    },
+    {
+      "id": 150536683,
+      "slug": "stretching-di-dorso-e-pettorali-in-appoggio",
+      "name": "Back pec stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/150536683/150536683.mp4",
+      "thumbnail": "../Esercizi/150536683/150536683.jpg",
+      "metadata_file": "../Esercizi/150536683/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "2aa7d8eb12d8fef5526a84b4983989cfb33c1fd5d3a4022957779208587863ca",
+      "bytes": 282009
     },
     {
       "id": 1217390201,
@@ -3894,6 +3909,21 @@
       "bytes": 382633
     },
     {
+      "id": 848887104,
+      "slug": "stretching-del-polpaccio-in-spinta-contro-il-muro",
+      "name": "Calf push stretch with hands against wall",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/848887104/848887104.mp4",
+      "thumbnail": "../Esercizi/848887104/848887104.jpg",
+      "metadata_file": "../Esercizi/848887104/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "eb189c919ac3a269b0097ed4fc352cb8c085c88014a1686ec51d3a20ce36ce92",
+      "bytes": 127500
+    },
+    {
       "id": 1316760993,
       "slug": "stretching-dei-polpacci-con-appoggio-al-muro",
       "name": "Calf stretch with hands against wall",
@@ -3952,6 +3982,21 @@
       "fps": 30.0,
       "sha256": "011fc3e58157097ba744cbd40636645d78a25deec019f6316b88dc70a63999bb",
       "bytes": 805118
+    },
+    {
+      "id": 588555693,
+      "slug": "stretching-dei-pettorali-con-fitball",
+      "name": "Chest stretch with exercise ball",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/588555693/588555693.mp4",
+      "thumbnail": "../Esercizi/588555693/588555693.jpg",
+      "metadata_file": "../Esercizi/588555693/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "9204bd8b6a1d70f5c3e3f3c201e580406f15084372f215d157b11fdb60380419",
+      "bytes": 541578
     },
     {
       "id": 2049176311,
@@ -6114,6 +6159,21 @@
       "bytes": 573640
     },
     {
+      "id": 647290714,
+      "slug": "stretching-dinamico-dei-pettorali",
+      "name": "Dynamic Chest Stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/647290714/647290714.mp4",
+      "thumbnail": "../Esercizi/647290714/647290714.jpg",
+      "metadata_file": "../Esercizi/647290714/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "a9f7baf1b346da1c50b895117fc6980480e88350827670243eb8afd051a64d87",
+      "bytes": 229096
+    },
+    {
       "id": 1559846235,
       "slug": "calf-raise-su-rialzo-con-discesa-eccentrica-a-una-gamba",
       "name": "Eccentric Calf Lowers",
@@ -6189,6 +6249,21 @@
       "bytes": 367450
     },
     {
+      "id": 717185055,
+      "slug": "sollevamento-alternato-delle-braccia-su-fitball",
+      "name": "Exercise ball alternating arm ups",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/717185055/717185055.mp4",
+      "thumbnail": "../Esercizi/717185055/717185055.jpg",
+      "metadata_file": "../Esercizi/717185055/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "f05e694b43bb31fdaff16d8ad023d642aab9b1137a3a3c37ddeb597fc9285758",
+      "bytes": 466397
+    },
+    {
       "id": 679363005,
       "slug": "dip-su-fitball",
       "name": "Exercise ball dip",
@@ -6217,6 +6292,51 @@
       "fps": 30.0,
       "sha256": "323c0aaa2da1ee55cb6ab5519cdb736259f01266dc283058b07e1830932f5d07",
       "bytes": 296533
+    },
+    {
+      "id": 1801731674,
+      "slug": "stretching-dei-dorsali-in-appoggio-su-fitball",
+      "name": "Exercise ball lat stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1801731674/1801731674.mp4",
+      "thumbnail": "../Esercizi/1801731674/1801731674.jpg",
+      "metadata_file": "../Esercizi/1801731674/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "3f1911aa9d4baed69699f5cce84a8dac2e770eb0c98be1ef5f3d4742c0cf879b",
+      "bytes": 328566
+    },
+    {
+      "id": 286898792,
+      "slug": "stretching-lombare-da-prono-su-fitball",
+      "name": "Exercise ball lower back stretch (pyramid)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/286898792/286898792.mp4",
+      "thumbnail": "../Esercizi/286898792/286898792.jpg",
+      "metadata_file": "../Esercizi/286898792/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "026db9cbc984f3d843b3d8c620bf1ad65eb5ad7f900103afeb1aad3886d778d0",
+      "bytes": 378580
+    },
+    {
+      "id": 476481600,
+      "slug": "stretching-dei-dorsali-sul-fianco-su-fitball",
+      "name": "Exercise ball lying side lat stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/476481600/476481600.mp4",
+      "thumbnail": "../Esercizi/476481600/476481600.jpg",
+      "metadata_file": "../Esercizi/476481600/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "01488fbf3f64df8f199a078832d4df7a42be0f30bea31a930fb747d1b887a5cf",
+      "bytes": 321187
     },
     {
       "id": 1227966062,
@@ -6277,6 +6397,36 @@
       "fps": 30,
       "sha256": "f83a37827deeaf59388ca19b33ee05f3597065f31e3f703a70a3a587194261ac",
       "bytes": 290865
+    },
+    {
+      "id": 643219918,
+      "slug": "stretching-dei-femorali-da-seduto-su-fitball",
+      "name": "Exercise ball seated hamstring stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/643219918/643219918.mp4",
+      "thumbnail": "../Esercizi/643219918/643219918.jpg",
+      "metadata_file": "../Esercizi/643219918/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "8e1d1cb2586659499eb3b74ac0dfdae61379befe506ce2acfea6313aa0ae8300",
+      "bytes": 361809
+    },
+    {
+      "id": 959291302,
+      "slug": "stretching-dei-tricipiti-da-seduto-su-fitball",
+      "name": "Exercise ball seated triceps stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/959291302/959291302.mp4",
+      "thumbnail": "../Esercizi/959291302/959291302.jpg",
+      "metadata_file": "../Esercizi/959291302/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "0cc15939ad1898f2f8e65231237884f38412109b6874edfebf42b914a631838e",
+      "bytes": 223362
     },
     {
       "id": 944302409,
@@ -6877,6 +7027,21 @@
       "fps": 30,
       "sha256": "6065b999b7aa15c88d76290cecf629037217d8c3871595484c43550e7774d20d",
       "bytes": 327894
+    },
+    {
+      "id": 122405837,
+      "slug": "swing-con-kettlebell-e-passaggio-di-mano",
+      "name": "Hand-to-Hand Kettlebell Swing",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/122405837/122405837.mp4",
+      "thumbnail": "../Esercizi/122405837/122405837.jpg",
+      "metadata_file": "../Esercizi/122405837/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3.534,
+      "fps": 30,
+      "sha256": "f42462f6fdd36fc8c7740e4402c2adf42401c5b39e37b66dc8d3de03f1350c5f",
+      "bytes": 725475
     },
     {
       "id": 1412342650,
@@ -9369,6 +9534,21 @@
       "bytes": 410567
     },
     {
+      "id": 1297299404,
+      "slug": "stretching-dei-tricipiti-sopra-la-testa",
+      "name": "Overhead triceps stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1297299404/1297299404.mp4",
+      "thumbnail": "../Esercizi/1297299404/1297299404.jpg",
+      "metadata_file": "../Esercizi/1297299404/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "347f7db283d0264f579f27eed15df8e09262525ef13c8109403c026ff73da270",
+      "bytes": 210402
+    },
+    {
       "id": 132289907,
       "slug": "pallof-press-con-elastico",
       "name": "Pallof Press",
@@ -9517,6 +9697,21 @@
       "fps": 29.512,
       "sha256": "bc7d6732939c90eb1b7bd0419c5b6d898f853c640cf9c1f7075aa783a56029a5",
       "bytes": 411795
+    },
+    {
+      "id": 1292822107,
+      "slug": "plank-con-tocco-della-spalla",
+      "name": "Plank Shoulder Tap",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1292822107/1292822107.mp4",
+      "thumbnail": "../Esercizi/1292822107/1292822107.jpg",
+      "metadata_file": "../Esercizi/1292822107/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3.334,
+      "fps": 30,
+      "sha256": "6e427a8d0c9b9ab78af73f78be2b679a310dff77b8b6d042e22ab5037261e5e2",
+      "bytes": 512678
     },
     {
       "id": 225773707,
@@ -10119,6 +10314,51 @@
       "bytes": 373465
     },
     {
+      "id": 181466598,
+      "slug": "stretching-della-schiena-con-ruote",
+      "name": "Roller back stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/181466598/181466598.mp4",
+      "thumbnail": "../Esercizi/181466598/181466598.jpg",
+      "metadata_file": "../Esercizi/181466598/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "e6a21495c5deca2bbeaf714518934b3af3f4277b9a619ed178a8cf21c00c3227",
+      "bytes": 872877
+    },
+    {
+      "id": 1874982572,
+      "slug": "stretching-dellanca-e-dei-dorsali-con-rullo",
+      "name": "Roller hip lat stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1874982572/1874982572.mp4",
+      "thumbnail": "../Esercizi/1874982572/1874982572.jpg",
+      "metadata_file": "../Esercizi/1874982572/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "3c263ae2ad7ef95fb596f6953d9670140ca5a982236010cc8b6c483c17b62995",
+      "bytes": 431198
+    },
+    {
+      "id": 918527078,
+      "slug": "scorrimenti-sullanca-con-rullo",
+      "name": "Roller hip stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/918527078/918527078.mp4",
+      "thumbnail": "../Esercizi/918527078/918527078.jpg",
+      "metadata_file": "../Esercizi/918527078/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "7228a46e5f00365e1e6f264241537319693d91d1ec1d456b138b36540486b536",
+      "bytes": 448677
+    },
+    {
       "id": 1667903115,
       "slug": "sollevamenti-del-bacino-da-seduto-con-una-gamba-su-rullo",
       "name": "Roller Seated Single Leg Shoulder Flexor Depressor Retractor",
@@ -10132,6 +10372,21 @@
       "fps": 30.0,
       "sha256": "a0008138b786be56d241ffb7c881e12ea8ffdf576c42e7e9c743810ed3dcae76",
       "bytes": 490762
+    },
+    {
+      "id": 1822856485,
+      "slug": "stretching-laterale-dei-dorsali-con-rullo",
+      "name": "Roller side lat stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1822856485/1822856485.mp4",
+      "thumbnail": "../Esercizi/1822856485/1822856485.jpg",
+      "metadata_file": "../Esercizi/1822856485/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "0819483aed76e58e1cab836c62fe024bdc9d3cd1635ed2f2956eaf745d97a950",
+      "bytes": 433548
     },
     {
       "id": 488814823,
@@ -10494,6 +10749,21 @@
       "bytes": 306406
     },
     {
+      "id": 1735058090,
+      "slug": "stretching-lombare-da-seduto",
+      "name": "Seated lower back stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1735058090/1735058090.mp4",
+      "thumbnail": "../Esercizi/1735058090/1735058090.jpg",
+      "metadata_file": "../Esercizi/1735058090/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "44a3cabaab43d473f4189d10f29c0e4231fa69ce3c7e436e997a2455cadcdf2f",
+      "bytes": 126686
+    },
+    {
       "id": 992783437,
       "slug": "alzate-laterali-alla-macchina-da-seduti-con-appoggi-ai-gomiti",
       "name": "Seated machine lateral raise with elbow pads",
@@ -10537,6 +10807,21 @@
       "fps": 30,
       "sha256": "6c39e1cc375075de27b7fe4952df1ffa19d6659252e8a7c7b024ae1b00c7caed",
       "bytes": 284660
+    },
+    {
+      "id": 569396965,
+      "slug": "stretching-del-piriforme-da-seduto",
+      "name": "Seated piriformis stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/569396965/569396965.mp4",
+      "thumbnail": "../Esercizi/569396965/569396965.jpg",
+      "metadata_file": "../Esercizi/569396965/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "4a75dca6ab40c4f5dea5605ae2679f456991025f6075f95991389e26b3842120",
+      "bytes": 279377
     },
     {
       "id": 951928394,
@@ -10794,6 +11079,21 @@
       "bytes": 559111
     },
     {
+      "id": 467873017,
+      "slug": "stretching-sul-fianco-a-terra",
+      "name": "Side-Lying Floor Stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/467873017/467873017.mp4",
+      "thumbnail": "../Esercizi/467873017/467873017.jpg",
+      "metadata_file": "../Esercizi/467873017/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "7ab8002e6bc4e6e4605cc88e669e5351db8b5778bc75a70b021016c69a533859",
+      "bytes": 569402
+    },
+    {
       "id": 745170531,
       "slug": "adduzioni-dellanca-sul-fianco",
       "name": "Side-Lying Hip Adduction",
@@ -10867,6 +11167,21 @@
       "fps": 30,
       "sha256": "1d7e455fd9ff80da9d89db2bf9d76bb6f33007f335137d01f1ba7348c6f81ad5",
       "bytes": 358898
+    },
+    {
+      "id": 538439990,
+      "slug": "stretching-dei-tricipiti-sopra-la-testa-contro-il-muro",
+      "name": "Single-Arm Against Wall",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/538439990/538439990.mp4",
+      "thumbnail": "../Esercizi/538439990/538439990.jpg",
+      "metadata_file": "../Esercizi/538439990/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "d5ec3197c0ef2aba1531fec04d105510f9cfcc0c3f3f414d6ad5906ac0530d4e",
+      "bytes": 154652
     },
     {
       "id": 1452006886,
@@ -11392,6 +11707,21 @@
       "fps": 29,
       "sha256": "528e8d8de3506d64a4c137d67b80a32f36c678e7ee4d9dc9c0b22e1f4612863b",
       "bytes": 491409
+    },
+    {
+      "id": 327932839,
+      "slug": "mountain-climber-con-slider",
+      "name": "Slider Mountain Climber",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/327932839/327932839.mp4",
+      "thumbnail": "../Esercizi/327932839/327932839.jpg",
+      "metadata_file": "../Esercizi/327932839/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3.4,
+      "fps": 30.0,
+      "sha256": "b942e73b152ab9e856cf26638452f5e72bd2be7a4a098b085de55d315efb1964",
+      "bytes": 1069987
     },
     {
       "id": 1255178486,
@@ -12112,6 +12442,21 @@
       "fps": 30.0,
       "sha256": "c12bded40baad98aa69f708fbb8a0534113ff995259a8d5fc7183469abb2d90b",
       "bytes": 154603
+    },
+    {
+      "id": 2062678342,
+      "slug": "stretching-del-polpaccio-con-piede-sulla-panca",
+      "name": "Standing calves calf stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2062678342/2062678342.mp4",
+      "thumbnail": "../Esercizi/2062678342/2062678342.jpg",
+      "metadata_file": "../Esercizi/2062678342/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30.0,
+      "sha256": "668fa0c4d0cf200462e77dc35bd5f8e597eaa65c78d39d566b084cc59b902187",
+      "bytes": 329963
     },
     {
       "id": 1154858304,
@@ -13524,6 +13869,21 @@
       "bytes": 189402
     },
     {
+      "id": 482211202,
+      "slug": "stretching-del-tricipite-con-braccio-davanti-al-petto",
+      "name": "Triceps stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/482211202/482211202.mp4",
+      "thumbnail": "../Esercizi/482211202/482211202.jpg",
+      "metadata_file": "../Esercizi/482211202/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "f8c3ccefa9d7945626565d281c974ba66b83721e1f9e7d4122a73c7eb895e57d",
+      "bytes": 229702
+    },
+    {
       "id": 1840595051,
       "slug": "salti-con-ginocchia-al-petto",
       "name": "Tuck Jumps",
@@ -13612,6 +13972,21 @@
       "fps": 30,
       "sha256": "07476a75d1c814d1bd509ca7f1a4062f957065e8cc76bf3a4be8cf37ab8c8770",
       "bytes": 1220362
+    },
+    {
+      "id": 1722047543,
+      "slug": "stretching-della-parte-alta-della-schiena",
+      "name": "Upper back stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1722047543/1722047543.mp4",
+      "thumbnail": "../Esercizi/1722047543/1722047543.jpg",
+      "metadata_file": "../Esercizi/1722047543/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 3,
+      "fps": 30,
+      "sha256": "4615464223d1c22e05059de7ba9935dc79374b33c6662f7d476bf446206c3110",
+      "bytes": 147617
     },
     {
       "id": 1747268721,

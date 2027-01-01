@@ -1,0 +1,52 @@
+{
+  "id": 1801731674,
+  "slug": "stretching-dei-dorsali-in-appoggio-su-fitball",
+  "name": "Exercise ball lat stretch",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1801731674.glb",
+    "bytes": 1356868,
+    "duration": 3.0,
+    "sha256": "438bde34c99ca55292e358ef6cdcda23e822fad357f67a2da1e061fcae04bf50"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/1801731674/1801731674.mp4",
+  "thumbnail": "Esercizi/1801731674/1801731674.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 328566,
+  "sha256": "3f1911aa9d4baed69699f5cce84a8dac2e770eb0c98be1ef5f3d4742c0cf879b",
+  "metadata_file": "Esercizi/1801731674/metadata.json"
+}

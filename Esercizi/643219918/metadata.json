@@ -1,0 +1,52 @@
+{
+  "id": 643219918,
+  "slug": "stretching-dei-femorali-da-seduto-su-fitball",
+  "name": "Exercise ball seated hamstring stretch",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/643219918.glb",
+    "bytes": 1361132,
+    "duration": 3.0,
+    "sha256": "f94eb475894fc8afc9b4e836b2cf4e8295f8c84725a09e3d3ed3103c9ff3c48c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/643219918/643219918.mp4",
+  "thumbnail": "Esercizi/643219918/643219918.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 361809,
+  "sha256": "8e1d1cb2586659499eb3b74ac0dfdae61379befe506ce2acfea6313aa0ae8300",
+  "metadata_file": "Esercizi/643219918/metadata.json"
+}

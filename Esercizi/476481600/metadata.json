@@ -1,0 +1,52 @@
+{
+  "id": 476481600,
+  "slug": "stretching-dei-dorsali-sul-fianco-su-fitball",
+  "name": "Exercise ball lying side lat stretch",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/476481600.glb",
+    "bytes": 1356288,
+    "duration": 3.0,
+    "sha256": "d873b689f2ad979359e0c9be31884fbec700a734b821f2aa9df425d6f8da28d4"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/476481600/476481600.mp4",
+  "thumbnail": "Esercizi/476481600/476481600.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 321187,
+  "sha256": "01488fbf3f64df8f199a078832d4df7a42be0f30bea31a930fb747d1b887a5cf",
+  "metadata_file": "Esercizi/476481600/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 467873017,
+  "slug": "stretching-sul-fianco-a-terra",
+  "name": "Side-Lying Floor Stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/467873017.glb",
+    "bytes": 1387148,
+    "duration": 3.0,
+    "sha256": "d2ff80eb3a9847d3910a5d817cb36a322fd4199d44246fc0575a1c2edbc84db9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/467873017/467873017.mp4",
+  "thumbnail": "Esercizi/467873017/467873017.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 569402,
+  "sha256": "7ab8002e6bc4e6e4605cc88e669e5351db8b5778bc75a70b021016c69a533859",
+  "metadata_file": "Esercizi/467873017/metadata.json"
+}

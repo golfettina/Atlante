@@ -1,0 +1,52 @@
+{
+  "id": 150536683,
+  "slug": "stretching-di-dorso-e-pettorali-in-appoggio",
+  "name": "Back pec stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/150536683.glb",
+    "bytes": 1356944,
+    "duration": 3.0,
+    "sha256": "9b1601275151762ac4c9c7d59f45d0d075a2ecfd54fd4e8be3bf79c0efed01a3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/150536683/150536683.mp4",
+  "thumbnail": "Esercizi/150536683/150536683.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 282009,
+  "sha256": "2aa7d8eb12d8fef5526a84b4983989cfb33c1fd5d3a4022957779208587863ca",
+  "metadata_file": "Esercizi/150536683/metadata.json"
+}
