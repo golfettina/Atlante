@@ -20,7 +20,7 @@
 .atlante-3d-hint{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);white-space:nowrap;max-width:95%;padding:6px 12px;background:#ffffffd9;border:1px solid #cfd7ce;border-radius:999px;color:#33403a;font-size:12px;pointer-events:none}
 .atlante-3d-controls{display:flex;align-items:center;gap:12px;padding:14px 20px;flex-wrap:wrap}
 .atlante-3d-controls button,.atlante-3d-controls select{flex:none;min-height:42px;width:auto;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
-.atlante-3d-controls .atlante-3d-play{background:var(--ink);border-color:var(--ink);color:#fff}
+.atlante-3d-controls .atlante-3d-play{display:grid;place-items:center;min-height:44px;width:44px;height:44px;padding:0;background:var(--ink);border-color:var(--ink);color:#fff}.atlante-3d-play svg{display:block;width:24px;height:24px}.atlante-3d-time input{flex:1;min-width:0;touch-action:pan-y}
 .atlante-3d-controls :disabled{opacity:.45;cursor:default}
 .atlante-3d-time{display:flex;align-items:center;gap:10px;flex:1;min-width:120px}
 .atlante-3d-time input{min-height:36px;border:0;padding:0;accent-color:var(--accent);cursor:pointer}

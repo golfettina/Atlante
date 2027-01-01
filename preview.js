@@ -47,11 +47,11 @@
    const filtered=data?data.exercises.filter(x=>match(primary,x.primary_muscles)&&match(secondary,x.secondary_muscles)&&match(equipment,x.equipment_taxonomy)&&norm([x.name,x.description,x.movement_type,...x.localized.primary_muscles,...x.localized.secondary_muscles,...x.localized.equipment,...x.primary_muscles,...x.secondary_muscles,...x.equipment_taxonomy].join(' ')).includes(norm(q))):[];
    const n=availableCards.filter(c=>!c.hidden).length;
    const pendingCount=filtered.length;
-   const shown=mode==='available'?n:mode==='preview'?pendingCount:n+pendingCount;
+   const shown=mode==='available'?n:n+pendingCount;
    const activeFilters=[q,primary,secondary,equipment].filter(Boolean).length;
    byId('count').textContent=plural(shown);
-   syncTabs({'all-count':n+pendingCount,'available-count':n,'preview-count':pendingCount});
-   byId('cards').hidden=mode==='preview'||n===0;
+   syncTabs({'all-count':n+pendingCount,'available-count':n});
+   byId('cards').hidden=n===0;
    byId('available-heading').hidden=!(mode==='all'&&n>0&&pendingCount>0);
    section.hidden=mode==='available'||pendingCount===0;
    byId('filter-feedback').hidden=!activeFilters||shown===0;
@@ -66,7 +66,7 @@
  }
  for(const button of tabs)button.addEventListener('click',()=>{
    mode=button.dataset.availability;
-   byId('cards').hidden=mode==='preview';limit=pageSize;
+   limit=pageSize;
    update();
  });
  byId('preview-more').addEventListener('click',()=>{
@@ -83,6 +83,6 @@
    augmentSelect(byId('equipment'),[...new Set(data.exercises.flatMap(x=>x.equipment_taxonomy))],'equipment');
    // The purchase builder keeps the original paid-source filters and media-only entries.
    update();
- }).catch(()=>{byId('preview-error').hidden=false;byId('preview-count').textContent='—';tabs.find(x=>x.dataset.availability==='preview').disabled=true;data=null;render();});
+ }).catch(()=>{byId('preview-error').hidden=false;data=null;render();});
  render();
 })();
