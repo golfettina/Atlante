@@ -1,0 +1,50 @@
+{
+  "id": 360003440,
+  "slug": "test-di-apley-mano-dietro-la-schiena",
+  "name": "Apley Scratch Test (hand-behind-back reach)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/360003440.glb",
+    "bytes": 1391372,
+    "duration": 6.1667,
+    "sha256": "d577eb475fd77a75c85c5ce6c8dd904a26934d95cfa5b262a8ec32c3a2490aee"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/360003440/360003440.mp4",
+  "thumbnail": "Esercizi/360003440/360003440.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.167,
+  "bytes": 335005,
+  "sha256": "0de47d009e2c0083dbe3f9cf6895f6601ca0519bbc660bc212358f5d505c7652",
+  "metadata_file": "Esercizi/360003440/metadata.json"
+}

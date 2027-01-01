@@ -1,0 +1,58 @@
+{
+  "id": 712529734,
+  "slug": "squat-sumo-a-corpo-libero",
+  "name": "Sumo / Wide Squat",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/712529734.glb",
+    "bytes": 1403656,
+    "duration": 6.0667,
+    "sha256": "c1f75580d7b70f5f331b6f202b5aae2ebd1a6d4513d0c8018304ee684974784a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/712529734/712529734.mp4",
+  "thumbnail": "Esercizi/712529734/712529734.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.067,
+  "bytes": 609994,
+  "sha256": "956ff5bab196f03e1b515dc4b4f594d8cf99cbf0300f5a540009f3bf36aab599",
+  "metadata_file": "Esercizi/712529734/metadata.json"
+}

@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "it",
-  "count": 1027,
+  "count": 1041,
   "reviewed_count": 22,
-  "preliminary_count": 1005,
+  "preliminary_count": 1019,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -3022,6 +3022,21 @@
       "fps": 30,
       "sha256": "f87bd59a259346f6e26fe47b02b7d7a76f2880a433196170a1ee91433677cb5d",
       "bytes": 1057529
+    },
+    {
+      "id": 1211426542,
+      "slug": "croci-inverse-ai-cavi-con-petto-in-appoggio",
+      "name": "Croci inverse ai cavi con petto in appoggio",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1211426542/1211426542.mp4",
+      "thumbnail": "../Esercizi/1211426542/1211426542.jpg",
+      "metadata_file": "../Esercizi/1211426542/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.767,
+      "fps": 30.0,
+      "sha256": "fdca6dc0111470e3de627e84411d4383014292c5e565db33dfcb1a3212d702a7",
+      "bytes": 483531
     },
     {
       "id": 1231503907,
@@ -6204,6 +6219,21 @@
       "bytes": 232600
     },
     {
+      "id": 1056184137,
+      "slug": "flutter-kick-da-supino-a-terra",
+      "name": "Flutter kick da supino a terra (variante 2)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1056184137/1056184137.mp4",
+      "thumbnail": "../Esercizi/1056184137/1056184137.jpg",
+      "metadata_file": "../Esercizi/1056184137/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.7,
+      "fps": 30,
+      "sha256": "c93edaf9ed9cea5802f2cb696d73181c2a1a085e1eb860e53b019e955b5e519d",
+      "bytes": 1037747
+    },
+    {
       "id": 361746765,
       "slug": "french-press-al-cavo-con-corda-da-sdraiato-a-terra",
       "name": "French press al cavo con corda da sdraiato a terra",
@@ -6412,6 +6442,21 @@
       "fps": 30.0,
       "sha256": "b6f7c9c348b859b809b6a0c38899dff431da3033638e68d71139f0109ff02ac0",
       "bytes": 784894
+    },
+    {
+      "id": 1891413671,
+      "slug": "girata-con-kettlebell-a-un-braccio",
+      "name": "Girata con kettlebell a un braccio",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1891413671/1891413671.mp4",
+      "thumbnail": "../Esercizi/1891413671/1891413671.jpg",
+      "metadata_file": "../Esercizi/1891413671/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.7,
+      "fps": 30,
+      "sha256": "afdbeaf448c3f5ae4affbdc1462c00c1d35d1874858bab8f9ed7262c53c29d62",
+      "bytes": 653374
     },
     {
       "id": 655527781,
@@ -9009,6 +9054,21 @@
       "bytes": 414791
     },
     {
+      "id": 416014045,
+      "slug": "plank-laterale-a-stella",
+      "name": "Plank laterale a stella",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/416014045/416014045.mp4",
+      "thumbnail": "../Esercizi/416014045/416014045.jpg",
+      "metadata_file": "../Esercizi/416014045/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30,
+      "sha256": "70ffa2b4521cae330427dab7fb58124afc3a402693c2f4040736116073df2068",
+      "bytes": 189976
+    },
+    {
       "id": 930155857,
       "slug": "plank-laterale-con-manubrio",
       "name": "Plank laterale con manubrio",
@@ -9037,6 +9097,21 @@
       "fps": 30.0,
       "sha256": "9e3a00505e6fe5378ebee9a766a3d8a87443b61b59d64dc3612404c77b9f8731",
       "bytes": 690367
+    },
+    {
+      "id": 1775311870,
+      "slug": "plank-laterale-modificato-con-sollevamento-della-gamba-superiore",
+      "name": "Plank laterale modificato con sollevamento della gamba superiore",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1775311870/1775311870.mp4",
+      "thumbnail": "../Esercizi/1775311870/1775311870.jpg",
+      "metadata_file": "../Esercizi/1775311870/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30,
+      "sha256": "2680eb5f84174e0fb5e845242f9013684d79c4eab028768a2d860e20e32e5ca0",
+      "bytes": 553081
     },
     {
       "id": 1555159028,
@@ -10222,6 +10297,21 @@
       "fps": 30,
       "sha256": "48f41fd4ac00a423d5975362dfa40c1a762b6d3b4c36bdb861ff819a398ee22b",
       "bytes": 587403
+    },
+    {
+      "id": 1729393224,
+      "slug": "rematore-in-plank-con-manubri",
+      "name": "Rematore in plank con manubri",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1729393224/1729393224.mp4",
+      "thumbnail": "../Esercizi/1729393224/1729393224.jpg",
+      "metadata_file": "../Esercizi/1729393224/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30.0,
+      "sha256": "bd76ffb989fff8df0b15ec0ae89da5559a0bbf0662bad456fca7d88f15634d4c",
+      "bytes": 1147334
     },
     {
       "id": 277678983,
@@ -11784,6 +11874,21 @@
       "bytes": 306406
     },
     {
+      "id": 1696171651,
+      "slug": "sollevamento-laterale-della-testa-sul-fianco",
+      "name": "Sollevamento laterale della testa sul fianco",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1696171651/1696171651.mp4",
+      "thumbnail": "../Esercizi/1696171651/1696171651.jpg",
+      "metadata_file": "../Esercizi/1696171651/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.767,
+      "fps": 30,
+      "sha256": "0801b02159e66782d8a4cbf6f0553d1fa3095ec3f28946359a837e163c46b3c8",
+      "bytes": 296323
+    },
+    {
       "id": 745346935,
       "slug": "sospensione-a-braccia-piegate",
       "name": "Sospensione a braccia piegate",
@@ -12729,6 +12834,21 @@
       "bytes": 225126
     },
     {
+      "id": 712529734,
+      "slug": "squat-sumo-a-corpo-libero",
+      "name": "Squat sumo a corpo libero",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/712529734/712529734.mp4",
+      "thumbnail": "../Esercizi/712529734/712529734.jpg",
+      "metadata_file": "../Esercizi/712529734/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.067,
+      "fps": 30,
+      "sha256": "956ff5bab196f03e1b515dc4b4f594d8cf99cbf0300f5a540009f3bf36aab599",
+      "bytes": 609994
+    },
+    {
       "id": 1861432634,
       "slug": "squat-sumo-con-manubrio",
       "name": "Squat sumo con manubrio",
@@ -12774,6 +12894,21 @@
       "bytes": 351298
     },
     {
+      "id": 658740065,
+      "slug": "stacco-a-gambe-tese-al-t-bar-landmine",
+      "name": "Stacco a gambe tese al T-bar / landmine",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/658740065/658740065.mp4",
+      "thumbnail": "../Esercizi/658740065/658740065.jpg",
+      "metadata_file": "../Esercizi/658740065/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.8,
+      "fps": 30,
+      "sha256": "c975d2af273906fdd6f9f68e1a899a410e2a4bbe5b9968934332b7aa5e865660",
+      "bytes": 792814
+    },
+    {
       "id": 501792981,
       "slug": "stacco-a-gambe-tese-con-bilanciere",
       "name": "Stacco a gambe tese con bilanciere",
@@ -12817,6 +12952,21 @@
       "fps": 30,
       "sha256": "591708533caa8a7414fb0066efc658d4304f6ec6b9591af43847bcc5fa3d68ab",
       "bytes": 343615
+    },
+    {
+      "id": 1330974132,
+      "slug": "stacco-con-kettlebell",
+      "name": "Stacco con kettlebell",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1330974132/1330974132.mp4",
+      "thumbnail": "../Esercizi/1330974132/1330974132.jpg",
+      "metadata_file": "../Esercizi/1330974132/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.8,
+      "fps": 30.0,
+      "sha256": "61518353b6ea552f9fed5e5a6f6ad5428b9c25e66ca631bfaee7c0973c6ec9f2",
+      "bytes": 672419
     },
     {
       "id": 376929566,
@@ -14379,6 +14529,51 @@
       "bytes": 482007
     },
     {
+      "id": 1977669128,
+      "slug": "test-del-sollevamento-della-gamba-tesa",
+      "name": "Test del sollevamento della gamba tesa",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1977669128/1977669128.mp4",
+      "thumbnail": "../Esercizi/1977669128/1977669128.jpg",
+      "metadata_file": "../Esercizi/1977669128/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.034,
+      "fps": 30,
+      "sha256": "08752957c7aa023bc4319f0b2bde9d376fdf53e94ad5311566a28644a1ebe605",
+      "bytes": 709863
+    },
+    {
+      "id": 1417040337,
+      "slug": "test-dello-step-di-3-minuti",
+      "name": "Test dello step di 3 minuti",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1417040337/1417040337.mp4",
+      "thumbnail": "../Esercizi/1417040337/1417040337.jpg",
+      "metadata_file": "../Esercizi/1417040337/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.9,
+      "fps": 30,
+      "sha256": "7efb0f73669d6ff8119857afdbecf8bc3d73af491d287bf69353ce37acf05447",
+      "bytes": 470916
+    },
+    {
+      "id": 360003440,
+      "slug": "test-di-apley-mano-dietro-la-schiena",
+      "name": "Test di Apley (mano dietro la schiena)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/360003440/360003440.mp4",
+      "thumbnail": "../Esercizi/360003440/360003440.jpg",
+      "metadata_file": "../Esercizi/360003440/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.167,
+      "fps": 30,
+      "sha256": "0de47d009e2c0083dbe3f9cf6895f6601ca0519bbc660bc212358f5d505c7652",
+      "bytes": 335005
+    },
+    {
       "id": 1301815579,
       "slug": "test-di-resistenza-della-cuffia-dei-rotatori-con-elastico-in-intrarotazione",
       "name": "Test di resistenza della cuffia dei rotatori con elastico in intrarotazione",
@@ -14422,6 +14617,21 @@
       "fps": 30,
       "sha256": "f6f881194df6046ef37f7bdd7ce86f17cb158b57b36351cf233715ebecf6ddd9",
       "bytes": 902057
+    },
+    {
+      "id": 1626115515,
+      "slug": "test-sit-and-reach",
+      "name": "Test sit-and-reach",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1626115515/1626115515.mp4",
+      "thumbnail": "../Esercizi/1626115515/1626115515.jpg",
+      "metadata_file": "../Esercizi/1626115515/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.034,
+      "fps": 30,
+      "sha256": "93f11dcf9fee4c68df98440ec2f3f638aa4b8c43897dc384252ab705e12a9805",
+      "bytes": 1376168
     },
     {
       "id": 1792161269,

@@ -1,0 +1,52 @@
+{
+  "id": 1626115515,
+  "slug": "test-sit-and-reach",
+  "name": "Sit-and-Reach Test",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1626115515.glb",
+    "bytes": 1405168,
+    "duration": 6.0333,
+    "sha256": "1d13ddaaf8f1a8443048f07f87db7ed923cc3a4b83d029a5736f66c73e0b49f6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1626115515/1626115515.mp4",
+  "thumbnail": "Esercizi/1626115515/1626115515.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.034,
+  "bytes": 1376168,
+  "sha256": "93f11dcf9fee4c68df98440ec2f3f638aa4b8c43897dc384252ab705e12a9805",
+  "metadata_file": "Esercizi/1626115515/metadata.json"
+}

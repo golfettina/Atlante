@@ -1,0 +1,58 @@
+{
+  "id": 1891413671,
+  "slug": "girata-con-kettlebell-a-un-braccio",
+  "name": "Single-Arm Kettlebell Clean",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Forearms",
+    "Trapezius",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1891413671.glb",
+    "bytes": 1395728,
+    "duration": 5.7,
+    "sha256": "0be497344d4b70e4babcee309b0d89990b29bc1b49926bbaf89682a0a011eda5"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Forearms",
+      "Trapezius",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1891413671/1891413671.mp4",
+  "thumbnail": "Esercizi/1891413671/1891413671.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.7,
+  "bytes": 653374,
+  "sha256": "afdbeaf448c3f5ae4affbdc1462c00c1d35d1874858bab8f9ed7262c53c29d62",
+  "metadata_file": "Esercizi/1891413671/metadata.json"
+}

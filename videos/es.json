@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "es",
-  "count": 1027,
+  "count": 1041,
   "reviewed_count": 22,
-  "preliminary_count": 1005,
+  "preliminary_count": 1019,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -502,6 +502,21 @@
       "fps": 30,
       "sha256": "eb0c386873259e02d83016fae9c425bb3fddd8defc787e65dfe7a2f71fb0d0c3",
       "bytes": 347082
+    },
+    {
+      "id": 1211426542,
+      "slug": "croci-inverse-ai-cavi-con-petto-in-appoggio",
+      "name": "Aperturas inversas en poleas con pecho apoyado",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1211426542/1211426542.mp4",
+      "thumbnail": "../Esercizi/1211426542/1211426542.jpg",
+      "metadata_file": "../Esercizi/1211426542/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.767,
+      "fps": 30.0,
+      "sha256": "fdca6dc0111470e3de627e84411d4383014292c5e565db33dfcb1a3212d702a7",
+      "bytes": 483531
     },
     {
       "id": 2012526780,
@@ -1462,6 +1477,21 @@
       "fps": 30,
       "sha256": "8823729c30991bcfa3b92452829e7bbd3b330f4ec8d87ae303cbbec1250d9c09",
       "bytes": 1227831
+    },
+    {
+      "id": 1891413671,
+      "slug": "girata-con-kettlebell-a-un-braccio",
+      "name": "Cargada unilateral con pesa rusa",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1891413671/1891413671.mp4",
+      "thumbnail": "../Esercizi/1891413671/1891413671.jpg",
+      "metadata_file": "../Esercizi/1891413671/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.7,
+      "fps": 30,
+      "sha256": "afdbeaf448c3f5ae4affbdc1462c00c1d35d1874858bab8f9ed7262c53c29d62",
+      "bytes": 653374
     },
     {
       "id": 805241578,
@@ -4627,6 +4657,21 @@
       "fps": 30.0,
       "sha256": "0ee47ef9ff99b56dbd58417698ba980c6e5e254310f509e1a5ae28f614347b42",
       "bytes": 160030
+    },
+    {
+      "id": 1696171651,
+      "slug": "sollevamento-laterale-della-testa-sul-fianco",
+      "name": "Elevación lateral de cabeza tumbado de lado",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1696171651/1696171651.mp4",
+      "thumbnail": "../Esercizi/1696171651/1696171651.jpg",
+      "metadata_file": "../Esercizi/1696171651/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.767,
+      "fps": 30,
+      "sha256": "0801b02159e66782d8a4cbf6f0553d1fa3095ec3f28946359a837e163c46b3c8",
+      "bytes": 296323
     },
     {
       "id": 769215775,
@@ -8964,6 +9009,21 @@
       "bytes": 230669
     },
     {
+      "id": 1056184137,
+      "slug": "flutter-kick-da-supino-a-terra",
+      "name": "Patadas alternas boca arriba en suelo (variante 2)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1056184137/1056184137.mp4",
+      "thumbnail": "../Esercizi/1056184137/1056184137.jpg",
+      "metadata_file": "../Esercizi/1056184137/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.7,
+      "fps": 30,
+      "sha256": "c93edaf9ed9cea5802f2cb696d73181c2a1a085e1eb860e53b019e955b5e519d",
+      "bytes": 1037747
+    },
+    {
       "id": 2048408424,
       "slug": "nuotatore-a-terra-con-sollevamenti-alternati",
       "name": "Patadas alternas de nadador en el suelo",
@@ -9054,6 +9114,21 @@
       "bytes": 483225
     },
     {
+      "id": 1330974132,
+      "slug": "stacco-con-kettlebell",
+      "name": "Peso muerto con pesa rusa",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1330974132/1330974132.mp4",
+      "thumbnail": "../Esercizi/1330974132/1330974132.jpg",
+      "metadata_file": "../Esercizi/1330974132/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.8,
+      "fps": 30.0,
+      "sha256": "61518353b6ea552f9fed5e5a6f6ad5428b9c25e66ca631bfaee7c0973c6ec9f2",
+      "bytes": 672419
+    },
+    {
       "id": 376929566,
       "slug": "stacco-da-terra-a-corpo-libero",
       "name": "Peso muerto con peso corporal",
@@ -9127,6 +9202,21 @@
       "fps": 30,
       "sha256": "4ba9ab0cf42b3a9e54d44ecd386a5fd053fbb21b742cbaf94619380b86dc1abe",
       "bytes": 806135
+    },
+    {
+      "id": 658740065,
+      "slug": "stacco-a-gambe-tese-al-t-bar-landmine",
+      "name": "Peso muerto de piernas rectas con landmine",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/658740065/658740065.mp4",
+      "thumbnail": "../Esercizi/658740065/658740065.jpg",
+      "metadata_file": "../Esercizi/658740065/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.8,
+      "fps": 30,
+      "sha256": "c975d2af273906fdd6f9f68e1a899a410e2a4bbe5b9968934332b7aa5e865660",
+      "bytes": 792814
     },
     {
       "id": 1438777738,
@@ -9549,6 +9639,21 @@
       "bytes": 776909
     },
     {
+      "id": 416014045,
+      "slug": "plank-laterale-a-stella",
+      "name": "Plancha lateral en estrella",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/416014045/416014045.mp4",
+      "thumbnail": "../Esercizi/416014045/416014045.jpg",
+      "metadata_file": "../Esercizi/416014045/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30,
+      "sha256": "70ffa2b4521cae330427dab7fb58124afc3a402693c2f4040736116073df2068",
+      "bytes": 189976
+    },
+    {
       "id": 127343011,
       "slug": "plank-laterale-in-sospensione",
       "name": "Plancha lateral en suspensión",
@@ -9562,6 +9667,21 @@
       "fps": 30.0,
       "sha256": "9e3a00505e6fe5378ebee9a766a3d8a87443b61b59d64dc3612404c77b9f8731",
       "bytes": 690367
+    },
+    {
+      "id": 1775311870,
+      "slug": "plank-laterale-modificato-con-sollevamento-della-gamba-superiore",
+      "name": "Plancha lateral modificada con elevación de pierna superior",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1775311870/1775311870.mp4",
+      "thumbnail": "../Esercizi/1775311870/1775311870.jpg",
+      "metadata_file": "../Esercizi/1775311870/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30,
+      "sha256": "2680eb5f84174e0fb5e845242f9013684d79c4eab028768a2d860e20e32e5ca0",
+      "bytes": 553081
     },
     {
       "id": 1555159028,
@@ -10974,6 +11094,51 @@
       "bytes": 1740338
     },
     {
+      "id": 360003440,
+      "slug": "test-di-apley-mano-dietro-la-schiena",
+      "name": "Prueba de Apley (mano detrás de la espalda)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/360003440/360003440.mp4",
+      "thumbnail": "../Esercizi/360003440/360003440.jpg",
+      "metadata_file": "../Esercizi/360003440/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.167,
+      "fps": 30,
+      "sha256": "0de47d009e2c0083dbe3f9cf6895f6601ca0519bbc660bc212358f5d505c7652",
+      "bytes": 335005
+    },
+    {
+      "id": 1977669128,
+      "slug": "test-del-sollevamento-della-gamba-tesa",
+      "name": "Prueba de elevación de pierna recta",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1977669128/1977669128.mp4",
+      "thumbnail": "../Esercizi/1977669128/1977669128.jpg",
+      "metadata_file": "../Esercizi/1977669128/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.034,
+      "fps": 30,
+      "sha256": "08752957c7aa023bc4319f0b2bde9d376fdf53e94ad5311566a28644a1ebe605",
+      "bytes": 709863
+    },
+    {
+      "id": 1417040337,
+      "slug": "test-dello-step-di-3-minuti",
+      "name": "Prueba de escalón de tres minutos",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1417040337/1417040337.mp4",
+      "thumbnail": "../Esercizi/1417040337/1417040337.jpg",
+      "metadata_file": "../Esercizi/1417040337/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.9,
+      "fps": 30,
+      "sha256": "7efb0f73669d6ff8119857afdbecf8bc3d73af491d287bf69353ce37acf05447",
+      "bytes": 470916
+    },
+    {
       "id": 70964217,
       "slug": "test-dei-piegamenti-pliometrici-con-stacco-delle-mani",
       "name": "Prueba de los flexiones pliométricas con peso muerto de las manos",
@@ -11032,6 +11197,21 @@
       "fps": 30,
       "sha256": "f6f881194df6046ef37f7bdd7ce86f17cb158b57b36351cf233715ebecf6ddd9",
       "bytes": 902057
+    },
+    {
+      "id": 1626115515,
+      "slug": "test-sit-and-reach",
+      "name": "Prueba sit-and-reach",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1626115515/1626115515.mp4",
+      "thumbnail": "../Esercizi/1626115515/1626115515.jpg",
+      "metadata_file": "../Esercizi/1626115515/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.034,
+      "fps": 30,
+      "sha256": "93f11dcf9fee4c68df98440ec2f3f638aa4b8c43897dc384252ab705e12a9805",
+      "bytes": 1376168
     },
     {
       "id": 849987052,
@@ -12232,6 +12412,21 @@
       "fps": 30,
       "sha256": "a98e4095fc54faff835bf18860e4006117648a1c9e8fcbc3bf332a23f3187009",
       "bytes": 2212503
+    },
+    {
+      "id": 1729393224,
+      "slug": "rematore-in-plank-con-manubri",
+      "name": "Remo renegado con mancuernas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1729393224/1729393224.mp4",
+      "thumbnail": "../Esercizi/1729393224/1729393224.jpg",
+      "metadata_file": "../Esercizi/1729393224/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30.0,
+      "sha256": "bd76ffb989fff8df0b15ec0ae89da5559a0bbf0662bad456fca7d88f15634d4c",
+      "bytes": 1147334
     },
     {
       "id": 1546882234,
@@ -14077,6 +14272,21 @@
       "fps": 30,
       "sha256": "074a9b24b91503ca7263bb3d434e6c046ad553405a7eb676d90fc6c95eaeb89a",
       "bytes": 476073
+    },
+    {
+      "id": 712529734,
+      "slug": "squat-sumo-a-corpo-libero",
+      "name": "Sentadilla sumo con peso corporal",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/712529734/712529734.mp4",
+      "thumbnail": "../Esercizi/712529734/712529734.jpg",
+      "metadata_file": "../Esercizi/712529734/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.067,
+      "fps": 30,
+      "sha256": "956ff5bab196f03e1b515dc4b4f594d8cf99cbf0300f5a540009f3bf36aab599",
+      "bytes": 609994
     },
     {
       "id": 313439877,

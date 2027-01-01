@@ -1,0 +1,56 @@
+{
+  "id": 1211426542,
+  "slug": "croci-inverse-ai-cavi-con-petto-in-appoggio",
+  "name": "Chest Supported Cable Rear Delt Fly",
+  "equipment": [
+    "Cable machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Bench",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1211426542.glb",
+    "bytes": 1453388,
+    "duration": 5.7667,
+    "sha256": "249bb317cede4bf7a5dc9dd31934712ef069f24bf728af8c92b52f7df20e5907"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Cable machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/1211426542/1211426542.mp4",
+  "thumbnail": "Esercizi/1211426542/1211426542.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.767,
+  "bytes": 483531,
+  "sha256": "fdca6dc0111470e3de627e84411d4383014292c5e565db33dfcb1a3212d702a7",
+  "metadata_file": "Esercizi/1211426542/metadata.json"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 658740065,
+  "slug": "stacco-a-gambe-tese-al-t-bar-landmine",
+  "name": "T Bar Stiff Leg Deadlift",
+  "equipment": [
+    "Barbell",
+    "Landmine"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Landmine"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/658740065.glb",
+    "bytes": 1444836,
+    "duration": 5.8,
+    "sha256": "24760e6d3ac8c398432530619a611897182a7112162b36197d5a2f9a81af1551"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell",
+      "Landmine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/658740065/658740065.mp4",
+  "thumbnail": "Esercizi/658740065/658740065.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.8,
+  "bytes": 792814,
+  "sha256": "c975d2af273906fdd6f9f68e1a899a410e2a4bbe5b9968934332b7aa5e865660",
+  "metadata_file": "Esercizi/658740065/metadata.json"
+}

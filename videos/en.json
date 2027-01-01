@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "en",
-  "count": 1027,
+  "count": 1041,
   "reviewed_count": 22,
-  "preliminary_count": 1005,
+  "preliminary_count": 1019,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -22,6 +22,21 @@
       "fps": 30.0,
       "sha256": "ffdb720946140a687a3ca8f6037a3063fbd93490c3d72b2795095909956a0c93",
       "bytes": 913262
+    },
+    {
+      "id": 1417040337,
+      "slug": "test-dello-step-di-3-minuti",
+      "name": "3-Minute Step Test",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1417040337/1417040337.mp4",
+      "thumbnail": "../Esercizi/1417040337/1417040337.jpg",
+      "metadata_file": "../Esercizi/1417040337/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.9,
+      "fps": 30,
+      "sha256": "7efb0f73669d6ff8119857afdbecf8bc3d73af491d287bf69353ce37acf05447",
+      "bytes": 470916
     },
     {
       "id": 753656046,
@@ -187,6 +202,21 @@
       "fps": 30,
       "sha256": "3fcb7055a88acf9e3e899e1596f998ccf857ba57c6a743a48a17706b09363481",
       "bytes": 486009
+    },
+    {
+      "id": 360003440,
+      "slug": "test-di-apley-mano-dietro-la-schiena",
+      "name": "Apley Scratch Test (hand-behind-back reach)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/360003440/360003440.mp4",
+      "thumbnail": "../Esercizi/360003440/360003440.jpg",
+      "metadata_file": "../Esercizi/360003440/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.167,
+      "fps": 30,
+      "sha256": "0de47d009e2c0083dbe3f9cf6895f6601ca0519bbc660bc212358f5d505c7652",
+      "bytes": 335005
     },
     {
       "id": 1384179414,
@@ -4164,6 +4194,21 @@
       "bytes": 541578
     },
     {
+      "id": 1211426542,
+      "slug": "croci-inverse-ai-cavi-con-petto-in-appoggio",
+      "name": "Chest Supported Cable Rear Delt Fly",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1211426542/1211426542.mp4",
+      "thumbnail": "../Esercizi/1211426542/1211426542.jpg",
+      "metadata_file": "../Esercizi/1211426542/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.767,
+      "fps": 30.0,
+      "sha256": "fdca6dc0111470e3de627e84411d4383014292c5e565db33dfcb1a3212d702a7",
+      "bytes": 483531
+    },
+    {
       "id": 2049176311,
       "slug": "rematore-per-i-deltoidi-posteriori-con-manubri-da-proni-su-panca-inclinata",
       "name": "Chest-supported dumbbell rear-delt row",
@@ -5724,6 +5769,21 @@
       "bytes": 1002067
     },
     {
+      "id": 1729393224,
+      "slug": "rematore-in-plank-con-manubri",
+      "name": "Dumbbell Renegade Row",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1729393224/1729393224.mp4",
+      "thumbnail": "../Esercizi/1729393224/1729393224.jpg",
+      "metadata_file": "../Esercizi/1729393224/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30.0,
+      "sha256": "bd76ffb989fff8df0b15ec0ae89da5559a0bbf0662bad456fca7d88f15634d4c",
+      "bytes": 1147334
+    },
+    {
       "id": 1013052760,
       "slug": "panca-piana-con-manubri-a-presa-inversa",
       "name": "Dumbbell reverse bench press",
@@ -6984,6 +7044,21 @@
       "bytes": 230669
     },
     {
+      "id": 1056184137,
+      "slug": "flutter-kick-da-supino-a-terra",
+      "name": "Flutter Kicks (variant 2)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1056184137/1056184137.mp4",
+      "thumbnail": "../Esercizi/1056184137/1056184137.jpg",
+      "metadata_file": "../Esercizi/1056184137/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.7,
+      "fps": 30,
+      "sha256": "c93edaf9ed9cea5802f2cb696d73181c2a1a085e1eb860e53b019e955b5e519d",
+      "bytes": 1037747
+    },
+    {
       "id": 1066168264,
       "slug": "trazioni-al-bilanciere-assistite-con-piedi-a-terra",
       "name": "Foot-Assisted Pull-Up",
@@ -7267,6 +7342,21 @@
       "fps": 30.0,
       "sha256": "51cc67906e1a55a1bbdbf5bda716731c85c4e58024f3a17a8b79995a0c585a52",
       "bytes": 202117
+    },
+    {
+      "id": 416014045,
+      "slug": "plank-laterale-a-stella",
+      "name": "Gluteus Medius Plank (Star Plank)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/416014045/416014045.mp4",
+      "thumbnail": "../Esercizi/416014045/416014045.jpg",
+      "metadata_file": "../Esercizi/416014045/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30,
+      "sha256": "70ffa2b4521cae330427dab7fb58124afc3a402693c2f4040736116073df2068",
+      "bytes": 189976
     },
     {
       "id": 833766534,
@@ -8167,6 +8257,21 @@
       "fps": 30.0,
       "sha256": "c1d38d2d91c70ad67d238b2bba488aa6576ec0655ea4627e5e902cfdb1190983",
       "bytes": 750055
+    },
+    {
+      "id": 1330974132,
+      "slug": "stacco-con-kettlebell",
+      "name": "Kettlebell Deadlift",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1330974132/1330974132.mp4",
+      "thumbnail": "../Esercizi/1330974132/1330974132.jpg",
+      "metadata_file": "../Esercizi/1330974132/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.8,
+      "fps": 30.0,
+      "sha256": "61518353b6ea552f9fed5e5a6f6ad5428b9c25e66ca631bfaee7c0973c6ec9f2",
+      "bytes": 672419
     },
     {
       "id": 2002024271,
@@ -9817,6 +9922,21 @@
       "fps": 30.0,
       "sha256": "f5f493102d4cdeeb69b186a369af6e03d0ed4d4847725323ea423303d1646702",
       "bytes": 553207
+    },
+    {
+      "id": 1775311870,
+      "slug": "plank-laterale-modificato-con-sollevamento-della-gamba-superiore",
+      "name": "Modified Side Plank With Top-Leg Lift",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1775311870/1775311870.mp4",
+      "thumbnail": "../Esercizi/1775311870/1775311870.jpg",
+      "metadata_file": "../Esercizi/1775311870/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.867,
+      "fps": 30,
+      "sha256": "2680eb5f84174e0fb5e845242f9013684d79c4eab028768a2d860e20e32e5ca0",
+      "bytes": 553081
     },
     {
       "id": 276830507,
@@ -11829,6 +11949,21 @@
       "bytes": 320399
     },
     {
+      "id": 1696171651,
+      "slug": "sollevamento-laterale-della-testa-sul-fianco",
+      "name": "Side-Lying Neck Endurance (lateral head lift)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1696171651/1696171651.mp4",
+      "thumbnail": "../Esercizi/1696171651/1696171651.jpg",
+      "metadata_file": "../Esercizi/1696171651/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.767,
+      "fps": 30,
+      "sha256": "0801b02159e66782d8a4cbf6f0553d1fa3095ec3f28946359a837e163c46b3c8",
+      "bytes": 296323
+    },
+    {
       "id": 1413761162,
       "slug": "trazioni-con-spostamento-laterale",
       "name": "Side-to-side chin",
@@ -12052,6 +12187,21 @@
       "fps": 30,
       "sha256": "b8a2794d66220441cf9d654b1c5010ef4f9fd6e90b78a85ea5d7444863138af1",
       "bytes": 300170
+    },
+    {
+      "id": 1891413671,
+      "slug": "girata-con-kettlebell-a-un-braccio",
+      "name": "Single-Arm Kettlebell Clean",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1891413671/1891413671.mp4",
+      "thumbnail": "../Esercizi/1891413671/1891413671.jpg",
+      "metadata_file": "../Esercizi/1891413671/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.7,
+      "fps": 30,
+      "sha256": "afdbeaf448c3f5ae4affbdc1462c00c1d35d1874858bab8f9ed7262c53c29d62",
+      "bytes": 653374
     },
     {
       "id": 230287198,
@@ -12382,6 +12532,21 @@
       "fps": 30.0,
       "sha256": "8b8e35a8f6cf11d6ffaaf2691b230b5f996929c0e54950073e433202b3436a93",
       "bytes": 341298
+    },
+    {
+      "id": 1626115515,
+      "slug": "test-sit-and-reach",
+      "name": "Sit-and-Reach Test",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1626115515/1626115515.mp4",
+      "thumbnail": "../Esercizi/1626115515/1626115515.jpg",
+      "metadata_file": "../Esercizi/1626115515/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.034,
+      "fps": 30,
+      "sha256": "93f11dcf9fee4c68df98440ec2f3f638aa4b8c43897dc384252ab705e12a9805",
+      "bytes": 1376168
     },
     {
       "id": 1990005360,
@@ -13614,6 +13779,21 @@
       "bytes": 348755
     },
     {
+      "id": 1977669128,
+      "slug": "test-del-sollevamento-della-gamba-tesa",
+      "name": "Straight Leg Raise (SLR)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1977669128/1977669128.mp4",
+      "thumbnail": "../Esercizi/1977669128/1977669128.jpg",
+      "metadata_file": "../Esercizi/1977669128/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.034,
+      "fps": 30,
+      "sha256": "08752957c7aa023bc4319f0b2bde9d376fdf53e94ad5311566a28644a1ebe605",
+      "bytes": 709863
+    },
+    {
       "id": 1493655860,
       "slug": "pulldown-a-braccia-tese",
       "name": "Straight-Arm Lat Pulldown",
@@ -13627,6 +13807,21 @@
       "fps": 30.0,
       "sha256": "44835c2ac280743589340fc7dbfaa3de90834121986551fe7fb7a9ffb5468d93",
       "bytes": 375825
+    },
+    {
+      "id": 712529734,
+      "slug": "squat-sumo-a-corpo-libero",
+      "name": "Sumo / Wide Squat",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/712529734/712529734.mp4",
+      "thumbnail": "../Esercizi/712529734/712529734.jpg",
+      "metadata_file": "../Esercizi/712529734/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 6.067,
+      "fps": 30,
+      "sha256": "956ff5bab196f03e1b515dc4b4f594d8cf99cbf0300f5a540009f3bf36aab599",
+      "bytes": 609994
     },
     {
       "id": 2033307969,
@@ -14542,6 +14737,21 @@
       "fps": 30,
       "sha256": "8c042bfe216a47addb1ab120b2dd7211585e8b87d2a93016d1bf95951536422e",
       "bytes": 534087
+    },
+    {
+      "id": 658740065,
+      "slug": "stacco-a-gambe-tese-al-t-bar-landmine",
+      "name": "T Bar Stiff Leg Deadlift",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/658740065/658740065.mp4",
+      "thumbnail": "../Esercizi/658740065/658740065.jpg",
+      "metadata_file": "../Esercizi/658740065/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.8,
+      "fps": 30,
+      "sha256": "c975d2af273906fdd6f9f68e1a899a410e2a4bbe5b9968934332b7aa5e865660",
+      "bytes": 792814
     },
     {
       "id": 1299692811,

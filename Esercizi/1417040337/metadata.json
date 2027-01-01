@@ -1,0 +1,57 @@
+{
+  "id": 1417040337,
+  "slug": "test-dello-step-di-3-minuti",
+  "name": "3-Minute Step Test",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1417040337.glb",
+    "bytes": 1401648,
+    "duration": 5.9,
+    "sha256": "f4805cf3b7816b57830f50fd0af88d01b5c16918f7a444d74e81c1e10454ffa2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1417040337/1417040337.mp4",
+  "thumbnail": "Esercizi/1417040337/1417040337.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.9,
+  "bytes": 470916,
+  "sha256": "7efb0f73669d6ff8119857afdbecf8bc3d73af491d287bf69353ce37acf05447",
+  "metadata_file": "Esercizi/1417040337/metadata.json"
+}

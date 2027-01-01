@@ -1,0 +1,58 @@
+{
+  "id": 1729393224,
+  "slug": "rematore-in-plank-con-manubri",
+  "name": "Dumbbell Renegade Row",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Biceps",
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1729393224.glb",
+    "bytes": 1432852,
+    "duration": 5.8667,
+    "sha256": "cfc33436bd65f0e3b64fcb368145d2fb5dc9230ba01e1acee06cc3c3f7c07a69"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Biceps",
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/1729393224/1729393224.mp4",
+  "thumbnail": "Esercizi/1729393224/1729393224.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.867,
+  "bytes": 1147334,
+  "sha256": "bd76ffb989fff8df0b15ec0ae89da5559a0bbf0662bad456fca7d88f15634d4c",
+  "metadata_file": "Esercizi/1729393224/metadata.json"
+}

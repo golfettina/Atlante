@@ -1,0 +1,52 @@
+{
+  "id": 1775311870,
+  "slug": "plank-laterale-modificato-con-sollevamento-della-gamba-superiore",
+  "name": "Modified Side Plank With Top-Leg Lift",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1775311870.glb",
+    "bytes": 1388088,
+    "duration": 5.8667,
+    "sha256": "88bc52e24cba3524d334ea2ddf3e849dc2935e7b98290137993e66ee1bf86698"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1775311870/1775311870.mp4",
+  "thumbnail": "Esercizi/1775311870/1775311870.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.867,
+  "bytes": 553081,
+  "sha256": "2680eb5f84174e0fb5e845242f9013684d79c4eab028768a2d860e20e32e5ca0",
+  "metadata_file": "Esercizi/1775311870/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1977669128,
+  "slug": "test-del-sollevamento-della-gamba-tesa",
+  "name": "Straight Leg Raise (SLR)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1977669128.glb",
+    "bytes": 1390924,
+    "duration": 6.0333,
+    "sha256": "aec365188c352371fa34ec301f8b460840ce42070aaa3d367d51c91cbd359401"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1977669128/1977669128.mp4",
+  "thumbnail": "Esercizi/1977669128/1977669128.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.034,
+  "bytes": 709863,
+  "sha256": "08752957c7aa023bc4319f0b2bde9d376fdf53e94ad5311566a28644a1ebe605",
+  "metadata_file": "Esercizi/1977669128/metadata.json"
+}

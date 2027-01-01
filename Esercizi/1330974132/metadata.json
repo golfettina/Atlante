@@ -1,0 +1,56 @@
+{
+  "id": 1330974132,
+  "slug": "stacco-con-kettlebell",
+  "name": "Kettlebell Deadlift",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Back",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1330974132.glb",
+    "bytes": 1395372,
+    "duration": 5.8,
+    "sha256": "e8bfcca17ca5e9493e9f247fd751b39af3c67d2cf5c5c0a489d09358cd6d40d9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Back",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/1330974132/1330974132.mp4",
+  "thumbnail": "Esercizi/1330974132/1330974132.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.8,
+  "bytes": 672419,
+  "sha256": "61518353b6ea552f9fed5e5a6f6ad5428b9c25e66ca631bfaee7c0973c6ec9f2",
+  "metadata_file": "Esercizi/1330974132/metadata.json"
+}

@@ -1,0 +1,50 @@
+{
+  "id": 1056184137,
+  "slug": "flutter-kick-da-supino-a-terra",
+  "name": "Flutter Kicks (variant 2)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1056184137.glb",
+    "bytes": 1390080,
+    "duration": 5.7,
+    "sha256": "9b92011ae2758f994304b851b8765cdf3f9d0747824c72349f5122f0db0398ab"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1056184137/1056184137.mp4",
+  "thumbnail": "Esercizi/1056184137/1056184137.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.7,
+  "bytes": 1037747,
+  "sha256": "c93edaf9ed9cea5802f2cb696d73181c2a1a085e1eb860e53b019e955b5e519d",
+  "metadata_file": "Esercizi/1056184137/metadata.json"
+}
