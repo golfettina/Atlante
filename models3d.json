@@ -1798,10 +1798,10 @@
       "sha256": "068f3ab39051b0400a540eaf24aabc8c9799c7705e40104733d1efab824169e1"
     },
     "2128680947": {
-      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2128680947.glb",
-      "bytes": 1372240,
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/c80ad42c239bd60cd3ba75878cc7c85222470656/models/2128680947.glb",
+      "bytes": 1371960,
       "duration": 9.467,
-      "sha256": "9a9fb5ac7624e30f1206a8b5c6afd443bbcbfd43d555f20391eb2af084b6cfdd"
+      "sha256": "3e3fd93c27b8901001497c9daf6decf9cef2943edf49b3d66f9c39bcb88cf564"
     },
     "1412655893": {
       "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1412655893.glb",
