@@ -81,7 +81,7 @@ La galería te permite consultar ejercicios y seleccionarlos por músculo, equip
 
 ## Archivos fuente de Blender opcionales
 
-Todos los vídeos son gratuitos. Puedes probar el [ejemplo gratuito de press de banca en Blender](https://github.com/golfettina/Atlante/releases/tag/v0.1.0). Los archivos fuente editables de los otros 21 ejercicios están disponibles por separado en la [tienda Atlante](https://payhip.com/AtlanteRender). El paquete de 100 y la colección completa aún no están a la venta.
+Todos los vídeos MP4 son gratuitos. Prueba la [demo gratuita de press de banca en Blender](https://github.com/golfettina/Atlante/releases/tag/v0.1.0). [Elige 100 de los 1.116 archivos Blender editables](https://golfettina.github.io/Atlante/pack100/?lang=es) por 15 € antes de los impuestos aplicables, con ZIP verificado entregado mediante un enlace privado por correo dentro de 48 horas tras verificar el pago y el código de selección. Algunos archivos individuales y la colección existente de 10 ejercicios siguen disponibles en la [tienda Atlante](https://payhip.com/AtlanteRender). El paquete de la biblioteca completa está en preparación.
 
 ## Desarrollo y comentarios
 

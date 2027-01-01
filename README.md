@@ -148,7 +148,7 @@ These are created 3D visual demonstrations, not footage of an athlete and not me
 
 ## Free videos, optional source packs
 
-Every exercise video is free. Editable Blender sources are optional: the free bench press sample lets you inspect the workflow. The [Atlante store](https://payhip.com/AtlanteRender) offers 21 verified individual source packs (€3 each) and the [first collection of 10 exercises](https://payhip.com/b/RBiq7) (€10). The original 22 videos have a matching editable source: the bench press demo is free, while the other 21 are optional paid packs. Applicable taxes may be added at checkout. The 100-exercise pack and full source collection are coming soon and are not available for purchase or preorder. More exercise videos are free; not all have optional editable source packs.
+Every MP4 video is free. Try the free bench press Blender demo. [Choose any 100 of the 1,116 editable Blender exercise sources](https://golfettina.github.io/Atlante/pack100/?lang=en) for €15 before applicable VAT, with a verified ZIP delivered privately by email within 48 hours after verified payment and valid selection code. Selected individual sources and the existing 10-exercise collection remain available through the [Atlante store](https://payhip.com/AtlanteRender). The complete-library pack is still in preparation.
 
 ## Licensing
 
