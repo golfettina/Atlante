@@ -1,0 +1,58 @@
+{
+  "id": 476818619,
+  "slug": "lancio-della-palla-medica-dal-petto-da-seduti",
+  "name": "Seated Medicine Ball Throw",
+  "equipment": [
+    "Medicine ball",
+    "Wall",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Medicine ball",
+    "Wall",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/476818619.glb",
+    "bytes": 1350864,
+    "duration": 7.0667,
+    "sha256": "fbc0039e8cee610dd80451ddb850c3fa3fcd3b2cb6220e60dce87ce4f56f7378"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Medicine ball",
+      "Wall",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/476818619/476818619.mp4",
+  "thumbnail": "Esercizi/476818619/476818619.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.067,
+  "bytes": 497342,
+  "sha256": "d1cfa13a34f50e922a8a7543ba56a61cb0665b355c104fe9a0a0e264221b765b",
+  "metadata_file": "Esercizi/476818619/metadata.json"
+}

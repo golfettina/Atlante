@@ -1,0 +1,57 @@
+{
+  "id": 2022309734,
+  "slug": "squat-al-muro-con-fitball",
+  "name": "Wall Squat with Ball",
+  "equipment": [
+    "Stability ball",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2022309734.glb",
+    "bytes": 1335552,
+    "duration": 7.0,
+    "sha256": "3d56dfee662fc61e352b34cea3a6591b3766f3a9e2496c6a8224c66a44ab66ce"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Stability ball",
+      "Wall"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/2022309734/2022309734.mp4",
+  "thumbnail": "Esercizi/2022309734/2022309734.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7,
+  "bytes": 606236,
+  "sha256": "2f5f851d3b6c9d3a5bdc695344a74eac6ec4fd99f4fd4b49207f740bad40309a",
+  "metadata_file": "Esercizi/2022309734/metadata.json"
+}

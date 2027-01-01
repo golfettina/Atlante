@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "en",
-  "count": 1066,
+  "count": 1078,
   "reviewed_count": 22,
-  "preliminary_count": 1044,
+  "preliminary_count": 1056,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -4779,6 +4779,21 @@
       "bytes": 384511
     },
     {
+      "id": 1611067600,
+      "slug": "test-di-resistenza-dei-flessori-profondi-del-collo",
+      "name": "Deep Neck Flexor Endurance Test",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1611067600/1611067600.mp4",
+      "thumbnail": "../Esercizi/1611067600/1611067600.jpg",
+      "metadata_file": "../Esercizi/1611067600/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.267,
+      "fps": 30,
+      "sha256": "6a52530a7347cddaae5eb98727722ae8ff2c4031feb9db56d42c243099b79e9c",
+      "bytes": 267670
+    },
+    {
       "id": 986198006,
       "slug": "stacco-da-terra-con-piedi-su-rialzo",
       "name": "Deficit Deadlift",
@@ -4837,6 +4852,21 @@
       "fps": 30,
       "sha256": "87ec3c9c611a864e3e46f75eca6f950298830d8a04481c0d9df68de441aeeb87",
       "bytes": 229047
+    },
+    {
+      "id": 877296629,
+      "slug": "allungamento-del-petto-alla-porta",
+      "name": "Doorway Stretch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/877296629/877296629.mp4",
+      "thumbnail": "../Esercizi/877296629/877296629.jpg",
+      "metadata_file": "../Esercizi/877296629/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.334,
+      "fps": 29.726,
+      "sha256": "3dc796854a6fed614913643c13ab6de55c453b27daae98d68ca584f7d9947da4",
+      "bytes": 231961
     },
     {
       "id": 1715079395,
@@ -9114,6 +9144,21 @@
       "bytes": 858922
     },
     {
+      "id": 1537284140,
+      "slug": "step-up-laterale",
+      "name": "Lateral Step-Up",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1537284140/1537284140.mp4",
+      "thumbnail": "../Esercizi/1537284140/1537284140.jpg",
+      "metadata_file": "../Esercizi/1537284140/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.234,
+      "fps": 29.306,
+      "sha256": "25d846a820c00c251a0a48e57badbab35bf4a795013e4170e071cb1bf35895f7",
+      "bytes": 407650
+    },
+    {
       "id": 148697206,
       "slug": "planche-lean",
       "name": "Lean planche",
@@ -10554,6 +10599,21 @@
       "bytes": 411795
     },
     {
+      "id": 1599083821,
+      "slug": "plank-sui-gomiti-con-allungo-del-braccio",
+      "name": "Plank Reach-Out",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1599083821/1599083821.mp4",
+      "thumbnail": "../Esercizi/1599083821/1599083821.jpg",
+      "metadata_file": "../Esercizi/1599083821/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7,
+      "fps": 30.0,
+      "sha256": "e5d6806fe5dbed311ba15eb7252ecb03e2dee3959ed7d6db0c1f0fd29811d675",
+      "bytes": 799597
+    },
+    {
       "id": 1292822107,
       "slug": "plank-con-tocco-della-spalla",
       "name": "Plank Shoulder Tap",
@@ -10777,6 +10837,21 @@
       "fps": 30,
       "sha256": "12653b5e54f411f3ddaf742e2dc4aa11d0a23e9abade1466fa51b6b8af131ebd",
       "bytes": 550504
+    },
+    {
+      "id": 1809849881,
+      "slug": "sollevamenti-a-w-da-proni",
+      "name": "Prone W Raises",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1809849881/1809849881.mp4",
+      "thumbnail": "../Esercizi/1809849881/1809849881.jpg",
+      "metadata_file": "../Esercizi/1809849881/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.334,
+      "fps": 30.0,
+      "sha256": "b618268e5f8ed1ad0e4d0de3f9b80f5b882e0375961f5108da469854318498f1",
+      "bytes": 1161088
     },
     {
       "id": 376897979,
@@ -11812,6 +11887,21 @@
       "fps": 30,
       "sha256": "fe0b8a508cfe11615e9d24fcdaa1c9eb6c8febbe9788d8ac1b2e1c460e3e6a51",
       "bytes": 335355
+    },
+    {
+      "id": 476818619,
+      "slug": "lancio-della-palla-medica-dal-petto-da-seduti",
+      "name": "Seated Medicine Ball Throw",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/476818619/476818619.mp4",
+      "thumbnail": "../Esercizi/476818619/476818619.jpg",
+      "metadata_file": "../Esercizi/476818619/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.067,
+      "fps": 30,
+      "sha256": "d1cfa13a34f50e922a8a7543ba56a61cb0665b355c104fe9a0a0e264221b765b",
+      "bytes": 497342
     },
     {
       "id": 372097477,
@@ -13779,6 +13869,21 @@
       "bytes": 625922
     },
     {
+      "id": 786785588,
+      "slug": "crunch-obliquo-in-piedi",
+      "name": "Standing Oblique Crunch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/786785588/786785588.mp4",
+      "thumbnail": "../Esercizi/786785588/786785588.jpg",
+      "metadata_file": "../Esercizi/786785588/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.067,
+      "fps": 30,
+      "sha256": "ff0caf93cbbeeb59259f0521d485c35ede513b65176a6caa7f6cc3be45796933",
+      "bytes": 930925
+    },
+    {
       "id": 2077638481,
       "slug": "allungamento-degli-addominali-in-piedi-a-braccia-alte",
       "name": "Standing overhead abdominal stretch",
@@ -14197,6 +14302,21 @@
       "fps": 30,
       "sha256": "be5c32441bab85e734b7d2e8c2932589895cc4331be8c563e02e103d9ff55787",
       "bytes": 453275
+    },
+    {
+      "id": 87229015,
+      "slug": "hip-airplane-su-una-gamba-con-appoggio",
+      "name": "Supported Single-Leg Hip Airplane",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/87229015/87229015.mp4",
+      "thumbnail": "../Esercizi/87229015/87229015.jpg",
+      "metadata_file": "../Esercizi/87229015/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.267,
+      "fps": 30,
+      "sha256": "8c5538d2dd6946b26799ea7b9bbc70d580f31bd5524685b2438bac81d25b64f7",
+      "bytes": 597044
     },
     {
       "id": 1353332330,
@@ -15174,6 +15294,21 @@
       "bytes": 639279
     },
     {
+      "id": 1148383615,
+      "slug": "test-dell-arco-di-rotazione-totale-della-spalla",
+      "name": "Total Shoulder Rotation Arc (external + internal rotation, smartphone-measured)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1148383615/1148383615.mp4",
+      "thumbnail": "../Esercizi/1148383615/1148383615.jpg",
+      "metadata_file": "../Esercizi/1148383615/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.067,
+      "fps": 30,
+      "sha256": "478acc5fb4cee0a108e2c2770ecff839323c67c312260e6b1e526383fac90a28",
+      "bytes": 498022
+    },
+    {
       "id": 782515038,
       "slug": "rematore-inverso-con-asciugamano-alla-porta",
       "name": "Towel Doorframe Row",
@@ -15594,6 +15729,21 @@
       "bytes": 125911
     },
     {
+      "id": 2102514459,
+      "slug": "tenuta-in-verticale-al-muro-petto-al-muro",
+      "name": "Wall handstand hold (chest to wall)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2102514459/2102514459.mp4",
+      "thumbnail": "../Esercizi/2102514459/2102514459.jpg",
+      "metadata_file": "../Esercizi/2102514459/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.4,
+      "fps": 30,
+      "sha256": "ca2c28e465e032de8838e88473db9adf05d2804d6d0f1da19c1206a2f502245a",
+      "bytes": 212991
+    },
+    {
       "id": 1926449046,
       "slug": "squat-isometrico-al-muro",
       "name": "Wall Sit",
@@ -15607,6 +15757,36 @@
       "fps": 29.623,
       "sha256": "c6404e05840e6f4074f693d8d17d31ab8088e249edcd5d61411526106d543444",
       "bytes": 292484
+    },
+    {
+      "id": 2022309734,
+      "slug": "squat-al-muro-con-fitball",
+      "name": "Wall Squat with Ball",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2022309734/2022309734.mp4",
+      "thumbnail": "../Esercizi/2022309734/2022309734.jpg",
+      "metadata_file": "../Esercizi/2022309734/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7,
+      "fps": 30,
+      "sha256": "2f5f851d3b6c9d3a5bdc695344a74eac6ec4fd99f4fd4b49207f740bad40309a",
+      "bytes": 606236
+    },
+    {
+      "id": 595749076,
+      "slug": "wall-walk",
+      "name": "Wall Walk",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/595749076/595749076.mp4",
+      "thumbnail": "../Esercizi/595749076/595749076.jpg",
+      "metadata_file": "../Esercizi/595749076/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.3,
+      "fps": 30.0,
+      "sha256": "9510a0801f7ca96a3d379a7af63f265e8db9d99388da8dc834ddc5a48de3cf94",
+      "bytes": 626821
     },
     {
       "id": 512224761,

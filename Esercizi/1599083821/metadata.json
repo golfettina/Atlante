@@ -1,0 +1,52 @@
+{
+  "id": 1599083821,
+  "slug": "plank-sui-gomiti-con-allungo-del-braccio",
+  "name": "Plank Reach-Out",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1599083821.glb",
+    "bytes": 1413268,
+    "duration": 7.0,
+    "sha256": "df78168a9baa476ae9fbb1eb46c73c970d4e3901d83beb44913a5bdb2ba1b3ee"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1599083821/1599083821.mp4",
+  "thumbnail": "Esercizi/1599083821/1599083821.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 7,
+  "bytes": 799597,
+  "sha256": "e5d6806fe5dbed311ba15eb7252ecb03e2dee3959ed7d6db0c1f0fd29811d675",
+  "metadata_file": "Esercizi/1599083821/metadata.json"
+}

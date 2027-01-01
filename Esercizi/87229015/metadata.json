@@ -1,0 +1,55 @@
+{
+  "id": 87229015,
+  "slug": "hip-airplane-su-una-gamba-con-appoggio",
+  "name": "Supported Single-Leg Hip Airplane",
+  "equipment": [
+    "Bodyweight",
+    "Trekking pole"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Trekking pole"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/87229015.glb",
+    "bytes": 1325344,
+    "duration": 7.2667,
+    "sha256": "37f0f059e21c0a9c9d95fd34cac0e5fcd90d3b38007580118f2f26c4e152d418"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Trekking pole"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/87229015/87229015.mp4",
+  "thumbnail": "Esercizi/87229015/87229015.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.267,
+  "bytes": 597044,
+  "sha256": "8c5538d2dd6946b26799ea7b9bbc70d580f31bd5524685b2438bac81d25b64f7",
+  "metadata_file": "Esercizi/87229015/metadata.json"
+}

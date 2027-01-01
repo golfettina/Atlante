@@ -53304,8 +53304,8 @@
       ],
       "secondary_muscles": [],
       "secondary_classification": "not_specified",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -53324,7 +53324,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1611067600/1611067600.mp4",
+      "thumbnail": "Esercizi/1611067600/1611067600.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.267,
+      "bytes": 267670,
+      "sha256": "6a52530a7347cddaae5eb98727722ae8ff2c4031feb9db56d42c243099b79e9c",
+      "metadata_file": "Esercizi/1611067600/metadata.json"
     },
     {
       "id": 877296629,
@@ -53345,8 +53354,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -53368,7 +53377,16 @@
         ]
       },
       "movement_type": "Movilidad y amplitud articular",
-      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión."
+      "description": "Ejercicio de movilidad o estiramiento centrado en controlar la amplitud del movimiento. La posición inicial y la ejecución específica aún están en revisión.",
+      "video": "Esercizi/877296629/877296629.mp4",
+      "thumbnail": "Esercizi/877296629/877296629.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 29.726,
+      "duration_seconds": 7.334,
+      "bytes": 231961,
+      "sha256": "3dc796854a6fed614913643c13ab6de55c453b27daae98d68ca584f7d9947da4",
+      "metadata_file": "Esercizi/877296629/metadata.json"
     },
     {
       "id": 320993839,
@@ -54654,8 +54672,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -54680,7 +54698,16 @@
         ]
       },
       "movement_type": "Movimiento unilateral de piernas",
-      "description": "Movimiento del tren inferior centrado en una pierna cada vez, con control de cadera, rodilla y equilibrio."
+      "description": "Movimiento del tren inferior centrado en una pierna cada vez, con control de cadera, rodilla y equilibrio.",
+      "video": "Esercizi/1537284140/1537284140.mp4",
+      "thumbnail": "Esercizi/1537284140/1537284140.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 29.306,
+      "duration_seconds": 7.234,
+      "bytes": 407650,
+      "sha256": "25d846a820c00c251a0a48e57badbab35bf4a795013e4170e071cb1bf35895f7",
+      "metadata_file": "Esercizi/1537284140/metadata.json"
     },
     {
       "id": 1797498394,
@@ -55236,8 +55263,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -55259,7 +55286,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1599083821/1599083821.mp4",
+      "thumbnail": "Esercizi/1599083821/1599083821.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 7,
+      "bytes": 799597,
+      "sha256": "e5d6806fe5dbed311ba15eb7252ecb03e2dee3959ed7d6db0c1f0fd29811d675",
+      "metadata_file": "Esercizi/1599083821/metadata.json"
     },
     {
       "id": 1292822107,
@@ -55646,8 +55682,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -55670,7 +55706,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1809849881/1809849881.mp4",
+      "thumbnail": "Esercizi/1809849881/1809849881.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 7.334,
+      "bytes": 1161088,
+      "sha256": "b618268e5f8ed1ad0e4d0de3f9b80f5b882e0375961f5108da469854318498f1",
+      "metadata_file": "Esercizi/1809849881/metadata.json"
     },
     {
       "id": 636435238,
@@ -55960,8 +56005,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -55985,7 +56030,16 @@
         ]
       },
       "movement_type": "Acondicionamiento dinámico",
-      "description": "Movimiento dinámico que requiere producir fuerza o aterrizar de forma coordinada. La secuencia exacta se mostrará en la demostración."
+      "description": "Movimiento dinámico que requiere producir fuerza o aterrizar de forma coordinada. La secuencia exacta se mostrará en la demostración.",
+      "video": "Esercizi/476818619/476818619.mp4",
+      "thumbnail": "Esercizi/476818619/476818619.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.067,
+      "bytes": 497342,
+      "sha256": "d1cfa13a34f50e922a8a7543ba56a61cb0665b355c104fe9a0a0e264221b765b",
+      "metadata_file": "Esercizi/476818619/metadata.json"
     },
     {
       "id": 428028045,
@@ -56919,8 +56973,8 @@
         "Quadriceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -56941,7 +56995,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/786785588/786785588.mp4",
+      "thumbnail": "Esercizi/786785588/786785588.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.067,
+      "bytes": 930925,
+      "sha256": "ff0caf93cbbeeb59259f0521d485c35ede513b65176a6caa7f6cc3be45796933",
+      "metadata_file": "Esercizi/786785588/metadata.json"
     },
     {
       "id": 286535279,
@@ -57469,8 +57532,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -57493,7 +57556,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/87229015/87229015.mp4",
+      "thumbnail": "Esercizi/87229015/87229015.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.267,
+      "bytes": 597044,
+      "sha256": "8c5538d2dd6946b26799ea7b9bbc70d580f31bd5524685b2438bac81d25b64f7",
+      "metadata_file": "Esercizi/87229015/metadata.json"
     },
     {
       "id": 658740065,
@@ -57567,8 +57639,8 @@
       ],
       "secondary_muscles": [],
       "secondary_classification": "not_specified",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -57587,7 +57659,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/1148383615/1148383615.mp4",
+      "thumbnail": "Esercizi/1148383615/1148383615.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.067,
+      "bytes": 498022,
+      "sha256": "478acc5fb4cee0a108e2c2770ecff839323c67c312260e6b1e526383fac90a28",
+      "metadata_file": "Esercizi/1148383615/metadata.json"
     },
     {
       "id": 981707772,
@@ -57821,8 +57902,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -57846,7 +57927,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/2102514459/2102514459.mp4",
+      "thumbnail": "Esercizi/2102514459/2102514459.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7.4,
+      "bytes": 212991,
+      "sha256": "ca2c28e465e032de8838e88473db9adf05d2804d6d0f1da19c1206a2f502245a",
+      "metadata_file": "Esercizi/2102514459/metadata.json"
     },
     {
       "id": 1014361277,
@@ -57965,8 +58055,8 @@
         "Calves"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -57990,7 +58080,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/2022309734/2022309734.mp4",
+      "thumbnail": "Esercizi/2022309734/2022309734.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 7,
+      "bytes": 606236,
+      "sha256": "2f5f851d3b6c9d3a5bdc695344a74eac6ec4fd99f4fd4b49207f740bad40309a",
+      "metadata_file": "Esercizi/2022309734/metadata.json"
     },
     {
       "id": 738920639,
@@ -58061,8 +58160,8 @@
         "Trapezius"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -58088,7 +58187,16 @@
         ]
       },
       "movement_type": "Demostración del movimiento",
-      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación."
+      "description": "Observa el modelo animado para ver el movimiento y el material de esta variante. El tutorial completo está en preparación.",
+      "video": "Esercizi/595749076/595749076.mp4",
+      "thumbnail": "Esercizi/595749076/595749076.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 7.3,
+      "bytes": 626821,
+      "sha256": "9510a0801f7ca96a3d379a7af63f265e8db9d99388da8dc834ddc5a48de3cf94",
+      "metadata_file": "Esercizi/595749076/metadata.json"
     },
     {
       "id": 1799710661,
@@ -58224,5 +58332,5 @@
     }
   ],
   "provenance": "Project production registry; preliminary factual movement/equipment/muscle classification, not a verified video or a rights determination. See ATTRIBUTION.md.",
-  "media_count": 1044
+  "media_count": 1056
 }

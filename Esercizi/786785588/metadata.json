@@ -1,0 +1,50 @@
+{
+  "id": 786785588,
+  "slug": "crunch-obliquo-in-piedi",
+  "name": "Standing Oblique Crunch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/786785588.glb",
+    "bytes": 1406724,
+    "duration": 7.0667,
+    "sha256": "a3a195de918ae07eb6bc8851dfdbb1c0c0c9ae7cb528a3f879724c0c98604de1"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/786785588/786785588.mp4",
+  "thumbnail": "Esercizi/786785588/786785588.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.067,
+  "bytes": 930925,
+  "sha256": "ff0caf93cbbeeb59259f0521d485c35ede513b65176a6caa7f6cc3be45796933",
+  "metadata_file": "Esercizi/786785588/metadata.json"
+}

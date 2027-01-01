@@ -1,0 +1,53 @@
+{
+  "id": 877296629,
+  "slug": "allungamento-del-petto-alla-porta",
+  "name": "Doorway Stretch",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/877296629.glb",
+    "bytes": 1302892,
+    "duration": 7.3333,
+    "sha256": "3124a9d79e16d1b38e87cab789ac4fd6bccf963f03d6ecb459716d860486c8a2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/877296629/877296629.mp4",
+  "thumbnail": "Esercizi/877296629/877296629.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.726,
+  "duration_seconds": 7.334,
+  "bytes": 231961,
+  "sha256": "3dc796854a6fed614913643c13ab6de55c453b27daae98d68ca584f7d9947da4",
+  "metadata_file": "Esercizi/877296629/metadata.json"
+}

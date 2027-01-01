@@ -1,0 +1,54 @@
+{
+  "id": 1809849881,
+  "slug": "sollevamenti-a-w-da-proni",
+  "name": "Prone W Raises",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Shoulders",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1809849881.glb",
+    "bytes": 1402968,
+    "duration": 7.3333,
+    "sha256": "dec8d3348e6266cb50dd5c108f9322c84006c70d8f945b76d78a19a12f153cc8"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Shoulders",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1809849881/1809849881.mp4",
+  "thumbnail": "Esercizi/1809849881/1809849881.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 7.334,
+  "bytes": 1161088,
+  "sha256": "b618268e5f8ed1ad0e4d0de3f9b80f5b882e0375961f5108da469854318498f1",
+  "metadata_file": "Esercizi/1809849881/metadata.json"
+}

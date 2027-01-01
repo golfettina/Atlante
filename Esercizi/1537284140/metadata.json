@@ -1,0 +1,59 @@
+{
+  "id": 1537284140,
+  "slug": "step-up-laterale",
+  "name": "Lateral Step-Up",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1537284140.glb",
+    "bytes": 1400628,
+    "duration": 7.2333,
+    "sha256": "508e5e9d1da8a16438fca42900e74c60d35b50e33a49b6f13efd4d5372461bab"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1537284140/1537284140.mp4",
+  "thumbnail": "Esercizi/1537284140/1537284140.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.306,
+  "duration_seconds": 7.234,
+  "bytes": 407650,
+  "sha256": "25d846a820c00c251a0a48e57badbab35bf4a795013e4170e071cb1bf35895f7",
+  "metadata_file": "Esercizi/1537284140/metadata.json"
+}

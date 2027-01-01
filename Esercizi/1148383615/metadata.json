@@ -1,0 +1,46 @@
+{
+  "id": 1148383615,
+  "slug": "test-dell-arco-di-rotazione-totale-della-spalla",
+  "name": "Total Shoulder Rotation Arc (external + internal rotation, smartphone-measured)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1148383615.glb",
+    "bytes": 1381740,
+    "duration": 7.0667,
+    "sha256": "f6afa20087239f3779ef38151a5862c797f8748633183715907d97d63b0822ee"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1148383615/1148383615.mp4",
+  "thumbnail": "Esercizi/1148383615/1148383615.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.067,
+  "bytes": 498022,
+  "sha256": "478acc5fb4cee0a108e2c2770ecff839323c67c312260e6b1e526383fac90a28",
+  "metadata_file": "Esercizi/1148383615/metadata.json"
+}
