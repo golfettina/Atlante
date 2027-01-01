@@ -4268,6 +4268,2436 @@
       "bytes": 1408516,
       "duration": 8.8,
       "sha256": "4a8d1113553c2603fe0ee59bd01541587fac5f1d1411d98992dd84bb845c47fc"
+    },
+    "1168093860": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1168093860.glb",
+      "bytes": 1417176,
+      "duration": 3.0,
+      "sha256": "2dec98f234c0eed0bc6d774c9aafb222c622c64234cad81c3933834550d60033"
+    },
+    "1036474657": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1036474657.glb",
+      "bytes": 1413408,
+      "duration": 3.0,
+      "sha256": "8af09f1798294f45a5f61023a2d074dc6b9209ca7021c01d99fab7ef88cabf79"
+    },
+    "910428648": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/910428648.glb",
+      "bytes": 1412952,
+      "duration": 3.0,
+      "sha256": "b27ce51f219878bdb7c5bb28132003282cbc9b106d9c073a996c112ede9b0d91"
+    },
+    "1298906287": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1298906287.glb",
+      "bytes": 1408472,
+      "duration": 3.0,
+      "sha256": "2546df53c59a64db29e146099a492ee8b335055b5a03c6085ac40a99504de890"
+    },
+    "614031073": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/614031073.glb",
+      "bytes": 1436160,
+      "duration": 3.0,
+      "sha256": "fa53165f95057ff8ade5b90a69d1296947bce2a153863f4f062eb9226b6dba9e"
+    },
+    "88492868": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/88492868.glb",
+      "bytes": 1359680,
+      "duration": 3.0,
+      "sha256": "ea32518fafe3c016313be07e11b626de627a47ca73472c2e44a1067f8483728c"
+    },
+    "854539335": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/854539335.glb",
+      "bytes": 1420136,
+      "duration": 3.0,
+      "sha256": "2e28d7065b8e840e096e39e29ca69799256e2ff39b559961cee5a643fd4c3366"
+    },
+    "2060161527": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2060161527.glb",
+      "bytes": 1414732,
+      "duration": 3.0,
+      "sha256": "f52ba3b9b080a2b70ddae8ee74e2e0e44c1fdbc08199876fd031418d67cc2690"
+    },
+    "1001722897": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1001722897.glb",
+      "bytes": 1432312,
+      "duration": 3.0,
+      "sha256": "e20c631db4c6bbe5e5c5733be92aff2f503284dc3407da17fc081f95c1fc276b"
+    },
+    "1587045408": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1587045408.glb",
+      "bytes": 1403896,
+      "duration": 3.0,
+      "sha256": "13d6ef20d177eb7760c4768feeb4de76e4c17efd1e3980b659bfee536a99dd3b"
+    },
+    "912577139": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/912577139.glb",
+      "bytes": 1407792,
+      "duration": 3.0,
+      "sha256": "30950f1b241f44b85fbcbafa9855bb176c3fc9b9141af5d42684ab01b599ec7a"
+    },
+    "697001516": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/697001516.glb",
+      "bytes": 1387756,
+      "duration": 4.5,
+      "sha256": "04b0889011a575982c925ae19452b002d012146fc7f2838cf72fe07add48a0cc"
+    },
+    "449885088": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/449885088.glb",
+      "bytes": 1393164,
+      "duration": 5.0,
+      "sha256": "0561c5c9f012e512b7b20133367a0eca8e70c1f157723b3048a042f0623b825b"
+    },
+    "249275400": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/249275400.glb",
+      "bytes": 1369864,
+      "duration": 3.0,
+      "sha256": "c1bbb3e6cb7b518f854be7a2627e8fb14c4c8cfdde1690618e6e16976d29255c"
+    },
+    "394784520": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/394784520.glb",
+      "bytes": 1369184,
+      "duration": 3.0,
+      "sha256": "0081f423bf7ac6b7c6c6579ff5ddd479d578f2fc8d3ec90b32cf6e80eab16a99"
+    },
+    "1555397554": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1555397554.glb",
+      "bytes": 1365836,
+      "duration": 3.0,
+      "sha256": "dc46a4ce65fced8b1e04fcad2727d97e2d05cb471f28b5ba1c0715fec92400b6"
+    },
+    "73118822": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/73118822.glb",
+      "bytes": 1401592,
+      "duration": 3.0,
+      "sha256": "c976f96b66be048d8a629da66311a91d972a46fdad322b2e1dc00169839bd434"
+    },
+    "1656594896": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1656594896.glb",
+      "bytes": 1302024,
+      "duration": 3.0,
+      "sha256": "458c346c8d4c821c7703282e55a6965e6ceed4fdad0f984cb2640713f28fc214"
+    },
+    "1187450951": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1187450951.glb",
+      "bytes": 1320484,
+      "duration": 3.0,
+      "sha256": "8e62eaf4d252aff7a89a2d92c8501fbf05e9951399851b57fdde7df815089987"
+    },
+    "1197268091": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1197268091.glb",
+      "bytes": 1336296,
+      "duration": 3.0,
+      "sha256": "743b935b595f774430a54a4abdc7d1365637cfa13b110ed85cc39e2195800230"
+    },
+    "922127013": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/922127013.glb",
+      "bytes": 1305700,
+      "duration": 3.0,
+      "sha256": "0c65878661e1fa4fcec89a52eb896c57c6ef4a5ceaecd89c63acfd1459a2e143"
+    },
+    "2048408424": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2048408424.glb",
+      "bytes": 1396768,
+      "duration": 5.0,
+      "sha256": "59cf475b97a6e532c4fe1c135d3aef9cf53a2ccf0ddc56b046aef42bce62663d"
+    },
+    "974883043": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/974883043.glb",
+      "bytes": 1375704,
+      "duration": 3.0,
+      "sha256": "3c29be1778991fa74373eb17f764086e13a5297ce70b16690bab292e78c9e09f"
+    },
+    "129056689": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/129056689.glb",
+      "bytes": 1393752,
+      "duration": 4.5,
+      "sha256": "6232b74a81e3045a97fc7f8a0f5930d421c2d1cce067f0f08610f54dc67ed0e3"
+    },
+    "1341583907": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1341583907.glb",
+      "bytes": 1378512,
+      "duration": 3.0,
+      "sha256": "93875342cd04162dd3e0771b8281c45e4dda1254bfad511e0114c48d36630d8b"
+    },
+    "605678642": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/605678642.glb",
+      "bytes": 1373928,
+      "duration": 3.0,
+      "sha256": "9f92f3c831fc023e30dafcdc3474d00effedb3c7befb9266b828693ea6cd4dc9"
+    },
+    "326901269": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/326901269.glb",
+      "bytes": 1374872,
+      "duration": 3.0,
+      "sha256": "177ecd9c3f0b1b6102f19ad0f867f3406a60619509f830dd6893d5c8ce990cf7"
+    },
+    "1056670388": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1056670388.glb",
+      "bytes": 1375512,
+      "duration": 3.0,
+      "sha256": "2348b3ee7700a1f3a2a248f4c04748bd6096edad018f912f00c3552c9ae79b53"
+    },
+    "760568854": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/760568854.glb",
+      "bytes": 1382940,
+      "duration": 5.0,
+      "sha256": "da10a62791d1e38140f955ed36f61d6f7061ecd842b0ff00e519d31acc9262d9"
+    },
+    "877004649": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/877004649.glb",
+      "bytes": 1320400,
+      "duration": 3.0,
+      "sha256": "f62a96fa6d190504149c88101c86340feebfc4be84001e3bb512a26984b94d4a"
+    },
+    "1672076152": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1672076152.glb",
+      "bytes": 1322916,
+      "duration": 3.0,
+      "sha256": "83f82c61ef5a3604c21c19d26c1ef238915cc1fdd48cdad65e3d692c82c7d19a"
+    },
+    "904796815": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/904796815.glb",
+      "bytes": 1316696,
+      "duration": 3.0,
+      "sha256": "fde324cf141dd66468ea8c794269b955c9e607fcb215e271c5ed119e3916f97f"
+    },
+    "1199809649": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1199809649.glb",
+      "bytes": 1316876,
+      "duration": 3.0,
+      "sha256": "1369b1d581be6165bbd6f30558cedcafaebd90efc2d64fdde34120b10784852f"
+    },
+    "1431372822": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1431372822.glb",
+      "bytes": 1367364,
+      "duration": 3.0,
+      "sha256": "42333b7d04cf16ba68a5e633103a8c589c3c9f35ecead7111e483d81572cb74e"
+    },
+    "831122078": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/831122078.glb",
+      "bytes": 1395240,
+      "duration": 5.0,
+      "sha256": "e294e4ebd1bd1e0f6caae4fdee7f742c10f122b2859f1061a7638440bf744e4c"
+    },
+    "422006928": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/422006928.glb",
+      "bytes": 1390452,
+      "duration": 5.0,
+      "sha256": "be5693117e422a7f7e1e7bda0a725a1d86701be5faa26156fefcb1333f4d5c5b"
+    },
+    "1760563855": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1760563855.glb",
+      "bytes": 1404188,
+      "duration": 4.5,
+      "sha256": "5e6c9a780b2082b69694dc911e22d10d6cb5b9678f145d7b974e8b4cc1519aac"
+    },
+    "2098197784": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2098197784.glb",
+      "bytes": 1311696,
+      "duration": 3.0,
+      "sha256": "f9b0b3873880c3d8644b4cbea9d9e2dfd87dd6c0a12a2da4bd409e2cc1b44348"
+    },
+    "1757822851": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1757822851.glb",
+      "bytes": 1370568,
+      "duration": 3.0,
+      "sha256": "9281d80907a7fef464de2b50d06869ebe7a2da5f881f8a0271c4ab5682b78ddc"
+    },
+    "769215775": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/769215775.glb",
+      "bytes": 1379188,
+      "duration": 3.0,
+      "sha256": "5704658e78a9c6b48e1f703f4115890cd4e78fbfa46226da14c706bc38a068ad"
+    },
+    "1266524378": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1266524378.glb",
+      "bytes": 1374956,
+      "duration": 3.0,
+      "sha256": "e43a3f57a615449cb5322cc3a3c0016c6126d3bd25ea0c6e5fc3124939edf08a"
+    },
+    "123493217": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/123493217.glb",
+      "bytes": 1375240,
+      "duration": 3.0,
+      "sha256": "067a81bb6651d9a02ae82cf2026b1e7d7a8b805ad2779e3b14d6fb8ff6093afe"
+    },
+    "21802481": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/21802481.glb",
+      "bytes": 1398340,
+      "duration": 4.5,
+      "sha256": "77fb004515af29cb741f17d08b109c87cf0a2f84122d3a8fa90798107ef9dc32"
+    },
+    "420964932": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/420964932.glb",
+      "bytes": 1283716,
+      "duration": 3.0,
+      "sha256": "880602967f966184e462ff884d05d7a6478ee9301051a5934ef137ae23ccddda"
+    },
+    "1413761162": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1413761162.glb",
+      "bytes": 1285108,
+      "duration": 3.0,
+      "sha256": "9e4fdc7d14f41c36a7856ded9fac6d8ba8c9a9036b04bce70f34d7b026195f29"
+    },
+    "797563600": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/797563600.glb",
+      "bytes": 1322156,
+      "duration": 3.0,
+      "sha256": "7d294fa768a7d006d7dbabfe249dff6021479a8f2c4e4901a90562b07b7cd97e"
+    },
+    "864977336": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/864977336.glb",
+      "bytes": 1394688,
+      "duration": 7.0,
+      "sha256": "9d9ffc9fed1e19c80a346c39d33646d1cec761bb08d5d4864582c637475acf42"
+    },
+    "1870835772": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1870835772.glb",
+      "bytes": 1424820,
+      "duration": 5.0,
+      "sha256": "0a590cd5304dd088e486771a98bb3906a8e0d34db8f4974b31ac988adc0ffbef"
+    },
+    "215546956": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/215546956.glb",
+      "bytes": 1397276,
+      "duration": 3.0,
+      "sha256": "770af03cbbf1fca4918b7a38c4647cc8d9b4ebcd44ddc713c97b5052f89d655a"
+    },
+    "1700681645": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1700681645.glb",
+      "bytes": 1345692,
+      "duration": 3.0,
+      "sha256": "edae957f5e251f76441d166a69310be2d7616499961c2a2f2a579dccee6ae791"
+    },
+    "509315804": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/509315804.glb",
+      "bytes": 1394272,
+      "duration": 3.0,
+      "sha256": "d56bba872a5379861da3aa9aa6e5d64984164240be66a7113c8bb84eb2f44dca"
+    },
+    "1159069548": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1159069548.glb",
+      "bytes": 1391088,
+      "duration": 3.0,
+      "sha256": "ace59eaf826adbd97199855b253402e34b06f9e125d4e724b30a1d67be8fe265"
+    },
+    "445243451": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/445243451.glb",
+      "bytes": 1357904,
+      "duration": 3.0,
+      "sha256": "2557dbe6093ee14881b4c79185a3375f90d530bb23a5d8c447de754e861ddf4e"
+    },
+    "679363005": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/679363005.glb",
+      "bytes": 1356320,
+      "duration": 3.0,
+      "sha256": "2e8ab82b8a569e79fc3c787275d103b3473889c9802f3789158438dc4d83b395"
+    },
+    "1023744680": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1023744680.glb",
+      "bytes": 1356640,
+      "duration": 3.0,
+      "sha256": "3626d4d7851c223815ccaae6466eb2d814b80d88ea6d704dae2ece5a000abcfd"
+    },
+    "951928394": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/951928394.glb",
+      "bytes": 1400452,
+      "duration": 3.0,
+      "sha256": "1bb3f815025c3dc3948efa0c1bbe19dd4b2cd8b68dc571d4986194d1f1c2fe34"
+    },
+    "1667903115": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1667903115.glb",
+      "bytes": 1404904,
+      "duration": 3.0,
+      "sha256": "a1236e4d39f9bd844cf1f681d1fbe7034ba6104771ad0d4b19963c3e475ffa8d"
+    },
+    "677271680": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/677271680.glb",
+      "bytes": 1363724,
+      "duration": 3.0,
+      "sha256": "f4f460ea7c999132161aab0ce8a45cec18a77781bf572650f39dd2657f9e2427"
+    },
+    "1315914784": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1315914784.glb",
+      "bytes": 1376280,
+      "duration": 3.0,
+      "sha256": "62c1587b87b86b130cbb4696ace66281367431beb477d46b4a5ede7076a52955"
+    },
+    "2100871186": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2100871186.glb",
+      "bytes": 1359072,
+      "duration": 3.0,
+      "sha256": "e3a9cac64fcef0bc98c7942e7fffc840978cacca8b853e6bb1931842a21f7ab4"
+    },
+    "272523189": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/272523189.glb",
+      "bytes": 1362208,
+      "duration": 3.0,
+      "sha256": "147d365983822dddccc594790c8700411b88d121c5192718d94a99088cb0460a"
+    },
+    "1385450102": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1385450102.glb",
+      "bytes": 1381452,
+      "duration": 4.5,
+      "sha256": "b40ed2bf94b1fa33d09d8a89af2381140cb5b25415b0d16af4eb0b94af764299"
+    },
+    "131480352": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/131480352.glb",
+      "bytes": 1378404,
+      "duration": 4.5,
+      "sha256": "81c0705799cee16686dacaa622087f72b106d78e5bcfa00a7125807ee3699d34"
+    },
+    "1618484034": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1618484034.glb",
+      "bytes": 1366944,
+      "duration": 3.0,
+      "sha256": "3faa7a7e022b61a11965219c6377d4c7a90189e3a2ada82282d07c48be9558f8"
+    },
+    "8950931": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/8950931.glb",
+      "bytes": 1363104,
+      "duration": 3.0,
+      "sha256": "ab15a6a5a83f05a2be601ed32825052dc750ba633ade4bfb5b5e1e722b8c04dc"
+    },
+    "1125385208": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1125385208.glb",
+      "bytes": 1350916,
+      "duration": 3.0,
+      "sha256": "ecf8901e1d991c795283e8680bedf1e0a678b3c54df5c2362987595686fd479c"
+    },
+    "72941691": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/72941691.glb",
+      "bytes": 1345968,
+      "duration": 3.0,
+      "sha256": "5df999262fba81d116d09eb374d35ec04ccf0d9fb6c1f84643c92a972844aa06"
+    },
+    "1538495998": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1538495998.glb",
+      "bytes": 1347092,
+      "duration": 3.0,
+      "sha256": "bfcc72ffdccd19600f6ad08db2b912404fd800d0545055a08c528e2ccee7dac7"
+    },
+    "1227966062": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1227966062.glb",
+      "bytes": 1339704,
+      "duration": 3.0,
+      "sha256": "8f31798023ae7dd7aca1d626f5ef6e30c39d50472fd0e8ecfe30374876e6b5ee"
+    },
+    "1301508349": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1301508349.glb",
+      "bytes": 1349648,
+      "duration": 3.0,
+      "sha256": "89a9e0690c33c37c2ea91dab9becc012e8c966e991f7a2053e23225216286eb8"
+    },
+    "362332228": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/362332228.glb",
+      "bytes": 1318388,
+      "duration": 3.0,
+      "sha256": "5e48a63ddefe2a94704d4964a513c72dfb176de3d20d75b185def36176980775"
+    },
+    "1351463419": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1351463419.glb",
+      "bytes": 1411876,
+      "duration": 3.0,
+      "sha256": "af97741fe118522fcfabd4947001f024a881b5bab247f0e67b18921f290b8db6"
+    },
+    "95479132": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/95479132.glb",
+      "bytes": 1395488,
+      "duration": 3.0,
+      "sha256": "627037fe7fc4d88f54af8b3be70add136499597caf43db3d3ceb421314060016"
+    },
+    "882148340": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/882148340.glb",
+      "bytes": 1320908,
+      "duration": 3.0,
+      "sha256": "fcad2131c5648a32c2e12dc40a25f9c4db73d6e793bfecff645c1fc96d475cf7"
+    },
+    "991909092": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/991909092.glb",
+      "bytes": 1381344,
+      "duration": 3.0,
+      "sha256": "229d75315a95c556067648157808af90d8e9487c435ea06b106b0a5203d0f349"
+    },
+    "29974457": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/29974457.glb",
+      "bytes": 1385164,
+      "duration": 3.0,
+      "sha256": "9ee27fa0d9f771b38fcbdd476314eaf319c266de30360b7a6f29b8862781f89f"
+    },
+    "7038632": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/7038632.glb",
+      "bytes": 1428228,
+      "duration": 3.0,
+      "sha256": "a148e79ebdab0ec865bdf53482fd5abc797e29ed103886825b3d86da0ce9c41a"
+    },
+    "1416674552": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1416674552.glb",
+      "bytes": 1395300,
+      "duration": 3.0,
+      "sha256": "70c26e84569d0a4d95cd4097a38b0b8cddde2d94052ee580ce68c5a7f2e38813"
+    },
+    "1795450062": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1795450062.glb",
+      "bytes": 1363568,
+      "duration": 3.0,
+      "sha256": "65855601e21701ba1687651f79143f36c13bde92517777de665e8e7afa9f0b55"
+    },
+    "860069618": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/860069618.glb",
+      "bytes": 1364940,
+      "duration": 3.0,
+      "sha256": "bee84c728070fc545ed24f2061413ee59532e272bfc2a92d1bc4d4a11a259b51"
+    },
+    "101948845": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/101948845.glb",
+      "bytes": 1365436,
+      "duration": 3.0,
+      "sha256": "0a4d56a92f5c54f558c28b046bf0aab242d198479ff0a5b2d63b5d2cf07be2bb"
+    },
+    "1238757887": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1238757887.glb",
+      "bytes": 1363112,
+      "duration": 3.0,
+      "sha256": "2fdb50a06ae67b43b9cb35f65c67e4e2070c2abc7b718c32571a4bd8ed966460"
+    },
+    "329773715": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/329773715.glb",
+      "bytes": 1408088,
+      "duration": 3.0,
+      "sha256": "1e6b6c607f4bb8c344cae57f6ac9ab32723db89bf32d9da51319e17335fe0c18"
+    },
+    "2142415477": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2142415477.glb",
+      "bytes": 1385212,
+      "duration": 3.0,
+      "sha256": "40aad9bd4a0239e6af7efe5c4f693fb9b36289ade1053362fa1b5941f0ebe11d"
+    },
+    "608314900": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/608314900.glb",
+      "bytes": 1424724,
+      "duration": 3.0,
+      "sha256": "bf6b272749acb3c1b68753befbe7718c58fa226845dd6947b0c1012a021e8d38"
+    },
+    "145678527": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/145678527.glb",
+      "bytes": 1398224,
+      "duration": 3.0,
+      "sha256": "7cf1b03ad3372e77e5e94161990fe3826659496471c44f05645b130a929906e7"
+    },
+    "1406233074": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1406233074.glb",
+      "bytes": 1385320,
+      "duration": 3.0,
+      "sha256": "c087ae6f8bd11c6538e796418b89ef2ea926aa4705a34975a99860d020a5c5bb"
+    },
+    "1068222087": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1068222087.glb",
+      "bytes": 1386044,
+      "duration": 3.0,
+      "sha256": "4718b7429ec1aa23e7afe087f2c2780864c47fb4d2dd6dff54f407a3866dc88b"
+    },
+    "816961497": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/816961497.glb",
+      "bytes": 1368508,
+      "duration": 3.0,
+      "sha256": "850eaa0bdc9de3b039ac028758da8cf5da252721b4a9567e1c398067c2e88966"
+    },
+    "765151717": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/765151717.glb",
+      "bytes": 1399348,
+      "duration": 3.0,
+      "sha256": "a5e17bce8c36c2cbad4ce821b365ce5dda8c9dd678dd1eb7f7a51014f5160c76"
+    },
+    "2083626801": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2083626801.glb",
+      "bytes": 1424296,
+      "duration": 3.0,
+      "sha256": "20ab9a51bde80f49048f054e64efe2c06558381ce4d5b049df8912de8abcd3bd"
+    },
+    "1179342987": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1179342987.glb",
+      "bytes": 1379184,
+      "duration": 3.0,
+      "sha256": "dbed76022a22321c10ee4b3540b782d8db6f12a466c33d784686802ccd44038f"
+    },
+    "883393134": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/883393134.glb",
+      "bytes": 1416132,
+      "duration": 3.0,
+      "sha256": "ebc5741c8abfdb7bbab703fea9f852acc8c4ca2038fbc829871770243acec5e1"
+    },
+    "656600362": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/656600362.glb",
+      "bytes": 1372172,
+      "duration": 3.0,
+      "sha256": "b65860592eebe2f2ee31389578ba79682c08117f3e722983ee3478a1adc11680"
+    },
+    "909516431": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/909516431.glb",
+      "bytes": 1436212,
+      "duration": 4.5,
+      "sha256": "951a00694b8dee697992661c92878abb32103719f66abe902d3b9faa93757ce2"
+    },
+    "1429018401": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1429018401.glb",
+      "bytes": 1423816,
+      "duration": 3.0,
+      "sha256": "850309c287414eb64da39bb495b4e7bb47990e46cd8e22b3a8a5f6d1c004fcf6"
+    },
+    "1201396573": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1201396573.glb",
+      "bytes": 1438048,
+      "duration": 3.0,
+      "sha256": "73758828ef481a931e1378247b92a3235436ecf15d21a3857f130da1864ab9b4"
+    },
+    "799164923": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/799164923.glb",
+      "bytes": 1361792,
+      "duration": 3.0,
+      "sha256": "ae26536c14e17dee169282d0141948a2e29d6d188694d074816c29e0325a744b"
+    },
+    "1772417787": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1772417787.glb",
+      "bytes": 1418732,
+      "duration": 3.0,
+      "sha256": "279f74afc6ce21a68aa06958658bf0b0d7b930ae627772e16a954fb9b788f2ae"
+    },
+    "968493153": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/968493153.glb",
+      "bytes": 1365592,
+      "duration": 3.0,
+      "sha256": "9be4cb9d4a71ca18743b2362e8277f956d36aeeb25da382bfbb672a169ab3fc3"
+    },
+    "1285842527": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1285842527.glb",
+      "bytes": 1415288,
+      "duration": 3.0,
+      "sha256": "350e37fb1ff4312371eb490a269984c57f005abab1e06a842f141ae643dfa859"
+    },
+    "2082088148": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2082088148.glb",
+      "bytes": 1369948,
+      "duration": 3.0,
+      "sha256": "9ace343e6a64b6b7041d10ffd40f02f560f27efcf945191b9491c03ae69fe722"
+    },
+    "745170531": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/745170531.glb",
+      "bytes": 1370696,
+      "duration": 3.0,
+      "sha256": "7ed8bd21e214939383208ce7bb1f0af67a3289072dce712d9f99978dbabc808c"
+    },
+    "1281503270": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1281503270.glb",
+      "bytes": 1415860,
+      "duration": 7.5,
+      "sha256": "13cc725625d60eacd2327494102b1e7e605770b2e4a97ec17d22fb37b214f0d7"
+    },
+    "1353332330": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1353332330.glb",
+      "bytes": 1392232,
+      "duration": 3.0,
+      "sha256": "9935f4cdee0dde464efbd30fe7b01039c1fc2870df105cedd9d3b3860b480413"
+    },
+    "486161534": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/486161534.glb",
+      "bytes": 1310540,
+      "duration": 4.5,
+      "sha256": "c2fda29784d585227e191623d67edb5bd1660f8222e8bfea28c1768732e608f3"
+    },
+    "979340495": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/979340495.glb",
+      "bytes": 1319480,
+      "duration": 3.0,
+      "sha256": "352e06f388b5e636b7ca8fc15187678386138c93916df37502e4ac80eff1e01b"
+    },
+    "1811888613": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1811888613.glb",
+      "bytes": 1373284,
+      "duration": 3.0,
+      "sha256": "3c11845329c43a91d11971078ac75c9192ab1b1dc1818d430769dc8e44dbae34"
+    },
+    "1037432871": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1037432871.glb",
+      "bytes": 1371692,
+      "duration": 3.0,
+      "sha256": "c954b58385f08c500659b03aba05f7f88790444277cf70c32a64bfc56bb5e302"
+    },
+    "1819200345": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1819200345.glb",
+      "bytes": 1394704,
+      "duration": 5.0,
+      "sha256": "eb7cefdf30d246a0454f9fb597e1e1073765fb1ad2bbf9f6593e9a0dfd2344b6"
+    },
+    "633812214": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/633812214.glb",
+      "bytes": 1374392,
+      "duration": 3.0,
+      "sha256": "5c4fca3af2e79038ef9fcc45cbc7003636fe37fc73acc08e85616f4bfed90fbc"
+    },
+    "785064916": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/785064916.glb",
+      "bytes": 1382944,
+      "duration": 3.0,
+      "sha256": "a5f93c56a24abbf2d118c288ab3d681c2c83739987e200841aaee547d06933e6"
+    },
+    "611731262": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/611731262.glb",
+      "bytes": 1414056,
+      "duration": 5.0,
+      "sha256": "cdf7ce9e5fef2eda25f80f3dfe2e1d8fcc6121c037a023ddd653773315f59541"
+    },
+    "341446264": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/341446264.glb",
+      "bytes": 1392524,
+      "duration": 3.0,
+      "sha256": "b79987731ac32e5ac38e76eb2129d40dc3a2625eddb185448cb76802e424a942"
+    },
+    "670410483": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/670410483.glb",
+      "bytes": 1379816,
+      "duration": 3.0,
+      "sha256": "8da41b7e495efef2d4a14630cd8b20842368d1aee850336cac4beeb664fa4273"
+    },
+    "969038805": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/969038805.glb",
+      "bytes": 1383700,
+      "duration": 4.5,
+      "sha256": "d3232ff1cb632fafab6c7ec2eac8b1f38cc1bcadef64d5a564c2fca96bccb554"
+    },
+    "1769362958": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1769362958.glb",
+      "bytes": 1318764,
+      "duration": 3.0,
+      "sha256": "233a74b6e6169085cf26e550855317028070a55edffe8f2ad7f1578787357ea3"
+    },
+    "1093711196": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1093711196.glb",
+      "bytes": 1390260,
+      "duration": 4.5,
+      "sha256": "522d1a8dbce587e3bed91db3c477af12c96a94c01e9d5744da33f85a3edbe2bc"
+    },
+    "768438968": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/768438968.glb",
+      "bytes": 1373740,
+      "duration": 3.0,
+      "sha256": "1c29ad8296969bdf8aad56ab016811125c8f7ba144f15379b13502e37dc09073"
+    },
+    "1020110919": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1020110919.glb",
+      "bytes": 1359344,
+      "duration": 5.0,
+      "sha256": "571a41ff584c9070301473789b1d37236adbb4d9048c28d291896e8d44cf9904"
+    },
+    "1043476321": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1043476321.glb",
+      "bytes": 1372400,
+      "duration": 3.0,
+      "sha256": "d94c4b164abd43ddd6921450393e9018af4bff39cea44d990bb137f0f2be43c0"
+    },
+    "2134549070": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2134549070.glb",
+      "bytes": 1396148,
+      "duration": 3.0,
+      "sha256": "20b204df9addc489e7a05ad9a32d65b71b909c0de59e497b34bbd20f4774ad29"
+    },
+    "199493954": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/199493954.glb",
+      "bytes": 1393536,
+      "duration": 3.0,
+      "sha256": "c6d39ce79407a37b3448c3c457f36d5ecfa89d9cdd6123aa77ee0b4d7859de4e"
+    },
+    "1475151126": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1475151126.glb",
+      "bytes": 1379832,
+      "duration": 3.0,
+      "sha256": "293efb04b201df83dab82afccdd1b7db1b0dde7c513728f1f3a2cb2be29c92e6"
+    },
+    "1231503907": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1231503907.glb",
+      "bytes": 1396904,
+      "duration": 3.0,
+      "sha256": "2dc1ee2a51fdfe45c7c31c376ef02a047182e6198a9e22ed5dfa2872b529d233"
+    },
+    "1616573303": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1616573303.glb",
+      "bytes": 1394120,
+      "duration": 3.0,
+      "sha256": "41f646a05ebd9af059c21589c88cc93e7abb57e632df6db41879f8bb7f374c95"
+    },
+    "1302996124": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1302996124.glb",
+      "bytes": 1387196,
+      "duration": 3.0,
+      "sha256": "b1ade05334a41efdb817063f6a07313541d9b386d399c6def2e382305874b88f"
+    },
+    "1053325627": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1053325627.glb",
+      "bytes": 1388572,
+      "duration": 3.0,
+      "sha256": "9d7eea23021b0b0e81cf71629478ec9537f8b164a6f2a92dba8ffa8e64e7833b"
+    },
+    "291851231": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/291851231.glb",
+      "bytes": 1338384,
+      "duration": 3.0,
+      "sha256": "c2d7a2faad697f0fcc66730ab83dc900c210c29087e73a6f7430bdfde3012b30"
+    },
+    "1529145976": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1529145976.glb",
+      "bytes": 1374100,
+      "duration": 3.0,
+      "sha256": "7a945d0b04ee6ef128aeeae2bbbb21b39357fea54d579a6f58c1e4de8ceeafe3"
+    },
+    "135264307": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/135264307.glb",
+      "bytes": 1388328,
+      "duration": 3.0,
+      "sha256": "5965ccfa9dfe84b7a7a52f362ecb774e362f32b0b955394cf67eb53ff1a40701"
+    },
+    "47665924": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/47665924.glb",
+      "bytes": 1331724,
+      "duration": 3.0,
+      "sha256": "9c0b580d1cd5162891678eb34fc520e6c62601e30832e1645b50a8cf31c3a801"
+    },
+    "860836836": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/860836836.glb",
+      "bytes": 1373612,
+      "duration": 3.0,
+      "sha256": "f4cdd619812db29373fce5d8b908b14e80b2276c1af40bf530cc66acb3277e0e"
+    },
+    "1481704910": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1481704910.glb",
+      "bytes": 1329916,
+      "duration": 3.0,
+      "sha256": "5ccec461edabb1e9f01e33282ad38895321b75820aaae56ea19e0cc7e0c3166d"
+    },
+    "348723824": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/348723824.glb",
+      "bytes": 1380852,
+      "duration": 3.0,
+      "sha256": "0802f9cd20c89c670e2911e7498fee4fe8543103dffe386efad3dd3cc712aefb"
+    },
+    "801117687": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/801117687.glb",
+      "bytes": 1366000,
+      "duration": 3.0,
+      "sha256": "adf4a9ca04a5faa9cd0d144c2ac0b8bf4c386917ca7d2aa8789a81a95918a959"
+    },
+    "1604590514": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1604590514.glb",
+      "bytes": 1398440,
+      "duration": 3.0,
+      "sha256": "0dea45f9b9ef2fb17fb24fb09f4c7a7c855c41e0391be611bd8593e64976ad24"
+    },
+    "348501497": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/348501497.glb",
+      "bytes": 1387312,
+      "duration": 3.0,
+      "sha256": "4c2e74d6d18d120e230328ca799db8ea4f8b5696df4de00d4509966f2bd8b353"
+    },
+    "158839106": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/158839106.glb",
+      "bytes": 1394488,
+      "duration": 3.0,
+      "sha256": "4099458e5b4b55335f6b9ad622ce24793417964d9b792fc7d74ec951ab8705c9"
+    },
+    "232022367": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/232022367.glb",
+      "bytes": 1386164,
+      "duration": 3.0,
+      "sha256": "dbb77a1537faa72e4339c6ed1403d6555161631f43b5750ebb0c5758d363dd98"
+    },
+    "139939048": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/139939048.glb",
+      "bytes": 1391892,
+      "duration": 3.0,
+      "sha256": "a14e1db32b8390aaab6d97396076b6ffa0749dbdd64d583d66dc8c41d1bb94bc"
+    },
+    "39086068": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/39086068.glb",
+      "bytes": 1357176,
+      "duration": 3.0,
+      "sha256": "8c8f0d7e4bb4d250daac371a76cc9b563d222b8e1567e6a9bdd752bfb6d24d36"
+    },
+    "1601917549": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1601917549.glb",
+      "bytes": 1349688,
+      "duration": 3.0,
+      "sha256": "6dc3cf2bf865433b12ce753d8c80600647be88fe2e5a823ffaa21fe32e837ed6"
+    },
+    "1800379359": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1800379359.glb",
+      "bytes": 1345292,
+      "duration": 3.0,
+      "sha256": "cc8510e7c042f755ab9923d58ebb7d0c64bd4a077380e69752e6ba253b557345"
+    },
+    "944302409": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/944302409.glb",
+      "bytes": 1359228,
+      "duration": 3.0,
+      "sha256": "bfa5ccbb89fdb5e7cdb1446fffe34968f8c961d300cfb43f9e842290924b0afd"
+    },
+    "805241578": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/805241578.glb",
+      "bytes": 1378700,
+      "duration": 5.0,
+      "sha256": "09f388bb8e2bf3938d7a3ab7361bb72b07522c4f6e6fa056cc7d2b1e96a7bfee"
+    },
+    "2002024271": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2002024271.glb",
+      "bytes": 1369096,
+      "duration": 3.0,
+      "sha256": "fbef3cd7968b2147e555c4b498a623336a22a4cf8dad70fca8465d487f254fae"
+    },
+    "2066355976": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2066355976.glb",
+      "bytes": 1361300,
+      "duration": 3.0,
+      "sha256": "00ffe0b69a3b1fd49db597ef13d8b0050a810ccc62d5a560a83ac965beb6fc3a"
+    },
+    "1235077010": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1235077010.glb",
+      "bytes": 1397976,
+      "duration": 3.0,
+      "sha256": "d6470b461255dd8b815c62c5717252e9deb5ef51c49ebd4270cd28cdead68e00"
+    },
+    "112704006": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/112704006.glb",
+      "bytes": 1376280,
+      "duration": 3.0,
+      "sha256": "9cb02b46be04d732c660685643040ebb125e463c31ba7a3778bebb39cd310103"
+    },
+    "85563625": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/85563625.glb",
+      "bytes": 1352608,
+      "duration": 3.0,
+      "sha256": "7fdf78ab93edc02fd9448c7fe02b4722a451dad87555c2024cd711ea12961319"
+    },
+    "754538605": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/754538605.glb",
+      "bytes": 1375768,
+      "duration": 3.0,
+      "sha256": "e13969c724f1675f5c3f9b87facffd24f4925fa5a70322d9a8c459a88627b3d2"
+    },
+    "691753419": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/691753419.glb",
+      "bytes": 1373020,
+      "duration": 3.0,
+      "sha256": "3be6c7ad81707d1f5fbcca4670b72f0cad3e25c28c56730deb280a3ed736555e"
+    },
+    "900495024": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/900495024.glb",
+      "bytes": 1352480,
+      "duration": 3.0,
+      "sha256": "249d263011c6c7b58aae52a3dbca12037e2cf586d6f34986948c8c5485d4a37f"
+    },
+    "1439488109": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1439488109.glb",
+      "bytes": 1398520,
+      "duration": 3.0,
+      "sha256": "c8619e368617f7faca989004f5c15775cb4bda542f69b1529d897312fb0802ac"
+    },
+    "1177360175": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1177360175.glb",
+      "bytes": 1352808,
+      "duration": 3.0,
+      "sha256": "8caf18b1dd404ae3f911d5938ec1733122e4425cb5bac8328501a1557fffc163"
+    },
+    "1555156712": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1555156712.glb",
+      "bytes": 1385692,
+      "duration": 3.0,
+      "sha256": "d59055c87c36945af03424638f0720bd4c1135fadb3c0f1e5a5f4ebcfb74668b"
+    },
+    "1327529955": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1327529955.glb",
+      "bytes": 1388444,
+      "duration": 3.0,
+      "sha256": "615846a9fb05cfca868ab21f0c3f94121ff78535e393642fe96bbb0206b85fe4"
+    },
+    "5112779": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/5112779.glb",
+      "bytes": 1386560,
+      "duration": 3.0,
+      "sha256": "7971e3b685b9e7fdc05732eea7f1dab42022f50e6758b076c32cc9784dbc4958"
+    },
+    "1080645241": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1080645241.glb",
+      "bytes": 1404328,
+      "duration": 3.0,
+      "sha256": "19d812e7e4c2ec5f96ca36726906329af5c7ee4b736f2dc98202464712fa243d"
+    },
+    "1109591205": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1109591205.glb",
+      "bytes": 1395936,
+      "duration": 3.0,
+      "sha256": "80406ad7b5918cd70d6387f8fb7c72cc4fe75acda0d2ae58bd1bba24daf39fcb"
+    },
+    "796451283": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/796451283.glb",
+      "bytes": 1401108,
+      "duration": 3.0,
+      "sha256": "e20b091be1e46052022e53056fb94f7af29e078c98fcf7794abe18eb3ea21f57"
+    },
+    "662964279": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/662964279.glb",
+      "bytes": 1357888,
+      "duration": 3.0,
+      "sha256": "284b4bbc51b353ecf7e96abbdd4b282542a36bd6c3123e3ed65b8fff5c65194a"
+    },
+    "361746765": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/361746765.glb",
+      "bytes": 1364632,
+      "duration": 3.0,
+      "sha256": "2bc302bf468a4f18350aa0a7e5305d954979435a43d0941355b73e7d173abc0e"
+    },
+    "116374520": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/116374520.glb",
+      "bytes": 1359992,
+      "duration": 3.0,
+      "sha256": "6d5ba6dd391edc19571527bf66aa39139646c1c0d0b01ac5835980fa214ea5fe"
+    },
+    "1533325801": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1533325801.glb",
+      "bytes": 1354328,
+      "duration": 3.0,
+      "sha256": "2d1a0134facecdc2ddb4fcb2c4097fdcfa34f0f08dc228ffde49849675e1a0e9"
+    },
+    "1524104907": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1524104907.glb",
+      "bytes": 1352296,
+      "duration": 3.0,
+      "sha256": "efe83b82493cb745cf256ec74fdd2e06101a58f7f70ea14f96cde3a4c8efc864"
+    },
+    "219299147": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/219299147.glb",
+      "bytes": 1398512,
+      "duration": 3.0,
+      "sha256": "f4d0122d307b969d578c76894cc06a4d37266a34012961414bd132b2307a420c"
+    },
+    "571719725": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/571719725.glb",
+      "bytes": 1348592,
+      "duration": 3.0,
+      "sha256": "a1ff70194cbd88dd6b17375a1d7c7249e8b44b188fd3d28a80aab23b774e508b"
+    },
+    "1706921398": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1706921398.glb",
+      "bytes": 1361640,
+      "duration": 3.0,
+      "sha256": "0b55c5c82e8473d0fc9d2917e25b1935ca10f31289bdd1b5bff066526802d110"
+    },
+    "1300843467": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1300843467.glb",
+      "bytes": 1407780,
+      "duration": 4.5,
+      "sha256": "0b8b15de11653f553ca84495304d452fc5e339ed321764a45b21fe7c9e8064ae"
+    },
+    "1186801717": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1186801717.glb",
+      "bytes": 1404628,
+      "duration": 3.0,
+      "sha256": "082a133b86035dd93fd325592d615e859e13e288678a53cf76796e6624f06ff5"
+    },
+    "473946702": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/473946702.glb",
+      "bytes": 1400904,
+      "duration": 3.0,
+      "sha256": "b5b3145b0497262944e7b864b326cfd27648c85852935606ef97f451df3212ae"
+    },
+    "1798162699": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1798162699.glb",
+      "bytes": 1352100,
+      "duration": 3.0,
+      "sha256": "4975bb4e739b92bd08e5d531ff88c9824af4c319eabf532e0eb08dc61f87359c"
+    },
+    "1700994119": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1700994119.glb",
+      "bytes": 1349672,
+      "duration": 3.0,
+      "sha256": "dfe16ee83ab7f613891f4f0dfbd5d5491a58471705e33620e5fee92ba0ddc5f6"
+    },
+    "1267721020": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1267721020.glb",
+      "bytes": 1350116,
+      "duration": 3.0,
+      "sha256": "616dcfd0a3d3ab7461734eed19c1e592d5ce3b4e8243363643f06a0ae490244f"
+    },
+    "1304834751": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1304834751.glb",
+      "bytes": 1355028,
+      "duration": 3.0,
+      "sha256": "294d54c38f9b1f67cefcd3c2d930ccf45e44db1897430e452ae027d46b060834"
+    },
+    "1477624204": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1477624204.glb",
+      "bytes": 1341640,
+      "duration": 3.0,
+      "sha256": "ea3c7b909b89ed56bccb15f7165c943ecd7b3503ff125f475b1dc6d800d67a74"
+    },
+    "662814361": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/662814361.glb",
+      "bytes": 1345896,
+      "duration": 3.0,
+      "sha256": "7304654ce208dd2c82b96049bdd29aa235f4bb8f5b1daccb1e32dfed3c3103cf"
+    },
+    "679912373": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/679912373.glb",
+      "bytes": 1353080,
+      "duration": 3.0,
+      "sha256": "63a9c9b489649ebe90a7e53ce5b0c52aba1ff360f3ab79435116a85de89b170d"
+    },
+    "1227667281": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1227667281.glb",
+      "bytes": 1337220,
+      "duration": 3.0,
+      "sha256": "23e4eb752a6030f2cd88d4ed1a827ba7bddd4dac14b424d1468e85c15fdfb39c"
+    },
+    "1013052760": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1013052760.glb",
+      "bytes": 1351336,
+      "duration": 3.0,
+      "sha256": "71b1450a1c2b0c7d1ba2ddced3ff2634015d8bce97184ec18540a3942b9b70c4"
+    },
+    "448708143": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/448708143.glb",
+      "bytes": 1396124,
+      "duration": 3.0,
+      "sha256": "4ef5eb66eb5d9233c5562f4a21cc4b0b0f2fcefe94581a563e4fc76217d8ec13"
+    },
+    "105060442": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/105060442.glb",
+      "bytes": 1398492,
+      "duration": 3.0,
+      "sha256": "a125e0652d2fc83b7494adef5f07c637655a5f834d6e98e71303c6cf16636b2c"
+    },
+    "1812454938": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1812454938.glb",
+      "bytes": 1409996,
+      "duration": 3.0,
+      "sha256": "9b100a157b41d7ba6c014bcb814b86b78e91afe84dea6546a63b7cdcc7716809"
+    },
+    "904368981": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/904368981.glb",
+      "bytes": 1387140,
+      "duration": 3.0,
+      "sha256": "9872d1afcbf42086b3feecfc410602b5612f8f8587e7bc3d5eaa82eab718df11"
+    },
+    "1284793551": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1284793551.glb",
+      "bytes": 1405232,
+      "duration": 3.0,
+      "sha256": "1dd8818e441d1d177634844f77516ab984fc1aa518c18bcaf9d918984db2958d"
+    },
+    "1892742135": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1892742135.glb",
+      "bytes": 1411296,
+      "duration": 3.0,
+      "sha256": "307769404eb5f54d84fe78846290480ec22b91202ec98e5a4c76e079a072e617"
+    },
+    "1480967036": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1480967036.glb",
+      "bytes": 1325648,
+      "duration": 3.0,
+      "sha256": "1ad712bff4f48761ba018f0faf99f5415ea390e3de375268167370cf532dfa98"
+    },
+    "703173859": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/703173859.glb",
+      "bytes": 1311264,
+      "duration": 3.0,
+      "sha256": "3059993b0d3b8909f2ce89cd36590a3ce959945be338cff22a5bb35462013941"
+    },
+    "330041977": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/330041977.glb",
+      "bytes": 1354648,
+      "duration": 3.0,
+      "sha256": "d15453edccacfd896c7cbb2be72e40e2668f235a8c4b2fb4600318d791f7039e"
+    },
+    "902721197": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/902721197.glb",
+      "bytes": 1315504,
+      "duration": 3.0,
+      "sha256": "4719069a7711cc2d06ff0b32eb3c732fce8933d7a97b5fa54c1a9b398adcbd87"
+    },
+    "1255178486": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1255178486.glb",
+      "bytes": 1358164,
+      "duration": 3.0,
+      "sha256": "22d72c435d83e88949f3e8e657c02ba83f4acc51b4b0ed2d43ef791254867b9d"
+    },
+    "1852103410": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1852103410.glb",
+      "bytes": 1312708,
+      "duration": 3.0,
+      "sha256": "d064d572b7d7fea72ece55899cb06671a6529ab77ce0ece0772f8e412ff4f5f6"
+    },
+    "1229922689": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1229922689.glb",
+      "bytes": 1311680,
+      "duration": 3.0,
+      "sha256": "c4c6b5a35052760b4a50b2f607505bc81b98d725c4cc7db0e348338dc8f43e39"
+    },
+    "1147866485": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1147866485.glb",
+      "bytes": 1351452,
+      "duration": 3.0,
+      "sha256": "d4d93ee2029356bce1eac5e3b8311055a10475a6869ea087d50361ffe2592fd6"
+    },
+    "1244084666": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1244084666.glb",
+      "bytes": 1445468,
+      "duration": 5.5,
+      "sha256": "ae343b4f8c17f6f828b0915a73074f0c3bada9dc40c724c33dd6259fcc4a413a"
+    },
+    "964204179": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/964204179.glb",
+      "bytes": 1414700,
+      "duration": 3.0,
+      "sha256": "241a2ff3c8cf0e9d576cc77be18921a2ede892ba6e286697a1c993473e0508e9"
+    },
+    "70445697": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/70445697.glb",
+      "bytes": 1371440,
+      "duration": 3.0,
+      "sha256": "5928dcca6dd7cbf3bc9f402d0abe7b6a9164184b75002a3bb6517bc280fa9fc0"
+    },
+    "1666314803": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1666314803.glb",
+      "bytes": 1421428,
+      "duration": 4.5,
+      "sha256": "419247e4b757bb0f5a5fca1ce4b9a1f247f3875cc214e120cea736af4425f6ef"
+    },
+    "1557490618": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1557490618.glb",
+      "bytes": 1415556,
+      "duration": 3.0,
+      "sha256": "020e40e625491e03b670e7c5760abb69b479efc771ad310f9ff2acf19d0c8ab9"
+    },
+    "2080574543": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2080574543.glb",
+      "bytes": 1419696,
+      "duration": 3.0,
+      "sha256": "04d73637fafca55a987043d2ba486856493e4b160f9d0c3b5a80b8e09c4de23b"
+    },
+    "937011220": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/937011220.glb",
+      "bytes": 1439128,
+      "duration": 5.5,
+      "sha256": "3f8c286e7845b8198050f73ae0a1c11468b410f0e19367af8a05ea4b1c7d3144"
+    },
+    "179322088": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/179322088.glb",
+      "bytes": 1409740,
+      "duration": 4.5,
+      "sha256": "756c2d64d81e7ccefae9e0a81ed5a27f8189349a71471cf10e8998a6decb9cfd"
+    },
+    "1409324302": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1409324302.glb",
+      "bytes": 1388080,
+      "duration": 4.5,
+      "sha256": "6d226b6bfe2e595518172dd5c5d3340baf77550d27ecdace625f22c6461dc312"
+    },
+    "1651940078": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1651940078.glb",
+      "bytes": 1418728,
+      "duration": 3.0,
+      "sha256": "64c1a76063f707fa27d322cae940500fb312542909c5a4f9944ea73d9dbd709f"
+    },
+    "2020157874": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2020157874.glb",
+      "bytes": 1424536,
+      "duration": 3.0,
+      "sha256": "9045222832d878f44f246c629d5e5fedc569e464ebb14873d00553219b8b435a"
+    },
+    "246501006": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/246501006.glb",
+      "bytes": 1363332,
+      "duration": 3.0,
+      "sha256": "4316b86f5eea5a79f8f9a51b00b66e791e5f133f51977505bf3047401cdbe599"
+    },
+    "188866627": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/188866627.glb",
+      "bytes": 1216832,
+      "duration": 3.0,
+      "sha256": "bc7a74995151876a3225da828e438afbb12ebcb24ff2b25dbff6e6afd62f5036"
+    },
+    "1276773222": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1276773222.glb",
+      "bytes": 1304768,
+      "duration": 2.1,
+      "sha256": "7d6643d541fbb3c6fd9673dbc959db84e54d0d21074f756f07d48ec9d0ffb453"
+    },
+    "1368676690": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1368676690.glb",
+      "bytes": 1275908,
+      "duration": 2.1,
+      "sha256": "28f8016cf0c1012119005abd9e238a5f543a35cc2ddb3bc68bdbc8f7bd50cf3c"
+    },
+    "1576343205": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1576343205.glb",
+      "bytes": 1373044,
+      "duration": 2.1,
+      "sha256": "08d2785cfbc42f04bdb0afe843b5f241d2eb509f191e9ea8a3cda97b79d1f883"
+    },
+    "1648388233": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1648388233.glb",
+      "bytes": 1302132,
+      "duration": 2.1,
+      "sha256": "1a3fefe9908df07a00d295d6b78fedac5970de9c0a363c119dfb4113f0f580ae"
+    },
+    "830798865": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/830798865.glb",
+      "bytes": 1420592,
+      "duration": 4.5,
+      "sha256": "e20df1cb6e4b7f0bcfceb994fc1a660751a3c00c0ab7d266f8ff069432d6d884"
+    },
+    "1174059667": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1174059667.glb",
+      "bytes": 1364924,
+      "duration": 2.1,
+      "sha256": "81c06b575111c8661e2ef475464595f20252bd053dfb7ea66576aa8d80af93e1"
+    },
+    "1656533420": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1656533420.glb",
+      "bytes": 1373728,
+      "duration": 3.0,
+      "sha256": "870257369971adefdf4795c23b74026174c84fe2bdb6494a7d7dabafe84d4bf7"
+    },
+    "1909848982": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1909848982.glb",
+      "bytes": 1370508,
+      "duration": 3.0,
+      "sha256": "a31b28dfaaf09703b2a27641e0c663916e3435667a46f0474d472d3115546507"
+    },
+    "1100895151": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1100895151.glb",
+      "bytes": 1370492,
+      "duration": 2.1,
+      "sha256": "7e666b624951ee73197b395ce7c9a058cf142459776b34a2cec6e5afbc720214"
+    },
+    "2071535293": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2071535293.glb",
+      "bytes": 1367800,
+      "duration": 2.1,
+      "sha256": "5d53a76fd98e4971fe124b4b3b5e517af5d160daddb8e3fbfa15494bcab76739"
+    },
+    "148697206": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/148697206.glb",
+      "bytes": 1370972,
+      "duration": 2.1,
+      "sha256": "1b4318ec7eae152c05513c1e60e7d5903d48c2031edbf380f0b412a2e48e38c1"
+    },
+    "1122535955": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1122535955.glb",
+      "bytes": 1365568,
+      "duration": 2.1,
+      "sha256": "9573e4f894bc1741357355a4527d8986a812989dd066bce0b8c390eb6c72e487"
+    },
+    "1927384358": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1927384358.glb",
+      "bytes": 1299292,
+      "duration": 5.0,
+      "sha256": "69f499d21f3e3235ccf8456f577562259eccfdb129f3e60129622c014e59ead3"
+    },
+    "1265442821": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1265442821.glb",
+      "bytes": 1352832,
+      "duration": 2.1,
+      "sha256": "e1475bf24271ad49fc7adcf4a4a7da5b07b44f35c935a22cbd491b9e93cf0228"
+    },
+    "1343909123": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1343909123.glb",
+      "bytes": 1303956,
+      "duration": 3.0,
+      "sha256": "d3fe58c9985d268e4ee1b4908465710a4283677e2bfe11c748252fdcfabbcad9"
+    },
+    "257862576": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/257862576.glb",
+      "bytes": 1373456,
+      "duration": 3.0,
+      "sha256": "51b2dd18baac08704aaa86b302e3326480ea5fb44e788d77e4521b69506d18eb"
+    },
+    "1585881513": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1585881513.glb",
+      "bytes": 1407112,
+      "duration": 4.5,
+      "sha256": "84321392ed87e44218a384d1cc7d55c79bfc1749535f4276a613f899d3df6483"
+    },
+    "1412342650": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1412342650.glb",
+      "bytes": 1356816,
+      "duration": 3.0,
+      "sha256": "edf4fa93984d0d8e13b3d3b37ea6b0bc0471b80236400e10a561bbeeb47f71ea"
+    },
+    "156526241": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/156526241.glb",
+      "bytes": 1396288,
+      "duration": 5.0,
+      "sha256": "975b53fd46e56c0214abd2cc64eae36360c0609b54207aebefa28338f03141d5"
+    },
+    "1423949905": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1423949905.glb",
+      "bytes": 1447568,
+      "duration": 4.5,
+      "sha256": "c722663147a2112c8a28365def45323e8ffed69b86be59a921dfd47a4c0369d5"
+    },
+    "1388582861": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1388582861.glb",
+      "bytes": 1467772,
+      "duration": 5.0,
+      "sha256": "29d7010a8bdbec681e1e11b96571f441605662a563bdafc6264de6e00ecf591a"
+    },
+    "38440045": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/38440045.glb",
+      "bytes": 1369184,
+      "duration": 3.0,
+      "sha256": "0d9f8914ab3be1751f01e6a7cb463cae1bb83c7e09846923e1ffb1d7e886d5b9"
+    },
+    "1380928157": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1380928157.glb",
+      "bytes": 2698920,
+      "duration": 3.0,
+      "sha256": "4d77defdc0a3fd5aedb101a70f2750b1817b91e8658fc77b2f55b8803370a259"
+    },
+    "975040389": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/975040389.glb",
+      "bytes": 2640684,
+      "duration": 3.0,
+      "sha256": "5b8539a4e424a71260266a806233e07224412f26d1e0c0ffc8246138a3ebf2cd"
+    },
+    "20352257": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/20352257.glb",
+      "bytes": 2670028,
+      "duration": 3.0,
+      "sha256": "ffb75577ec54cd35a3a6e9324d493d7e8259bc9c08ce91f41b1a894d477244f2"
+    },
+    "1409293221": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1409293221.glb",
+      "bytes": 2681444,
+      "duration": 3.0,
+      "sha256": "1837398dedc0e4a7ee197f5cb660c6d4d7f7c057c8de3973950077aef0c34907"
+    },
+    "1832059411": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1832059411.glb",
+      "bytes": 2677324,
+      "duration": 3.0,
+      "sha256": "eea9a70849fced30668fa79d4c8ec0de17cbc34c69c5eaa30c755fb820ebb336"
+    },
+    "1386674253": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1386674253.glb",
+      "bytes": 2689236,
+      "duration": 3.0,
+      "sha256": "fc5a12f267928adcf62e7a41bcf9f662e630e94fc667fb3d91f1350e634ee53f"
+    },
+    "112195912": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/112195912.glb",
+      "bytes": 1398220,
+      "duration": 3.0,
+      "sha256": "63041d1336d81949372e8952a14a99ac7365ca3884003c77722d27041a3dfb1b"
+    },
+    "1743642099": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1743642099.glb",
+      "bytes": 1401168,
+      "duration": 3.0,
+      "sha256": "87810cda852e786b942c9dce51e2563e4c98856902309c926cb9a1b2f0667291"
+    },
+    "1198733797": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1198733797.glb",
+      "bytes": 1396228,
+      "duration": 3.0,
+      "sha256": "3558eee52b86c33c338b7201372ad729b892ff8ec1879d598119b9c29bda8a16"
+    },
+    "1613332914": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1613332914.glb",
+      "bytes": 1403264,
+      "duration": 3.0,
+      "sha256": "a1f93dfb415fe8d50baf4dbb861782782de96c726c55e26786d79793af8b2ab7"
+    },
+    "1140221477": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1140221477.glb",
+      "bytes": 1392160,
+      "duration": 3.0,
+      "sha256": "b700b9af3b7627b8c01c370a9c82e1f485bda10ec07ac8a6ec7c3ea12c0d9cb2"
+    },
+    "793588610": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/793588610.glb",
+      "bytes": 1383488,
+      "duration": 3.0,
+      "sha256": "6cbd506d89651393043c4df0595bb3d5f5d9234fec77ad3f097ded41f0286a11"
+    },
+    "835588313": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/835588313.glb",
+      "bytes": 1374212,
+      "duration": 3.0,
+      "sha256": "6c363ec98d35875ac5a6101ec10de81dc2250c4952898217e3cd34d069f34d2b"
+    },
+    "839066670": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/839066670.glb",
+      "bytes": 1381536,
+      "duration": 3.0,
+      "sha256": "a349acc15c03eab7afb6c8995ebaf1a1db4e7e7830ac4fbc77361727bbc737f4"
+    },
+    "1089629810": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1089629810.glb",
+      "bytes": 1397012,
+      "duration": 3.0,
+      "sha256": "f532d43bc3c745d977c69f5b27299c810373dc92e128e726ab3f0fd6f998978a"
+    },
+    "1585052564": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1585052564.glb",
+      "bytes": 1407052,
+      "duration": 7.9,
+      "sha256": "ccb616db35f99d78bed74d1b03d24241a9a0fdc50c47d791f6d8fcf4b0ab98e0"
+    },
+    "1694894249": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1694894249.glb",
+      "bytes": 1406784,
+      "duration": 7.9,
+      "sha256": "d144fee826abc37183a23c71b8fc893200916c52b992927506106a524a4d3646"
+    },
+    "2086037224": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2086037224.glb",
+      "bytes": 1384776,
+      "duration": 3.0,
+      "sha256": "6d775dc465c7124cebd1bed6dd38c1faab24fbd26c16b8972ebbe6c302bb0d80"
+    },
+    "1227703640": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1227703640.glb",
+      "bytes": 1411348,
+      "duration": 8.0,
+      "sha256": "296dd8cdd1499700a9ce840e611644f918926b23462e70279af4b7719ad3672a"
+    },
+    "669496347": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/669496347.glb",
+      "bytes": 1386832,
+      "duration": 3.0,
+      "sha256": "13147d438af838171b757421e0f60eaa0c1a3fe4d941b071c6626aa001262a24"
+    },
+    "2094146812": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2094146812.glb",
+      "bytes": 1383048,
+      "duration": 3.0,
+      "sha256": "1a8c4023a5c3fe0b7d9c6b97f14e34b047e527d7df04cccc909ef32b0de8f30c"
+    },
+    "802200420": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/802200420.glb",
+      "bytes": 1383608,
+      "duration": 3.0,
+      "sha256": "aae7a5f8b591e54501f1a0787ead58fa8db3cac0d6e2854de80770e6418730c3"
+    },
+    "708023597": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/708023597.glb",
+      "bytes": 1378516,
+      "duration": 3.0,
+      "sha256": "355a5ae7dcb4827b817f41621c3f1d48f0c701018757ca86ec69b1d140bb531b"
+    },
+    "549957496": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/549957496.glb",
+      "bytes": 1379924,
+      "duration": 3.0,
+      "sha256": "38c62fff4153d0911d35c7a0edf07dd0c4b31099eacd852fb7efe2fed530822d"
+    },
+    "1166107655": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1166107655.glb",
+      "bytes": 1390444,
+      "duration": 3.0,
+      "sha256": "9707754f4c06a5cbe8c266c76003287c77bc3375a3e8df006044ff0c600dbcdb"
+    },
+    "2032261022": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2032261022.glb",
+      "bytes": 1380708,
+      "duration": 3.0,
+      "sha256": "0731224da0ea9fdfee41c938657968a8c78796d809ff514609761abb0af6184d"
+    },
+    "364822053": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/364822053.glb",
+      "bytes": 1394712,
+      "duration": 3.0,
+      "sha256": "96c98a46219ef50b9d2b6ebca694d71deac23ed4310ab6f2419cfbdab216e608"
+    },
+    "1316760993": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1316760993.glb",
+      "bytes": 1297792,
+      "duration": 3.0,
+      "sha256": "68287fabf04d2cd59a1834a4fd4221f358377ba67ff91bd1b0fd6854629becc2"
+    },
+    "1659278719": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1659278719.glb",
+      "bytes": 1395688,
+      "duration": 3.0,
+      "sha256": "3b09c6d6eb975e5225ea4c487aa71378f099b3f4a7617c0583b272d9fe61f455"
+    },
+    "1784576439": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1784576439.glb",
+      "bytes": 1299080,
+      "duration": 3.0,
+      "sha256": "9df6b49e1d0ba629b144d09463678f89417af3e911780989f37960a37ccaea7a"
+    },
+    "151594510": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/151594510.glb",
+      "bytes": 1395036,
+      "duration": 3.0,
+      "sha256": "3c527f6383c40e34ee27db8bc0a5e421249ba9658f0f9d745969d51bec3f0f23"
+    },
+    "1796924335": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1796924335.glb",
+      "bytes": 1392008,
+      "duration": 3.0,
+      "sha256": "3d969ec78014275fb453e91ebb940e9cc20f2cc672e2a8a1ecca73eaed9e6327"
+    },
+    "1297299404": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1297299404.glb",
+      "bytes": 1385584,
+      "duration": 3.0,
+      "sha256": "6877917da2c2dd7a6ee5dc68e6b2e902d25d06858056de559c2a84e115fbd034"
+    },
+    "538439990": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/538439990.glb",
+      "bytes": 1305596,
+      "duration": 3.0,
+      "sha256": "3f64025e2eeaf3eb9b6abc8896233912ecb0aff9484ca0ad995576826184abee"
+    },
+    "560577897": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/560577897.glb",
+      "bytes": 1384972,
+      "duration": 3.0,
+      "sha256": "93edd645aa3b142e445f7508a3e7d82922d465249f27326bf63470dfcee30ca3"
+    },
+    "569396965": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/569396965.glb",
+      "bytes": 1379436,
+      "duration": 3.0,
+      "sha256": "8b1f4ae3b13324b73de0d1de8ca19402399bb7791dfe9f5a0b6222f957e6f44a"
+    },
+    "2062678342": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2062678342.glb",
+      "bytes": 1329812,
+      "duration": 3.0,
+      "sha256": "c542d08c44c4c80a553bed9162ca8dccbbc1bf5ab71b6c806fc3550136427134"
+    },
+    "848887104": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/848887104.glb",
+      "bytes": 1298912,
+      "duration": 3.0,
+      "sha256": "292f3061c5f4a0ecee09610eb150e37e78f11ec9aa044fb9161f930607fe3292"
+    },
+    "482211202": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/482211202.glb",
+      "bytes": 1378228,
+      "duration": 3.0,
+      "sha256": "261298c9a24a8b3258e580d41693b2cc8a8d3638e3f9388fd0546b445a57f768"
+    },
+    "1722047543": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1722047543.glb",
+      "bytes": 1378740,
+      "duration": 3.0,
+      "sha256": "12da0f56c5bcc74ed25cc145e54d8817314b5df0c5055f76fbd18d19d136ce91"
+    },
+    "150536683": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/150536683.glb",
+      "bytes": 1356944,
+      "duration": 3.0,
+      "sha256": "9b1601275151762ac4c9c7d59f45d0d075a2ecfd54fd4e8be3bf79c0efed01a3"
+    },
+    "647290714": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/647290714.glb",
+      "bytes": 1374688,
+      "duration": 3.0,
+      "sha256": "466c33d6550faeff8268543daeb4046ff8df0255e8888b31b4989455b9d21835"
+    },
+    "1735058090": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1735058090.glb",
+      "bytes": 1356204,
+      "duration": 3.0,
+      "sha256": "93a5e730c922113426de0359947e0d2e5782b0f70b1c866e92ea9df13f0daf54"
+    },
+    "467873017": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/467873017.glb",
+      "bytes": 1387148,
+      "duration": 3.0,
+      "sha256": "d2ff80eb3a9847d3910a5d817cb36a322fd4199d44246fc0575a1c2edbc84db9"
+    },
+    "717185055": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/717185055.glb",
+      "bytes": 1355196,
+      "duration": 3.0,
+      "sha256": "207895acdac926ab50b24f0a03c00a19a8882d704e84457e11bffdfabcd58ed2"
+    },
+    "1801731674": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1801731674.glb",
+      "bytes": 1356868,
+      "duration": 3.0,
+      "sha256": "438bde34c99ca55292e358ef6cdcda23e822fad357f67a2da1e061fcae04bf50"
+    },
+    "476481600": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/476481600.glb",
+      "bytes": 1356288,
+      "duration": 3.0,
+      "sha256": "d873b689f2ad979359e0c9be31884fbec700a734b821f2aa9df425d6f8da28d4"
+    },
+    "643219918": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/643219918.glb",
+      "bytes": 1361132,
+      "duration": 3.0,
+      "sha256": "f94eb475894fc8afc9b4e836b2cf4e8295f8c84725a09e3d3ed3103c9ff3c48c"
+    },
+    "588555693": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/588555693.glb",
+      "bytes": 1356324,
+      "duration": 3.0,
+      "sha256": "0a20200e8a007228a1c04ba4b3cce4945a5a50f2b64c5eff0e7b18231a07a237"
+    },
+    "959291302": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/959291302.glb",
+      "bytes": 1358332,
+      "duration": 3.0,
+      "sha256": "4ec34e8185e7de74e0343d1b24ede6a61bbcd3a6604f52722d4f95ca6a1513b3"
+    },
+    "286898792": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/286898792.glb",
+      "bytes": 1354360,
+      "duration": 3.0,
+      "sha256": "5481b3847c9ed4740aeab03b2cc7cc2fd4c58ce75e0d942e28f87a684c61a16e"
+    },
+    "918527078": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/918527078.glb",
+      "bytes": 1415776,
+      "duration": 3.0,
+      "sha256": "bf5e7a2e2bf3a7b63512b26964d0bcc7c4a7ffb9e2bf190a2c9e923c11be0dac"
+    },
+    "181466598": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/181466598.glb",
+      "bytes": 1413672,
+      "duration": 3.0,
+      "sha256": "beb05b2890aaecd25e7df7317fb55b550eee14275370857efdcc4dca5745494f"
+    },
+    "1874982572": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1874982572.glb",
+      "bytes": 1411484,
+      "duration": 3.0,
+      "sha256": "1d3016a19da0df507624f0a88dd643dde4c24c10b369cfaed52ac8a8bf7d8fdf"
+    },
+    "1822856485": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1822856485.glb",
+      "bytes": 1403536,
+      "duration": 3.0,
+      "sha256": "de9288902f26ad26c4b508244d56e7c7366aac8a3e93060e89f42d82f53ad705"
+    },
+    "1417040337": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1417040337.glb",
+      "bytes": 1401648,
+      "duration": 5.9,
+      "sha256": "f4805cf3b7816b57830f50fd0af88d01b5c16918f7a444d74e81c1e10454ffa2"
+    },
+    "1123683557": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1123683557.glb",
+      "bytes": 1373876,
+      "duration": 6.1333,
+      "sha256": "60ad1c4e4adab868dcacfd634d4d8c8689ca4fdd6b99e047459904eeb379a796"
+    },
+    "2050559239": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2050559239.glb",
+      "bytes": 1381116,
+      "duration": 7.6,
+      "sha256": "6dacf1c45710b6f693f1233755357f520215a4d91d388ab1a8d5974ab3f299a9"
+    },
+    "960496581": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/960496581.glb",
+      "bytes": 1443740,
+      "duration": 4.7333,
+      "sha256": "7e3fd6e871d76fbaf1752fc8b2e452518d82b6eee4b9a08cdc7e55d3ce721d82"
+    },
+    "360003440": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/360003440.glb",
+      "bytes": 1391372,
+      "duration": 6.1667,
+      "sha256": "d577eb475fd77a75c85c5ce6c8dd904a26934d95cfa5b262a8ec32c3a2490aee"
+    },
+    "1088002773": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1088002773.glb",
+      "bytes": 1397196,
+      "duration": 6.4,
+      "sha256": "4ddb3dfc8abe208c60909d2b57e54a3e39eedd8250baa535b7d8e45e59c4568c"
+    },
+    "38264618": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/38264618.glb",
+      "bytes": 1421700,
+      "duration": 7.7333,
+      "sha256": "3f89924e577ef1bacdae443a78c8258b3e37f75bdd591a11133f0c8846e25d17"
+    },
+    "380524917": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/380524917.glb",
+      "bytes": 1435552,
+      "duration": 8.0,
+      "sha256": "81bf2c6a2d7904f452617c9431b82f763bc876d1d65f9d557b3479b46081e00e"
+    },
+    "922520990": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/922520990.glb",
+      "bytes": 1304748,
+      "duration": 6.5,
+      "sha256": "9abe1f6ba382b1adcaa6d399ca40e903561c58b76cc44869dda06f39a9a3c3ef"
+    },
+    "1070421636": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1070421636.glb",
+      "bytes": 1404076,
+      "duration": 5.3667,
+      "sha256": "ace7510421a6ea8e2fe7bd01efec74b0d5c9b5f19d61cd03e69d974e0351d02f"
+    },
+    "1419787427": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1419787427.glb",
+      "bytes": 1369352,
+      "duration": 6.9,
+      "sha256": "b37f92aa5712596f3e565a5d33ba63721374aa7228804bc7f81a125a9153b0f3"
+    },
+    "1438017661": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1438017661.glb",
+      "bytes": 1377332,
+      "duration": 9.5667,
+      "sha256": "06ffeb643f16eb68106bd291862a06aa507fe281e3a949e20ec5b1330e3ea7b8"
+    },
+    "2117301617": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2117301617.glb",
+      "bytes": 1389536,
+      "duration": 5.4,
+      "sha256": "4a24962f239e177ebcb83fb6a62b221c9196f4d9e4f98122251ba7888315da26"
+    },
+    "1363387426": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1363387426.glb",
+      "bytes": 1400440,
+      "duration": 4.6667,
+      "sha256": "efd83114911b74bd2ddde873840da9fd9fad559999ca686bfdeb794ef0320448"
+    },
+    "588453824": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/588453824.glb",
+      "bytes": 1401012,
+      "duration": 8.7333,
+      "sha256": "441582e37c8f5a6c0f526fc697f7e420c8b518f8d790c71f37c7e23cab1eca06"
+    },
+    "2101746073": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2101746073.glb",
+      "bytes": 1403752,
+      "duration": 8.0667,
+      "sha256": "d55d728f6a4f82cdb505d66f52d9b21df95102c4c0311d95b98a2b01c40cc586"
+    },
+    "1075029351": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1075029351.glb",
+      "bytes": 1402640,
+      "duration": 5.0333,
+      "sha256": "b27a234bf6754a9324101a79aa58b2e7721e8a94b5ea02dafdf387af81831525"
+    },
+    "1211426542": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1211426542.glb",
+      "bytes": 1453388,
+      "duration": 5.7667,
+      "sha256": "249bb317cede4bf7a5dc9dd31934712ef069f24bf728af8c92b52f7df20e5907"
+    },
+    "1238308082": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1238308082.glb",
+      "bytes": 1342848,
+      "duration": 6.9,
+      "sha256": "76589458f9a76d70d8e50dae90dac26620fb088e9e579ec02da2348793feb3cc"
+    },
+    "424144906": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/424144906.glb",
+      "bytes": 1400612,
+      "duration": 4.6667,
+      "sha256": "94b5ff8e49e84949c2fc945574ab1e183575332124b47064a6cb6c4f034486a3"
+    },
+    "581865297": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/581865297.glb",
+      "bytes": 1321080,
+      "duration": 9.2,
+      "sha256": "6fb372a1265599db70f49b851eded748abe942a41584de4bdd0292454bb13276"
+    },
+    "1611067600": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1611067600.glb",
+      "bytes": 1380112,
+      "duration": 7.2667,
+      "sha256": "b85820c26c0c1af7646044e0fce741f07bf090285c4fd3c226b7cc56a4fa7ea5"
+    },
+    "877296629": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/877296629.glb",
+      "bytes": 1302892,
+      "duration": 7.3333,
+      "sha256": "3124a9d79e16d1b38e87cab789ac4fd6bccf963f03d6ecb459716d860486c8a2"
+    },
+    "320993839": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/320993839.glb",
+      "bytes": 1418320,
+      "duration": 3.9333,
+      "sha256": "ae612ba57d587523a0927a9210e0d1a53b716e485efd69e26d0fbb1ad508d5b1"
+    },
+    "631811848": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/631811848.glb",
+      "bytes": 1372040,
+      "duration": 9.2,
+      "sha256": "11768fd167fd091b52410e1a4683743eeba36e7aabc15e570c73b24a58b8ccac"
+    },
+    "1729393224": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1729393224.glb",
+      "bytes": 1432852,
+      "duration": 5.8667,
+      "sha256": "cfc33436bd65f0e3b64fcb368145d2fb5dc9230ba01e1acee06cc3c3f7c07a69"
+    },
+    "10084162": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/10084162.glb",
+      "bytes": 1428364,
+      "duration": 4.7,
+      "sha256": "c7c4aff7c736e684d61216d3ad309891541020c83c756afa9aab9979ec4861a6"
+    },
+    "456681599": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/456681599.glb",
+      "bytes": 1390888,
+      "duration": 8.0,
+      "sha256": "e27a1f3b40108046f66e27586252e3e0cf7a62b991a362dee5f431d4c6358eba"
+    },
+    "456156382": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/456156382.glb",
+      "bytes": 1375848,
+      "duration": 4.5667,
+      "sha256": "c98a99caf07f98fac0874c9008028e9c4a6985a66679cf3ec3845be42e8dd1ef"
+    },
+    "745346935": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/745346935.glb",
+      "bytes": 1327908,
+      "duration": 5.0667,
+      "sha256": "e13ce24ba184ebb88252adc0de1f9750679a7e0c40ab82f464071474fc8167ee"
+    },
+    "1620640198": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1620640198.glb",
+      "bytes": 1386356,
+      "duration": 4.8,
+      "sha256": "373b50a887157cf352ab612adb212a4795b6777f7ef89d1c8fbde63e1c4ade72"
+    },
+    "1056184137": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1056184137.glb",
+      "bytes": 1390080,
+      "duration": 5.7,
+      "sha256": "9b92011ae2758f994304b851b8765cdf3f9d0747824c72349f5122f0db0398ab"
+    },
+    "25459063": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/25459063.glb",
+      "bytes": 1456096,
+      "duration": 9.8,
+      "sha256": "7f355958daf6ccfe1f8dcee858f7be5eaf1de2727d2da35d1803a63f0681308a"
+    },
+    "416014045": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/416014045.glb",
+      "bytes": 1386916,
+      "duration": 5.8667,
+      "sha256": "481df86fdae0ff349f7a20e85f85f30731a3d6fe85fe677e0fcb3a0637f1e26d"
+    },
+    "1258401981": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1258401981.glb",
+      "bytes": 1391600,
+      "duration": 8.5,
+      "sha256": "908d3358b32128fefa4db131397b10119ac96797878bab3fb0e5bfa7f8e42798"
+    },
+    "227496736": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/227496736.glb",
+      "bytes": 1410468,
+      "duration": 8.8333,
+      "sha256": "7fc45b34c2dbc141f84bb11e91aa78c40dad822445bb2c53ffee41eb35f2d6da"
+    },
+    "122405837": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/122405837.glb",
+      "bytes": 1386160,
+      "duration": 3.5333,
+      "sha256": "d5e6513bf60488eec6c199af75d6701b3c218e76bdd60d6dfb4a49fa4ca6f94d"
+    },
+    "242440511": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/242440511.glb",
+      "bytes": 1361756,
+      "duration": 10.0,
+      "sha256": "08d01f4fded59b830fb82e8decb723cbc09497edf79edbcff069ed0c922f3c67"
+    },
+    "871616515": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/871616515.glb",
+      "bytes": 1333692,
+      "duration": 3.6333,
+      "sha256": "61474509facefda63c2d9cfeefc1e70773db600e6ed04916656e4572bf752b6f"
+    },
+    "338090478": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/338090478.glb",
+      "bytes": 1404136,
+      "duration": 5.5,
+      "sha256": "ad6c49f655a9f37b4cc751323d6b9b9c4d90a9720d75379ab0feb4c48b6c651e"
+    },
+    "1204436827": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1204436827.glb",
+      "bytes": 1391580,
+      "duration": 4.4667,
+      "sha256": "e47100b071711bba879ee27921e68df6f1dd6fc7e820f6917da7ac838d1d8e6b"
+    },
+    "833638676": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/833638676.glb",
+      "bytes": 1376048,
+      "duration": 6.5,
+      "sha256": "5b76a1a4b6597907cefaac9046612555856b8aac869f4beab24d49e653be9ea2"
+    },
+    "1330974132": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1330974132.glb",
+      "bytes": 1395372,
+      "duration": 5.8,
+      "sha256": "e8bfcca17ca5e9493e9f247fd751b39af3c67d2cf5c5c0a489d09358cd6d40d9"
+    },
+    "1571420861": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1571420861.glb",
+      "bytes": 1388428,
+      "duration": 4.8,
+      "sha256": "202e8203e0101c4dd3e31710ec62aeda18c363f3195d8b8e8575f80128046951"
+    },
+    "283988874": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/283988874.glb",
+      "bytes": 1390384,
+      "duration": 5.4,
+      "sha256": "dba2d38336c90a55fb6f58f8a4e92c458a3ba445028c17cbffb6bba9db25e0df"
+    },
+    "1908557582": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1908557582.glb",
+      "bytes": 1382216,
+      "duration": 4.1333,
+      "sha256": "9e9a83352ff8c47c65460210be1ef0c4f1111332d7425fdcfda4d488e0f92bef"
+    },
+    "1257721607": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1257721607.glb",
+      "bytes": 1395752,
+      "duration": 6.5667,
+      "sha256": "53b52caa6074633a2abe91e13bf9ce689d1a6663f3b845b3f5bec2df37ff59f6"
+    },
+    "1537284140": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1537284140.glb",
+      "bytes": 1400628,
+      "duration": 7.2333,
+      "sha256": "508e5e9d1da8a16438fca42900e74c60d35b50e33a49b6f13efd4d5372461bab"
+    },
+    "1797498394": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1797498394.glb",
+      "bytes": 1395336,
+      "duration": 5.6,
+      "sha256": "0fad010fd0d2e4d6255014261bfd08c405e8a1ec379397c94174755770bc77bd"
+    },
+    "1355556557": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1355556557.glb",
+      "bytes": 1422140,
+      "duration": 8.5333,
+      "sha256": "bfb2dac505ab7bf8f5081a03b47e19c760ad20f79da24738c0b2efc76a7ed64c"
+    },
+    "586289218": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/586289218.glb",
+      "bytes": 1403044,
+      "duration": 9.6667,
+      "sha256": "abafd0a2a111fa8be2bae0c293a331279de2aedcbebfea9be14f66a958c3244d"
+    },
+    "446422053": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/446422053.glb",
+      "bytes": 1408336,
+      "duration": 6.5667,
+      "sha256": "fa2fcd480e4567a694d45ee53db3399cdc09864ad40c3be9d36e573f43bd33be"
+    },
+    "51832587": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/51832587.glb",
+      "bytes": 1381120,
+      "duration": 4.9333,
+      "sha256": "a1b0ba354fd9c19651b3c1b3e89c20bd18b5c6f72ba38d776d6e4e0c3b794ec3"
+    },
+    "1956569029": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1956569029.glb",
+      "bytes": 1394380,
+      "duration": 5.6,
+      "sha256": "8ff695822be56fc59b4c106ee57b26b94733d187f3cf81d28ead87c0744138a9"
+    },
+    "1775311870": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1775311870.glb",
+      "bytes": 1388088,
+      "duration": 5.8667,
+      "sha256": "88bc52e24cba3524d334ea2ddf3e849dc2935e7b98290137993e66ee1bf86698"
+    },
+    "231802258": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/231802258.glb",
+      "bytes": 1331948,
+      "duration": 6.8333,
+      "sha256": "7cdffd831a39f3206072174e88943e201e480bfda3354ae187717912d27e3a28"
+    },
+    "985926909": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/985926909.glb",
+      "bytes": 1345020,
+      "duration": 9.6667,
+      "sha256": "f3943d365f8777b4ee699a7f004f781a22a5da26dd3fdd8a0e2ba242d0775d2c"
+    },
+    "306470338": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/306470338.glb",
+      "bytes": 1324256,
+      "duration": 9.3333,
+      "sha256": "59b5eae9513d5863ca2011227165337aa5d11c002e4e722537b8ce980c11c586"
+    },
+    "1767268098": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1767268098.glb",
+      "bytes": 1401100,
+      "duration": 7.4,
+      "sha256": "8b0db4f4a1c6fbf09153f5b792eb0ace4f311583d3ca12cca0cae07964cf0f5d"
+    },
+    "1599083821": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1599083821.glb",
+      "bytes": 1413268,
+      "duration": 7.0,
+      "sha256": "df78168a9baa476ae9fbb1eb46c73c970d4e3901d83beb44913a5bdb2ba1b3ee"
+    },
+    "1292822107": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1292822107.glb",
+      "bytes": 1392248,
+      "duration": 3.3333,
+      "sha256": "e5bdbe53e1f1224f8bd551753ed6f03769b7c6e2c53ef76ff47eb0cf2251496a"
+    },
+    "609827954": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/609827954.glb",
+      "bytes": 1398440,
+      "duration": 4.2667,
+      "sha256": "c99a6aeac19aa1ae6b9dcb3700105127874f99d41a64788f1dd5aa08509771cf"
+    },
+    "327368007": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/327368007.glb",
+      "bytes": 1322944,
+      "duration": 6.5,
+      "sha256": "c5a3165302829ce737256931c9ec54722e8bb4627b7663127c5526c28a20e3b5"
+    },
+    "193274721": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/193274721.glb",
+      "bytes": 1393404,
+      "duration": 6.2667,
+      "sha256": "a4fb22cf5bad81d2feb82db61e5f399b2fd45aae09b46f98227baaefff565d84"
+    },
+    "1030683708": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1030683708.glb",
+      "bytes": 1386240,
+      "duration": 5.0667,
+      "sha256": "9bf9fd4183a7befcb636082ecf1313421f4ac08d3b91b84b428280141131a443"
+    },
+    "821507113": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/821507113.glb",
+      "bytes": 1408852,
+      "duration": 8.3333,
+      "sha256": "ac5cf02e76866f2979b5aa52a57a392e07b4aa4a3a482b06d10b5896409c2592"
+    },
+    "895313588": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/895313588.glb",
+      "bytes": 1393496,
+      "duration": 7.2,
+      "sha256": "8ad71a5dab0bdc89b0a3ff2124c45b015d5c442c9ba1deb3796dbd24726a7e79"
+    },
+    "1809849881": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1809849881.glb",
+      "bytes": 1402968,
+      "duration": 7.3333,
+      "sha256": "dec8d3348e6266cb50dd5c108f9322c84006c70d8f945b76d78a19a12f153cc8"
+    },
+    "636435238": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/636435238.glb",
+      "bytes": 1393032,
+      "duration": 6.5333,
+      "sha256": "cfb11f2d4186941431770cf42aae0fd25e019771e5a553ffab60c5aa291982a9"
+    },
+    "1867800330": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1867800330.glb",
+      "bytes": 1420884,
+      "duration": 9.5,
+      "sha256": "d7266a91b0a0c7622220d33a4c0635f026449c99a401ab6956b1cb826e4830ba"
+    },
+    "1119759596": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1119759596.glb",
+      "bytes": 1338076,
+      "duration": 4.6667,
+      "sha256": "49c76a648ded7cd02eed512981021521840a29900bbfebf189cd3a688fe5e183"
+    },
+    "1215552568": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1215552568.glb",
+      "bytes": 1379372,
+      "duration": 4.6,
+      "sha256": "c815ed0901f74a46e93aa84c0afb40297bcb5a7d047c2309dd492acedabec221"
+    },
+    "572982175": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/572982175.glb",
+      "bytes": 1371768,
+      "duration": 5.0333,
+      "sha256": "5d6ba16fa103bf966ad4790997da795afa3bbb7cafb3e775c0080ce529ac5634"
+    },
+    "476818619": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/476818619.glb",
+      "bytes": 1350864,
+      "duration": 7.0667,
+      "sha256": "fbc0039e8cee610dd80451ddb850c3fa3fcd3b2cb6220e60dce87ce4f56f7378"
+    },
+    "428028045": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/428028045.glb",
+      "bytes": 1423648,
+      "duration": 6.7333,
+      "sha256": "74bba8879023b7afc7878995b5ff8038c3dc6b256e2f780cca5a3fc59d5baf4c"
+    },
+    "1768837518": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1768837518.glb",
+      "bytes": 1389188,
+      "duration": 8.0,
+      "sha256": "9a5f0570a846ab6957ec76b57780edf77fb1dc2a36ebc8adb00f591ac8608b34"
+    },
+    "1137287849": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1137287849.glb",
+      "bytes": 1413044,
+      "duration": 8.9333,
+      "sha256": "04e5dad847725dfd72cdcf62b5b23550ac74e9e06a7477f289e1145969b5322c"
+    },
+    "1696171651": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1696171651.glb",
+      "bytes": 1324060,
+      "duration": 5.7667,
+      "sha256": "820b60340c8662ec323875c496040703ad79f0878a60603ad5ddcb2bead51517"
+    },
+    "595890370": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/595890370.glb",
+      "bytes": 1314504,
+      "duration": 4.6333,
+      "sha256": "010f925b6d834d76abba30bd553ac1c8138eec9b3ba574dd4ab2854f78c3f53e"
+    },
+    "1891413671": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1891413671.glb",
+      "bytes": 1395728,
+      "duration": 5.7,
+      "sha256": "0be497344d4b70e4babcee309b0d89990b29bc1b49926bbaf89682a0a011eda5"
+    },
+    "230287198": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/230287198.glb",
+      "bytes": 1399692,
+      "duration": 4.9,
+      "sha256": "3530416a6ee1eb6f7f21f61939c7c25465959a2c2aa5c634001694cb1865e402"
+    },
+    "1914696056": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1914696056.glb",
+      "bytes": 1395552,
+      "duration": 3.8333,
+      "sha256": "d8b44508fb60ff6e1d04933b7efa31cf074811e0c1b0ea65813ee353a7134aea"
+    },
+    "1309686483": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1309686483.glb",
+      "bytes": 1389084,
+      "duration": 6.3333,
+      "sha256": "03b302ba054efd604a79a103a5e7236cd3106d73fc140301baf75c472a0d24c8"
+    },
+    "1626115515": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1626115515.glb",
+      "bytes": 1405168,
+      "duration": 6.0333,
+      "sha256": "1d13ddaaf8f1a8443048f07f87db7ed923cc3a4b83d029a5736f66c73e0b49f6"
+    },
+    "327932839": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/327932839.glb",
+      "bytes": 1399560,
+      "duration": 3.4,
+      "sha256": "45251cf545d09a0ea7501a1c5ff32aef0468ea065e1fbe38d1d45b8e13041919"
+    },
+    "1559060850": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1559060850.glb",
+      "bytes": 1412932,
+      "duration": 6.8,
+      "sha256": "d6f55ffc2aadc9c3437b89eebf3c19af99869ab45eb4e231e0f043836fd2631a"
+    },
+    "1911492693": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1911492693.glb",
+      "bytes": 1403628,
+      "duration": 5.4333,
+      "sha256": "31230ea8258a419c56cba719d6bccc1725fb338f16e3e2026c51ec3bdf05d1ea"
+    },
+    "2049201444": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2049201444.glb",
+      "bytes": 1353808,
+      "duration": 9.2,
+      "sha256": "f0e5370cc0bca48b37dd627f3b8f246d3e2965b7a9871582b5fc691ce4a8980c"
+    },
+    "2088317085": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2088317085.glb",
+      "bytes": 1382012,
+      "duration": 4.4667,
+      "sha256": "6a7949de62dd8efa353e502deca22268fb83b68ced053658b1c257e93dba3ef2"
+    },
+    "766937388": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/766937388.glb",
+      "bytes": 1342812,
+      "duration": 8.4667,
+      "sha256": "833d4960bc3ec655324a7b55730059bcdc4225eb4ef6cdc9ab5dfd5e6016c042"
+    },
+    "51740103": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/51740103.glb",
+      "bytes": 1386316,
+      "duration": 6.6,
+      "sha256": "9348b0f79f48951a6f87bd0d4d567402b24b0530eb31c28b4a2b0d393a12d6b8"
+    },
+    "667846054": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/667846054.glb",
+      "bytes": 1309124,
+      "duration": 8.1,
+      "sha256": "d868094c42e9d431c8212feff51e36166dbe405802bc8f4b67754e1d0b55c1db"
+    },
+    "786785588": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/786785588.glb",
+      "bytes": 1406724,
+      "duration": 7.0667,
+      "sha256": "a3a195de918ae07eb6bc8851dfdbb1c0c0c9ae7cb528a3f879724c0c98604de1"
+    },
+    "286535279": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/286535279.glb",
+      "bytes": 1398960,
+      "duration": 5.4667,
+      "sha256": "3025f03464bbdc3e6418adcf21478bc78e356bd454736310feec5bc5c1a72436"
+    },
+    "1969705151": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1969705151.glb",
+      "bytes": 1422452,
+      "duration": 7.3333,
+      "sha256": "7e36bc8a0a75eb440fca2fca018f851cec726825bbf96d60c0884911fa62424e"
+    },
+    "292710955": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/292710955.glb",
+      "bytes": 1411172,
+      "duration": 8.6333,
+      "sha256": "0252a9602eebb6cfc68ec170b02b46fdbc8a3696f4f2832c426b43238aa5f614"
+    },
+    "817348649": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/817348649.glb",
+      "bytes": 1370464,
+      "duration": 5.3333,
+      "sha256": "84f4ab862675c6dcb34a7368c1dd08d1a5a02bfbc874628e668c150d69bf88c3"
+    },
+    "272238933": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/272238933.glb",
+      "bytes": 1339936,
+      "duration": 6.2667,
+      "sha256": "ab341fe442266d3a7bfa4679effe93211b0da1750f2dff5128c1a6e705968d64"
+    },
+    "1977669128": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1977669128.glb",
+      "bytes": 1390924,
+      "duration": 6.0333,
+      "sha256": "aec365188c352371fa34ec301f8b460840ce42070aaa3d367d51c91cbd359401"
+    },
+    "1424280555": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1424280555.glb",
+      "bytes": 1340792,
+      "duration": 6.5,
+      "sha256": "389ff608cb5c012ef93033edc0fce43672ec727a46b5076d69f041d12622feb7"
+    },
+    "712529734": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/712529734.glb",
+      "bytes": 1403656,
+      "duration": 6.0667,
+      "sha256": "c1f75580d7b70f5f331b6f202b5aae2ebd1a6d4513d0c8018304ee684974784a"
+    },
+    "1280367295": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1280367295.glb",
+      "bytes": 1388280,
+      "duration": 8.0,
+      "sha256": "435cba0e5dcff15daa68806923bec9549152ed413e9ff76b30a20ec8f80c9ba2"
+    },
+    "1139441516": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1139441516.glb",
+      "bytes": 1389308,
+      "duration": 6.8,
+      "sha256": "7af956fc4af4377e5144cdbfcf873843dcbc6aca752bf145bde256119df1822e"
+    },
+    "87229015": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/87229015.glb",
+      "bytes": 1325344,
+      "duration": 7.2667,
+      "sha256": "37f0f059e21c0a9c9d95fd34cac0e5fcd90d3b38007580118f2f26c4e152d418"
+    },
+    "658740065": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/658740065.glb",
+      "bytes": 1444836,
+      "duration": 5.8,
+      "sha256": "24760e6d3ac8c398432530619a611897182a7112162b36197d5a2f9a81af1551"
+    },
+    "1148383615": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1148383615.glb",
+      "bytes": 1381740,
+      "duration": 7.0667,
+      "sha256": "f6afa20087239f3779ef38151a5862c797f8748633183715907d97d63b0822ee"
+    },
+    "981707772": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/981707772.glb",
+      "bytes": 1295916,
+      "duration": 6.4,
+      "sha256": "96b1d79fc74c65f9fd0da7e3c2a63cbc5d788ee0564c761bfe4c801328b3610a"
+    },
+    "1863823909": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1863823909.glb",
+      "bytes": 1375940,
+      "duration": 9.4,
+      "sha256": "494b61c538dd740db309ecc2c19ba09ffb27bfccf2d323a21ebd7614334b4d13"
+    },
+    "1573144679": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1573144679.glb",
+      "bytes": 1318868,
+      "duration": 7.0,
+      "sha256": "d2322071d9915cb269dd0a5a40c713b17ec971109d67c51f46bd2c3090fdba65"
+    },
+    "464609705": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/464609705.glb",
+      "bytes": 1313452,
+      "duration": 6.6667,
+      "sha256": "a95768820cfc687a73438a8fb75707c1f622e9dcfde3c9baa15fec19dba6ffde"
+    },
+    "2102514459": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2102514459.glb",
+      "bytes": 1312000,
+      "duration": 7.4,
+      "sha256": "12c97837594e0f1875e7c2024915a391adc3ac47fd87e482faaaeb8721008cfa"
+    },
+    "1014361277": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1014361277.glb",
+      "bytes": 1330188,
+      "duration": 8.7333,
+      "sha256": "b6d352745897d0268e302d4d0447a8701d199b51e9f97608bc99fba88b7c1115"
+    },
+    "354377824": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/354377824.glb",
+      "bytes": 1330120,
+      "duration": 8.3,
+      "sha256": "9cc59c8340580b0964718d0773ecd17a85fe42a05ec1d504712ad4c8573d194f"
+    },
+    "2022309734": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2022309734.glb",
+      "bytes": 1335552,
+      "duration": 7.0,
+      "sha256": "3d56dfee662fc61e352b34cea3a6591b3766f3a9e2496c6a8224c66a44ab66ce"
+    },
+    "738920639": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/738920639.glb",
+      "bytes": 1322712,
+      "duration": 7.9333,
+      "sha256": "122ac6b4930656bf390e2f441068f05cf57374369d0cc08507eb771cc90a029f"
+    },
+    "595749076": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/595749076.glb",
+      "bytes": 1339812,
+      "duration": 7.3,
+      "sha256": "0fd668bf3634bf6de5afef5fb158ee705e59e8e4e5f6b649c674ec7266e2e95b"
+    },
+    "1799710661": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1799710661.glb",
+      "bytes": 1400580,
+      "duration": 6.2667,
+      "sha256": "970b69a869c198f9c324d8a43463f291d300ed170f86ca262420cae58506334a"
+    },
+    "1716741867": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1716741867.glb",
+      "bytes": 1369620,
+      "duration": 9.7333,
+      "sha256": "1c03e023e5fe2e55c1b683e1edea47989ad41d03c12e25b17ce792c9e8f7dd18"
+    },
+    "1433287109": {
+      "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1433287109.glb",
+      "bytes": 1403688,
+      "duration": 8.7333,
+      "sha256": "d8db2e8020f44218fd651730cec0be8d5af8e82077ee429efedd9e9d5f62116c"
     }
   }
 }

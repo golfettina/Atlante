@@ -14,10 +14,12 @@ Free full-HD video · highlighted muscle groups · optional editable Blender sou
 
 [Developer guide](https://golfettina.github.io/Atlante/developers/) · [Free videos](#exercise-library) · [Download collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2) · [Catalog JSON](catalog.json)
 
-**WORK IN PROGRESS** · **711 exercise entries · 22 videos available** · 900+ exercise roadmap · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 22 Full HD videos available** · [CC BY 4.0](LICENSE)
+
+[Interactive GLB model manifest](models3d.json) — 1,116 models, animation duration and checksums.
 
 
-[Preliminary exercise index (689 without video)](preview/en.json)
+[Interactive exercise index (1,094 with 3D and without MP4)](preview/en.json)
 
 </div>
 
