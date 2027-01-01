@@ -57,14 +57,14 @@
    const filtered=data?data.exercises.filter(x=>match(primary,x.primary_muscles)&&match(secondary,x.secondary_muscles)&&match(equipment,x.equipment_taxonomy)&&norm([x.name,x.description,x.movement_type,...x.localized.primary_muscles,...x.localized.secondary_muscles,...x.localized.equipment,...x.primary_muscles,...x.secondary_muscles,...x.equipment_taxonomy].join(' ')).includes(norm(q))):[];
    const n=availableCards.filter(c=>!c.hidden).length;
    const videoCount=filtered.filter(x=>x.media_available).length;
-   const pendingCount=filtered.length-videoCount;
-   const dynamic=filtered.filter(x=>mode==='available'?x.media_available:mode==='preview'?!x.media_available:true).sort((a,b)=>Number(b.media_available)-Number(a.media_available));
-   const shown=mode==='available'?n+videoCount:mode==='preview'?pendingCount:n+filtered.length;
+
+   const dynamic=filtered.filter(x=>mode==='available'?x.media_available:true).sort((a,b)=>Number(b.media_available)-Number(a.media_available));
+   const shown=mode==='available'?n+videoCount:n+filtered.length;
    const activeFilters=[q,primary,secondary,equipment].filter(Boolean).length;
    byId('count').textContent=plural(shown);
-   syncTabs({'all-count':n+filtered.length,'available-count':n+videoCount,'preview-count':pendingCount});
-   byId('cards').hidden=mode==='preview'||n===0;
-   byId('available-heading').hidden=!(n>0&&dynamic.length>0&&mode!=='preview');
+   syncTabs({'all-count':n+filtered.length,'available-count':n+videoCount});
+   byId('cards').hidden=n===0;
+   byId('available-heading').hidden=!(n>0&&dynamic.length>0);
    section.hidden=dynamic.length===0;
    byId('filter-feedback').hidden=!activeFilters||shown===0;
    byId('empty').hidden=shown!==0;
@@ -78,7 +78,7 @@
  }
  for(const button of tabs)button.addEventListener('click',()=>{
    mode=button.dataset.availability;
-   byId('cards').hidden=mode==='preview';limit=pageSize;
+   limit=pageSize;
    update();
  });
  byId('preview-more').addEventListener('click',()=>{
@@ -95,6 +95,6 @@
    augmentSelect(byId('equipment'),[...new Set(data.exercises.flatMap(x=>x.equipment_taxonomy))],'equipment');
    // The purchase builder keeps the original paid-source filters and media-only entries.
    update();
- }).catch(()=>{byId('preview-error').hidden=false;if(byId('preview-count'))byId('preview-count').textContent='—';{const tab=tabs.find(x=>x.dataset.availability==='preview');if(tab)tab.disabled=true;}data=null;render();});
+ }).catch(()=>{byId('preview-error').hidden=false;data=null;render();});
  render();
 })();
