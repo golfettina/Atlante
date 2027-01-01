@@ -3,7 +3,8 @@
  const byId=id=>document.getElementById(id);
  const availableCards=[...document.querySelectorAll('#cards .card')];
  const tools=[byId('search'),byId('primary'),byId('secondary'),byId('equipment')];
- const grid=byId('preview-grid'), section=byId('preview-section');
+ const grid=byId('cards'), pagination=byId('preview-pagination');
+ const reviewedIds=new Set(availableCards.map(c=>c.dataset.id));
  const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
  const tabs=[...document.querySelectorAll('[data-availability]')];
  const pageSize=36; let limit=pageSize, mode='all', data=null, previousQuery='';
@@ -54,7 +55,7 @@
    const [q,primary,secondary,equipment]=tools.map(x=>x.value.trim());
    const key=JSON.stringify([q,primary,secondary,equipment,mode]);
    if(key!==previousQuery){limit=pageSize;previousQuery=key;}
-   const filtered=data?data.exercises.filter(x=>match(primary,x.primary_muscles)&&match(secondary,x.secondary_muscles)&&match(equipment,x.equipment_taxonomy)&&norm([x.name,x.description,x.movement_type,...x.localized.primary_muscles,...x.localized.secondary_muscles,...x.localized.equipment,...x.primary_muscles,...x.secondary_muscles,...x.equipment_taxonomy].join(' ')).includes(norm(q))):[];
+   const filtered=data?data.exercises.filter(x=>!reviewedIds.has(String(x.id))&&match(primary,x.primary_muscles)&&match(secondary,x.secondary_muscles)&&match(equipment,x.equipment_taxonomy)&&norm([x.name,x.description,x.movement_type,...x.localized.primary_muscles,...x.localized.secondary_muscles,...x.localized.equipment,...x.primary_muscles,...x.secondary_muscles,...x.equipment_taxonomy].join(' ')).includes(norm(q))):[];
    const n=availableCards.filter(c=>!c.hidden).length;
    const videoCount=filtered.filter(x=>x.media_available).length;
 
@@ -63,18 +64,19 @@
    const activeFilters=[q,primary,secondary,equipment].filter(Boolean).length;
    byId('count').textContent=plural(shown);
    syncTabs({'all-count':n+filtered.length,'available-count':n+videoCount});
-   byId('cards').hidden=n===0;
-   byId('available-heading').hidden=!(n>0&&dynamic.length>0);
-   section.hidden=dynamic.length===0;
+   grid.hidden=shown===0;
+   pagination.hidden=shown===0||!data;
    byId('filter-feedback').hidden=!activeFilters||shown===0;
    byId('empty').hidden=shown!==0;
-   // Avoid building hundreds of nodes at once; every row is searchable.
-   if(!section.hidden){
-     const items=dynamic.slice(0,limit);
-     for(const video of grid.querySelectorAll('video'))video.pause();grid.replaceChildren(...items.map(buildCard));
-     byId('preview-more').hidden=items.length>=dynamic.length;
-     byId('preview-shown').textContent=t(`${items.length} of ${dynamic.length} exercises`,`${items.length} di ${dynamic.length} esercizi`,`${items.length} de ${dynamic.length} ejercicios`);
-   } else grid.replaceChildren();
+   // Keep reviewed cards in place to preserve cart selections. Append only the
+   // current page of the disjoint registry to the same grid, never a second library.
+   const items=dynamic.slice(0,Math.max(0,limit-n));
+   const old=[...grid.querySelectorAll('.preview-card')];
+   const keep=old.length<=items.length&&old.every((card,i)=>card.dataset.id===String(items[i].id));
+   if(!keep)for(const card of old){card.querySelector('video')?.pause();card.remove();}
+   grid.append(...items.slice(keep?old.length:0).map(buildCard));
+   byId('preview-more').hidden=items.length>=dynamic.length;
+   byId('preview-shown').textContent=t(`${n+items.length} of ${shown} exercises`,`${n+items.length} di ${shown} esercizi`,`${n+items.length} de ${shown} ejercicios`);
  }
  for(const button of tabs)button.addEventListener('click',()=>{
    mode=button.dataset.availability;
@@ -82,9 +84,9 @@
    update();
  });
  byId('preview-more').addEventListener('click',()=>{
-   const oldLength=grid.children.length;limit+=pageSize;render();
+   const oldLength=grid.querySelectorAll('.preview-card').length;limit+=pageSize;render();
    // If the final batch was shown, move focus to its first new card.
-   const firstNew=grid.children[oldLength];if(firstNew){firstNew.tabIndex=-1;firstNew.focus({preventScroll:true});}
+   const firstNew=grid.querySelectorAll('.preview-card')[oldLength];if(firstNew){firstNew.tabIndex=-1;firstNew.focus({preventScroll:true});}
  });
  window.renderAtlantePreview=render;
  fetch('preview/'+locale+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('preview');return r.json()}).then(index=>{
