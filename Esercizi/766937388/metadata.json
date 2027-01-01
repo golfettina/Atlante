@@ -1,0 +1,55 @@
+{
+  "id": 766937388,
+  "slug": "calf-raise-in-squat-con-appoggio-al-palo",
+  "name": "Squatted Calf Raise",
+  "equipment": [
+    "Bodyweight",
+    "Trekking pole"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Trekking pole"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/766937388.glb",
+    "bytes": 1342812,
+    "duration": 8.4667,
+    "sha256": "833d4960bc3ec655324a7b55730059bcdc4225eb4ef6cdc9ab5dfd5e6016c042"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Trekking pole"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/766937388/766937388.mp4",
+  "thumbnail": "Esercizi/766937388/766937388.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.467,
+  "bytes": 847956,
+  "sha256": "7d3a38fff32d49a54175ad7cd7bebb8cb2063c1026f70a16de20fcfa060634cd",
+  "metadata_file": "Esercizi/766937388/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1258401981,
+  "slug": "good-morning-alla-hack-squat",
+  "name": "Hack Squat Machine Good Morning",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1258401981.glb",
+    "bytes": 1391600,
+    "duration": 8.5,
+    "sha256": "908d3358b32128fefa4db131397b10119ac96797878bab3fb0e5bfa7f8e42798"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/1258401981/1258401981.mp4",
+  "thumbnail": "Esercizi/1258401981/1258401981.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.5,
+  "bytes": 925949,
+  "sha256": "c0be38cfebe0d580d2d5e6d539a7124041bead60213c6d2258bc1b96bbc38b0e",
+  "metadata_file": "Esercizi/1258401981/metadata.json"
+}

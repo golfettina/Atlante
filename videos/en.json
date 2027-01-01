@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "en",
-  "count": 1088,
+  "count": 1102,
   "reviewed_count": 22,
-  "preliminary_count": 1066,
+  "preliminary_count": 1080,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -3474,6 +3474,21 @@
       "bytes": 468147
     },
     {
+      "id": 588453824,
+      "slug": "lat-machine-con-rotazione-a-presa-inversa",
+      "name": "Cable Lat Pulldown with Twist to Reverse Grip",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/588453824/588453824.mp4",
+      "thumbnail": "../Esercizi/588453824/588453824.jpg",
+      "metadata_file": "../Esercizi/588453824/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.734,
+      "fps": 30.0,
+      "sha256": "5b7d668678eb2a4ab0df39d9e052fec915fc232d5d49324b6be637093a9d466a",
+      "bytes": 591814
+    },
+    {
       "id": 1007362347,
       "slug": "alzate-laterali-al-cavo-basso-a-un-braccio",
       "name": "Cable Low Single Arm Lateral Raise",
@@ -4057,6 +4072,21 @@
       "fps": 30.0,
       "sha256": "0ee47ef9ff99b56dbd58417698ba980c6e5e254310f509e1a5ae28f614347b42",
       "bytes": 160030
+    },
+    {
+      "id": 2101746073,
+      "slug": "stacco-a-gambe-tese-al-cavo-basso",
+      "name": "Cable Stiff Leg Deadlift",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2101746073/2101746073.mp4",
+      "thumbnail": "../Esercizi/2101746073/2101746073.jpg",
+      "metadata_file": "../Esercizi/2101746073/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.067,
+      "fps": 30,
+      "sha256": "2a758577465d605053e3cf71bf645dc55855e0402306fd588632505ee28b9b74",
+      "bytes": 742660
     },
     {
       "id": 2138950074,
@@ -6714,6 +6744,21 @@
       "bytes": 653709
     },
     {
+      "id": 456681599,
+      "slug": "mobilita-di-flesso-estensione-del-gomito",
+      "name": "Elbow Flexion / Extension Range of Motion",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/456681599/456681599.mp4",
+      "thumbnail": "../Esercizi/456681599/456681599.jpg",
+      "metadata_file": "../Esercizi/456681599/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8,
+      "fps": 30,
+      "sha256": "d239095764cd2a703543ec812d156d0babbb94f9f2ad1498fcdb6c1f825df716",
+      "bytes": 1054844
+    },
+    {
       "id": 769215775,
       "slug": "spinte-sui-gomiti-da-supino-tra-due-panche",
       "name": "Elbow lift - reverse push-up",
@@ -7552,6 +7597,21 @@
       "fps": 30.0,
       "sha256": "6a3e8945019e79f4c45daa0a36ec1ed103020fe82f8cb5067b95b7a702e3b8f4",
       "bytes": 414735
+    },
+    {
+      "id": 1258401981,
+      "slug": "good-morning-alla-hack-squat",
+      "name": "Hack Squat Machine Good Morning",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1258401981/1258401981.mp4",
+      "thumbnail": "../Esercizi/1258401981/1258401981.jpg",
+      "metadata_file": "../Esercizi/1258401981/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.5,
+      "fps": 30.0,
+      "sha256": "c0be38cfebe0d580d2d5e6d539a7124041bead60213c6d2258bc1b96bbc38b0e",
+      "bytes": 925949
     },
     {
       "id": 1819200345,
@@ -9399,6 +9459,21 @@
       "bytes": 255078
     },
     {
+      "id": 1355556557,
+      "slug": "tenuta-a-braccia-tese-in-fuori-con-carico-leggero",
+      "name": "Light-Load Horizontal Arm Hold",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1355556557/1355556557.mp4",
+      "thumbnail": "../Esercizi/1355556557/1355556557.jpg",
+      "metadata_file": "../Esercizi/1355556557/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.534,
+      "fps": 30.0,
+      "sha256": "3456de60497ba8cb72914c0a6ae9b8e8c2b410d3cc68688b19b2c26d12f1146a",
+      "bytes": 307025
+    },
+    {
       "id": 1686525034,
       "slug": "lavoro-eccentrico-degli-estensori-del-polso-con-manubrio",
       "name": "Loaded Wrist-Extensor Eccentric",
@@ -10929,6 +11004,21 @@
       "bytes": 1399318
     },
     {
+      "id": 821507113,
+      "slug": "nuotata-da-proni",
+      "name": "Prone Swimmers",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/821507113/821507113.mp4",
+      "thumbnail": "../Esercizi/821507113/821507113.jpg",
+      "metadata_file": "../Esercizi/821507113/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.334,
+      "fps": 30,
+      "sha256": "d66e1ddea13189b1f242e795d0fbe642f0d23eb12affe4772b4d69f70b063ff3",
+      "bytes": 834598
+    },
+    {
       "id": 1023744680,
       "slug": "torsioni-del-busto-da-prono-su-fitball",
       "name": "Prone twist on stability ball",
@@ -12234,6 +12324,21 @@
       "bytes": 1205344
     },
     {
+      "id": 1768837518,
+      "slug": "estensione-delle-spalle-con-mani-intrecciate-dietro-la-schiena",
+      "name": "Shoulder Extension, Hands Clasped Behind the Back",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1768837518/1768837518.mp4",
+      "thumbnail": "../Esercizi/1768837518/1768837518.jpg",
+      "metadata_file": "../Esercizi/1768837518/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8,
+      "fps": 30,
+      "sha256": "8e563bef390136f6197274ee42e06dbd98b6e3c15c8cbd329c05fa48e5529ad9",
+      "bytes": 168027
+    },
+    {
       "id": 1863506881,
       "slug": "lat-machine-al-petto-con-barra-a-presa-neutra-alla-larghezza-delle-spalle",
       "name": "Shoulder-Width Neutral-Grip Bar Lat Pulldown",
@@ -12247,6 +12352,21 @@
       "fps": 30,
       "sha256": "c9aceb16e474de170566cc8a1d01f05cc03ff1ca96741b4ff8827181c9eeaf62",
       "bytes": 347717
+    },
+    {
+      "id": 1137287849,
+      "slug": "shrimp-squat",
+      "name": "Shrimp Squat",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1137287849/1137287849.mp4",
+      "thumbnail": "../Esercizi/1137287849/1137287849.jpg",
+      "metadata_file": "../Esercizi/1137287849/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.934,
+      "fps": 30,
+      "sha256": "0b511cc52adf7616a2f94bc0d97a3be46f88f6b517746e97db5a97a1d1176ab2",
+      "bytes": 875677
     },
     {
       "id": 1268514415,
@@ -13764,6 +13884,21 @@
       "bytes": 277838
     },
     {
+      "id": 766937388,
+      "slug": "calf-raise-in-squat-con-appoggio-al-palo",
+      "name": "Squatted Calf Raise",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/766937388/766937388.mp4",
+      "thumbnail": "../Esercizi/766937388/766937388.jpg",
+      "metadata_file": "../Esercizi/766937388/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.467,
+      "fps": 30.0,
+      "sha256": "7d3a38fff32d49a54175ad7cd7bebb8cb2063c1026f70a16de20fcfa060634cd",
+      "bytes": 847956
+    },
+    {
       "id": 897686206,
       "slug": "leg-curl-con-fitball",
       "name": "Stability Ball Leg Curl",
@@ -13852,6 +13987,21 @@
       "fps": 30,
       "sha256": "a46559d8f3b8260f237bf9fe14621d9185fcb8df176e7d09d09731674f3518cf",
       "bytes": 419286
+    },
+    {
+      "id": 667846054,
+      "slug": "rotazione-del-busto-in-piedi-con-bastone",
+      "name": "Standing Broomstick Twist",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/667846054/667846054.mp4",
+      "thumbnail": "../Esercizi/667846054/667846054.jpg",
+      "metadata_file": "../Esercizi/667846054/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.1,
+      "fps": 30,
+      "sha256": "0b9bca0d9f981dbe2da0cfaf8b05f2446614f7913313b3ca7955a3775fcd814e",
+      "bytes": 853787
     },
     {
       "id": 1335197682,
@@ -14184,6 +14334,21 @@
       "bytes": 313748
     },
     {
+      "id": 292710955,
+      "slug": "abbassamento-e-risalita-del-bacino-sul-bordo-del-gradino",
+      "name": "Step-Edge Pelvic Drop & Hip Hike",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/292710955/292710955.mp4",
+      "thumbnail": "../Esercizi/292710955/292710955.jpg",
+      "metadata_file": "../Esercizi/292710955/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.634,
+      "fps": 30.0,
+      "sha256": "db8ad8bf765c4449a37cb1f54903f39c418a9a5024f4e3f1d9e5e43ab1a543da",
+      "bytes": 466990
+    },
+    {
       "id": 1544917053,
       "slug": "stacco-a-gambe-tese-con-manubri",
       "name": "Stiff-Legged Dumbbell Deadlift",
@@ -14407,6 +14572,21 @@
       "fps": 29.623,
       "sha256": "6fe9e2fb1f5832292aaf02d5654b3b8ed05a31d71a5039188c2312110912bc54",
       "bytes": 906554
+    },
+    {
+      "id": 1280367295,
+      "slug": "apertura-del-petto-da-supino-a-t",
+      "name": "Supine Chest Opening in a \"T\" Position",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1280367295/1280367295.mp4",
+      "thumbnail": "../Esercizi/1280367295/1280367295.jpg",
+      "metadata_file": "../Esercizi/1280367295/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8,
+      "fps": 30,
+      "sha256": "d275b42c8f5464e9174a3aca08d27cd586a13713023db0cf669ba634b9aaebd7",
+      "bytes": 450147
     },
     {
       "id": 1139441516,
@@ -15877,6 +16057,36 @@
       "fps": 30,
       "sha256": "ca2c28e465e032de8838e88473db9adf05d2804d6d0f1da19c1206a2f502245a",
       "bytes": 212991
+    },
+    {
+      "id": 1014361277,
+      "slug": "piegamenti-al-muro",
+      "name": "Wall Push-Up",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1014361277/1014361277.mp4",
+      "thumbnail": "../Esercizi/1014361277/1014361277.jpg",
+      "metadata_file": "../Esercizi/1014361277/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.734,
+      "fps": 30.0,
+      "sha256": "c9437089d006405b0213078aae2c160f99f4e0a812b7d85d4720697ec3988fb0",
+      "bytes": 700819
+    },
+    {
+      "id": 354377824,
+      "slug": "piegamenti-al-muro-con-plus-scapolare",
+      "name": "Wall Push-Up Plus (scapular stability)",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/354377824/354377824.mp4",
+      "thumbnail": "../Esercizi/354377824/354377824.jpg",
+      "metadata_file": "../Esercizi/354377824/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.3,
+      "fps": 30,
+      "sha256": "b1d33e66183dff7c2fb99719bd6f64db3544e8a54c21b373f0f27d97b925ebd9",
+      "bytes": 618840
     },
     {
       "id": 1926449046,

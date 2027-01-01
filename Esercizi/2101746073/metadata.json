@@ -1,0 +1,55 @@
+{
+  "id": 2101746073,
+  "slug": "stacco-a-gambe-tese-al-cavo-basso",
+  "name": "Cable Stiff Leg Deadlift",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2101746073.glb",
+    "bytes": 1403752,
+    "duration": 8.0667,
+    "sha256": "d55d728f6a4f82cdb505d66f52d9b21df95102c4c0311d95b98a2b01c40cc586"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Core"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/2101746073/2101746073.mp4",
+  "thumbnail": "Esercizi/2101746073/2101746073.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.067,
+  "bytes": 742660,
+  "sha256": "2a758577465d605053e3cf71bf645dc55855e0402306fd588632505ee28b9b74",
+  "metadata_file": "Esercizi/2101746073/metadata.json"
+}

@@ -1,0 +1,50 @@
+{
+  "id": 667846054,
+  "slug": "rotazione-del-busto-in-piedi-con-bastone",
+  "name": "Standing Broomstick Twist",
+  "equipment": [
+    "Exercise stick"
+  ],
+  "equipment_taxonomy": [
+    "Exercise stick"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/667846054.glb",
+    "bytes": 1309124,
+    "duration": 8.1,
+    "sha256": "d868094c42e9d431c8212feff51e36166dbe405802bc8f4b67754e1d0b55c1db"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Exercise stick"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/667846054/667846054.mp4",
+  "thumbnail": "Esercizi/667846054/667846054.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.1,
+  "bytes": 853787,
+  "sha256": "0b9bca0d9f981dbe2da0cfaf8b05f2446614f7913313b3ca7955a3775fcd814e",
+  "metadata_file": "Esercizi/667846054/metadata.json"
+}

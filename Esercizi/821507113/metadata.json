@@ -1,0 +1,54 @@
+{
+  "id": 821507113,
+  "slug": "nuotata-da-proni",
+  "name": "Prone Swimmers",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/821507113.glb",
+    "bytes": 1408852,
+    "duration": 8.3333,
+    "sha256": "ac5cf02e76866f2979b5aa52a57a392e07b4aa4a3a482b06d10b5896409c2592"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius",
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/821507113/821507113.mp4",
+  "thumbnail": "Esercizi/821507113/821507113.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.334,
+  "bytes": 834598,
+  "sha256": "d66e1ddea13189b1f242e795d0fbe642f0d23eb12affe4772b4d69f70b063ff3",
+  "metadata_file": "Esercizi/821507113/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1768837518,
+  "slug": "estensione-delle-spalle-con-mani-intrecciate-dietro-la-schiena",
+  "name": "Shoulder Extension, Hands Clasped Behind the Back",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1768837518.glb",
+    "bytes": 1389188,
+    "duration": 8.0,
+    "sha256": "9a5f0570a846ab6957ec76b57780edf77fb1dc2a36ebc8adb00f591ac8608b34"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1768837518/1768837518.mp4",
+  "thumbnail": "Esercizi/1768837518/1768837518.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8,
+  "bytes": 168027,
+  "sha256": "8e563bef390136f6197274ee42e06dbd98b6e3c15c8cbd329c05fa48e5529ad9",
+  "metadata_file": "Esercizi/1768837518/metadata.json"
+}

@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "es",
-  "count": 1088,
+  "count": 1102,
   "reviewed_count": 22,
-  "preliminary_count": 1066,
+  "preliminary_count": 1080,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -292,6 +292,21 @@
       "fps": 30,
       "sha256": "6c39e1cc375075de27b7fe4952df1ffa19d6659252e8a7c7b024ae1b00c7caed",
       "bytes": 284660
+    },
+    {
+      "id": 1280367295,
+      "slug": "apertura-del-petto-da-supino-a-t",
+      "name": "Apertura de pecho boca arriba en T",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1280367295/1280367295.mp4",
+      "thumbnail": "../Esercizi/1280367295/1280367295.jpg",
+      "metadata_file": "../Esercizi/1280367295/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8,
+      "fps": 30,
+      "sha256": "d275b42c8f5464e9174a3aca08d27cd586a13713023db0cf669ba634b9aaebd7",
+      "bytes": 450147
     },
     {
       "id": 1464131929,
@@ -1177,6 +1192,21 @@
       "fps": 30.0,
       "sha256": "083fc9fcc735796e20c17b36818cd6c1551839cc71b4715388880b53e0a32d00",
       "bytes": 705094
+    },
+    {
+      "id": 1258401981,
+      "slug": "good-morning-alla-hack-squat",
+      "name": "Buenos días en máquina hack squat",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1258401981/1258401981.mp4",
+      "thumbnail": "../Esercizi/1258401981/1258401981.jpg",
+      "metadata_file": "../Esercizi/1258401981/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.5,
+      "fps": 30.0,
+      "sha256": "c0be38cfebe0d580d2d5e6d539a7124041bead60213c6d2258bc1b96bbc38b0e",
+      "bytes": 925949
     },
     {
       "id": 902721197,
@@ -3129,6 +3159,21 @@
       "bytes": 207478
     },
     {
+      "id": 292710955,
+      "slug": "abbassamento-e-risalita-del-bacino-sul-bordo-del-gradino",
+      "name": "Descenso y elevación de pelvis en borde de escalón",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/292710955/292710955.mp4",
+      "thumbnail": "../Esercizi/292710955/292710955.jpg",
+      "metadata_file": "../Esercizi/292710955/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.634,
+      "fps": 30.0,
+      "sha256": "db8ad8bf765c4449a37cb1f54903f39c418a9a5024f4e3f1d9e5e43ab1a543da",
+      "bytes": 466990
+    },
+    {
       "id": 816961497,
       "slug": "rollout-con-bilanciere-in-appoggio-su-panca",
       "name": "Deslizamiento abdominal con barra apoyado en banco",
@@ -4702,6 +4747,21 @@
       "fps": 30,
       "sha256": "a7d5181ee108b39367fca169dc7b5b69784f782a918f1c2a942df3bb3de8d535",
       "bytes": 215660
+    },
+    {
+      "id": 766937388,
+      "slug": "calf-raise-in-squat-con-appoggio-al-palo",
+      "name": "Elevación de talones en sentadilla con apoyo en poste",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/766937388/766937388.mp4",
+      "thumbnail": "../Esercizi/766937388/766937388.jpg",
+      "metadata_file": "../Esercizi/766937388/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.467,
+      "fps": 30.0,
+      "sha256": "7d3a38fff32d49a54175ad7cd7bebb8cb2063c1026f70a16de20fcfa060634cd",
+      "bytes": 847956
     },
     {
       "id": 627134255,
@@ -6519,6 +6579,21 @@
       "bytes": 295070
     },
     {
+      "id": 1768837518,
+      "slug": "estensione-delle-spalle-con-mani-intrecciate-dietro-la-schiena",
+      "name": "Extensión de hombros con manos entrelazadas detrás de la espalda",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1768837518/1768837518.mp4",
+      "thumbnail": "../Esercizi/1768837518/1768837518.jpg",
+      "metadata_file": "../Esercizi/1768837518/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8,
+      "fps": 30,
+      "sha256": "8e563bef390136f6197274ee42e06dbd98b6e3c15c8cbd329c05fa48e5529ad9",
+      "bytes": 168027
+    },
+    {
       "id": 1529145976,
       "slug": "estensioni-dei-polsi-con-elastico",
       "name": "Extensión de muñecas con banda",
@@ -7027,6 +7102,36 @@
       "fps": 30,
       "sha256": "ac96af9237edb0eaf169a514a1787b1d33c86d07f18d766d5c4cd843a4cb78d9",
       "bytes": 596870
+    },
+    {
+      "id": 1014361277,
+      "slug": "piegamenti-al-muro",
+      "name": "Flexiones contra pared",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1014361277/1014361277.mp4",
+      "thumbnail": "../Esercizi/1014361277/1014361277.jpg",
+      "metadata_file": "../Esercizi/1014361277/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.734,
+      "fps": 30.0,
+      "sha256": "c9437089d006405b0213078aae2c160f99f4e0a812b7d85d4720697ec3988fb0",
+      "bytes": 700819
+    },
+    {
+      "id": 354377824,
+      "slug": "piegamenti-al-muro-con-plus-scapolare",
+      "name": "Flexiones contra pared con protracción escapular",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/354377824/354377824.mp4",
+      "thumbnail": "../Esercizi/354377824/354377824.jpg",
+      "metadata_file": "../Esercizi/354377824/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.3,
+      "fps": 30,
+      "sha256": "b1d33e66183dff7c2fb99719bd6f64db3544e8a54c21b373f0f27d97b925ebd9",
+      "bytes": 618840
     },
     {
       "id": 1297555254,
@@ -8529,6 +8634,21 @@
       "bytes": 343048
     },
     {
+      "id": 588453824,
+      "slug": "lat-machine-con-rotazione-a-presa-inversa",
+      "name": "Jalón con rotación a agarre inverso",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/588453824/588453824.mp4",
+      "thumbnail": "../Esercizi/588453824/588453824.jpg",
+      "metadata_file": "../Esercizi/588453824/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.734,
+      "fps": 30.0,
+      "sha256": "5b7d668678eb2a4ab0df39d9e052fec915fc232d5d49324b6be637093a9d466a",
+      "bytes": 591814
+    },
+    {
       "id": 1533325801,
       "slug": "lat-machine-dietro-la-nuca",
       "name": "Jalón tras nuca",
@@ -9009,6 +9129,21 @@
       "bytes": 798970
     },
     {
+      "id": 456681599,
+      "slug": "mobilita-di-flesso-estensione-del-gomito",
+      "name": "Movilidad de flexión y extensión de codo",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/456681599/456681599.mp4",
+      "thumbnail": "../Esercizi/456681599/456681599.jpg",
+      "metadata_file": "../Esercizi/456681599/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8,
+      "fps": 30,
+      "sha256": "d239095764cd2a703543ec812d156d0babbb94f9f2ad1498fcdb6c1f825df716",
+      "bytes": 1054844
+    },
+    {
       "id": 2045654881,
       "slug": "mobilizzazione-in-dorsiflessione-della-caviglia-con-elastico",
       "name": "Movilización en dorsiflexión de la tobillo con banda elástica",
@@ -9037,6 +9172,21 @@
       "fps": 30,
       "sha256": "df21f8d92a5549d81b177ecaa39c299526b444290143d61e2b1af169438515fc",
       "bytes": 256343
+    },
+    {
+      "id": 821507113,
+      "slug": "nuotata-da-proni",
+      "name": "Nadadores boca abajo",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/821507113/821507113.mp4",
+      "thumbnail": "../Esercizi/821507113/821507113.jpg",
+      "metadata_file": "../Esercizi/821507113/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.334,
+      "fps": 30,
+      "sha256": "d66e1ddea13189b1f242e795d0fbe642f0d23eb12affe4772b4d69f70b063ff3",
+      "bytes": 834598
     },
     {
       "id": 1300988251,
@@ -9502,6 +9652,21 @@
       "fps": 30,
       "sha256": "2cd954a24a850b0e797187219c3538cb9b6caa8d404de75bbef82c75891ae0d3",
       "bytes": 1150883
+    },
+    {
+      "id": 2101746073,
+      "slug": "stacco-a-gambe-tese-al-cavo-basso",
+      "name": "Peso muerto con piernas rectas en polea baja",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2101746073/2101746073.mp4",
+      "thumbnail": "../Esercizi/2101746073/2101746073.jpg",
+      "metadata_file": "../Esercizi/2101746073/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.067,
+      "fps": 30,
+      "sha256": "2a758577465d605053e3cf71bf645dc55855e0402306fd588632505ee28b9b74",
+      "bytes": 742660
     },
     {
       "id": 986198006,
@@ -13284,6 +13449,21 @@
       "bytes": 505588
     },
     {
+      "id": 667846054,
+      "slug": "rotazione-del-busto-in-piedi-con-bastone",
+      "name": "Rotación de tronco de pie con bastón",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/667846054/667846054.mp4",
+      "thumbnail": "../Esercizi/667846054/667846054.jpg",
+      "metadata_file": "../Esercizi/667846054/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.1,
+      "fps": 30,
+      "sha256": "0b9bca0d9f981dbe2da0cfaf8b05f2446614f7913313b3ca7955a3775fcd814e",
+      "bytes": 853787
+    },
+    {
       "id": 571719725,
       "slug": "torsioni-del-busto-al-cavo",
       "name": "Rotación de tronco en polea",
@@ -14724,6 +14904,21 @@
       "bytes": 1466419
     },
     {
+      "id": 1137287849,
+      "slug": "shrimp-squat",
+      "name": "Sentadilla shrimp",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1137287849/1137287849.mp4",
+      "thumbnail": "../Esercizi/1137287849/1137287849.jpg",
+      "metadata_file": "../Esercizi/1137287849/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.934,
+      "fps": 30,
+      "sha256": "0b511cc52adf7616a2f94bc0d97a3be46f88f6b517746e97db5a97a1d1176ab2",
+      "bytes": 875677
+    },
+    {
       "id": 509539567,
       "slug": "unloaded-standing-squat",
       "name": "Sentadilla sin carga",
@@ -15022,6 +15217,21 @@
       "fps": 30.0,
       "sha256": "8c7416d3a61b30c344e71da72e2a9abcdee98e7088870dc10b1857f2cc558b1f",
       "bytes": 242555
+    },
+    {
+      "id": 1355556557,
+      "slug": "tenuta-a-braccia-tese-in-fuori-con-carico-leggero",
+      "name": "Sostén de brazos extendidos lateralmente con carga ligera",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1355556557/1355556557.mp4",
+      "thumbnail": "../Esercizi/1355556557/1355556557.jpg",
+      "metadata_file": "../Esercizi/1355556557/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8.534,
+      "fps": 30.0,
+      "sha256": "3456de60497ba8cb72914c0a6ae9b8e8c2b410d3cc68688b19b2c26d12f1146a",
+      "bytes": 307025
     },
     {
       "id": 272238933,

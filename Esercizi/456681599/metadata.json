@@ -1,0 +1,50 @@
+{
+  "id": 456681599,
+  "slug": "mobilita-di-flesso-estensione-del-gomito",
+  "name": "Elbow Flexion / Extension Range of Motion",
+  "equipment": [
+    "Towel"
+  ],
+  "equipment_taxonomy": [
+    "Towel"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/456681599.glb",
+    "bytes": 1390888,
+    "duration": 8.0,
+    "sha256": "e27a1f3b40108046f66e27586252e3e0cf7a62b991a362dee5f431d4c6358eba"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Towel"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "video": "Esercizi/456681599/456681599.mp4",
+  "thumbnail": "Esercizi/456681599/456681599.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8,
+  "bytes": 1054844,
+  "sha256": "d239095764cd2a703543ec812d156d0babbb94f9f2ad1498fcdb6c1f825df716",
+  "metadata_file": "Esercizi/456681599/metadata.json"
+}

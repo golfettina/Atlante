@@ -53014,8 +53014,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -53038,7 +53038,16 @@
         ]
       },
       "movement_type": "Upper-body pulling",
-      "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation."
+      "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+      "video": "Esercizi/588453824/588453824.mp4",
+      "thumbnail": "Esercizi/588453824/588453824.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 8.734,
+      "bytes": 591814,
+      "sha256": "5b7d668678eb2a4ab0df39d9e052fec915fc232d5d49324b6be637093a9d466a",
+      "metadata_file": "Esercizi/588453824/metadata.json"
     },
     {
       "id": 2101746073,
@@ -53060,8 +53069,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -53084,7 +53093,16 @@
         ]
       },
       "movement_type": "Hip hinge",
-      "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation."
+      "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+      "video": "Esercizi/2101746073/2101746073.mp4",
+      "thumbnail": "Esercizi/2101746073/2101746073.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.067,
+      "bytes": 742660,
+      "sha256": "2a758577465d605053e3cf71bf645dc55855e0402306fd588632505ee28b9b74",
+      "metadata_file": "Esercizi/2101746073/metadata.json"
     },
     {
       "id": 1075029351,
@@ -53682,8 +53700,8 @@
         "Triceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -53704,7 +53722,16 @@
         ]
       },
       "movement_type": "Mobility and range of motion",
-      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review."
+      "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+      "video": "Esercizi/456681599/456681599.mp4",
+      "thumbnail": "Esercizi/456681599/456681599.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8,
+      "bytes": 1054844,
+      "sha256": "d239095764cd2a703543ec812d156d0babbb94f9f2ad1498fcdb6c1f825df716",
+      "metadata_file": "Esercizi/456681599/metadata.json"
     },
     {
       "id": 456156382,
@@ -54045,8 +54072,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -54068,7 +54095,16 @@
         ]
       },
       "movement_type": "Hip hinge",
-      "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation."
+      "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+      "video": "Esercizi/1258401981/1258401981.mp4",
+      "thumbnail": "Esercizi/1258401981/1258401981.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 8.5,
+      "bytes": 925949,
+      "sha256": "c0be38cfebe0d580d2d5e6d539a7124041bead60213c6d2258bc1b96bbc38b0e",
+      "metadata_file": "Esercizi/1258401981/metadata.json"
     },
     {
       "id": 227496736,
@@ -54839,8 +54875,8 @@
         "Trapezius"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -54861,7 +54897,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/1355556557/1355556557.mp4",
+      "thumbnail": "Esercizi/1355556557/1355556557.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 8.534,
+      "bytes": 307025,
+      "sha256": "3456de60497ba8cb72914c0a6ae9b8e8c2b410d3cc68688b19b2c26d12f1146a",
+      "metadata_file": "Esercizi/1355556557/metadata.json"
     },
     {
       "id": 586289218,
@@ -55657,8 +55702,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -55681,7 +55726,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/821507113/821507113.mp4",
+      "thumbnail": "Esercizi/821507113/821507113.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.334,
+      "bytes": 834598,
+      "sha256": "d66e1ddea13189b1f242e795d0fbe642f0d23eb12affe4772b4d69f70b063ff3",
+      "metadata_file": "Esercizi/821507113/metadata.json"
     },
     {
       "id": 895313588,
@@ -56186,8 +56240,8 @@
         "Biceps"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -56209,7 +56263,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/1768837518/1768837518.mp4",
+      "thumbnail": "Esercizi/1768837518/1768837518.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8,
+      "bytes": 168027,
+      "sha256": "8e563bef390136f6197274ee42e06dbd98b6e3c15c8cbd329c05fa48e5529ad9",
+      "metadata_file": "Esercizi/1768837518/metadata.json"
     },
     {
       "id": 1137287849,
@@ -56231,8 +56294,8 @@
         "Calves"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -56256,7 +56319,16 @@
         ]
       },
       "movement_type": "Unilateral lower-body movement",
-      "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee."
+      "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+      "video": "Esercizi/1137287849/1137287849.mp4",
+      "thumbnail": "Esercizi/1137287849/1137287849.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.934,
+      "bytes": 875677,
+      "sha256": "0b511cc52adf7616a2f94bc0d97a3be46f88f6b517746e97db5a97a1d1176ab2",
+      "metadata_file": "Esercizi/1137287849/metadata.json"
     },
     {
       "id": 1696171651,
@@ -56909,8 +56981,8 @@
         "Glutes"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -56933,7 +57005,16 @@
         ]
       },
       "movement_type": "Ankle movement",
-      "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title."
+      "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+      "video": "Esercizi/766937388/766937388.mp4",
+      "thumbnail": "Esercizi/766937388/766937388.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 8.467,
+      "bytes": 847956,
+      "sha256": "7d3a38fff32d49a54175ad7cd7bebb8cb2063c1026f70a16de20fcfa060634cd",
+      "metadata_file": "Esercizi/766937388/metadata.json"
     },
     {
       "id": 51740103,
@@ -57004,8 +57085,8 @@
         "Lower Back"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -57026,7 +57107,16 @@
         ]
       },
       "movement_type": "Joint rotation",
-      "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant."
+      "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+      "video": "Esercizi/667846054/667846054.mp4",
+      "thumbnail": "Esercizi/667846054/667846054.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.1,
+      "bytes": 853787,
+      "sha256": "0b9bca0d9f981dbe2da0cfaf8b05f2446614f7913313b3ca7955a3775fcd814e",
+      "metadata_file": "Esercizi/667846054/metadata.json"
     },
     {
       "id": 786785588,
@@ -57203,8 +57293,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -57226,7 +57316,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/292710955/292710955.mp4",
+      "thumbnail": "Esercizi/292710955/292710955.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 8.634,
+      "bytes": 466990,
+      "sha256": "db8ad8bf765c4449a37cb1f54903f39c418a9a5024f4e3f1d9e5e43ab1a543da",
+      "metadata_file": "Esercizi/292710955/metadata.json"
     },
     {
       "id": 817348649,
@@ -57519,8 +57618,8 @@
         "Shoulders"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -57541,7 +57640,16 @@
         ]
       },
       "movement_type": "Movement demonstration",
-      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation."
+      "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+      "video": "Esercizi/1280367295/1280367295.mp4",
+      "thumbnail": "Esercizi/1280367295/1280367295.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8,
+      "bytes": 450147,
+      "sha256": "d275b42c8f5464e9174a3aca08d27cd586a13713023db0cf669ba634b9aaebd7",
+      "metadata_file": "Esercizi/1280367295/metadata.json"
     },
     {
       "id": 1139441516,
@@ -58040,8 +58148,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -58065,7 +58173,16 @@
         ]
       },
       "movement_type": "Upper-body pressing",
-      "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment."
+      "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+      "video": "Esercizi/1014361277/1014361277.mp4",
+      "thumbnail": "Esercizi/1014361277/1014361277.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "duration_seconds": 8.734,
+      "bytes": 700819,
+      "sha256": "c9437089d006405b0213078aae2c160f99f4e0a812b7d85d4720697ec3988fb0",
+      "metadata_file": "Esercizi/1014361277/metadata.json"
     },
     {
       "id": 354377824,
@@ -58088,8 +58205,8 @@
         "Core"
       ],
       "secondary_classification": "project_registry",
-      "availability": "in_preparation",
-      "media_available": false,
+      "availability": "video_available",
+      "media_available": true,
       "source_available": false,
       "classification_status": "preliminary_project_registry",
       "interactive_3d": {
@@ -58113,7 +58230,16 @@
         ]
       },
       "movement_type": "Shoulder and scapular movement",
-      "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant."
+      "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+      "video": "Esercizi/354377824/354377824.mp4",
+      "thumbnail": "Esercizi/354377824/354377824.jpg",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "duration_seconds": 8.3,
+      "bytes": 618840,
+      "sha256": "b1d33e66183dff7c2fb99719bd6f64db3544e8a54c21b373f0f27d97b925ebd9",
+      "metadata_file": "Esercizi/354377824/metadata.json"
     },
     {
       "id": 2022309734,
@@ -58422,5 +58548,5 @@
     }
   ],
   "provenance": "Project production registry; preliminary factual movement/equipment/muscle classification, not a verified video or a rights determination. See ATTRIBUTION.md.",
-  "media_count": 1066
+  "media_count": 1080
 }

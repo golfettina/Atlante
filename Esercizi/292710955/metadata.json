@@ -1,0 +1,53 @@
+{
+  "id": 292710955,
+  "slug": "abbassamento-e-risalita-del-bacino-sul-bordo-del-gradino",
+  "name": "Step-Edge Pelvic Drop & Hip Hike",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/292710955.glb",
+    "bytes": 1411172,
+    "duration": 8.6333,
+    "sha256": "0252a9602eebb6cfc68ec170b02b46fdbc8a3696f4f2832c426b43238aa5f614"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/292710955/292710955.mp4",
+  "thumbnail": "Esercizi/292710955/292710955.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.634,
+  "bytes": 466990,
+  "sha256": "db8ad8bf765c4449a37cb1f54903f39c418a9a5024f4e3f1d9e5e43ab1a543da",
+  "metadata_file": "Esercizi/292710955/metadata.json"
+}

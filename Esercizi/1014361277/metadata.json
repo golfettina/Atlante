@@ -1,0 +1,57 @@
+{
+  "id": 1014361277,
+  "slug": "piegamenti-al-muro",
+  "name": "Wall Push-Up",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1014361277.glb",
+    "bytes": 1330188,
+    "duration": 8.7333,
+    "sha256": "b6d352745897d0268e302d4d0447a8701d199b51e9f97608bc99fba88b7c1115"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1014361277/1014361277.mp4",
+  "thumbnail": "Esercizi/1014361277/1014361277.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.734,
+  "bytes": 700819,
+  "sha256": "c9437089d006405b0213078aae2c160f99f4e0a812b7d85d4720697ec3988fb0",
+  "metadata_file": "Esercizi/1014361277/metadata.json"
+}

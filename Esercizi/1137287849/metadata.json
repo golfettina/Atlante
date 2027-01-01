@@ -1,0 +1,56 @@
+{
+  "id": 1137287849,
+  "slug": "shrimp-squat",
+  "name": "Shrimp Squat",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1137287849.glb",
+    "bytes": 1413044,
+    "duration": 8.9333,
+    "sha256": "04e5dad847725dfd72cdcf62b5b23550ac74e9e06a7477f289e1145969b5322c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Adductors",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1137287849/1137287849.mp4",
+  "thumbnail": "Esercizi/1137287849/1137287849.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.934,
+  "bytes": 875677,
+  "sha256": "0b511cc52adf7616a2f94bc0d97a3be46f88f6b517746e97db5a97a1d1176ab2",
+  "metadata_file": "Esercizi/1137287849/metadata.json"
+}
