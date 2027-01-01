@@ -1,0 +1,46 @@
+{
+  "id": 1474600461,
+  "slug": "estensione-toracica-su-foam-roller",
+  "name": "Thoracic Extension over Foam Roller",
+  "equipment": [
+    "Foam roller"
+  ],
+  "equipment_taxonomy": [
+    "Foam roller"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Foam roller"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1474600461.glb",
+    "bytes": 1368480,
+    "duration": 5.2,
+    "sha256": "02eec486b71fc6dbb5ff71812b3059e06599c6ae52ed26f203aa25f6b9df9dac"
+  },
+  "video": "Esercizi/1474600461/1474600461.mp4",
+  "thumbnail": "Esercizi/1474600461/1474600461.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.2,
+  "bytes": 747593,
+  "sha256": "9ac4006ab024bd358fd0dc0338818a6428b30f04919bbb5b5aed6a520923bbf6",
+  "metadata_file": "Esercizi/1474600461/metadata.json"
+}

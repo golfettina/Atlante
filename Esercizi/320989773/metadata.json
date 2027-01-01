@@ -1,0 +1,46 @@
+{
+  "id": 320989773,
+  "slug": "abduzione-dell-anca-in-piedi-a-corpo-libero",
+  "name": "Bodyweight Hip Abduction",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/320989773.glb",
+    "bytes": 1375580,
+    "duration": 1.867,
+    "sha256": "093b4097176d6a531171a604d34ad53554bf0e46e55e5efe0c475058493071d4"
+  },
+  "video": "Esercizi/320989773/320989773.mp4",
+  "thumbnail": "Esercizi/320989773/320989773.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.867,
+  "bytes": 155327,
+  "sha256": "be26df78b76e42aece176ca3f4a4c39060cce0724dc632a1fef722babb11b3b6",
+  "metadata_file": "Esercizi/320989773/metadata.json"
+}

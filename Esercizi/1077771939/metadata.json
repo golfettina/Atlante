@@ -1,0 +1,54 @@
+{
+  "id": 1077771939,
+  "slug": "chest-press-a-orologio-in-sospensione",
+  "name": "Suspension Clock Press",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1077771939.glb",
+    "bytes": 1750088,
+    "duration": 9.867,
+    "sha256": "b7140fda91fbf8b4100ecab10e0dfc63ab717764505e83434a8d00328c745cdf"
+  },
+  "video": "Esercizi/1077771939/1077771939.mp4",
+  "thumbnail": "Esercizi/1077771939/1077771939.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "bytes": 1446512,
+  "sha256": "43df8af9918bb4b4b2bd6a64398ec7a0d23c4f47b4a51285bf744f54321b0e28",
+  "metadata_file": "Esercizi/1077771939/metadata.json"
+}

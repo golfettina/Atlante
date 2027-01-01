@@ -1,0 +1,54 @@
+{
+  "id": 1557034744,
+  "slug": "affondi-in-camminata-con-rotazione-del-busto",
+  "name": "Walking Lunge with Twist",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1557034744.glb",
+    "bytes": 1390676,
+    "duration": 4.267,
+    "sha256": "e823a7367b90418ff3a953963caf397c9d99eb445aac37a4b470654ceae79396"
+  },
+  "video": "Esercizi/1557034744/1557034744.mp4",
+  "thumbnail": "Esercizi/1557034744/1557034744.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.267,
+  "bytes": 543596,
+  "sha256": "50376c28ab3abf9aecc740a920ee7de785a20858807b6670569d1786d771e224",
+  "metadata_file": "Esercizi/1557034744/metadata.json"
+}

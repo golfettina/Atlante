@@ -1,0 +1,52 @@
+{
+  "id": 1428332792,
+  "slug": "mountain-climber-in-sospensione",
+  "name": "Suspension Mountain Climber",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1428332792.glb",
+    "bytes": 1419596,
+    "duration": 1.8,
+    "sha256": "0bf9cf0509a7ae165e18f4198c2d1b0b48815f32dfd8193b9c25bb3e5f777d96"
+  },
+  "video": "Esercizi/1428332792/1428332792.mp4",
+  "thumbnail": "Esercizi/1428332792/1428332792.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.8,
+  "bytes": 520815,
+  "sha256": "76333f5a891cffd3f0a2d33356b514f6b693c349fe3699dce60c940f79fa1518",
+  "metadata_file": "Esercizi/1428332792/metadata.json"
+}

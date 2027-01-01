@@ -1,0 +1,50 @@
+{
+  "id": 1093024384,
+  "slug": "passaggi-sopra-la-testa-con-elastico",
+  "name": "Band Shoulder Dislocates",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1093024384.glb",
+    "bytes": 1384800,
+    "duration": 3.333,
+    "sha256": "6937ccecbddeec9f68f67dbbf1cca2e74c8ed435ce1cf99d9f543f99852d9e8a"
+  },
+  "video": "Esercizi/1093024384/1093024384.mp4",
+  "thumbnail": "Esercizi/1093024384/1093024384.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 234858,
+  "sha256": "f95388865a40925745e60dc54706772cf9f77a4476cebdb68cf06d704b1b7cf5",
+  "metadata_file": "Esercizi/1093024384/metadata.json"
+}

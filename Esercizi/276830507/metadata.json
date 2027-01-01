@@ -1,0 +1,54 @@
+{
+  "id": 276830507,
+  "slug": "mountain-climber",
+  "name": "Mountain Climber",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Shoulders",
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Shoulders",
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/276830507.glb",
+    "bytes": 1369748,
+    "duration": 1.1,
+    "sha256": "be2112fb07303f0df0383d611075e8391741265c411565aa4259db4740563f04"
+  },
+  "video": "Esercizi/276830507/276830507.mp4",
+  "thumbnail": "Esercizi/276830507/276830507.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.1,
+  "bytes": 257565,
+  "sha256": "311f1be3457bc29a390cc944c92763420f4f847f050924180b52b2403c20ae60",
+  "metadata_file": "Esercizi/276830507/metadata.json"
+}

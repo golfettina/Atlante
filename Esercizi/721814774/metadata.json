@@ -1,0 +1,53 @@
+{
+  "id": 721814774,
+  "slug": "tirate-al-mento-al-cavo-basso-con-corda",
+  "name": "Cable Rope Upright Row",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Biceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/721814774.glb",
+    "bytes": 1375164,
+    "duration": 3.2,
+    "sha256": "385ee759768f9f4540b4d1edfd636256880026bde337b95875eb87e9b66fd3f9"
+  },
+  "video": "Esercizi/721814774/721814774.mp4",
+  "thumbnail": "Esercizi/721814774/721814774.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 774030,
+  "sha256": "2d9ba2e822b8b7d358f0e4fe1ecc3ecfae984c31d32045dd5442cd963c52af70",
+  "metadata_file": "Esercizi/721814774/metadata.json"
+}

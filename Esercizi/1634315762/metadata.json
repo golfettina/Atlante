@@ -1,0 +1,53 @@
+{
+  "id": 1634315762,
+  "slug": "distensioni-su-panca-piana-a-presa-stretta-al-multipower",
+  "name": "Smith Machine Close Grip Bench Press",
+  "equipment": [
+    "Machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest"
+    ],
+    "equipment": [
+      "Machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1634315762.glb",
+    "bytes": 1328848,
+    "duration": 3.6,
+    "sha256": "5b9afc58223d00677698fde6c257272d25184818c62f632a1dd9a293a1f841fb"
+  },
+  "video": "Esercizi/1634315762/1634315762.mp4",
+  "thumbnail": "Esercizi/1634315762/1634315762.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.6,
+  "bytes": 483124,
+  "sha256": "08242f88891a3fbbd1dcc34f2ed4083405e6f7456381350f32f0709c4ae37d60",
+  "metadata_file": "Esercizi/1634315762/metadata.json"
+}

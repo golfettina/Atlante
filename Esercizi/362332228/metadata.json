@@ -1,0 +1,55 @@
+{
+  "id": 362332228,
+  "slug": "rematore-a-un-braccio-con-appoggio-stretto-alla-spalliera",
+  "name": "Single-Arm Dumbbell Bent-Over Row",
+  "equipment": [
+    "Bodyweight",
+    "Wall bars"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall bars"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/362332228.glb",
+    "bytes": 1318388,
+    "duration": 3.0,
+    "sha256": "5e48a63ddefe2a94704d4964a513c72dfb176de3d20d75b185def36176980775"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall bars"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/362332228/362332228.mp4",
+  "thumbnail": "Esercizi/362332228/362332228.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 179945,
+  "sha256": "b39fe7996e0379005b2dcc020a15993282d6b4dece7e2c1e97e7305e56e21ba3",
+  "metadata_file": "Esercizi/362332228/metadata.json"
+}

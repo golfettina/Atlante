@@ -1,0 +1,47 @@
+{
+  "id": 1302190565,
+  "slug": "flessioni-del-polso-al-cavo-in-piedi",
+  "name": "Cable Wrist Curl",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Wrist and forearm",
+  "description": "An exercise focusing on wrist or forearm control, as indicated by the movement name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1302190565.glb",
+    "bytes": 1397600,
+    "duration": 8.533,
+    "sha256": "a39ae41b07afc7f4a2d7e1cd6c48757166749f93bb342bd547e6b4b9e7b87bbf"
+  },
+  "video": "Esercizi/1302190565/1302190565.mp4",
+  "thumbnail": "Esercizi/1302190565/1302190565.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.534,
+  "bytes": 756120,
+  "sha256": "93c7f72c060f187158fdcc030bf25172840d2fcc85bee7469cab82e81ae4af83",
+  "metadata_file": "Esercizi/1302190565/metadata.json"
+}

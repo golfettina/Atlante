@@ -1,0 +1,50 @@
+{
+  "id": 1609795168,
+  "slug": "circonduzioni-delle-spalle-con-bastone-da-ginnastica",
+  "name": "Broomstick Pass-Throughs",
+  "equipment": [
+    "Exercise stick"
+  ],
+  "equipment_taxonomy": [
+    "Exercise stick"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest"
+    ],
+    "equipment": [
+      "Exercise stick"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1609795168.glb",
+    "bytes": 1305116,
+    "duration": 4.933,
+    "sha256": "09229d94d5ba94cf686e47d31d0242931dce9d0b88b3e7cb16a352d65813ab90"
+  },
+  "video": "Esercizi/1609795168/1609795168.mp4",
+  "thumbnail": "Esercizi/1609795168/1609795168.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.934,
+  "bytes": 360498,
+  "sha256": "7211aa5bb2135584cccc3989944ee6647c7fba82a95a16400421b7c984422804",
+  "metadata_file": "Esercizi/1609795168/metadata.json"
+}

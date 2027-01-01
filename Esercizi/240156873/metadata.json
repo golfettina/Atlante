@@ -1,0 +1,54 @@
+{
+  "id": 240156873,
+  "slug": "bird-dog",
+  "name": "Bird Dog",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core",
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/240156873.glb",
+    "bytes": 1384904,
+    "duration": 3.333,
+    "sha256": "72695f1f1ffb4aa589b8bc5cca14c9699d50358fee4ed44cb0a6dfa5e0a58811"
+  },
+  "video": "Esercizi/240156873/240156873.mp4",
+  "thumbnail": "Esercizi/240156873/240156873.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 767174,
+  "sha256": "ef7721279ef8fb8032edd4d860df805a8d91b9938a6f4e26aeff16e0e0b82b28",
+  "metadata_file": "Esercizi/240156873/metadata.json"
+}

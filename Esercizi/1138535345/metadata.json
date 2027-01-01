@@ -1,0 +1,54 @@
+{
+  "id": 1138535345,
+  "slug": "french-press-da-sdraiati-su-panca-piana-con-manubri",
+  "name": "Dumbbell Skullcrusher",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1138535345.glb",
+    "bytes": 1369016,
+    "duration": 6.333,
+    "sha256": "b70f585b392423d70c462bba71ec3693b33aee9ef60ef9ef9c2961342ae7c55d"
+  },
+  "video": "Esercizi/1138535345/1138535345.mp4",
+  "thumbnail": "Esercizi/1138535345/1138535345.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.334,
+  "bytes": 841354,
+  "sha256": "abad0fa8b04444e244f18ad4a23254ad7dec9ab6a1af63ac3f65805cf47a164a",
+  "metadata_file": "Esercizi/1138535345/metadata.json"
+}

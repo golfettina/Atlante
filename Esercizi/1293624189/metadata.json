@@ -1,0 +1,52 @@
+{
+  "id": 1293624189,
+  "slug": "curl-per-bicipiti-in-sospensione",
+  "name": "Suspension Biceps Curl",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1293624189.glb",
+    "bytes": 1430312,
+    "duration": 4.267,
+    "sha256": "f1ee5fb71603225f40d50ae0250a00bad6edc8aec07976ca7c9d83bc17395e1e"
+  },
+  "video": "Esercizi/1293624189/1293624189.mp4",
+  "thumbnail": "Esercizi/1293624189/1293624189.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.267,
+  "bytes": 356916,
+  "sha256": "e631a30272ae26e799eebd0448f3c291367b8f307add2cbebb0e7eee53517b11",
+  "metadata_file": "Esercizi/1293624189/metadata.json"
+}

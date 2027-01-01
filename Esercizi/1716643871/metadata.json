@@ -1,0 +1,60 @@
+{
+  "id": 1716643871,
+  "slug": "sprint-al-vogatore",
+  "name": "Rowing Sprint",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Biceps",
+    "Trapezius",
+    "Shoulders",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Biceps",
+      "Trapezius",
+      "Shoulders",
+      "Forearms"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1716643871.glb",
+    "bytes": 1398804,
+    "duration": 5.033,
+    "sha256": "7a9712400e223e7d51b59c4e692f084166260a379606aa19cd2ed3ad7883d4bd"
+  },
+  "video": "Esercizi/1716643871/1716643871.mp4",
+  "thumbnail": "Esercizi/1716643871/1716643871.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.034,
+  "bytes": 994125,
+  "sha256": "a51c75a2315616b91defa783df22fa3de1e20f65794f9042bf7cb183ab165826",
+  "metadata_file": "Esercizi/1716643871/metadata.json"
+}

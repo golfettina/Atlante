@@ -1,0 +1,46 @@
+{
+  "id": 2107985880,
+  "slug": "crunch-alla-macchina",
+  "name": "Machine Crunch",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2107985880.glb",
+    "bytes": 1398788,
+    "duration": 4.633,
+    "sha256": "0459363cec775b63d14755883184d9bfea957fec39f8e5632ce777bbdb30114c"
+  },
+  "video": "Esercizi/2107985880/2107985880.mp4",
+  "thumbnail": "Esercizi/2107985880/2107985880.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.634,
+  "bytes": 679158,
+  "sha256": "486461e7def399b33dae7efb97696e9b53993695ab9cc39cd3c931f6d98fbef0",
+  "metadata_file": "Esercizi/2107985880/metadata.json"
+}

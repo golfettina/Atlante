@@ -1,0 +1,46 @@
+{
+  "id": 1301508349,
+  "slug": "flessioni-delle-dita-con-manubri",
+  "name": "Dumbbell finger curls",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1301508349.glb",
+    "bytes": 1349648,
+    "duration": 3.0,
+    "sha256": "89a9e0690c33c37c2ea91dab9becc012e8c966e991f7a2053e23225216286eb8"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1301508349/1301508349.mp4",
+  "thumbnail": "Esercizi/1301508349/1301508349.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 201352,
+  "sha256": "95a7317f1ce25892743f0791f5ce17648bafcaf2606b5601d7724d0972f3b704",
+  "metadata_file": "Esercizi/1301508349/metadata.json"
+}

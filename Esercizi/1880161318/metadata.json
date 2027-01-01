@@ -1,0 +1,58 @@
+{
+  "id": 1880161318,
+  "slug": "equilibrio-su-una-gamba-con-tocchi-laterali-e-incrociati",
+  "name": "Single-Leg Balance Reach",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core",
+    "Calves",
+    "Hamstrings",
+    "Tibialis Anterior"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core",
+      "Calves",
+      "Hamstrings",
+      "Tibialis Anterior"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1880161318.glb",
+    "bytes": 1400100,
+    "duration": 4.933,
+    "sha256": "bc42b73aa1c19f774beaebe5c87217ecf1871d0d1a6a8375874fdee813e81b45"
+  },
+  "video": "Esercizi/1880161318/1880161318.mp4",
+  "thumbnail": "Esercizi/1880161318/1880161318.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.934,
+  "bytes": 591979,
+  "sha256": "90a4b2811a315479869e1f62acb95d543ec9c7ddb0e7640534fa3ee7869fc578",
+  "metadata_file": "Esercizi/1880161318/metadata.json"
+}

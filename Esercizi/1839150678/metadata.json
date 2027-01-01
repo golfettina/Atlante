@@ -1,0 +1,53 @@
+{
+  "id": 1839150678,
+  "slug": "leg-curl-da-proni-a-terra-con-manubrio",
+  "name": "Hamstring Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Glutes"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1839150678.glb",
+    "bytes": 1409076,
+    "duration": 5.167,
+    "sha256": "8b86128693350f53616adfb58c63d18b9246dc3669100cd374fdcd34dd28061a"
+  },
+  "video": "Esercizi/1839150678/1839150678.mp4",
+  "thumbnail": "Esercizi/1839150678/1839150678.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.167,
+  "bytes": 721296,
+  "sha256": "fe255d22363246c97c828547491a27f615f5281799d5548d634acf372c0da4e1",
+  "metadata_file": "Esercizi/1839150678/metadata.json"
+}

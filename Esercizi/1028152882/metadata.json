@@ -1,0 +1,58 @@
+{
+  "id": 1028152882,
+  "slug": "ripetute-di-sprint-a-stile-libero",
+  "name": "Swim Sprint Intervals",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1028152882.glb",
+    "bytes": 1390624,
+    "duration": 4.033,
+    "sha256": "20af11358f9b53d9bb5e2a6c6445134a1a8a140cc12be3eace31e551b316adfd"
+  },
+  "video": "Esercizi/1028152882/1028152882.mp4",
+  "thumbnail": "Esercizi/1028152882/1028152882.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.034,
+  "bytes": 1322517,
+  "sha256": "b8e5dc9fff3c79c1afa813a8c3c1b48a18a088551c35874cbf0d843b90fe3502",
+  "metadata_file": "Esercizi/1028152882/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 2133158695,
+  "slug": "rotazione-toracica-in-quadrupedia",
+  "name": "Quadruped Thoracic Rotation",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2133158695.glb",
+    "bytes": 1401848,
+    "duration": 5.133,
+    "sha256": "6d802146d7e2c3defccf21b7778416a35e83c255f2d27c3f73696bfc2ff2d0d4"
+  },
+  "video": "Esercizi/2133158695/2133158695.mp4",
+  "thumbnail": "Esercizi/2133158695/2133158695.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.608,
+  "duration_seconds": 5.134,
+  "bytes": 637015,
+  "sha256": "7c3ffb36d861acf7f82784a89c1a7dacdab7be4b72e4c7e57019d92ef9c5fcb3",
+  "metadata_file": "Esercizi/2133158695/metadata.json"
+}

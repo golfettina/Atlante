@@ -1,0 +1,54 @@
+{
+  "id": 1529825535,
+  "slug": "croci-per-i-pettorali-in-sospensione",
+  "name": "Suspension Chest Fly",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Biceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Biceps",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1529825535.glb",
+    "bytes": 1539476,
+    "duration": 3.267,
+    "sha256": "42c4ffbb8619ef1d115df9463ca57e0bc5c67345fd0bd029e6fca1e960e6677a"
+  },
+  "video": "Esercizi/1529825535/1529825535.mp4",
+  "thumbnail": "Esercizi/1529825535/1529825535.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.267,
+  "bytes": 566435,
+  "sha256": "2bd5ef8752048857b442819e1c6e0789d4307030d6a24e836a41a09393d500ce",
+  "metadata_file": "Esercizi/1529825535/metadata.json"
+}

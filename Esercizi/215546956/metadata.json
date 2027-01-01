@@ -1,0 +1,52 @@
+{
+  "id": 215546956,
+  "slug": "svend-press-con-disco",
+  "name": "Weighted svend press",
+  "equipment": [
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/215546956.glb",
+    "bytes": 1397276,
+    "duration": 3.0,
+    "sha256": "770af03cbbf1fca4918b7a38c4647cc8d9b4ebcd44ddc713c97b5052f89d655a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/215546956/215546956.mp4",
+  "thumbnail": "Esercizi/215546956/215546956.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 178479,
+  "sha256": "6eaf13915314abb166fb89c812487f176484a718d5cbfc83e5e09c5623f456ca",
+  "metadata_file": "Esercizi/215546956/metadata.json"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 1159264299,
+  "slug": "push-press-con-kettlebell",
+  "name": "Kettlebell Push Press",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Chest",
+    "Forearms",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Chest",
+      "Forearms",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1159264299.glb",
+    "bytes": 1374816,
+    "duration": 2.9,
+    "sha256": "64bbd1eb83c4040809ba5e9e43cc7e5a12c710d199a9e9c84108e11e3d2db930"
+  },
+  "video": "Esercizi/1159264299/1159264299.mp4",
+  "thumbnail": "Esercizi/1159264299/1159264299.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.9,
+  "bytes": 306221,
+  "sha256": "540e5465a8876a863bd2465f53c72165d6578c68e558ee39b10934a2b5c1bca3",
+  "metadata_file": "Esercizi/1159264299/metadata.json"
+}

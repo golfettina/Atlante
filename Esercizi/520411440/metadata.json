@@ -1,0 +1,52 @@
+{
+  "id": 520411440,
+  "slug": "stacco-rumeno-con-elastico",
+  "name": "Band Romanian Deadlift",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/520411440.glb",
+    "bytes": 1402844,
+    "duration": 3.533,
+    "sha256": "a12281785933b5b5459c8d46c1ea38d77c557d91f69af3a0885595b9a8ddb72c"
+  },
+  "video": "Esercizi/520411440/520411440.mp4",
+  "thumbnail": "Esercizi/520411440/520411440.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.534,
+  "bytes": 352401,
+  "sha256": "995965b45568e2d150fedd73c0d9ed7eb7afcc93669177e1b73de1d8ad841228",
+  "metadata_file": "Esercizi/520411440/metadata.json"
+}

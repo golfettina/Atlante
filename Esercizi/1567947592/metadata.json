@@ -1,0 +1,56 @@
+{
+  "id": 1567947592,
+  "slug": "distensioni-su-panca-piana-con-un-manubrio-e-mano-libera-al-fianco",
+  "name": "Dumbbell Single Arm Chest Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1567947592.glb",
+    "bytes": 1356668,
+    "duration": 5.067,
+    "sha256": "90108ee3cba4d0e101f7a7a5523656d16b7f610d00ee9ff53a8fa2e04132c6fe"
+  },
+  "video": "Esercizi/1567947592/1567947592.mp4",
+  "thumbnail": "Esercizi/1567947592/1567947592.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.067,
+  "bytes": 655031,
+  "sha256": "3939c1acfffe0e63ab865049e6952cb51cacc1c878b67a175d998eb024e0461e",
+  "metadata_file": "Esercizi/1567947592/metadata.json"
+}

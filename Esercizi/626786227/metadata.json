@@ -1,0 +1,56 @@
+{
+  "id": 626786227,
+  "slug": "distensioni-in-verticale-con-piedi-in-sospensione",
+  "name": "Suspension Inverted Shoulder Press",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/626786227.glb",
+    "bytes": 1422948,
+    "duration": 2.4,
+    "sha256": "55bb30c9e299a472dd7824258a279836810dca0ce73b941b9e0e6e5df5d07e1d"
+  },
+  "video": "Esercizi/626786227/626786227.mp4",
+  "thumbnail": "Esercizi/626786227/626786227.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.4,
+  "bytes": 132315,
+  "sha256": "ed7432113b5dca829b52b8a0080405eb90f8611acc3187aeb08c593b93bf5aa7",
+  "metadata_file": "Esercizi/626786227/metadata.json"
+}

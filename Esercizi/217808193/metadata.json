@@ -1,0 +1,53 @@
+{
+  "id": 217808193,
+  "slug": "dip-alle-parallele",
+  "name": "Parallel Bar Dips",
+  "equipment": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Parallel bars"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/217808193.glb",
+    "bytes": 1394776,
+    "duration": 3.3,
+    "sha256": "805a2637671f19c0d314673ad85230305eb6d4edb624c44ce295515afa34e898"
+  },
+  "video": "Esercizi/217808193/217808193.mp4",
+  "thumbnail": "Esercizi/217808193/217808193.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 316083,
+  "sha256": "7b201ff1814ddde640b746d5e312132f58415cb8ac9c7376984cf092469b02f7",
+  "metadata_file": "Esercizi/217808193/metadata.json"
+}

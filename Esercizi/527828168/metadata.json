@@ -1,0 +1,54 @@
+{
+  "id": 527828168,
+  "slug": "nordic-curl-eccentrico-assistito-da-un-compagno",
+  "name": "Eccentric Nordic (Assisted)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/527828168.glb",
+    "bytes": 1784788,
+    "duration": 5.0,
+    "sha256": "f436313932476e142c35dde12e7e0e09570049200d504f25f3daad607e325c74"
+  },
+  "video": "Esercizi/527828168/527828168.mp4",
+  "thumbnail": "Esercizi/527828168/527828168.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5,
+  "bytes": 653709,
+  "sha256": "f54d6f49077bc3b9c1a44de12643139d28b824992e4fdbe66c0e1410cf978107",
+  "metadata_file": "Esercizi/527828168/metadata.json"
+}

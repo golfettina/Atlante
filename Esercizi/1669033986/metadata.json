@@ -1,0 +1,63 @@
+{
+  "id": 1669033986,
+  "slug": "wall-ball",
+  "name": "Wall Ball",
+  "equipment": [
+    "Medicine ball",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Medicine ball",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Triceps",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Triceps",
+      "Calves"
+    ],
+    "equipment": [
+      "Medicine ball",
+      "Wall"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1669033986.glb",
+    "bytes": 1321664,
+    "duration": 1.867,
+    "sha256": "cebd1e1ee1a71ae0d8b6356457df324333ef83ac32058fa4802303b0e4bbc3b3"
+  },
+  "video": "Esercizi/1669033986/1669033986.mp4",
+  "thumbnail": "Esercizi/1669033986/1669033986.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.867,
+  "bytes": 240532,
+  "sha256": "0214d71483867fa1d6eddc36918db6f1e07816f07508898678a57333835766b6",
+  "metadata_file": "Esercizi/1669033986/metadata.json"
+}

@@ -1,0 +1,53 @@
+{
+  "id": 1733066756,
+  "slug": "abduzione-dell-anca-al-cavo-basso-con-cavigliera",
+  "name": "Cable Hip Abduction",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1733066756.glb",
+    "bytes": 1377648,
+    "duration": 4.9,
+    "sha256": "d12c791cb569e798c7ba6a74144c540b61925ca46428f8c7f052f88b94f301e5"
+  },
+  "video": "Esercizi/1733066756/1733066756.mp4",
+  "thumbnail": "Esercizi/1733066756/1733066756.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.9,
+  "bytes": 569837,
+  "sha256": "57aa96133125b7b850e5dae83fcd51702eb24a4905422ba298a72d8aaf3a3dee",
+  "metadata_file": "Esercizi/1733066756/metadata.json"
+}

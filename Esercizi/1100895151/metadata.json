@@ -1,0 +1,54 @@
+{
+  "id": 1100895151,
+  "slug": "planche-a-gambe-divaricate",
+  "name": "Straddle planche",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1100895151.glb",
+    "bytes": 1370492,
+    "duration": 2.1,
+    "sha256": "7e666b624951ee73197b395ce7c9a058cf142459776b34a2cec6e5afbc720214"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Chest"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1100895151/1100895151.mp4",
+  "thumbnail": "Esercizi/1100895151/1100895151.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 209009,
+  "sha256": "33503d53aa5e57073ca709acd965ef6536c4e10a2ebb9e28c64efbd83b538864",
+  "metadata_file": "Esercizi/1100895151/metadata.json"
+}

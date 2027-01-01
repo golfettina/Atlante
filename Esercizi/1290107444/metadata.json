@@ -1,0 +1,56 @@
+{
+  "id": 1290107444,
+  "slug": "stacco-rumeno-alla-macchina-a-leva-con-dischi",
+  "name": "Machine Romanian Deadlift (plate-loaded lever)",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Adductors",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Adductors",
+      "Forearms"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1290107444.glb",
+    "bytes": 1399796,
+    "duration": 4.533,
+    "sha256": "08141483b687e348cef226c0c1f21b4be88718322c649fb4a37a962156f538d9"
+  },
+  "video": "Esercizi/1290107444/1290107444.mp4",
+  "thumbnail": "Esercizi/1290107444/1290107444.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.534,
+  "bytes": 487224,
+  "sha256": "8ca19e53cf8bc49a72f336c60d0935ada00e24e6859c0b5033972bec4a23ab30",
+  "metadata_file": "Esercizi/1290107444/metadata.json"
+}

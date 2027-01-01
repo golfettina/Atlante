@@ -1,0 +1,51 @@
+{
+  "id": 1846758516,
+  "slug": "alzate-frontali-con-kettlebell",
+  "name": "Kettlebell Front Raise",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1846758516.glb",
+    "bytes": 1366776,
+    "duration": 3.8,
+    "sha256": "9be2ccc0fc0423ce8436b76ffd33ff6707d449a1b0dc024e6b87d3d4757b34df"
+  },
+  "video": "Esercizi/1846758516/1846758516.mp4",
+  "thumbnail": "Esercizi/1846758516/1846758516.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.8,
+  "bytes": 324475,
+  "sha256": "11477cd537457bd9a862ad53d4a72558e344825bf830c2d580776ab18cf12ff7",
+  "metadata_file": "Esercizi/1846758516/metadata.json"
+}

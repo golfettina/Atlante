@@ -1,0 +1,53 @@
+{
+  "id": 123869085,
+  "slug": "affondi-all-indietro-con-manubrio-in-presa-goblet",
+  "name": "Dumbbell Goblet Reverse Lunge",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/123869085.glb",
+    "bytes": 1416260,
+    "duration": 3.333,
+    "sha256": "5be37b9d2da9545423b430b0f7c8b144215f237898e6de6c38fa3a6607710d6c"
+  },
+  "video": "Esercizi/123869085/123869085.mp4",
+  "thumbnail": "Esercizi/123869085/123869085.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 440969,
+  "sha256": "9f7647be29a397a8a13d63eab8dcd8ba0dab87d31643c3a83da0ebaffce0670c",
+  "metadata_file": "Esercizi/123869085/metadata.json"
+}

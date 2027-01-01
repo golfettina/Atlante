@@ -1,0 +1,61 @@
+{
+  "id": 315036170,
+  "slug": "trazioni-alla-sbarra-a-presa-prona-larga",
+  "name": "Wide-Grip Pull-Up",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Trapezius",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Trapezius",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/315036170.glb",
+    "bytes": 1291152,
+    "duration": 3.4,
+    "sha256": "f78bf0941937c8b0de3095d98427e3b7336fcb32b22de54da4ef029879bda566"
+  },
+  "video": "Esercizi/315036170/315036170.mp4",
+  "thumbnail": "Esercizi/315036170/315036170.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.4,
+  "bytes": 291445,
+  "sha256": "e86343284325d992bab5178ec91255c13f46e475f4abec653af817ff1413c5e6",
+  "metadata_file": "Esercizi/315036170/metadata.json"
+}

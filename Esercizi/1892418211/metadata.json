@@ -1,0 +1,57 @@
+{
+  "id": 1892418211,
+  "slug": "affondi-in-camminata-con-kettlebell",
+  "name": "Kettlebell Walking Lunges",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1892418211.glb",
+    "bytes": 1404148,
+    "duration": 6.933,
+    "sha256": "e1fa1430b23034649a2ab0d94d7146b045626940ce0a1bc6311094d5016aafc0"
+  },
+  "video": "Esercizi/1892418211/1892418211.mp4",
+  "thumbnail": "Esercizi/1892418211/1892418211.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.934,
+  "bytes": 920556,
+  "sha256": "289915a959fd7d1b0ee8e4e7b656cb007e9eaabc4fa89ad28c7a3a32113ac5e7",
+  "metadata_file": "Esercizi/1892418211/metadata.json"
+}

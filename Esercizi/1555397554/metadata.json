@@ -1,0 +1,50 @@
+{
+  "id": 1555397554,
+  "slug": "curl-di-concentrazione-usando-la-gamba-come-resistenza",
+  "name": "Biceps leg concentration curl",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1555397554.glb",
+    "bytes": 1365836,
+    "duration": 3.0,
+    "sha256": "dc46a4ce65fced8b1e04fcad2727d97e2d05cb471f28b5ba1c0715fec92400b6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1555397554/1555397554.mp4",
+  "thumbnail": "Esercizi/1555397554/1555397554.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 227274,
+  "sha256": "03990c5279d5701db911ff19099a85c01dc718ab88696aef8dd2a89dc4a9b16a",
+  "metadata_file": "Esercizi/1555397554/metadata.json"
+}

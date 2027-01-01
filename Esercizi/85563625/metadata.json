@@ -1,0 +1,53 @@
+{
+  "id": 85563625,
+  "slug": "adduzioni-dellanca-al-cavo",
+  "name": "Cable hip adduction",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/85563625.glb",
+    "bytes": 1352608,
+    "duration": 3.0,
+    "sha256": "7fdf78ab93edc02fd9448c7fe02b4722a451dad87555c2024cd711ea12961319"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "video": "Esercizi/85563625/85563625.mp4",
+  "thumbnail": "Esercizi/85563625/85563625.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 185019,
+  "sha256": "0cd29141615d16c314e52f418b86341a673a56ed32cc030bd41efb7ed8234963",
+  "metadata_file": "Esercizi/85563625/metadata.json"
+}

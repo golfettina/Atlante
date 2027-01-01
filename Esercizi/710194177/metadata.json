@@ -1,0 +1,60 @@
+{
+  "id": 710194177,
+  "slug": "nuoto-a-stile-libero",
+  "name": "Freestyle Swim",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core",
+    "Biceps",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core",
+      "Biceps",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/710194177.glb",
+    "bytes": 1394448,
+    "duration": 3.467,
+    "sha256": "45e2caf55bba93a3b065c64cb12d36bea97233f83b7016f6d0cb4ef787be71ce"
+  },
+  "video": "Esercizi/710194177/710194177.mp4",
+  "thumbnail": "Esercizi/710194177/710194177.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.467,
+  "bytes": 909486,
+  "sha256": "678002b5c5c0be1fc41f84cc9ab6360b632ffe92a1d3f52b2912d0b32753d54a",
+  "metadata_file": "Esercizi/710194177/metadata.json"
+}

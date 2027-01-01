@@ -1,0 +1,52 @@
+{
+  "id": 677271680,
+  "slug": "bent-press-con-kettlebell",
+  "name": "Kettlebell bent press",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/677271680.glb",
+    "bytes": 1363724,
+    "duration": 3.0,
+    "sha256": "f4f460ea7c999132161aab0ce8a45cec18a77781bf572650f39dd2657f9e2427"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/677271680/677271680.mp4",
+  "thumbnail": "Esercizi/677271680/677271680.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 273720,
+  "sha256": "08085695391452b8d7981c5f15fab7955e0cac8d466d9f1b9dee054071d6771e",
+  "metadata_file": "Esercizi/677271680/metadata.json"
+}

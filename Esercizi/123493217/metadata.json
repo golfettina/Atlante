@@ -1,0 +1,50 @@
+{
+  "id": 123493217,
+  "slug": "tocco-incrociato-del-piede-in-appoggio-a-granchio",
+  "name": "Crab twist toe touch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/123493217.glb",
+    "bytes": 1375240,
+    "duration": 3.0,
+    "sha256": "067a81bb6651d9a02ae82cf2026b1e7d7a8b805ad2779e3b14d6fb8ff6093afe"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/123493217/123493217.mp4",
+  "thumbnail": "Esercizi/123493217/123493217.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 375640,
+  "sha256": "21961a0a08ff2252afa3de03dd7c8418e465305f162e0bbf06595afae34634b7",
+  "metadata_file": "Esercizi/123493217/metadata.json"
+}

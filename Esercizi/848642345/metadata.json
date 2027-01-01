@@ -1,0 +1,55 @@
+{
+  "id": 848642345,
+  "slug": "pull-through-al-cavo",
+  "name": "Cable Pull Through",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/848642345.glb",
+    "bytes": 1372720,
+    "duration": 3.1,
+    "sha256": "cfc01157fa2e668544dfe7072ceab14922187fa48ea503ad4d6067d8cfaee7f2"
+  },
+  "video": "Esercizi/848642345/848642345.mp4",
+  "thumbnail": "Esercizi/848642345/848642345.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.1,
+  "bytes": 273076,
+  "sha256": "454325550caacce6f6bd14fded76cfbea97d330858b121b68dac7dc94dd4a960",
+  "metadata_file": "Esercizi/848642345/metadata.json"
+}

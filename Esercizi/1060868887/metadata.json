@@ -1,0 +1,57 @@
+{
+  "id": 1060868887,
+  "slug": "z-press-con-manubri",
+  "name": "Z Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius",
+    "Core",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Trapezius",
+      "Core",
+      "Chest"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1060868887.glb",
+    "bytes": 1433764,
+    "duration": 5.3,
+    "sha256": "a6a7fc886b8eb0e6535fa41c0fdf2c8ab03da79568d53d8047dc7608f34223ff"
+  },
+  "video": "Esercizi/1060868887/1060868887.mp4",
+  "thumbnail": "Esercizi/1060868887/1060868887.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.3,
+  "bytes": 1307144,
+  "sha256": "5e34ee97c739b5f7ab554416d57b5d1db6363b9f6457532065a45b79dc24b05d",
+  "metadata_file": "Esercizi/1060868887/metadata.json"
+}

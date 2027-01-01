@@ -1,0 +1,51 @@
+{
+  "id": 933860970,
+  "slug": "affondi-incrociati-all-indietro-alternati-con-kettlebell",
+  "name": "Kettlebell Alternating Curtsy Lunge",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/933860970.glb",
+    "bytes": 1389824,
+    "duration": 4.933,
+    "sha256": "0df9e9a246786327218588b46c9725c5cc8bd10f87e0f3998d90081bd9d6bf1e"
+  },
+  "video": "Esercizi/933860970/933860970.mp4",
+  "thumbnail": "Esercizi/933860970/933860970.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.934,
+  "bytes": 719449,
+  "sha256": "180cc9aac2f4bc42655a3e3b46c706f6c1b87cb3b800a5cb3c5e39fd36828c49",
+  "metadata_file": "Esercizi/933860970/metadata.json"
+}

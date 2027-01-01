@@ -1,0 +1,61 @@
+{
+  "id": 786268905,
+  "slug": "stacco-da-terra-con-manubri",
+  "name": "Dumbbell Deadlift",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Core",
+    "Trapezius",
+    "Forearms",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Core",
+      "Trapezius",
+      "Forearms",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/786268905.glb",
+    "bytes": 1430696,
+    "duration": 4.533,
+    "sha256": "ddb869da3cff71314f416e1d69f056b782f5f561949125b12ea6c06794be1047"
+  },
+  "video": "Esercizi/786268905/786268905.mp4",
+  "thumbnail": "Esercizi/786268905/786268905.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.534,
+  "bytes": 483225,
+  "sha256": "5db9245abfe784620f8b10ba3f959a85d6678d685d6a91af686938742793ef7a",
+  "metadata_file": "Esercizi/786268905/metadata.json"
+}

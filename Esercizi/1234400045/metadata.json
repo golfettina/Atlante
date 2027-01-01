@@ -1,0 +1,56 @@
+{
+  "id": 1234400045,
+  "slug": "tenuta-in-hollow-body",
+  "name": "Hollow Body Hold",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Lower Back",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Lower Back",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1234400045.glb",
+    "bytes": 1438088,
+    "duration": 16.0,
+    "sha256": "933bc9f73d9aae2cef90285cc9d05abfb6db549376d037dfdb50075b32ea1697"
+  },
+  "video": "Esercizi/1234400045/1234400045.mp4",
+  "thumbnail": "Esercizi/1234400045/1234400045.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 16,
+  "bytes": 1554331,
+  "sha256": "fd8775fea7b47fe9143f7a39bf7414ac2734bfc32866a3cfd12543018b4cacc8",
+  "metadata_file": "Esercizi/1234400045/metadata.json"
+}

@@ -1,0 +1,50 @@
+{
+  "id": 586408907,
+  "slug": "alzate-posteriori-alla-pec-deck-a-un-braccio",
+  "name": "Single-Arm Reverse Pec Deck",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/586408907.glb",
+    "bytes": 1372552,
+    "duration": 4.2,
+    "sha256": "5171d7bdd5fffd33ee837347056ccc6065691a9ccd3238ac0a66986f6f0cb343"
+  },
+  "video": "Esercizi/586408907/586408907.mp4",
+  "thumbnail": "Esercizi/586408907/586408907.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.2,
+  "bytes": 347082,
+  "sha256": "eb0c386873259e02d83016fae9c425bb3fddd8defc787e65dfe7a2f71fb0d0c3",
+  "metadata_file": "Esercizi/586408907/metadata.json"
+}

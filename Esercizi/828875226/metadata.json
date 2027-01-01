@@ -1,0 +1,51 @@
+{
+  "id": 828875226,
+  "slug": "curl-a-martello-incrociato-con-manubri",
+  "name": "Cross-Body Hammer Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/828875226.glb",
+    "bytes": 1421768,
+    "duration": 4.6,
+    "sha256": "1aa6ecf7b8543c55e2cc71a98af67558bde0bed8725e69977569217f1dde5b24"
+  },
+  "video": "Esercizi/828875226/828875226.mp4",
+  "thumbnail": "Esercizi/828875226/828875226.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.6,
+  "bytes": 638796,
+  "sha256": "54f713df96d88c1e22813f1c0ecc4183d4e3817d876693a4ba4ec06eee4748a4",
+  "metadata_file": "Esercizi/828875226/metadata.json"
+}

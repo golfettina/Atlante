@@ -1,0 +1,55 @@
+{
+  "id": 1403862001,
+  "slug": "hip-thrust-con-un-piede-avanzato",
+  "name": "B-Stance Hip Thrust",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1403862001.glb",
+    "bytes": 1331796,
+    "duration": 2.533,
+    "sha256": "a0e49e0b57112c338fe9d81e2ff9451eb246df7ed5aa347958756e5eb7b94f99"
+  },
+  "video": "Esercizi/1403862001/1403862001.mp4",
+  "thumbnail": "Esercizi/1403862001/1403862001.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.534,
+  "bytes": 481647,
+  "sha256": "b355311f085cb7d110b243c501d2f6a9ec4416c1402b2daa5d36fb7fd4081f98",
+  "metadata_file": "Esercizi/1403862001/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 1304838832,
+  "slug": "rematore-a-un-braccio-con-kettlebell-e-avambraccio-sulla-coscia",
+  "name": "Kettlebell Single Arm Row",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Wrist and forearm",
+  "description": "An exercise focusing on wrist or forearm control, as indicated by the movement name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1304838832.glb",
+    "bytes": 1389236,
+    "duration": 6.1,
+    "sha256": "2e7d463306b8b56cf92be8befb04683b8e14ede4856c589cd1f4b4cbccf9a4da"
+  },
+  "video": "Esercizi/1304838832/1304838832.mp4",
+  "thumbnail": "Esercizi/1304838832/1304838832.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.1,
+  "bytes": 915125,
+  "sha256": "bc77df226682c49a9855ff9825c4c206495e45f564a3e11de89767952bf7379b",
+  "metadata_file": "Esercizi/1304838832/metadata.json"
+}

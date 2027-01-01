@@ -1,0 +1,52 @@
+{
+  "id": 158839106,
+  "slug": "spinte-per-il-petto-a-un-braccio-con-torsione-ed-elastico",
+  "name": "Band Single-Arm Twisting Chest Press",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/158839106.glb",
+    "bytes": 1394488,
+    "duration": 3.0,
+    "sha256": "4099458e5b4b55335f6b9ad622ce24793417964d9b792fc7d74ec951ab8705c9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/158839106/158839106.mp4",
+  "thumbnail": "Esercizi/158839106/158839106.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 401446,
+  "sha256": "23559724aab78991e367f87497688a94d0f95158ce7af18207d32c0ae9f1df97",
+  "metadata_file": "Esercizi/158839106/metadata.json"
+}

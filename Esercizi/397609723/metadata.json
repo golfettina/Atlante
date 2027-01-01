@@ -1,0 +1,60 @@
+{
+  "id": 397609723,
+  "slug": "trazione-a-stile-libero-con-palette-e-pull-buoy",
+  "name": "Swim Pull Drill",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core",
+    "Biceps",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core",
+      "Biceps",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/397609723.glb",
+    "bytes": 1401048,
+    "duration": 3.5,
+    "sha256": "f1cc8e08d397cc5e7239f93ee4b157205de30a0f73bda3fc55721cd81640f87d"
+  },
+  "video": "Esercizi/397609723/397609723.mp4",
+  "thumbnail": "Esercizi/397609723/397609723.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.5,
+  "bytes": 1373774,
+  "sha256": "1d077f5b93f4aa4fe4bc21c0beaeddf50e287a127697b5489130c7fd39b74ea0",
+  "metadata_file": "Esercizi/397609723/metadata.json"
+}

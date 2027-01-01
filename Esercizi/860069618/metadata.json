@@ -1,0 +1,50 @@
+{
+  "id": 860069618,
+  "slug": "estensioni-dei-tricipiti-con-bilanciere-a-presa-neutra",
+  "name": "Olympic barbell triceps extension",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/860069618.glb",
+    "bytes": 1364940,
+    "duration": 3.0,
+    "sha256": "bee84c728070fc545ed24f2061413ee59532e272bfc2a92d1bc4d4a11a259b51"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "video": "Esercizi/860069618/860069618.mp4",
+  "thumbnail": "Esercizi/860069618/860069618.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 294959,
+  "sha256": "41e50b484840312e138c5eb7c7eb114a97e1f48a3ea5fe5f18fb633692b0ad9a",
+  "metadata_file": "Esercizi/860069618/metadata.json"
+}

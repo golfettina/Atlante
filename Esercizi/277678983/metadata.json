@@ -1,0 +1,54 @@
+{
+  "id": 277678983,
+  "slug": "rematore-in-sospensione-a-presa-neutra",
+  "name": "Suspension Row",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/277678983.glb",
+    "bytes": 1441972,
+    "duration": 4.933,
+    "sha256": "cb9ce6a302acc4fb9f4bd02001747a555e5a5ba7a80c4b8dc77047336b63b5bc"
+  },
+  "video": "Esercizi/277678983/277678983.mp4",
+  "thumbnail": "Esercizi/277678983/277678983.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.592,
+  "duration_seconds": 4.934,
+  "bytes": 473682,
+  "sha256": "3518a006e8a7898d58e90a2f343a1dcfcb5d97fc21185bbe5529bd57a3537d8f",
+  "metadata_file": "Esercizi/277678983/metadata.json"
+}

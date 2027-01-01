@@ -1,0 +1,61 @@
+{
+  "id": 1176791520,
+  "slug": "trazioni-alla-sbarra-in-l-sit",
+  "name": "L-Sit Pull-Up",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms",
+    "Quadriceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms",
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1176791520.glb",
+    "bytes": 1313664,
+    "duration": 6.4,
+    "sha256": "6ada14e55a9c2b8b1fae71638bb65f65495c7b361a662c0cde4b9bb25b57c623"
+  },
+  "video": "Esercizi/1176791520/1176791520.mp4",
+  "thumbnail": "Esercizi/1176791520/1176791520.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.215,
+  "duration_seconds": 6.4,
+  "bytes": 1497644,
+  "sha256": "1460715c98e3825ab1e81a56ec231412332b25670e965deef0011f2d0d3aedb0",
+  "metadata_file": "Esercizi/1176791520/metadata.json"
+}

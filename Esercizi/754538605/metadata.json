@@ -1,0 +1,53 @@
+{
+  "id": 754538605,
+  "slug": "calf-raise-a-una-gamba-al-cavo-su-rialzo",
+  "name": "Cable Standing Single-Leg Calf Raise",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Ankles",
+    "Feet"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/754538605.glb",
+    "bytes": 1375768,
+    "duration": 3.0,
+    "sha256": "e13969c724f1675f5c3f9b87facffd24f4925fa5a70322d9a8c459a88627b3d2"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Ankles",
+      "Feet"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/754538605/754538605.mp4",
+  "thumbnail": "Esercizi/754538605/754538605.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 160030,
+  "sha256": "0ee47ef9ff99b56dbd58417698ba980c6e5e254310f509e1a5ae28f614347b42",
+  "metadata_file": "Esercizi/754538605/metadata.json"
+}

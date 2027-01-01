@@ -1,0 +1,54 @@
+{
+  "id": 64604820,
+  "slug": "distensioni-sopra-la-testa-con-elastico",
+  "name": "Band Overhead Press",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/64604820.glb",
+    "bytes": 1489452,
+    "duration": 3.333,
+    "sha256": "707a4a12bd5ac618ec0ea520d38e6c3f3a28257dd5af862180c4f257828ed059"
+  },
+  "video": "Esercizi/64604820/64604820.mp4",
+  "thumbnail": "Esercizi/64604820/64604820.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 382735,
+  "sha256": "d848b8dd86fe03fcf8f63e2640cacd66a67b5b969ef64cdf1643f7b56cb9bf83",
+  "metadata_file": "Esercizi/64604820/metadata.json"
+}

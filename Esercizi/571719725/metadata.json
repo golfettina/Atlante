@@ -1,0 +1,47 @@
+{
+  "id": 571719725,
+  "slug": "torsioni-del-busto-al-cavo",
+  "name": "Cable twist",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/571719725.glb",
+    "bytes": 1348592,
+    "duration": 3.0,
+    "sha256": "a1ff70194cbd88dd6b17375a1d7c7249e8b44b188fd3d28a80aab23b774e508b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/571719725/571719725.mp4",
+  "thumbnail": "Esercizi/571719725/571719725.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 300585,
+  "sha256": "4304958ab91f8ae05c51df9602a22a09877ce49a76e3898f1a909ff9ea715132",
+  "metadata_file": "Esercizi/571719725/metadata.json"
+}

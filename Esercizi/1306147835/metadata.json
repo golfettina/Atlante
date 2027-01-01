@@ -1,0 +1,56 @@
+{
+  "id": 1306147835,
+  "slug": "spinta-della-slitta",
+  "name": "Sled Push",
+  "equipment": [
+    "Sled"
+  ],
+  "equipment_taxonomy": [
+    "Sled"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Sled"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1306147835.glb",
+    "bytes": 1368288,
+    "duration": 1.967,
+    "sha256": "a64333d2f460efa8a71e2d4500360797ad0ac3416aa6ed71e6771ad5200935b1"
+  },
+  "video": "Esercizi/1306147835/1306147835.mp4",
+  "thumbnail": "Esercizi/1306147835/1306147835.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.967,
+  "bytes": 647086,
+  "sha256": "a7342eea784c83eb6cfbf7434a6839c96079dfa777e51c20ee9254e47b697aea",
+  "metadata_file": "Esercizi/1306147835/metadata.json"
+}

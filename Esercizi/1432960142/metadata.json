@@ -1,0 +1,55 @@
+{
+  "id": 1432960142,
+  "slug": "rematore-alla-landmine-a-un-braccio-verso-il-fianco",
+  "name": "Bent Over One-Arm Long Bar Row",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Trapezius",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Trapezius",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1432960142.glb",
+    "bytes": 1344160,
+    "duration": 3.5,
+    "sha256": "62e11304cb633b3534329df8ccf2628a259f33510931dea1e39d822928dedd2a"
+  },
+  "video": "Esercizi/1432960142/1432960142.mp4",
+  "thumbnail": "Esercizi/1432960142/1432960142.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.5,
+  "bytes": 609815,
+  "sha256": "cea946d0def344bab140c28eef344fa8711806ed8039a3d8cbfc984ba4c3b413",
+  "metadata_file": "Esercizi/1432960142/metadata.json"
+}

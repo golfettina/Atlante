@@ -1,0 +1,56 @@
+{
+  "id": 1417495647,
+  "slug": "sit-up-con-distensione-del-bilanciere-sopra-la-testa",
+  "name": "Press Sit-Up",
+  "equipment": [
+    "Barbell",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1417495647.glb",
+    "bytes": 1345404,
+    "duration": 3.6,
+    "sha256": "b12327ec63a8c08ae8cc9d37497d44e46fe56f803eec5d9ee514b0ce49034911"
+  },
+  "video": "Esercizi/1417495647/1417495647.mp4",
+  "thumbnail": "Esercizi/1417495647/1417495647.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.6,
+  "bytes": 536477,
+  "sha256": "c246c040824ca615f19f9df987a48d8d81e16f74e9319e5a9b96477433faeed9",
+  "metadata_file": "Esercizi/1417495647/metadata.json"
+}

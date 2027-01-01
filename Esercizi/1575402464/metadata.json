@@ -1,0 +1,50 @@
+{
+  "id": 1575402464,
+  "slug": "alzate-laterali-da-seduti-alla-macchina-con-appoggi-esterni-alle-braccia",
+  "name": "Seated machine lateral raise with upper-arm pads",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1575402464.glb",
+    "bytes": 1390612,
+    "duration": 2.833,
+    "sha256": "0726c0880757e97751a557d33d672db525e1a90a4b7d9b5fc30e594fa231a3e3"
+  },
+  "video": "Esercizi/1575402464/1575402464.mp4",
+  "thumbnail": "Esercizi/1575402464/1575402464.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.834,
+  "bytes": 335355,
+  "sha256": "fe0b8a508cfe11615e9d24fcdaa1c9eb6c8febbe9788d8ac1b2e1c460e3e6a51",
+  "metadata_file": "Esercizi/1575402464/metadata.json"
+}

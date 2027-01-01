@@ -1,0 +1,58 @@
+{
+  "id": 68249663,
+  "slug": "rematore-a-un-braccio-con-manubrio-e-ginocchio-su-panca",
+  "name": "One-arm dumbbell row with knee on bench",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/68249663.glb",
+    "bytes": 1352408,
+    "duration": 2.5,
+    "sha256": "3a2dfaadff5c461713b48e50b498a265cee686022a00795a081ea16ae830b1c6"
+  },
+  "video": "Esercizi/68249663/68249663.mp4",
+  "thumbnail": "Esercizi/68249663/68249663.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.5,
+  "bytes": 546345,
+  "sha256": "b5e82e3e7b201ff116da57f5c11f7a728a5972b278c63088269944063d15cebd",
+  "metadata_file": "Esercizi/68249663/metadata.json"
+}

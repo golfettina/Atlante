@@ -1,0 +1,54 @@
+{
+  "id": 994595449,
+  "slug": "curl-su-panca-scott-con-manubri",
+  "name": "Dumbbell Preacher Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/994595449.glb",
+    "bytes": 1429632,
+    "duration": 3.5,
+    "sha256": "33f2c5c47607db85102162717dd4308e4bc456674d4077036d236bc32fe76f35"
+  },
+  "video": "Esercizi/994595449/994595449.mp4",
+  "thumbnail": "Esercizi/994595449/994595449.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.5,
+  "bytes": 418353,
+  "sha256": "f095796604e64222260bc5ad131a7789209844ae589e24c2b70ad9524ea2f6f5",
+  "metadata_file": "Esercizi/994595449/metadata.json"
+}

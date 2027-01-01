@@ -1,0 +1,59 @@
+{
+  "id": 1420457900,
+  "slug": "lat-machine-al-petto-a-presa-larga-con-ritorno-completo",
+  "name": "Wide-Grip Lat Pulldown",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Trapezius",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Trapezius",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1420457900.glb",
+    "bytes": 1366708,
+    "duration": 3.167,
+    "sha256": "c71006dcc80c5fae57458e06948507bb67014805d97b9161d5dcbd8027e8b14e"
+  },
+  "video": "Esercizi/1420457900/1420457900.mp4",
+  "thumbnail": "Esercizi/1420457900/1420457900.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.167,
+  "bytes": 465263,
+  "sha256": "61552ae2e1d4b2cec0c25e845fcf54eb585bc6d5a46bdf7e2b4e703cc3049d19",
+  "metadata_file": "Esercizi/1420457900/metadata.json"
+}

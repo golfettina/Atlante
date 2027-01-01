@@ -1,0 +1,51 @@
+{
+  "id": 1231803013,
+  "slug": "face-pull-al-cavo-alto-con-barra-angolata",
+  "name": "High cable face pull with angled bar",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Back"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1231803013.glb",
+    "bytes": 1367784,
+    "duration": 2.767,
+    "sha256": "ecba17c7a191f3ebed313a761edd245f38d29ad842a3e4d217bcfccca620f95d"
+  },
+  "video": "Esercizi/1231803013/1231803013.mp4",
+  "thumbnail": "Esercizi/1231803013/1231803013.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.767,
+  "bytes": 253008,
+  "sha256": "285caf0e7c673c95c5e4d46de07463ba2cdd8f28c0d415f114e814d845dd25d8",
+  "metadata_file": "Esercizi/1231803013/metadata.json"
+}

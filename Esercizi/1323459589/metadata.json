@@ -1,0 +1,59 @@
+{
+  "id": 1323459589,
+  "slug": "trazioni-alla-sbarra-assistite-con-elastico",
+  "name": "Band Assisted Pull-Up",
+  "equipment": [
+    "Resistance band",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Trapezius",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Trapezius",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Resistance band",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1323459589.glb",
+    "bytes": 1269220,
+    "duration": 6.933,
+    "sha256": "f15701b177a33a07d1957d00af7d2c475567847e202742636999731f5a0afea0"
+  },
+  "video": "Esercizi/1323459589/1323459589.mp4",
+  "thumbnail": "Esercizi/1323459589/1323459589.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.71,
+  "duration_seconds": 6.934,
+  "bytes": 429198,
+  "sha256": "0f9549514f83edff997506cb81c9d709256ec8a4a1331d6bdebb64a113e41909",
+  "metadata_file": "Esercizi/1323459589/metadata.json"
+}

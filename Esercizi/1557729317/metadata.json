@@ -1,0 +1,53 @@
+{
+  "id": 1557729317,
+  "slug": "goblet-squat-con-apertura-delle-ginocchia-in-accosciata",
+  "name": "Prying Goblet Squat",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1557729317.glb",
+    "bytes": 1396580,
+    "duration": 7.867,
+    "sha256": "ab4d8703615a5dc1dbdb60e360b9a512f264cbf3cf5d2a698338ea88f07bf81f"
+  },
+  "video": "Esercizi/1557729317/1557729317.mp4",
+  "thumbnail": "Esercizi/1557729317/1557729317.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.867,
+  "bytes": 532745,
+  "sha256": "66dc1530d606457beee5ce57b69ac22a53c5f00da68b627b58295d396e5208a5",
+  "metadata_file": "Esercizi/1557729317/metadata.json"
+}

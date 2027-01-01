@@ -1,0 +1,61 @@
+{
+  "id": 2074982223,
+  "slug": "stacco-rumeno-con-bilanciere",
+  "name": "Barbell Romanian Deadlift",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Back",
+    "Lower Back",
+    "Trapezius",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Back",
+      "Lower Back",
+      "Trapezius",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2074982223.glb",
+    "bytes": 1432600,
+    "duration": 4.267,
+    "sha256": "45f5fbbc880c2498c2c7ba3a9facaeb1919aaa1376fe9698934a250c85ce8e22"
+  },
+  "video": "Esercizi/2074982223/2074982223.mp4",
+  "thumbnail": "Esercizi/2074982223/2074982223.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.267,
+  "bytes": 839908,
+  "sha256": "d69c828ed69fd4b869719e811633925c357b50289010330f74305084e8d8ee56",
+  "metadata_file": "Esercizi/2074982223/metadata.json"
+}

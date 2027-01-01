@@ -1,0 +1,50 @@
+{
+  "id": 304160879,
+  "slug": "scrollate-in-piedi-al-multipower",
+  "name": "Smith Machine Standing Shrugs",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/304160879.glb",
+    "bytes": 1308600,
+    "duration": 2.3,
+    "sha256": "a3391ce4fc1aa315f0066ae7aa0c5d72dc7afff9b5b4258813c01171a0393844"
+  },
+  "video": "Esercizi/304160879/304160879.mp4",
+  "thumbnail": "Esercizi/304160879/304160879.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.3,
+  "bytes": 232198,
+  "sha256": "b4b044087373841d44aed49bc936e138316aaa83f5e0a4207bec69fdb3c2f33d",
+  "metadata_file": "Esercizi/304160879/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 1653350439,
+  "slug": "curl-a-martello-su-panca-scott-con-manubri",
+  "name": "Dumbbell Hammer Preacher Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1653350439.glb",
+    "bytes": 1422140,
+    "duration": 2.8,
+    "sha256": "731b9d7d0fd8b23412135785c6aece03e822c7956c0741052438cc28e4edd326"
+  },
+  "video": "Esercizi/1653350439/1653350439.mp4",
+  "thumbnail": "Esercizi/1653350439/1653350439.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.8,
+  "bytes": 394412,
+  "sha256": "690e425894dfd4216acfe8da1eec21909cc678e8c8af1fd1a6073a0757935588",
+  "metadata_file": "Esercizi/1653350439/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 1465483810,
+  "slug": "belt-squat",
+  "name": "Belt Squat",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1465483810.glb",
+    "bytes": 1422752,
+    "duration": 3.3,
+    "sha256": "23c1de93118c687c1af7844a1d3250acc01e963e290a15c3d02820e31bb12514"
+  },
+  "video": "Esercizi/1465483810/1465483810.mp4",
+  "thumbnail": "Esercizi/1465483810/1465483810.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 491019,
+  "sha256": "6696dd2eeacdd366b2dd5a49ee053af46546233fb4b5edaafcc3feaf841bddb1",
+  "metadata_file": "Esercizi/1465483810/metadata.json"
+}

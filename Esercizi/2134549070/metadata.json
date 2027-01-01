@@ -1,0 +1,52 @@
+{
+  "id": 2134549070,
+  "slug": "alzate-a-y-con-elastico",
+  "name": "Band y-raise",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2134549070.glb",
+    "bytes": 1396148,
+    "duration": 3.0,
+    "sha256": "20b204df9addc489e7a05ad9a32d65b71b909c0de59e497b34bbd20f4774ad29"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/2134549070/2134549070.mp4",
+  "thumbnail": "Esercizi/2134549070/2134549070.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 295652,
+  "sha256": "ac38971dfa2020b2cab727612de02ecc6b3599a81465ee771bcc6d967eec2b8b",
+  "metadata_file": "Esercizi/2134549070/metadata.json"
+}

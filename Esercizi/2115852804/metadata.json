@@ -1,0 +1,55 @@
+{
+  "id": 2115852804,
+  "slug": "estensioni-del-busto-su-panca-a-45-con-schiena-neutra",
+  "name": "Machine 45 Degree Back Extension",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2115852804.glb",
+    "bytes": 1378404,
+    "duration": 6.4,
+    "sha256": "a2402d3bc8563edb36ecd2abc3a47f3eff56675ed319827d8a09ecbd0ed1bc94"
+  },
+  "video": "Esercizi/2115852804/2115852804.mp4",
+  "thumbnail": "Esercizi/2115852804/2115852804.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.4,
+  "bytes": 400291,
+  "sha256": "da77105d6993b93299b0f9fc510e5c4fb92793f52dd29c22c81376b630df411b",
+  "metadata_file": "Esercizi/2115852804/metadata.json"
+}

@@ -1,0 +1,59 @@
+{
+  "id": 1619749165,
+  "slug": "rematore-inverso",
+  "name": "Inverted Row",
+  "equipment": [
+    "Bodyweight",
+    "Barbell",
+    "Squat rack"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Barbell",
+    "Squat rack",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Barbell",
+      "Squat rack"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1619749165.glb",
+    "bytes": 1347756,
+    "duration": 3.033,
+    "sha256": "0d862f9a4317e170bd4d0effd38b7a0ba83d34ca198707d9617ada2508ddb7aa"
+  },
+  "video": "Esercizi/1619749165/1619749165.mp4",
+  "thumbnail": "Esercizi/1619749165/1619749165.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.034,
+  "bytes": 241786,
+  "sha256": "a6229e3f020d84da35c873063bec9b6d32584d8022aada18f0cc013127f57365",
+  "metadata_file": "Esercizi/1619749165/metadata.json"
+}

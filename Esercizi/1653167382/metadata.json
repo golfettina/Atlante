@@ -1,0 +1,58 @@
+{
+  "id": 1653167382,
+  "slug": "rematore-con-manubri-e-petto-in-appoggio-a-presa-neutra",
+  "name": "Chest-Supported Dumbbell Row",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1653167382.glb",
+    "bytes": 1442252,
+    "duration": 7.2,
+    "sha256": "6ee327323757830633268f51d8c5709e79214f009c13b3a3ee69137ea88cb047"
+  },
+  "video": "Esercizi/1653167382/1653167382.mp4",
+  "thumbnail": "Esercizi/1653167382/1653167382.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.2,
+  "bytes": 1414379,
+  "sha256": "a137cfafe1ae2d11f842ad4d79aa646352e7b72645f2f7c867f0c16b19a00d76",
+  "metadata_file": "Esercizi/1653167382/metadata.json"
+}

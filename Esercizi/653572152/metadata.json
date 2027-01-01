@@ -1,0 +1,58 @@
+{
+  "id": 653572152,
+  "slug": "arnold-press-con-manubri-da-seduti",
+  "name": "Arnold Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/653572152.glb",
+    "bytes": 1407188,
+    "duration": 6.533,
+    "sha256": "2136f5709caa4e2330ede511fba81a77c1ed60f9065e02664b641735123b1ec2"
+  },
+  "video": "Esercizi/653572152/653572152.mp4",
+  "thumbnail": "Esercizi/653572152/653572152.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.534,
+  "bytes": 827040,
+  "sha256": "09e498412ed610f4a1dccb698df6d3ba81edf1cdd333e7ecade15267e5b401db",
+  "metadata_file": "Esercizi/653572152/metadata.json"
+}

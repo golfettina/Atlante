@@ -1,0 +1,50 @@
+{
+  "id": 1961883957,
+  "slug": "estensioni-per-tricipiti-alla-macchina-da-seduti",
+  "name": "Machine Tricep Extension",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1961883957.glb",
+    "bytes": 1386760,
+    "duration": 2.567,
+    "sha256": "b7bf702bfbec447c9e22a2482e3acdbedd137e70b0dfc17a56949c1a5174c2b0"
+  },
+  "video": "Esercizi/1961883957/1961883957.mp4",
+  "thumbnail": "Esercizi/1961883957/1961883957.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.567,
+  "bytes": 244713,
+  "sha256": "ae28078052462e7c26f7a4f9447f1fb6f18d5b552b79a35699254c2e6c33e503",
+  "metadata_file": "Esercizi/1961883957/metadata.json"
+}

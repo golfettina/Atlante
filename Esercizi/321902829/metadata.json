@@ -1,0 +1,56 @@
+{
+  "id": 321902829,
+  "slug": "affondi-laterali-alternati-a-corpo-libero",
+  "name": "Bodyweight Alternating Lateral Lunge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/321902829.glb",
+    "bytes": 1407020,
+    "duration": 6.4,
+    "sha256": "d148e8a1cb873bbbef77bb0e035b8ff2d0dedde7c531bfc03880ca276cdc2533"
+  },
+  "video": "Esercizi/321902829/321902829.mp4",
+  "thumbnail": "Esercizi/321902829/321902829.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.4,
+  "bytes": 932697,
+  "sha256": "4870f6413e5db244ee45f11394407da8b08bad48c8da8ba90e0a526e1ea1a52c",
+  "metadata_file": "Esercizi/321902829/metadata.json"
+}

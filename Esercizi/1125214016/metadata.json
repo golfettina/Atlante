@@ -1,0 +1,58 @@
+{
+  "id": 1125214016,
+  "slug": "pistol-squat",
+  "name": "Pistol Squat",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Adductors",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1125214016.glb",
+    "bytes": 1393456,
+    "duration": 3.2,
+    "sha256": "b98bab2dc42999f156c552e90e527be2ffb46c25d3af695fcfa59e79dbc8d070"
+  },
+  "video": "Esercizi/1125214016/1125214016.mp4",
+  "thumbnail": "Esercizi/1125214016/1125214016.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 415701,
+  "sha256": "837338165054c4c3da587b36752c0f8c2c7a6bb0895ecc7f8a66966d0354c7b5",
+  "metadata_file": "Esercizi/1125214016/metadata.json"
+}

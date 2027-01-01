@@ -1,0 +1,52 @@
+{
+  "id": 462889715,
+  "slug": "gatto-mucca",
+  "name": "Cat-Camel",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Lower Back",
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/462889715.glb",
+    "bytes": 1414464,
+    "duration": 10.067,
+    "sha256": "df411f19a0660b906bc359f68df63ca5006fbff50ef55f3c2cbf81cb25eac2e4"
+  },
+  "video": "Esercizi/462889715/462889715.mp4",
+  "thumbnail": "Esercizi/462889715/462889715.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 10.067,
+  "bytes": 805118,
+  "sha256": "011fc3e58157097ba744cbd40636645d78a25deec019f6316b88dc70a63999bb",
+  "metadata_file": "Esercizi/462889715/metadata.json"
+}

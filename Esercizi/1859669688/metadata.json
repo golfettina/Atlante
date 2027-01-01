@@ -1,0 +1,52 @@
+{
+  "id": 1859669688,
+  "slug": "trazioni-a-presa-larga-alla-macchina-a-leve-indipendenti",
+  "name": "Lever Lateral Wide Pulldown",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1859669688.glb",
+    "bytes": 1387744,
+    "duration": 2.4,
+    "sha256": "057092796fa3e2f9446b360b8f7c27ec6435e5b512de1eac13c30074e33b435a"
+  },
+  "video": "Esercizi/1859669688/1859669688.mp4",
+  "thumbnail": "Esercizi/1859669688/1859669688.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.4,
+  "bytes": 225870,
+  "sha256": "b9f7f715205910aef7532f11bd1b386198540074d6b1ca5c1dbe75ffd527889d",
+  "metadata_file": "Esercizi/1859669688/metadata.json"
+}

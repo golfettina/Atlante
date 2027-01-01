@@ -1,0 +1,52 @@
+{
+  "id": 842675553,
+  "slug": "pull-through-con-elastico",
+  "name": "Band Pull-Through",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/842675553.glb",
+    "bytes": 1364660,
+    "duration": 2.133,
+    "sha256": "a52997bbcd6fe514c4da485cf507820c23fe39f70bd481aa96c681c05d49a775"
+  },
+  "video": "Esercizi/842675553/842675553.mp4",
+  "thumbnail": "Esercizi/842675553/842675553.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.134,
+  "bytes": 374347,
+  "sha256": "0e8e9605593b554db4c993ce27190a0f1e97d26e1cd418d26c7babc575b2b101",
+  "metadata_file": "Esercizi/842675553/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 356884293,
+  "slug": "piegamenti-sulle-braccia-con-protrazione-scapolare",
+  "name": "Push-Up Plus on the Floor: Repetitions",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/356884293.glb",
+    "bytes": 1387752,
+    "duration": 4.167,
+    "sha256": "1947f92ee220aa121221d3787e3f8be84b25d95f47f1327f2e64b598ba38ed56"
+  },
+  "video": "Esercizi/356884293/356884293.mp4",
+  "thumbnail": "Esercizi/356884293/356884293.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.167,
+  "bytes": 641734,
+  "sha256": "aa3d566e096e12d3bf600265c71c26ddc003c921b507c92246bc9f69f02abbb2",
+  "metadata_file": "Esercizi/356884293/metadata.json"
+}

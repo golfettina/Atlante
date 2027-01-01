@@ -1,0 +1,55 @@
+{
+  "id": 1454891729,
+  "slug": "suitcase-carry-con-kettlebell",
+  "name": "Kettlebell Suitcase Carry",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Trapezius",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Trapezius",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Loaded or locomotor movement",
+  "description": "A locomotor or load-moving exercise. The named variant specifies the support or equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1454891729.glb",
+    "bytes": 1364428,
+    "duration": 2.667,
+    "sha256": "5f68ccce68820f2e821aae1b470b592d810e97ed575d835a4209626f87e0d1a0"
+  },
+  "video": "Esercizi/1454891729/1454891729.mp4",
+  "thumbnail": "Esercizi/1454891729/1454891729.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.667,
+  "bytes": 137428,
+  "sha256": "39a17f270c0db693d38cea381ad7fb6eed14d62d9be14f46ff4d75d55feb48e8",
+  "metadata_file": "Esercizi/1454891729/metadata.json"
+}

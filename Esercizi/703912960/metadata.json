@@ -1,0 +1,50 @@
+{
+  "id": 703912960,
+  "slug": "crunch-su-panca-declinata-con-manubrio-dietro-la-testa",
+  "name": "Dumbbell Decline Crunch (Behind Head)",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/703912960.glb",
+    "bytes": 1376632,
+    "duration": 2.933,
+    "sha256": "fa7e6beb5bcef1ef92c1cbbdb09880192d2698f22b27c908cb1562fec5dd62af"
+  },
+  "video": "Esercizi/703912960/703912960.mp4",
+  "thumbnail": "Esercizi/703912960/703912960.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 216169,
+  "sha256": "5a0e2324f4728a9518b323c5a6b35839fb8d2ca9e182919e27919557100a7079",
+  "metadata_file": "Esercizi/703912960/metadata.json"
+}

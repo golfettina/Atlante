@@ -1,0 +1,56 @@
+{
+  "id": 1212331812,
+  "slug": "squat-cosacco",
+  "name": "Cossack Squat",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1212331812.glb",
+    "bytes": 1437572,
+    "duration": 9.867,
+    "sha256": "5843a1e424629ffbba8b3359e8da13ca045da2d522c3890de0b1ea95a4486f70"
+  },
+  "video": "Esercizi/1212331812/1212331812.mp4",
+  "thumbnail": "Esercizi/1212331812/1212331812.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "bytes": 2005169,
+  "sha256": "10ac75f1571765ecd7f7e2c1178c3c61b9e0b48a0d68c487325821aad41636ef",
+  "metadata_file": "Esercizi/1212331812/metadata.json"
+}

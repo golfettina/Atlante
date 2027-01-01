@@ -1,0 +1,51 @@
+{
+  "id": 2138950074,
+  "slug": "curl-a-presa-prona-al-cavo-con-barra-dritta",
+  "name": "Cable Straight-Bar Reverse Curl",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2138950074.glb",
+    "bytes": 1356808,
+    "duration": 1.867,
+    "sha256": "a2484617c9335ecd4a390d353731ff1704fdfb60925654f9b0bfe5eecaa3a5a5"
+  },
+  "video": "Esercizi/2138950074/2138950074.mp4",
+  "thumbnail": "Esercizi/2138950074/2138950074.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.867,
+  "bytes": 163990,
+  "sha256": "aa04783d47ccba05099a9cba19ad1ca516c89d9e62a4a9168b8d66b49684fe2f",
+  "metadata_file": "Esercizi/2138950074/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 1200189626,
+  "slug": "tenuta-di-due-dischi-a-una-mano",
+  "name": "One-Hand Plate Hold",
+  "equipment": [
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Back"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Back"
+    ],
+    "equipment": [
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1200189626.glb",
+    "bytes": 1410064,
+    "duration": 5.033,
+    "sha256": "d618967ec042d701cfe81461e2a214a8a121e93540ecc3bfcef8f10fd6df7712"
+  },
+  "video": "Esercizi/1200189626/1200189626.mp4",
+  "thumbnail": "Esercizi/1200189626/1200189626.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.034,
+  "bytes": 657213,
+  "sha256": "60e729f3147d0c56e41794a9392778a83b852fae818f7d40dc28278786d9930b",
+  "metadata_file": "Esercizi/1200189626/metadata.json"
+}

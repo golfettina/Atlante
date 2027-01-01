@@ -1,0 +1,53 @@
+{
+  "id": 217069481,
+  "slug": "piegamenti-sulle-braccia-a-presa-stretta-su-un-manubrio",
+  "name": "Close-Grip Push-Up off a Dumbbell",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/217069481.glb",
+    "bytes": 1399740,
+    "duration": 2.567,
+    "sha256": "891354508f254042f96f9259c81b6d41c29dd5ad8fb5b3fce8ae2530d64fb7ee"
+  },
+  "video": "Esercizi/217069481/217069481.mp4",
+  "thumbnail": "Esercizi/217069481/217069481.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.567,
+  "bytes": 331446,
+  "sha256": "978ac7d31a0b454a6bbcf8cb3671cd7ac02f067dea8f22c9c15a4ab8bb1ac786",
+  "metadata_file": "Esercizi/217069481/metadata.json"
+}

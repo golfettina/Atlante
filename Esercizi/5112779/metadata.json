@@ -1,0 +1,51 @@
+{
+  "id": 5112779,
+  "slug": "curl-ai-cavi-alti-con-braccia-aperte",
+  "name": "Cable standing inner curl",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/5112779.glb",
+    "bytes": 1386560,
+    "duration": 3.0,
+    "sha256": "7971e3b685b9e7fdc05732eea7f1dab42022f50e6758b076c32cc9784dbc4958"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/5112779/5112779.mp4",
+  "thumbnail": "Esercizi/5112779/5112779.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 362657,
+  "sha256": "2c1ac0318a4b871d130c1170313cb6347c49a8add408a4d949fa2b5b6da58be8",
+  "metadata_file": "Esercizi/5112779/metadata.json"
+}

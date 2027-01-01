@@ -1,0 +1,55 @@
+{
+  "id": 1751298608,
+  "slug": "military-press-a-un-braccio-con-kettlebell-gomito-in-fuori",
+  "name": "One-Arm Kettlebell Military Press To Side",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Trapezius",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1751298608.glb",
+    "bytes": 1399092,
+    "duration": 9.867,
+    "sha256": "c9ea747b67234f4a232c5858c9d7d80b444bbda4de1560de463ce62c1d3f4730"
+  },
+  "video": "Esercizi/1751298608/1751298608.mp4",
+  "thumbnail": "Esercizi/1751298608/1751298608.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "bytes": 581590,
+  "sha256": "00a16d2668e6b7dbfcd7aa0d89f4289ea10ea12b18e87886087cf264bc60dec3",
+  "metadata_file": "Esercizi/1751298608/metadata.json"
+}

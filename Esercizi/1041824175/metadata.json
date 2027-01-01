@@ -1,0 +1,53 @@
+{
+  "id": 1041824175,
+  "slug": "calf-raise-a-una-gamba-su-rialzo-con-un-manubrio",
+  "name": "Dumbbell Single Leg Calf Raise",
+  "equipment": [
+    "Dumbbells",
+    "Weight plates",
+    "Squat rack"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Weight plates",
+    "Squat rack",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells",
+      "Weight plates",
+      "Squat rack"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1041824175.glb",
+    "bytes": 1343832,
+    "duration": 3.0,
+    "sha256": "8d26f638302741bb8c7fed85d2c92bc35679fac1a19a2c0ed562b0ef2cb60fdb"
+  },
+  "video": "Esercizi/1041824175/1041824175.mp4",
+  "thumbnail": "Esercizi/1041824175/1041824175.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 376708,
+  "sha256": "adba615b6886f3483b24e82fe8514b47aec5d879e7ccd6ce30c20262fc9d0b7e",
+  "metadata_file": "Esercizi/1041824175/metadata.json"
+}

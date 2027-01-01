@@ -1,0 +1,53 @@
+{
+  "id": 1559248166,
+  "slug": "stacco-rumeno-con-manubrio-in-diagonale",
+  "name": "Dumbbell Cross Body Romanian Deadlift",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1559248166.glb",
+    "bytes": 1415148,
+    "duration": 3.933,
+    "sha256": "1495e56bb98a857a824f803430be651b62228831bd665c5ea660f97ef0174cbe"
+  },
+  "video": "Esercizi/1559248166/1559248166.mp4",
+  "thumbnail": "Esercizi/1559248166/1559248166.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.934,
+  "bytes": 561639,
+  "sha256": "999392a86195c94e83135782e8fba433d546a32cabc758ac363d05f8849e8318",
+  "metadata_file": "Esercizi/1559248166/metadata.json"
+}

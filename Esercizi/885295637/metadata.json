@@ -1,0 +1,55 @@
+{
+  "id": 885295637,
+  "slug": "slanci-della-gamba-avanti-e-indietro-alla-parete-vista-di-tre-quarti",
+  "name": "Wall-supported front-to-back leg swings (three-quarter view)",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/885295637.glb",
+    "bytes": 1311492,
+    "duration": 6.933,
+    "sha256": "f07acf99f62caa0308048c86a9794c22cd3c87ad8d701b6099c64626bdb6cbc4"
+  },
+  "video": "Esercizi/885295637/885295637.mp4",
+  "thumbnail": "Esercizi/885295637/885295637.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.934,
+  "bytes": 904334,
+  "sha256": "20590c500208c2845a50e36e9398e1b302692db2c65b8f49f0a32a6fb9d6c10d",
+  "metadata_file": "Esercizi/885295637/metadata.json"
+}

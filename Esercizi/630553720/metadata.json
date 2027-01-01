@@ -1,0 +1,56 @@
+{
+  "id": 630553720,
+  "slug": "hip-thrust-a-una-gamba-con-manubrio",
+  "name": "Dumbbell Single Leg Hip Thrust",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/630553720.glb",
+    "bytes": 1365616,
+    "duration": 5.033,
+    "sha256": "c1b11d889b1aa3b3f877bea4e8dd2e2b34f7bc4df7aa671e8c09aa0b3a4dbff1"
+  },
+  "video": "Esercizi/630553720/630553720.mp4",
+  "thumbnail": "Esercizi/630553720/630553720.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.034,
+  "bytes": 948728,
+  "sha256": "b96299de23c9cc15f264f7bdb8ee8c5f034efc09daef2842ed30832c9fe70bb9",
+  "metadata_file": "Esercizi/630553720/metadata.json"
+}

@@ -1,0 +1,55 @@
+{
+  "id": 1861432634,
+  "slug": "squat-sumo-con-manubrio",
+  "name": "Dumbbell Sumo Squat",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Adductors"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1861432634.glb",
+    "bytes": 1414112,
+    "duration": 4.0,
+    "sha256": "76d659e7a67c3beb22a776eb43775c99ad4f8ca07a901643f3e6d31266e0550c"
+  },
+  "video": "Esercizi/1861432634/1861432634.mp4",
+  "thumbnail": "Esercizi/1861432634/1861432634.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 476073,
+  "sha256": "074a9b24b91503ca7263bb3d434e6c046ad553405a7eb676d90fc6c95eaeb89a",
+  "metadata_file": "Esercizi/1861432634/metadata.json"
+}

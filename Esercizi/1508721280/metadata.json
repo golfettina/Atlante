@@ -1,0 +1,59 @@
+{
+  "id": 1508721280,
+  "slug": "pistol-squat-assistito-con-palo-di-sostegno",
+  "name": "Pistol Squat (Assisted)",
+  "equipment": [
+    "Bodyweight",
+    "Trekking pole"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Trekking pole"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Trekking pole"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1508721280.glb",
+    "bytes": 1309240,
+    "duration": 4.133,
+    "sha256": "27e2b97fde7a5c19675e5b642f43a38b3084866afd2e89af8bf993c11b2531f0"
+  },
+  "video": "Esercizi/1508721280/1508721280.mp4",
+  "thumbnail": "Esercizi/1508721280/1508721280.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.512,
+  "duration_seconds": 4.134,
+  "bytes": 411795,
+  "sha256": "bc7d6732939c90eb1b7bd0419c5b6d898f853c640cf9c1f7075aa783a56029a5",
+  "metadata_file": "Esercizi/1508721280/metadata.json"
+}

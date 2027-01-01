@@ -1,0 +1,56 @@
+{
+  "id": 1287899834,
+  "slug": "affondi-all-indietro-alternati-a-corpo-libero",
+  "name": "Bodyweight Alternating Reverse Lunges",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1287899834.glb",
+    "bytes": 1431396,
+    "duration": 9.6,
+    "sha256": "5aadee50875edfe68d94975a5de3822af2108999a6e9eca269df08eba73f3da1"
+  },
+  "video": "Esercizi/1287899834/1287899834.mp4",
+  "thumbnail": "Esercizi/1287899834/1287899834.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.6,
+  "bytes": 1162660,
+  "sha256": "2ee48a4dc8618bbcd3994187514e927d2fe9dacfd1e93b2786fff4fa838d2fb4",
+  "metadata_file": "Esercizi/1287899834/metadata.json"
+}

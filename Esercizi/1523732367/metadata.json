@@ -1,0 +1,52 @@
+{
+  "id": 1523732367,
+  "slug": "esercizio-di-hip-hinge-a-corpo-libero",
+  "name": "Hip Hinge Drill",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1523732367.glb",
+    "bytes": 1415172,
+    "duration": 9.867,
+    "sha256": "85f47cd1ff1113244acd1279d2d1d4fa888d9042c025a63437fe8ece2393fc5e"
+  },
+  "video": "Esercizi/1523732367/1523732367.mp4",
+  "thumbnail": "Esercizi/1523732367/1523732367.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "bytes": 603516,
+  "sha256": "c166ba5984c9eac6283b8a6f390332fdf77a3b85b8273d4561873af5fcb3857e",
+  "metadata_file": "Esercizi/1523732367/metadata.json"
+}

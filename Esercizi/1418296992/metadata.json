@@ -1,0 +1,53 @@
+{
+  "id": 1418296992,
+  "slug": "chest-press-al-cavo-a-un-braccio-in-piedi",
+  "name": "Cable Standing Single Arm Chest Press",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1418296992.glb",
+    "bytes": 1358532,
+    "duration": 2.167,
+    "sha256": "8607e8ead78e269f44fbfd6344abab5f033d1e65a40d856a3b41b4b563fda0ad"
+  },
+  "video": "Esercizi/1418296992/1418296992.mp4",
+  "thumbnail": "Esercizi/1418296992/1418296992.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.167,
+  "bytes": 301105,
+  "sha256": "f9b41785dec43fa2c2ab924e1c982817ae9728858069daced2e1748a837cd747",
+  "metadata_file": "Esercizi/1418296992/metadata.json"
+}

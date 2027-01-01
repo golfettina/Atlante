@@ -1,0 +1,59 @@
+{
+  "id": 1044654839,
+  "slug": "girata-e-distensione-sopra-la-testa-con-manubrio-a-un-braccio",
+  "name": "Dumbbell Single Arm Clean And Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1044654839.glb",
+    "bytes": 1430196,
+    "duration": 4.667,
+    "sha256": "5cefb9fcde73473c859036d1f1b18459a97bfcee5b1fea298ec4fbf21502772f"
+  },
+  "video": "Esercizi/1044654839/1044654839.mp4",
+  "thumbnail": "Esercizi/1044654839/1044654839.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.667,
+  "bytes": 593915,
+  "sha256": "d38b247ec7dd413b5b1fc9dd9f703a4e5f93555512bf50246645da0c44518cc1",
+  "metadata_file": "Esercizi/1044654839/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 323456553,
+  "slug": "curl-bayesiano-al-cavo",
+  "name": "Bayesian Curl",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/323456553.glb",
+    "bytes": 1385004,
+    "duration": 6.533,
+    "sha256": "ea5f618586be75ed2a575d8f54c9ec7a7c801ec7992ade311765db0f8b04c797"
+  },
+  "video": "Esercizi/323456553/323456553.mp4",
+  "thumbnail": "Esercizi/323456553/323456553.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.692,
+  "duration_seconds": 6.534,
+  "bytes": 651286,
+  "sha256": "eca8f63bedf098e1f01b380f0027dfa8304ac73b3b6a8f1afe3b2dbf00b9929e",
+  "metadata_file": "Esercizi/323456553/metadata.json"
+}

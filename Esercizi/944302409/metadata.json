@@ -1,0 +1,54 @@
+{
+  "id": 944302409,
+  "slug": "torsioni-del-bacino-con-una-gamba-in-appoggio-su-fitball",
+  "name": "Exercise Ball Single-Leg Prone Lower Body Rotation",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/944302409.glb",
+    "bytes": 1359228,
+    "duration": 3.0,
+    "sha256": "bfa5ccbb89fdb5e7cdb1446fffe34968f8c961d300cfb43f9e842290924b0afd"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Core"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/944302409/944302409.mp4",
+  "thumbnail": "Esercizi/944302409/944302409.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 512315,
+  "sha256": "c12f6c1e6247c211adb0f1c5dfbddc509f343b6c979a06767efd2663583c599b",
+  "metadata_file": "Esercizi/944302409/metadata.json"
+}

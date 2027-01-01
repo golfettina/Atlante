@@ -1,0 +1,54 @@
+{
+  "id": 2017013479,
+  "slug": "rematore-alto-alla-macchina-hammer-strength",
+  "name": "Hammer Strength High Row",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Biceps",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Biceps",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2017013479.glb",
+    "bytes": 1371764,
+    "duration": 3.5,
+    "sha256": "64532664689a5252274c73223a91b8c4a83bfc00edaed35a7d363029aadf952d"
+  },
+  "video": "Esercizi/2017013479/2017013479.mp4",
+  "thumbnail": "Esercizi/2017013479/2017013479.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.5,
+  "bytes": 593157,
+  "sha256": "e3feb59d37c463fb1ac9582ec6e18f5c3107118a06f3aa48e79cca9d93fdffe3",
+  "metadata_file": "Esercizi/2017013479/metadata.json"
+}

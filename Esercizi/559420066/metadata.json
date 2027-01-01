@@ -1,0 +1,53 @@
+{
+  "id": 559420066,
+  "slug": "estensioni-del-busto-a-una-gamba-su-panca-a-45",
+  "name": "Single-Leg Back Extension",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/559420066.glb",
+    "bytes": 1366520,
+    "duration": 2.1,
+    "sha256": "8312020f2d36048b7dac735946fe5932e27272d7db77c9d98117981a67877a7b"
+  },
+  "video": "Esercizi/559420066/559420066.mp4",
+  "thumbnail": "Esercizi/559420066/559420066.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 187658,
+  "sha256": "e85ea48e54c4ab325aabd98d6615260f1d04a1fab0f832afd4f5d13d07de527f",
+  "metadata_file": "Esercizi/559420066/metadata.json"
+}

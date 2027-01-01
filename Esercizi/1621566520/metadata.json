@@ -1,0 +1,51 @@
+{
+  "id": 1621566520,
+  "slug": "curl-con-bilanciere",
+  "name": "Barbell Curl",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1621566520.glb",
+    "bytes": 1436248,
+    "duration": 6.4,
+    "sha256": "7ecf4d190e8d89c91a9e49a91c2d2f9dd74e23ff5a63b1a940f9527fb6abcaaf"
+  },
+  "video": "Esercizi/1621566520/1621566520.mp4",
+  "thumbnail": "Esercizi/1621566520/1621566520.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.4,
+  "bytes": 1413909,
+  "sha256": "d6bac0d9a708ccb33951be36b2ade24e206b514a9929ca4eb9a30cc27de24624",
+  "metadata_file": "Esercizi/1621566520/metadata.json"
+}

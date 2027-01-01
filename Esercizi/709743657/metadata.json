@@ -1,0 +1,50 @@
+{
+  "id": 709743657,
+  "slug": "allungamento-degli-ischiocrurali-assistito-con-cinghie-da-sospensione",
+  "name": "Suspension Hamstring Stretch",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/709743657.glb",
+    "bytes": 1443032,
+    "duration": 4.733,
+    "sha256": "e58ab065fd466e27a374ad07b1ae2c93d4f0cb9739fe23367831a1cdded20531"
+  },
+  "video": "Esercizi/709743657/709743657.mp4",
+  "thumbnail": "Esercizi/709743657/709743657.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.574,
+  "duration_seconds": 4.734,
+  "bytes": 421094,
+  "sha256": "9ea507b9d3b5253274517b90731cd1313901b9163eb680cdde42bf8c1b12ed64",
+  "metadata_file": "Esercizi/709743657/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 992248049,
+  "slug": "rematore-con-bilanciere-a-presa-supina-e-gomiti-a-45-dal-busto",
+  "name": "Supinated bent-over barbell row, elbows at 45°",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/992248049.glb",
+    "bytes": 1440928,
+    "duration": 5.333,
+    "sha256": "91e522612e61c838199e01cad2f0c65d0baa5f815b69978216cb690b70db0c7f"
+  },
+  "video": "Esercizi/992248049/992248049.mp4",
+  "thumbnail": "Esercizi/992248049/992248049.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.623,
+  "duration_seconds": 5.334,
+  "bytes": 906554,
+  "sha256": "6fe9e2fb1f5832292aaf02d5654b3b8ed05a31d71a5039188c2312110912bc54",
+  "metadata_file": "Esercizi/992248049/metadata.json"
+}

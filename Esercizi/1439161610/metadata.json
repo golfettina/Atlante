@@ -1,0 +1,52 @@
+{
+  "id": 1439161610,
+  "slug": "rematore-alla-macchina-a-presa-neutra",
+  "name": "Machine Neutral Row",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1439161610.glb",
+    "bytes": 1381624,
+    "duration": 3.333,
+    "sha256": "c418fba484ee934ff7ac186c7e7e03d026db09025e41985b3d44d5a32a2edde2"
+  },
+  "video": "Esercizi/1439161610/1439161610.mp4",
+  "thumbnail": "Esercizi/1439161610/1439161610.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 410664,
+  "sha256": "7e5e1edcb7ca44fcd8315500eacfa2aabd68ffc5c389a42e63dedad70accac2b",
+  "metadata_file": "Esercizi/1439161610/metadata.json"
+}

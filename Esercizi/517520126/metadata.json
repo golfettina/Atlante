@@ -1,0 +1,52 @@
+{
+  "id": 517520126,
+  "slug": "superman-con-manubri",
+  "name": "Dumbbell Superman",
+  "equipment": [
+    "Dumbbells",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Wall",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back",
+      "Glutes"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells",
+      "Wall"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/517520126.glb",
+    "bytes": 1310820,
+    "duration": 3.733,
+    "sha256": "e64f99ffb935be030ebcd72136a910ec2708b011c7d291ec7b15a33c435aff14"
+  },
+  "video": "Esercizi/517520126/517520126.mp4",
+  "thumbnail": "Esercizi/517520126/517520126.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.734,
+  "bytes": 562981,
+  "sha256": "d94e711224ab977d9d0f27f674f953d68497db00dda904cc8013b8cf00d39638",
+  "metadata_file": "Esercizi/517520126/metadata.json"
+}

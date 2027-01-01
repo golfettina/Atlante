@@ -1,0 +1,53 @@
+{
+  "id": 662814361,
+  "slug": "deviazioni-del-polso-a-un-braccio-a-presa-neutra-con-manubrio-su-panca",
+  "name": "Dumbbell Over Bench Single-Arm Neutral Wrist Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/662814361.glb",
+    "bytes": 1345896,
+    "duration": 3.0,
+    "sha256": "7304654ce208dd2c82b96049bdd29aa235f4bb8f5b1daccb1e32dfed3c3103cf"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/662814361/662814361.mp4",
+  "thumbnail": "Esercizi/662814361/662814361.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 179000,
+  "sha256": "656ec26b41e03905f0f619fcafe49adbaee689bd581ac9497318363186a367b0",
+  "metadata_file": "Esercizi/662814361/metadata.json"
+}

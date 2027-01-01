@@ -1,0 +1,49 @@
+{
+  "id": 1023039564,
+  "slug": "calf-raise-in-piedi-a-ginocchia-flesse",
+  "name": "Bent-Knee Soleus Raise",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1023039564.glb",
+    "bytes": 1399532,
+    "duration": 3.367,
+    "sha256": "a83dbe1a79a675b58b588e411bb1f92d4d089d8e15107e7c3659794fc24efaf7"
+  },
+  "video": "Esercizi/1023039564/1023039564.mp4",
+  "thumbnail": "Esercizi/1023039564/1023039564.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.367,
+  "bytes": 174467,
+  "sha256": "fa362c4505ee3bdf7275dde3bf5899e68825337d9c9b71dac6064b48c4730477",
+  "metadata_file": "Esercizi/1023039564/metadata.json"
+}

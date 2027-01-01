@@ -12,10 +12,20 @@
  const label=(key,kind)=>data?.labels?.[kind]?.[key]||key;
  const make=(tag,cls,content)=>{const el=document.createElement(tag);if(cls)el.className=cls;if(content!==undefined)el.textContent=content;return el};
  function buildCard(record) {
-   const card=make('article','preview-card');card.dataset.id=String(record.id);
+   const card=make('article','preview-card');card.dataset.id=String(record.id);card.dataset.mediaAvailable=String(Boolean(record.media_available));
    const meta=make('div','preview-card-meta');
-   meta.append(make('span','preview-status',t('Video pending','Video in preparazione','Vídeo en preparación')));
+   meta.append(make('span','preview-status',record.media_available?t('Free video','Video gratuito','Vídeo gratuito'):t('Video pending','Video in preparazione','Vídeo en preparación')));
    card.append(meta,make('h4','preview-name',record.name));
+   if(record.media_available&&record.video){
+     const video=make('video','preview-video');
+     video.preload='none';video.controls=true;video.playsInline=true;video.loop=true;video.poster=record.thumbnail;video.src=record.video;
+     video.setAttribute('aria-label',record.name);
+     video.addEventListener('play',()=>{for(const other of document.querySelectorAll('video'))if(other!==video)other.pause()});
+     const download=make('a','preview-video-download',t('Download free MP4 ↓','Scarica MP4 gratuito ↓','Descarga MP4 gratuito ↓'));
+     download.href=record.video;download.download='atlante-'+record.slug+'.mp4';
+     const actions=make('div','preview-video-actions');actions.append(download);
+     card.append(video,actions);
+   }
    const dl=make('dl','preview-fields');
    for(const [title,values] of [
      [t('Primary muscles','Muscoli principali','Músculos principales'),record.localized.primary_muscles],
@@ -30,7 +40,7 @@
    return card;
  }
  function syncTabs(counts) {
-   for(const [id,n] of Object.entries(counts))byId(id).textContent=n;
+   for(const [id,n] of Object.entries(counts)){const node=byId(id);if(node)node.textContent=n;}
    for(const btn of tabs) {const active=btn.dataset.availability===mode;btn.classList.toggle('active',active);btn.setAttribute('aria-pressed',String(active));}
  }
  function augmentSelect(select,values,kind){
@@ -46,22 +56,24 @@
    if(key!==previousQuery){limit=pageSize;previousQuery=key;}
    const filtered=data?data.exercises.filter(x=>match(primary,x.primary_muscles)&&match(secondary,x.secondary_muscles)&&match(equipment,x.equipment_taxonomy)&&norm([x.name,x.description,x.movement_type,...x.localized.primary_muscles,...x.localized.secondary_muscles,...x.localized.equipment,...x.primary_muscles,...x.secondary_muscles,...x.equipment_taxonomy].join(' ')).includes(norm(q))):[];
    const n=availableCards.filter(c=>!c.hidden).length;
-   const pendingCount=filtered.length;
-   const shown=mode==='available'?n:mode==='preview'?pendingCount:n+pendingCount;
+   const videoCount=filtered.filter(x=>x.media_available).length;
+   const pendingCount=filtered.length-videoCount;
+   const dynamic=filtered.filter(x=>mode==='available'?x.media_available:mode==='preview'?!x.media_available:true).sort((a,b)=>Number(b.media_available)-Number(a.media_available));
+   const shown=mode==='available'?n+videoCount:mode==='preview'?pendingCount:n+filtered.length;
    const activeFilters=[q,primary,secondary,equipment].filter(Boolean).length;
    byId('count').textContent=plural(shown);
-   syncTabs({'all-count':n+pendingCount,'available-count':n,'preview-count':pendingCount});
+   syncTabs({'all-count':n+filtered.length,'available-count':n+videoCount,'preview-count':pendingCount});
    byId('cards').hidden=mode==='preview'||n===0;
-   byId('available-heading').hidden=!(mode==='all'&&n>0&&pendingCount>0);
-   section.hidden=mode==='available'||pendingCount===0;
+   byId('available-heading').hidden=!(n>0&&dynamic.length>0&&mode!=='preview');
+   section.hidden=dynamic.length===0;
    byId('filter-feedback').hidden=!activeFilters||shown===0;
    byId('empty').hidden=shown!==0;
    // Avoid building hundreds of nodes at once; every row is searchable.
    if(!section.hidden){
-     const items=filtered.slice(0,limit);
-     grid.replaceChildren(...items.map(buildCard));
-     byId('preview-more').hidden=items.length>=pendingCount;
-     byId('preview-shown').textContent=t(`${items.length} of ${pendingCount} in preparation`,`${items.length} di ${pendingCount} in preparazione`,`${items.length} de ${pendingCount} en preparación`);
+     const items=dynamic.slice(0,limit);
+     for(const video of grid.querySelectorAll('video'))video.pause();grid.replaceChildren(...items.map(buildCard));
+     byId('preview-more').hidden=items.length>=dynamic.length;
+     byId('preview-shown').textContent=t(`${items.length} of ${dynamic.length} exercises`,`${items.length} di ${dynamic.length} esercizi`,`${items.length} de ${dynamic.length} ejercicios`);
    } else grid.replaceChildren();
  }
  for(const button of tabs)button.addEventListener('click',()=>{
@@ -83,6 +95,6 @@
    augmentSelect(byId('equipment'),[...new Set(data.exercises.flatMap(x=>x.equipment_taxonomy))],'equipment');
    // The purchase builder keeps the original paid-source filters and media-only entries.
    update();
- }).catch(()=>{byId('preview-error').hidden=false;byId('preview-count').textContent='—';tabs.find(x=>x.dataset.availability==='preview').disabled=true;data=null;render();});
+ }).catch(()=>{byId('preview-error').hidden=false;if(byId('preview-count'))byId('preview-count').textContent='—';{const tab=tabs.find(x=>x.dataset.availability==='preview');if(tab)tab.disabled=true;}data=null;render();});
  render();
 })();

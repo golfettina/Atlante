@@ -1,0 +1,53 @@
+{
+  "id": 194766227,
+  "slug": "alzate-laterali-con-manubrio-in-plank-laterale",
+  "name": "Side Plank Lateral Raise",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Glutes"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/194766227.glb",
+    "bytes": 1423972,
+    "duration": 4.833,
+    "sha256": "c2828fb87e8a509fb8b8aa6e706d24e0d89ebc1281fd273fab17004b7e82e7b6"
+  },
+  "video": "Esercizi/194766227/194766227.mp4",
+  "thumbnail": "Esercizi/194766227/194766227.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.834,
+  "bytes": 661832,
+  "sha256": "ea824a4f505690e9c94478a8650c3f4cd0f0fc6bd8974bb6246f6c6ca0d13e5e",
+  "metadata_file": "Esercizi/194766227/metadata.json"
+}

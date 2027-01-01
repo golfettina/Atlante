@@ -1,0 +1,52 @@
+{
+  "id": 445243451,
+  "slug": "compressioni-della-fitball-tra-le-braccia",
+  "name": "Exercise ball hug",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/445243451.glb",
+    "bytes": 1357904,
+    "duration": 3.0,
+    "sha256": "2557dbe6093ee14881b4c79185a3375f90d530bb23a5d8c447de754e861ddf4e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/445243451/445243451.mp4",
+  "thumbnail": "Esercizi/445243451/445243451.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 296533,
+  "sha256": "323c0aaa2da1ee55cb6ab5519cdb736259f01266dc283058b07e1830932f5d07",
+  "metadata_file": "Esercizi/445243451/metadata.json"
+}

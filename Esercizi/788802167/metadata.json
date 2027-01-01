@@ -1,0 +1,54 @@
+{
+  "id": 788802167,
+  "slug": "hip-thrust-alla-macchina",
+  "name": "Machine Hip Thrust",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Adductors",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/788802167.glb",
+    "bytes": 1392356,
+    "duration": 3.6,
+    "sha256": "afad01a03e9e036692ce3ba1e35c343e36e3d1089a01737d6b5c8cca5407c259"
+  },
+  "video": "Esercizi/788802167/788802167.mp4",
+  "thumbnail": "Esercizi/788802167/788802167.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.6,
+  "bytes": 1013945,
+  "sha256": "0d302ec6d1ea35a9c3b060d95403e92077425b146fe677f5fa3c09a385671dfb",
+  "metadata_file": "Esercizi/788802167/metadata.json"
+}

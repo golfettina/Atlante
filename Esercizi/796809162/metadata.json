@@ -1,0 +1,52 @@
+{
+  "id": 796809162,
+  "slug": "rematore-con-barra-a-t-alla-macchina-a-dischi",
+  "name": "Machine Plate Loaded T Bar Row",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/796809162.glb",
+    "bytes": 1364836,
+    "duration": 1.667,
+    "sha256": "fb20db153a9e8cd0e3e382bcf0e9d899d98cadb4b6387e4f606286858c3adf23"
+  },
+  "video": "Esercizi/796809162/796809162.mp4",
+  "thumbnail": "Esercizi/796809162/796809162.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.667,
+  "bytes": 395628,
+  "sha256": "9fb61bc6471f7f304d84d4199e3a13fa8db670c695b0ecaa001740f047691fdd",
+  "metadata_file": "Esercizi/796809162/metadata.json"
+}

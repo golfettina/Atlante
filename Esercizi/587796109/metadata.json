@@ -1,0 +1,56 @@
+{
+  "id": 587796109,
+  "slug": "intervalli-in-bicicletta",
+  "name": "Cycling Intervals",
+  "equipment": [
+    "Bicycle"
+  ],
+  "equipment_taxonomy": [
+    "Bicycle"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Tibialis Anterior"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Tibialis Anterior"
+    ],
+    "equipment": [
+      "Bicycle"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/587796109.glb",
+    "bytes": 1464220,
+    "duration": 3.067,
+    "sha256": "f2a21941a55349f822af1ebfb5c78d659f8cad82ad61445ff586a94a85ad0ce5"
+  },
+  "video": "Esercizi/587796109/587796109.mp4",
+  "thumbnail": "Esercizi/587796109/587796109.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.067,
+  "bytes": 970450,
+  "sha256": "2cdd88d5c298e07fd4c1c8ee557a65bcb75b9f7ef67c653134e97fedb8cfb4e4",
+  "metadata_file": "Esercizi/587796109/metadata.json"
+}

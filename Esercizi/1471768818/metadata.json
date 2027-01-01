@@ -1,0 +1,55 @@
+{
+  "id": 1471768818,
+  "slug": "farmer-walk-con-manubri",
+  "name": "Dumbbell Farmer Carry",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Loaded or locomotor movement",
+  "description": "A locomotor or load-moving exercise. The named variant specifies the support or equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1471768818.glb",
+    "bytes": 1427272,
+    "duration": 4.533,
+    "sha256": "93b9a49f0dd745ee8ac2ad86490aae2adef372f6c1821332ee82067d7833d0dc"
+  },
+  "video": "Esercizi/1471768818/1471768818.mp4",
+  "thumbnail": "Esercizi/1471768818/1471768818.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.534,
+  "bytes": 688315,
+  "sha256": "e803872c1e5b2e27f77039e3bf5638f10b74c48b706af111b942d61c869784c8",
+  "metadata_file": "Esercizi/1471768818/metadata.json"
+}

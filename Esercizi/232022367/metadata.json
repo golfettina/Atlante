@@ -1,0 +1,57 @@
+{
+  "id": 232022367,
+  "slug": "step-up-con-elastico",
+  "name": "Band step-up",
+  "equipment": [
+    "Resistance band",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/232022367.glb",
+    "bytes": 1386164,
+    "duration": 3.0,
+    "sha256": "dbb77a1537faa72e4339c6ed1403d6555161631f43b5750ebb0c5758d363dd98"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Resistance band",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/232022367/232022367.mp4",
+  "thumbnail": "Esercizi/232022367/232022367.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 178217,
+  "sha256": "7193f5b2c91e729a5cdc5458496dfd5023183177235377db3567009c999bf2a2",
+  "metadata_file": "Esercizi/232022367/metadata.json"
+}

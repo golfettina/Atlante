@@ -1,0 +1,51 @@
+{
+  "id": 1891872467,
+  "slug": "dead-bug-con-manubri",
+  "name": "Dead Bug (Weighted)",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1891872467.glb",
+    "bytes": 1457216,
+    "duration": 10.333,
+    "sha256": "536f196c60ed7c0556f394a504d15ff70976bfcf99666f174ea357c90ca3a292"
+  },
+  "video": "Esercizi/1891872467/1891872467.mp4",
+  "thumbnail": "Esercizi/1891872467/1891872467.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 10.334,
+  "bytes": 2302240,
+  "sha256": "ea345de3a48f7cd066bdace0b862b8d18cefbf1d42091785be295023c6ebb549",
+  "metadata_file": "Esercizi/1891872467/metadata.json"
+}

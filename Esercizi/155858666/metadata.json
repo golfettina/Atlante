@@ -1,0 +1,52 @@
+{
+  "id": 155858666,
+  "slug": "curl-a-presa-prona-su-panca-scott-con-bilanciere-ez",
+  "name": "EZ Bar Reverse Preacher Curl",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/155858666.glb",
+    "bytes": 1460464,
+    "duration": 4.8,
+    "sha256": "1cb4a44bca005531e8050440b740be3ba0653e7f14e0387a097f8939433a34fc"
+  },
+  "video": "Esercizi/155858666/155858666.mp4",
+  "thumbnail": "Esercizi/155858666/155858666.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.8,
+  "bytes": 681548,
+  "sha256": "506a159f25268b3ec3662eb430850756756cf8113d9c5246358a36ef58d8f566",
+  "metadata_file": "Esercizi/155858666/metadata.json"
+}

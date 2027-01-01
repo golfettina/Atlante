@@ -1,0 +1,56 @@
+{
+  "id": 1127581372,
+  "slug": "squat-al-multipower",
+  "name": "Smith Machine Squat",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1127581372.glb",
+    "bytes": 1314348,
+    "duration": 2.8,
+    "sha256": "3cf6008a5db54c48a21a8f6cd08cdf91569fe945a210fd4b8f2c6d598f1ae9f3"
+  },
+  "video": "Esercizi/1127581372/1127581372.mp4",
+  "thumbnail": "Esercizi/1127581372/1127581372.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.8,
+  "bytes": 437661,
+  "sha256": "f6ee5c128005ec8b9347bed586278f7f9eba854a5b74200523b10db51432f8ca",
+  "metadata_file": "Esercizi/1127581372/metadata.json"
+}

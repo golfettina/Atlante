@@ -1,0 +1,56 @@
+{
+  "id": 695669273,
+  "slug": "trazioni-alla-sbarra-assistite-alla-macchina",
+  "name": "Machine Assisted Pull Up",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Trapezius",
+    "Shoulders",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Trapezius",
+      "Shoulders",
+      "Forearms"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/695669273.glb",
+    "bytes": 1344448,
+    "duration": 2.667,
+    "sha256": "fdaa54866de845a9d46ebcf4c7a7dfa7e8039fadcca221dd6e3c4897d686c2d4"
+  },
+  "video": "Esercizi/695669273/695669273.mp4",
+  "thumbnail": "Esercizi/695669273/695669273.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.667,
+  "bytes": 392922,
+  "sha256": "55c4156344e57ed8e071c8c37bdcd76cd734f621c46e5076cfc33190b13d360f",
+  "metadata_file": "Esercizi/695669273/metadata.json"
+}

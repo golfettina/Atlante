@@ -1,0 +1,52 @@
+{
+  "id": 2050559592,
+  "slug": "pike-in-sospensione",
+  "name": "Suspension Pike",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2050559592.glb",
+    "bytes": 1423716,
+    "duration": 3.767,
+    "sha256": "39ffc3572ed297136f577d9fa0fff61da94fde3e50fea9841a5ae949682eb2f8"
+  },
+  "video": "Esercizi/2050559592/2050559592.mp4",
+  "thumbnail": "Esercizi/2050559592/2050559592.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.767,
+  "bytes": 648823,
+  "sha256": "90b1fef1266187059d637cf4ebe71e335f4c2d2e14dc8ae1d215ab05e4276c68",
+  "metadata_file": "Esercizi/2050559592/metadata.json"
+}

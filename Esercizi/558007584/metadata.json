@@ -1,0 +1,55 @@
+{
+  "id": 558007584,
+  "slug": "stacco-rumeno-a-una-gamba-con-manubri",
+  "name": "Single-Leg Dumbbell Romanian Deadlift",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/558007584.glb",
+    "bytes": 1418048,
+    "duration": 3.3,
+    "sha256": "9fc2936d4faf2f4857aac47658c391a34381d5f3f4e6061346b28c1e907f7742"
+  },
+  "video": "Esercizi/558007584/558007584.mp4",
+  "thumbnail": "Esercizi/558007584/558007584.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 543857,
+  "sha256": "4748471f833a59504b8c7742d723aa59a7fcfc1ff6d09fa664f352dccad9e367",
+  "metadata_file": "Esercizi/558007584/metadata.json"
+}

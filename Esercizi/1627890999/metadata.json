@@ -1,0 +1,53 @@
+{
+  "id": 1627890999,
+  "slug": "rematore-a-busto-inclinato-con-due-kettlebell",
+  "name": "Kettlebell Row",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Triceps"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1627890999.glb",
+    "bytes": 1381244,
+    "duration": 4.0,
+    "sha256": "2748ac2f8161169d65f5a270c8e9b47a16b9059104f546ab358f4e4955e9e229"
+  },
+  "video": "Esercizi/1627890999/1627890999.mp4",
+  "thumbnail": "Esercizi/1627890999/1627890999.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 762114,
+  "sha256": "92b054a3f9d35285cbb1e9dbf413bad6cb40f285a6355574be35f1672bd2d9e1",
+  "metadata_file": "Esercizi/1627890999/metadata.json"
+}

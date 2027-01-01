@@ -1,0 +1,52 @@
+{
+  "id": 870904569,
+  "slug": "rotazioni-toraciche-a-libro-aperto-con-asciugamano",
+  "name": "Open-book thoracic rotation with towel",
+  "equipment": [
+    "Towel"
+  ],
+  "equipment_taxonomy": [
+    "Towel"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Towel"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/870904569.glb",
+    "bytes": 1407084,
+    "duration": 4.933,
+    "sha256": "fc5c0b0424dae660c514855305fd9ac810aa47af734c232d5f9ca69b7aa9393c"
+  },
+  "video": "Esercizi/870904569/870904569.mp4",
+  "thumbnail": "Esercizi/870904569/870904569.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.592,
+  "duration_seconds": 4.934,
+  "bytes": 794988,
+  "sha256": "37fb4913438cf2979a717399e061040d875b93f25cfa73a87fd0974d10ad321b",
+  "metadata_file": "Esercizi/870904569/metadata.json"
+}

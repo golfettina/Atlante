@@ -1,0 +1,54 @@
+{
+  "id": 7038632,
+  "slug": "affondi-laterali-con-bilanciere",
+  "name": "Barbell lateral lunge",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/7038632.glb",
+    "bytes": 1428228,
+    "duration": 3.0,
+    "sha256": "a148e79ebdab0ec865bdf53482fd5abc797e29ed103886825b3d86da0ce9c41a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/7038632/7038632.mp4",
+  "thumbnail": "Esercizi/7038632/7038632.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 405482,
+  "sha256": "e721eaf79f79b430ab059f826c9c793cd20e31a193cb572bb3396cc9199bc222",
+  "metadata_file": "Esercizi/7038632/metadata.json"
+}

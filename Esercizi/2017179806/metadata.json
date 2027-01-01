@@ -1,0 +1,54 @@
+{
+  "id": 2017179806,
+  "slug": "leg-curl-con-asciugamani",
+  "name": "Towel Slide Leg Curl",
+  "equipment": [
+    "Towel"
+  ],
+  "equipment_taxonomy": [
+    "Towel"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Towel"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2017179806.glb",
+    "bytes": 1392864,
+    "duration": 5.033,
+    "sha256": "73319277dd2aa18b9d0bce1ad8b3ac1b3c8529e04d146f363c96ccfcde784f43"
+  },
+  "video": "Esercizi/2017179806/2017179806.mp4",
+  "thumbnail": "Esercizi/2017179806/2017179806.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 514691,
+  "sha256": "11123b790ae5d2d6e52248330c35709c00908d75153862c0889fcc849a19a256",
+  "metadata_file": "Esercizi/2017179806/metadata.json"
+}

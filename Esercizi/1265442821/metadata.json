@@ -1,0 +1,55 @@
+{
+  "id": 1265442821,
+  "slug": "skin-the-cat-agli-anelli",
+  "name": "Skin the cat",
+  "equipment": [
+    "Bodyweight",
+    "Gymnastic rings"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Gymnastic rings"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1265442821.glb",
+    "bytes": 1352832,
+    "duration": 2.1,
+    "sha256": "e1475bf24271ad49fc7adcf4a4a7da5b07b44f35c935a22cbd491b9e93cf0228"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Gymnastic rings"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1265442821/1265442821.mp4",
+  "thumbnail": "Esercizi/1265442821/1265442821.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 110602,
+  "sha256": "c00401697333481a65ef7adf1d7f93e11f1cd2f160f9ae7183b0147b0a818c87",
+  "metadata_file": "Esercizi/1265442821/metadata.json"
+}

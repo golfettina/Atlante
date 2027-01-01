@@ -1,0 +1,54 @@
+{
+  "id": 513388917,
+  "slug": "hip-thrust-a-una-gamba-da-terra-con-gamba-libera-tesa",
+  "name": "Single-Leg Hip Thrust",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/513388917.glb",
+    "bytes": 1396016,
+    "duration": 6.033,
+    "sha256": "fbfc9e04e65d40aa6e3e6b09580bb05594fabed63b802353d62febec6f5c0e77"
+  },
+  "video": "Esercizi/513388917/513388917.mp4",
+  "thumbnail": "Esercizi/513388917/513388917.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.167,
+  "duration_seconds": 6.034,
+  "bytes": 672645,
+  "sha256": "577701cf2d0b40ad5878d111621c81eb4cee1e54bb5b14ccb4c87436874a3f9c",
+  "metadata_file": "Esercizi/513388917/metadata.json"
+}

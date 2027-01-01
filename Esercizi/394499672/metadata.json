@@ -1,0 +1,50 @@
+{
+  "id": 394499672,
+  "slug": "alzate-laterali-con-elastico-a-un-braccio",
+  "name": "Band Single Arm Lateral Raise",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/394499672.glb",
+    "bytes": 1380684,
+    "duration": 2.033,
+    "sha256": "6d59c2e84bfb1d06dfc9baebf318877e51e6941c01f90f4f7a8f92e5e84ea080"
+  },
+  "video": "Esercizi/394499672/394499672.mp4",
+  "thumbnail": "Esercizi/394499672/394499672.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.034,
+  "bytes": 188771,
+  "sha256": "e4cac0b2c304f718bc1ec3bd5b4d5e1353f4839cc1949774a0e65d3294f792bb",
+  "metadata_file": "Esercizi/394499672/metadata.json"
+}

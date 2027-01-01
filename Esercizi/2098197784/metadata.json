@@ -1,0 +1,55 @@
+{
+  "id": 2098197784,
+  "slug": "slanci-alternati-delle-gambe-da-prono-su-panca",
+  "name": "Flutter kicks",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2098197784.glb",
+    "bytes": 1311696,
+    "duration": 3.0,
+    "sha256": "f9b0b3873880c3d8644b4cbea9d9e2dfd87dd6c0a12a2da4bd409e2cc1b44348"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/2098197784/2098197784.mp4",
+  "thumbnail": "Esercizi/2098197784/2098197784.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 230669,
+  "sha256": "6e07846165c46c006a038abd137c79ed026c09cefe5450a95bd85c677ff523ff",
+  "metadata_file": "Esercizi/2098197784/metadata.json"
+}

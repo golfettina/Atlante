@@ -1,0 +1,55 @@
+{
+  "id": 903805781,
+  "slug": "leg-curl-da-proni-con-elastico",
+  "name": "Band Leg Curl",
+  "equipment": [
+    "Resistance band",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Glutes"
+    ],
+    "equipment": [
+      "Resistance band",
+      "Bench"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/903805781.glb",
+    "bytes": 1347348,
+    "duration": 3.3,
+    "sha256": "801af5f82665610e7607c240a85a2e704634e9bc5f90cabe86cb4291a87b322d"
+  },
+  "video": "Esercizi/903805781/903805781.mp4",
+  "thumbnail": "Esercizi/903805781/903805781.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.3,
+  "bytes": 389044,
+  "sha256": "6ac59f7543e15d1bf75ae71b49739272568b0bbd8742ce4fa63490b4cc3df285",
+  "metadata_file": "Esercizi/903805781/metadata.json"
+}

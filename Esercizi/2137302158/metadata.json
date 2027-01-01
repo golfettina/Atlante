@@ -1,0 +1,50 @@
+{
+  "id": 2137302158,
+  "slug": "allungamento-degli-adduttori-a-gambe-divaricate",
+  "name": "Adductor / Groin Stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2137302158.glb",
+    "bytes": 1393408,
+    "duration": 5.333,
+    "sha256": "db64c5214718ad7a9378478e2d2ca0b1b62e9291d3620b9070f7f9103da67af8"
+  },
+  "video": "Esercizi/2137302158/2137302158.mp4",
+  "thumbnail": "Esercizi/2137302158/2137302158.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.334,
+  "bytes": 750631,
+  "sha256": "040471fca8e6c7ad47966d02f026512e95dfaff594923284e4da5024822f70fa",
+  "metadata_file": "Esercizi/2137302158/metadata.json"
+}

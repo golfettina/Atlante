@@ -1,0 +1,52 @@
+{
+  "id": 860836836,
+  "slug": "flessioni-dei-polsi-con-elastico",
+  "name": "Band wrist curl",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/860836836.glb",
+    "bytes": 1373612,
+    "duration": 3.0,
+    "sha256": "f4cdd619812db29373fce5d8b908b14e80b2276c1af40bf530cc66acb3277e0e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Triceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/860836836/860836836.mp4",
+  "thumbnail": "Esercizi/860836836/860836836.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 177604,
+  "sha256": "bca5f6fe3eabaf96d11f7f3c8005625ed7f11e1f58deb2ee951437c86ec5c98b",
+  "metadata_file": "Esercizi/860836836/metadata.json"
+}

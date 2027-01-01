@@ -1,0 +1,54 @@
+{
+  "id": 308033994,
+  "slug": "croci-su-panca-piana-con-manubri",
+  "name": "Dumbbell Chest Fly",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/308033994.glb",
+    "bytes": 1380080,
+    "duration": 9.433,
+    "sha256": "f6bf6275a85b2f50a28df69c26011650f16288f5481c7f9660801ed985e03dde"
+  },
+  "video": "Esercizi/308033994/308033994.mp4",
+  "thumbnail": "Esercizi/308033994/308033994.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.434,
+  "bytes": 1229861,
+  "sha256": "0fdfa998fd2498bdeb60c082ea690a9b80393b4f516abd29b4b910a2ea95d996",
+  "metadata_file": "Esercizi/308033994/metadata.json"
+}

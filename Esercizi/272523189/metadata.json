@@ -1,0 +1,52 @@
+{
+  "id": 272523189,
+  "slug": "squat-con-slancio-diagonale-del-kettlebell",
+  "name": "Squat with diagonal single-arm kettlebell press",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/272523189.glb",
+    "bytes": 1362208,
+    "duration": 3.0,
+    "sha256": "147d365983822dddccc594790c8700411b88d121c5192718d94a99088cb0460a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/272523189/272523189.mp4",
+  "thumbnail": "Esercizi/272523189/272523189.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 277838,
+  "sha256": "56ddf102363e99eee5db82ef9c3078d14581aa968a299f0638f62234e0bdb76f",
+  "metadata_file": "Esercizi/272523189/metadata.json"
+}

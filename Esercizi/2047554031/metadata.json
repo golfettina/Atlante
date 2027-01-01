@@ -1,0 +1,50 @@
+{
+  "id": 2047554031,
+  "slug": "extrarotazione-delle-spalle-con-elastico",
+  "name": "Band External Rotation",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Back"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2047554031.glb",
+    "bytes": 1378052,
+    "duration": 2.733,
+    "sha256": "510279dd54e2dac465840215c18000fc8ad0b1b3d3906ec8dbdaf02deb333ff1"
+  },
+  "video": "Esercizi/2047554031/2047554031.mp4",
+  "thumbnail": "Esercizi/2047554031/2047554031.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.734,
+  "bytes": 182724,
+  "sha256": "e8176ee436a6d2cf5b5422affe1ab8d32fa619b72dc4de2559b68beeaf583cfe",
+  "metadata_file": "Esercizi/2047554031/metadata.json"
+}

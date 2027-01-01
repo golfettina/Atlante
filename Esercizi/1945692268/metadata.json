@@ -1,0 +1,50 @@
+{
+  "id": 1945692268,
+  "slug": "estensioni-dell-anca-all-indietro-alla-macchina",
+  "name": "Glute Kickback Machine",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1945692268.glb",
+    "bytes": 1419720,
+    "duration": 2.467,
+    "sha256": "a7feefb5e1559ccbac6bb45a083eecaf3b8e37b1e3af2808140910b41272078f"
+  },
+  "video": "Esercizi/1945692268/1945692268.mp4",
+  "thumbnail": "Esercizi/1945692268/1945692268.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.467,
+  "bytes": 339196,
+  "sha256": "874d34c1ee91c204e9ab637d7e2ff037f26272bbf26ddef2cc864e1e304b030f",
+  "metadata_file": "Esercizi/1945692268/metadata.json"
+}

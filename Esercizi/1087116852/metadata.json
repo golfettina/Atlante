@@ -1,0 +1,50 @@
+{
+  "id": 1087116852,
+  "slug": "avvolgimenti-con-rullo-per-avambracci",
+  "name": "Wrist Roller",
+  "equipment": [
+    "Wrist roller",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Wrist roller",
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Wrist roller",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Wrist and forearm",
+  "description": "An exercise focusing on wrist or forearm control, as indicated by the movement name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1087116852.glb",
+    "bytes": 1331620,
+    "duration": 4.667,
+    "sha256": "8b4879a1cfcdaaf5448ddd87bc1c47086a7aa9234d6af276baac12e2437d897a"
+  },
+  "video": "Esercizi/1087116852/1087116852.mp4",
+  "thumbnail": "Esercizi/1087116852/1087116852.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.667,
+  "bytes": 309077,
+  "sha256": "161b755416e47305e20f5e3d24bcacfffe4200c27e482b422abdb61fab37171b",
+  "metadata_file": "Esercizi/1087116852/metadata.json"
+}

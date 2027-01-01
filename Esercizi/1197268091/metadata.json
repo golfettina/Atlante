@@ -1,0 +1,52 @@
+{
+  "id": 1197268091,
+  "slug": "glute-ham-raise",
+  "name": "Glute-ham raise",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1197268091.glb",
+    "bytes": 1336296,
+    "duration": 3.0,
+    "sha256": "743b935b595f774430a54a4abdc7d1365637cfa13b110ed85cc39e2195800230"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1197268091/1197268091.mp4",
+  "thumbnail": "Esercizi/1197268091/1197268091.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 202117,
+  "sha256": "51cc67906e1a55a1bbdbf5bda716731c85c4e58024f3a17a8b79995a0c585a52",
+  "metadata_file": "Esercizi/1197268091/metadata.json"
+}

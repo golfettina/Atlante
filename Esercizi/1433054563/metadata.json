@@ -1,0 +1,55 @@
+{
+  "id": 1433054563,
+  "slug": "squat-bulgaro",
+  "name": "Bulgarian Split Squat",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1433054563.glb",
+    "bytes": 1338396,
+    "duration": 4.533,
+    "sha256": "dff4a02f465922a2633b529b1534ee220b43085745193e27125ff29e55a8b4c5"
+  },
+  "video": "Esercizi/1433054563/1433054563.mp4",
+  "thumbnail": "Esercizi/1433054563/1433054563.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.556,
+  "duration_seconds": 4.534,
+  "bytes": 542945,
+  "sha256": "1a6fc3005ee48054a316f798a001e5bf5a1c7c240c7829d2136f2a7f51a3f1c1",
+  "metadata_file": "Esercizi/1433054563/metadata.json"
+}

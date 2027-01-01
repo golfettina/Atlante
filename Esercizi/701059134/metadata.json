@@ -1,0 +1,54 @@
+{
+  "id": 701059134,
+  "slug": "salto-con-la-corda",
+  "name": "Jump Rope",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/701059134.glb",
+    "bytes": 1403172,
+    "duration": 1.967,
+    "sha256": "58623c745a7c452256ea582368cab01e5a7e1077b0cc25b63ef9ad71d67ae289"
+  },
+  "video": "Esercizi/701059134/701059134.mp4",
+  "thumbnail": "Esercizi/701059134/701059134.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.967,
+  "bytes": 333372,
+  "sha256": "d3f4fb9455a8691b22624c57c1016e7e84470af49f0663dd831088121a5dc732",
+  "metadata_file": "Esercizi/701059134/metadata.json"
+}

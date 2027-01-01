@@ -1,0 +1,50 @@
+{
+  "id": 1634278716,
+  "slug": "kickback-per-tricipiti-con-elastico-a-due-braccia",
+  "name": "Band Tricep Kickbacks",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1634278716.glb",
+    "bytes": 1408176,
+    "duration": 3.733,
+    "sha256": "e52bb69855564a4bc52937c71c0a58cc2a496f976e800d984228aae86de0236b"
+  },
+  "video": "Esercizi/1634278716/1634278716.mp4",
+  "thumbnail": "Esercizi/1634278716/1634278716.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.734,
+  "bytes": 663741,
+  "sha256": "ddae86fdc7028e79a48e9a51322f3d49848ad3448a2441c2e9faad4833607bd2",
+  "metadata_file": "Esercizi/1634278716/metadata.json"
+}

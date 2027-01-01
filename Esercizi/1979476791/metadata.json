@@ -1,0 +1,51 @@
+{
+  "id": 1979476791,
+  "slug": "tirate-al-mento-con-bilanciere",
+  "name": "Barbell Upright Row",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1979476791.glb",
+    "bytes": 1420516,
+    "duration": 3.3,
+    "sha256": "6d4bcfd35bb8f0c467481d6fe6da594639adff853aa36a914b00df926a24a2f5"
+  },
+  "video": "Esercizi/1979476791/1979476791.mp4",
+  "thumbnail": "Esercizi/1979476791/1979476791.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 483016,
+  "sha256": "ba50c0b2bdf221bad6bc9cd5fb272be2236087127f4cf528b8d0b9affacdd783",
+  "metadata_file": "Esercizi/1979476791/metadata.json"
+}

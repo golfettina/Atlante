@@ -1,0 +1,52 @@
+{
+  "id": 2100871186,
+  "slug": "slancio-a-un-braccio-con-kettlebell",
+  "name": "Kettlebell Single-Arm Jerk",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2100871186.glb",
+    "bytes": 1359072,
+    "duration": 3.0,
+    "sha256": "e3a9cac64fcef0bc98c7942e7fffc840978cacca8b853e6bb1931842a21f7ab4"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/2100871186/2100871186.mp4",
+  "thumbnail": "Esercizi/2100871186/2100871186.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 191870,
+  "sha256": "71da2decedcf265c8cbab487dfba3f26849e13c69161478863aca862288a3b34",
+  "metadata_file": "Esercizi/2100871186/metadata.json"
+}

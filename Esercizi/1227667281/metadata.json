@@ -1,0 +1,52 @@
+{
+  "id": 1227667281,
+  "slug": "distensioni-a-presa-stretta-con-manubri-variant-2",
+  "name": "Dumbbell close-grip press (variant 2)",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1227667281.glb",
+    "bytes": 1337220,
+    "duration": 3.0,
+    "sha256": "23e4eb752a6030f2cd88d4ed1a827ba7bddd4dac14b424d1468e85c15fdfb39c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1227667281/1227667281.mp4",
+  "thumbnail": "Esercizi/1227667281/1227667281.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 242231,
+  "sha256": "39c884122a37760935d3e0f4922b43eb7b4166fee00b6fdc820868fa4bd2bb67",
+  "metadata_file": "Esercizi/1227667281/metadata.json"
+}

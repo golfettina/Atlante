@@ -1,0 +1,55 @@
+{
+  "id": 499634382,
+  "slug": "distensioni-su-panca-declinata-al-multipower",
+  "name": "Smith Machine Decline Bench Press",
+  "equipment": [
+    "Machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/499634382.glb",
+    "bytes": 1354180,
+    "duration": 1.867,
+    "sha256": "99a97dae908f134f0615fc9dc4779f8811a6977490fc78ae3eff1191c98f6fbe"
+  },
+  "video": "Esercizi/499634382/499634382.mp4",
+  "thumbnail": "Esercizi/499634382/499634382.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 1.867,
+  "bytes": 460092,
+  "sha256": "608cf170c96ac7ec8cd54a2e77079f6e7aa437f10d75a4e319417458aa689ec3",
+  "metadata_file": "Esercizi/499634382/metadata.json"
+}

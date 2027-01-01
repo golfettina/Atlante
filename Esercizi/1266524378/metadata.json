@@ -1,0 +1,46 @@
+{
+  "id": 1266524378,
+  "slug": "tocchi-alternati-dei-talloni",
+  "name": "Alternate heel touchers",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1266524378.glb",
+    "bytes": 1374956,
+    "duration": 3.0,
+    "sha256": "e43a3f57a615449cb5322cc3a3c0016c6126d3bd25ea0c6e5fc3124939edf08a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1266524378/1266524378.mp4",
+  "thumbnail": "Esercizi/1266524378/1266524378.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 511126,
+  "sha256": "3c9590e3b6b86eb4dc01f1a8c0c0ba13556f690c5036f08e3c86a735cc5ba73a",
+  "metadata_file": "Esercizi/1266524378/metadata.json"
+}

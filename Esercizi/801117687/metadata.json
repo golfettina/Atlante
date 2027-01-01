@@ -1,0 +1,52 @@
+{
+  "id": 801117687,
+  "slug": "rotazioni-interne-dellanca-da-seduto-con-elastico",
+  "name": "Band seated hip internal rotation",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/801117687.glb",
+    "bytes": 1366000,
+    "duration": 3.0,
+    "sha256": "adf4a9ca04a5faa9cd0d144c2ac0b8bf4c386917ca7d2aa8789a81a95918a959"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/801117687/801117687.mp4",
+  "thumbnail": "Esercizi/801117687/801117687.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 177370,
+  "sha256": "66c915810962ddc36756e55589b121e2f6305077bd651ffc90c58a9b3b80a455",
+  "metadata_file": "Esercizi/801117687/metadata.json"
+}

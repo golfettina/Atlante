@@ -1,0 +1,51 @@
+{
+  "id": 693563090,
+  "slug": "curl-con-bilanciere-a-presa-larga",
+  "name": "Wide-Grip Barbell Curl",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/693563090.glb",
+    "bytes": 1433656,
+    "duration": 5.9,
+    "sha256": "8b9a31fb5056eb45ab6412ea3e2145de768ba3e9546512cf585eb9f2fbdd034e"
+  },
+  "video": "Esercizi/693563090/693563090.mp4",
+  "thumbnail": "Esercizi/693563090/693563090.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.9,
+  "bytes": 801466,
+  "sha256": "b9070e21bc7dcf34a8f1dcdfc4d7ee2b4e7dd89e27d749c762d4132f6fdceefb",
+  "metadata_file": "Esercizi/693563090/metadata.json"
+}

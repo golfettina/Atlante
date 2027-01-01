@@ -1,0 +1,53 @@
+{
+  "id": 1454453084,
+  "slug": "sit-up-parziale-su-panca-declinata",
+  "name": "Decline Sit-Up",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1454453084.glb",
+    "bytes": 1368644,
+    "duration": 3.133,
+    "sha256": "c008601d006b9d069897fad68d2c5b710b8d0398f911b8fb2b0cdb1d0e3b825c"
+  },
+  "video": "Esercizi/1454453084/1454453084.mp4",
+  "thumbnail": "Esercizi/1454453084/1454453084.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.134,
+  "bytes": 405038,
+  "sha256": "be42f95b3c361dbd99e3694ce8fe915a1a018be16706833947f02dccef48c01d",
+  "metadata_file": "Esercizi/1454453084/metadata.json"
+}

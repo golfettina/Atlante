@@ -1,0 +1,47 @@
+{
+  "id": 1037527182,
+  "slug": "calf-raise-in-piedi-con-kettlebell",
+  "name": "Kettlebell Calf Raise",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1037527182.glb",
+    "bytes": 1378224,
+    "duration": 4.533,
+    "sha256": "5af2345033db9788f7149d60397563740b3995146ffe6c82d5644d91d36b4a15"
+  },
+  "video": "Esercizi/1037527182/1037527182.mp4",
+  "thumbnail": "Esercizi/1037527182/1037527182.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.556,
+  "duration_seconds": 4.534,
+  "bytes": 606597,
+  "sha256": "3dec185427599fc35934fb56f056b7b060615880a6b3991b16b127d4315cf3e5",
+  "metadata_file": "Esercizi/1037527182/metadata.json"
+}

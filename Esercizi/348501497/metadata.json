@@ -1,0 +1,52 @@
+{
+  "id": 348501497,
+  "slug": "sit-up-con-spinta-sopra-la-testa-ed-elastico",
+  "name": "Band push sit-up",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/348501497.glb",
+    "bytes": 1387312,
+    "duration": 3.0,
+    "sha256": "4c2e74d6d18d120e230328ca799db8ea4f8b5696df4de00d4509966f2bd8b353"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/348501497/348501497.mp4",
+  "thumbnail": "Esercizi/348501497/348501497.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 503304,
+  "sha256": "73764e9d430c25cd765fcd8401ee3132f554566eccb395bb486f0da990807445",
+  "metadata_file": "Esercizi/348501497/metadata.json"
+}

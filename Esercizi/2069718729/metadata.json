@@ -1,0 +1,57 @@
+{
+  "id": 2069718729,
+  "slug": "rematore-a-busto-inclinato-con-due-manubri-verso-le-costole",
+  "name": "Two-dumbbell bent-over row toward the ribs",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2069718729.glb",
+    "bytes": 1423844,
+    "duration": 2.533,
+    "sha256": "46acdfdc150b0c97197b38da65f830cb857b5970967ef2bae7da6e13c38140f6"
+  },
+  "video": "Esercizi/2069718729/2069718729.mp4",
+  "thumbnail": "Esercizi/2069718729/2069718729.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.534,
+  "bytes": 352642,
+  "sha256": "2f8f906f56a2a73e662bdec5f9f2608101d0d6728113531b2730c16670585782",
+  "metadata_file": "Esercizi/2069718729/metadata.json"
+}

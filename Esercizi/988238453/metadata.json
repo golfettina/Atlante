@@ -1,0 +1,55 @@
+{
+  "id": 988238453,
+  "slug": "rematore-al-pulley-a-un-braccio",
+  "name": "Seated Single-Arm Cable Row",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/988238453.glb",
+    "bytes": 1386460,
+    "duration": 3.8,
+    "sha256": "9d2d0b77c6e311fa9dd96f106bd7b72dd6949f15cdf0ccd38872e669cebbd0ec"
+  },
+  "video": "Esercizi/988238453/988238453.mp4",
+  "thumbnail": "Esercizi/988238453/988238453.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.8,
+  "bytes": 521668,
+  "sha256": "85b6049153f980855cef2d287631b68cd21d693d1309baf58a3219fbdabeb467",
+  "metadata_file": "Esercizi/988238453/metadata.json"
+}

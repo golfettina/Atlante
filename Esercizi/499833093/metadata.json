@@ -1,0 +1,49 @@
+{
+  "id": 499833093,
+  "slug": "retrazione-cervicale-da-seduti",
+  "name": "Seated Chin Tuck / Neck Retraction",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Neck"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/499833093.glb",
+    "bytes": 1396936,
+    "duration": 6.133,
+    "sha256": "4d3c354032ca514d669bec2726b863e01b4659ab01357b60d0368019b6964cf1"
+  },
+  "video": "Esercizi/499833093/499833093.mp4",
+  "thumbnail": "Esercizi/499833093/499833093.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.672,
+  "duration_seconds": 6.134,
+  "bytes": 240239,
+  "sha256": "bb23f3c20e26935f2134db2826366935e346e10ccdf4c54b7d479c4f62ecc14e",
+  "metadata_file": "Esercizi/499833093/metadata.json"
+}

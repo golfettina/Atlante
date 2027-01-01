@@ -1,0 +1,53 @@
+{
+  "id": 1075972454,
+  "slug": "crunch-su-panca-declinata",
+  "name": "Decline Crunch",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1075972454.glb",
+    "bytes": 1370592,
+    "duration": 2.5,
+    "sha256": "b529de12fcb06c8a6f76cadefe21976d11f87285d56a8e613e9b4e5583683282"
+  },
+  "video": "Esercizi/1075972454/1075972454.mp4",
+  "thumbnail": "Esercizi/1075972454/1075972454.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.5,
+  "bytes": 563837,
+  "sha256": "4f8ff3834920c45535a8864d566a7513133613a16e484aa80358b7c1b130de42",
+  "metadata_file": "Esercizi/1075972454/metadata.json"
+}

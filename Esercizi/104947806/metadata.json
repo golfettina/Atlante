@@ -1,0 +1,52 @@
+{
+  "id": 104947806,
+  "slug": "curl-a-presa-prona-in-sospensione",
+  "name": "Suspension Reverse Biceps Curl",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/104947806.glb",
+    "bytes": 1546432,
+    "duration": 3.9,
+    "sha256": "378d7a524912a7880859c5009a0c7c7adaf354e7604b7cdb3ae220b870f77a0d"
+  },
+  "video": "Esercizi/104947806/104947806.mp4",
+  "thumbnail": "Esercizi/104947806/104947806.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.9,
+  "bytes": 386426,
+  "sha256": "fa736946caed77016e4825fe0f72c5f1cf55ce42b8a9f1c6bfc33e01269fd9d9",
+  "metadata_file": "Esercizi/104947806/metadata.json"
+}

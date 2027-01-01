@@ -1,0 +1,53 @@
+{
+  "id": 1715079395,
+  "slug": "distensioni-da-terra-con-due-kettlebell",
+  "name": "Double Kettlebell Floor Press",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1715079395.glb",
+    "bytes": 1367704,
+    "duration": 2.933,
+    "sha256": "f519c9e03a297e916cabc013ef9a73a9cb8a8e1c2115ceece315ae2d3de21d26"
+  },
+  "video": "Esercizi/1715079395/1715079395.mp4",
+  "thumbnail": "Esercizi/1715079395/1715079395.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 350220,
+  "sha256": "acc2407556de16e309aafc78743181783128f9a934d9647cc2001cda4bed914c",
+  "metadata_file": "Esercizi/1715079395/metadata.json"
+}

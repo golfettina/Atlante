@@ -1,0 +1,55 @@
+{
+  "id": 1013052760,
+  "slug": "panca-piana-con-manubri-a-presa-inversa",
+  "name": "Dumbbell reverse bench press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1013052760.glb",
+    "bytes": 1351336,
+    "duration": 3.0,
+    "sha256": "71b1450a1c2b0c7d1ba2ddced3ff2634015d8bce97184ec18540a3942b9b70c4"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1013052760/1013052760.mp4",
+  "thumbnail": "Esercizi/1013052760/1013052760.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 333506,
+  "sha256": "de84f2ed9fddb2a3a2f7e8d612c062c09cf57d909be503621c5cf0d9b180aa7c",
+  "metadata_file": "Esercizi/1013052760/metadata.json"
+}

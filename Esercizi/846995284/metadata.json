@@ -1,0 +1,46 @@
+{
+  "id": 846995284,
+  "slug": "sollevamenti-delle-punte-per-il-tibiale-anteriore-con-elastico-e-fase-eccentrica-lenta",
+  "name": "Banded Eccentric Tibialis Raise",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Tibialis Anterior"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Tibialis Anterior"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/846995284.glb",
+    "bytes": 1451896,
+    "duration": 5.0,
+    "sha256": "4f8c1fcb2bcded46ca16e79b3ac02a1016a3b4feb25dee4c0c2ebedabf490726"
+  },
+  "video": "Esercizi/846995284/846995284.mp4",
+  "thumbnail": "Esercizi/846995284/846995284.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 404023,
+  "sha256": "9b2de6ca5adace100223df5fd1d5062bb3983fb7a3e9f6b60594fc7818f55882",
+  "metadata_file": "Esercizi/846995284/metadata.json"
+}

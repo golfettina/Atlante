@@ -1,0 +1,56 @@
+{
+  "id": 1011517813,
+  "slug": "corsa-lunga-su-tapis-roulant",
+  "name": "Long Run",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1011517813.glb",
+    "bytes": 1324480,
+    "duration": 1.4,
+    "sha256": "913bd89bffbda8900a9b070c711892a62cf6a2e238678229aeb27b8976f0fa0f"
+  },
+  "video": "Esercizi/1011517813/1011517813.mp4",
+  "thumbnail": "Esercizi/1011517813/1011517813.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.4,
+  "bytes": 389743,
+  "sha256": "7c15b126916703a3fbb50008df3f172a66afd82618817b6a95d87fd8a358275f",
+  "metadata_file": "Esercizi/1011517813/metadata.json"
+}

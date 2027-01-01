@@ -1,0 +1,59 @@
+{
+  "id": 2076357906,
+  "slug": "rematore-pendlay",
+  "name": "Pendlay Row",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Core",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Core",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2076357906.glb",
+    "bytes": 1478840,
+    "duration": 9.867,
+    "sha256": "c5f13f30e6e7a65bd75c9b5cf61bf7533de5bc0c0334654e2e3834617c79a45f"
+  },
+  "video": "Esercizi/2076357906/2076357906.mp4",
+  "thumbnail": "Esercizi/2076357906/2076357906.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "bytes": 2212503,
+  "sha256": "a98e4095fc54faff835bf18860e4006117648a1c9e8fcbc3bf332a23f3187009",
+  "metadata_file": "Esercizi/2076357906/metadata.json"
+}

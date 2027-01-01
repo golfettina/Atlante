@@ -1,0 +1,51 @@
+{
+  "id": 1439488109,
+  "slug": "crunch-inverso-raccolto-al-cavo",
+  "name": "Cable tuck reverse crunch",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1439488109.glb",
+    "bytes": 1398520,
+    "duration": 3.0,
+    "sha256": "c8619e368617f7faca989004f5c15775cb4bda542f69b1529d897312fb0802ac"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1439488109/1439488109.mp4",
+  "thumbnail": "Esercizi/1439488109/1439488109.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 246082,
+  "sha256": "9427681f87476f6d5b107733f7795653a9d940ac0317611212d4d3b7c83541d8",
+  "metadata_file": "Esercizi/1439488109/metadata.json"
+}

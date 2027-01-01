@@ -1,0 +1,46 @@
+{
+  "id": 196302229,
+  "slug": "adduzione-dell-anca-alla-macchina",
+  "name": "Machine Hip Adduction",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/196302229.glb",
+    "bytes": 1393448,
+    "duration": 2.5,
+    "sha256": "c4d71b381bab1eff62c84fdc3033475b03b4a26dddd7c96f60a8fe70dd986e63"
+  },
+  "video": "Esercizi/196302229/196302229.mp4",
+  "thumbnail": "Esercizi/196302229/196302229.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.5,
+  "bytes": 356819,
+  "sha256": "6e84310ce04192502a2c6dfb985400ccaab21f7b0a85f188636ae8538a57e68d",
+  "metadata_file": "Esercizi/196302229/metadata.json"
+}

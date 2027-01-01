@@ -1,0 +1,52 @@
+{
+  "id": 1431372822,
+  "slug": "reverse-dip-a-terra",
+  "name": "Reverse dip",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1431372822.glb",
+    "bytes": 1367364,
+    "duration": 3.0,
+    "sha256": "42333b7d04cf16ba68a5e633103a8c589c3c9f35ecead7111e483d81572cb74e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1431372822/1431372822.mp4",
+  "thumbnail": "Esercizi/1431372822/1431372822.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 433489,
+  "sha256": "910cea8f76f35bba90e20f0a7a069d464def51d287fb4a8d30576e7ff346fa8c",
+  "metadata_file": "Esercizi/1431372822/metadata.json"
+}

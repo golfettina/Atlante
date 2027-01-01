@@ -1,0 +1,55 @@
+{
+  "id": 1762940115,
+  "slug": "distensioni-sopra-la-testa-a-un-braccio-con-manubrio",
+  "name": "Single-Arm Dumbbell Overhead Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1762940115.glb",
+    "bytes": 1429672,
+    "duration": 7.467,
+    "sha256": "8b62a0e8f2b0f492c3bb437cf6d6143eccafc6925b68f353ba7ebf57caf407fb"
+  },
+  "video": "Esercizi/1762940115/1762940115.mp4",
+  "thumbnail": "Esercizi/1762940115/1762940115.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "bytes": 452174,
+  "sha256": "1583e6b7218bffb3dffae9b2af3cdd6788ec524289dae49072dadc6585ea673a",
+  "metadata_file": "Esercizi/1762940115/metadata.json"
+}

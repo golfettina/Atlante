@@ -1,0 +1,51 @@
+{
+  "id": 803601090,
+  "slug": "alzate-frontali-con-disco",
+  "name": "Plate Front Raise",
+  "equipment": [
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/803601090.glb",
+    "bytes": 1405756,
+    "duration": 3.3,
+    "sha256": "1f674274e855880908db8c2be906245fd69f2a27a3269cd24ece8f14d5300bc4"
+  },
+  "video": "Esercizi/803601090/803601090.mp4",
+  "thumbnail": "Esercizi/803601090/803601090.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.3,
+  "bytes": 396590,
+  "sha256": "d24b498550ff2542b3df598a41026d06336cac285b8bf5d6c0f8f442d4c1ca99",
+  "metadata_file": "Esercizi/803601090/metadata.json"
+}

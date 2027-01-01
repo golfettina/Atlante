@@ -1,0 +1,58 @@
+{
+  "id": 1929580128,
+  "slug": "distensioni-alla-landmine-a-due-mani",
+  "name": "Landmine Press",
+  "equipment": [
+    "Barbell",
+    "Landmine"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Landmine",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell",
+      "Landmine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1929580128.glb",
+    "bytes": 1315636,
+    "duration": 2.233,
+    "sha256": "b6ac4d4e4ffd9b821a80a94494c3472c3e8282089520460cd2a0c99463eea554"
+  },
+  "video": "Esercizi/1929580128/1929580128.mp4",
+  "thumbnail": "Esercizi/1929580128/1929580128.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.234,
+  "bytes": 212917,
+  "sha256": "dbb704d629613c52c6fdcd42956bc18e58d7d49bc33b11a11a2bfb1941174251",
+  "metadata_file": "Esercizi/1929580128/metadata.json"
+}

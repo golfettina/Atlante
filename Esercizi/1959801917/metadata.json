@@ -1,0 +1,58 @@
+{
+  "id": 1959801917,
+  "slug": "rematore-in-sospensione-a-un-braccio",
+  "name": "Suspension Single-Arm Row",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Trapezius",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Trapezius",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1959801917.glb",
+    "bytes": 1431532,
+    "duration": 4.267,
+    "sha256": "21e043fda96845e610c03456c4aa66864cdf86a4db403a7aeda6b2b409cc153e"
+  },
+  "video": "Esercizi/1959801917/1959801917.mp4",
+  "thumbnail": "Esercizi/1959801917/1959801917.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.267,
+  "bytes": 362165,
+  "sha256": "1bb0534fce23bba770e830b3a896b059f7ebf85446230a8cc09416e30c1adbbc",
+  "metadata_file": "Esercizi/1959801917/metadata.json"
+}

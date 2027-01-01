@@ -1,0 +1,50 @@
+{
+  "id": 114031829,
+  "slug": "sollevamenti-delle-punte-per-il-tibiale-anteriore-con-manubrio",
+  "name": "Dumbbell Tibialis Raise",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Tibialis Anterior"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Tibialis Anterior"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/114031829.glb",
+    "bytes": 1347620,
+    "duration": 2.9,
+    "sha256": "6bf02841fe70267cdec5aff5e141379a19f90efe8cebe2d132de4e4b4533d982"
+  },
+  "video": "Esercizi/114031829/114031829.mp4",
+  "thumbnail": "Esercizi/114031829/114031829.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.9,
+  "bytes": 265337,
+  "sha256": "7bce41e07a86949123798ecd09674ad0b61e0e790ffaa360e7ea980f8af92436",
+  "metadata_file": "Esercizi/114031829/metadata.json"
+}

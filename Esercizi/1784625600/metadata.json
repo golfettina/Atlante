@@ -1,0 +1,55 @@
+{
+  "id": 1784625600,
+  "slug": "piegamenti-pliometrici-con-piedi-rialzati-e-caduta",
+  "name": "Decline Push-Up Depth Jump",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1784625600.glb",
+    "bytes": 1386320,
+    "duration": 2.767,
+    "sha256": "b56bcc33674824802a5088e552cb839f8243ca39a73ca2a605587fe3d95bb6ae"
+  },
+  "video": "Esercizi/1784625600/1784625600.mp4",
+  "thumbnail": "Esercizi/1784625600/1784625600.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.767,
+  "bytes": 734521,
+  "sha256": "8ce947be89561d7ae6f9632269a607a45b998743e1400a5dc1992f695b8ca258",
+  "metadata_file": "Esercizi/1784625600/metadata.json"
+}

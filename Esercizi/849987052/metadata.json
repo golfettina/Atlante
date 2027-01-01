@@ -1,0 +1,52 @@
+{
+  "id": 849987052,
+  "slug": "ponte-per-i-glutei",
+  "name": "Glute Bridge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/849987052.glb",
+    "bytes": 1385036,
+    "duration": 5.033,
+    "sha256": "78f2ead87fbb28e372ff40ae66fcff51104dac42676b937561fdebcf44677fe0"
+  },
+  "video": "Esercizi/849987052/849987052.mp4",
+  "thumbnail": "Esercizi/849987052/849987052.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 584292,
+  "sha256": "dfe634316ac6f0641d73c9387b5b4899088f741a720cfa3c40412439fca9a177",
+  "metadata_file": "Esercizi/849987052/metadata.json"
+}

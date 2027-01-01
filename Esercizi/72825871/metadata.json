@@ -1,0 +1,54 @@
+{
+  "id": 72825871,
+  "slug": "alzate-posteriori-con-manubri-da-seduti",
+  "name": "Dumbbell Seated Rear Delt Fly",
+  "equipment": [
+    "Dumbbells",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/72825871.glb",
+    "bytes": 1399532,
+    "duration": 1.633,
+    "sha256": "2b696a5272b1123579fa87c5e8908f6d4b493ff548d01590333cfbd37cab996d"
+  },
+  "video": "Esercizi/72825871/72825871.mp4",
+  "thumbnail": "Esercizi/72825871/72825871.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 1.634,
+  "bytes": 484218,
+  "sha256": "36c0262fb0de1d930eda218125783e38246acc3c0fe6e5aad19fd3ee8ab6178a",
+  "metadata_file": "Esercizi/72825871/metadata.json"
+}

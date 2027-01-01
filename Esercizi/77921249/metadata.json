@@ -1,0 +1,56 @@
+{
+  "id": 77921249,
+  "slug": "salto-verticale",
+  "name": "Vertical Jump",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/77921249.glb",
+    "bytes": 1395384,
+    "duration": 1.333,
+    "sha256": "404706d2a7162e049b8ba965c5abf34e4f82f79104e72c8872f55e9c1c4372ea"
+  },
+  "video": "Esercizi/77921249/77921249.mp4",
+  "thumbnail": "Esercizi/77921249/77921249.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.334,
+  "bytes": 157524,
+  "sha256": "394cf3793cfa69a63cc449992d8fc793ece2175b71b1c5bb5c782ada800e0273",
+  "metadata_file": "Esercizi/77921249/metadata.json"
+}

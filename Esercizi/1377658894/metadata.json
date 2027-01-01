@@ -1,0 +1,58 @@
+{
+  "id": 1377658894,
+  "slug": "rematore-da-proni-su-panca-con-bilanciere-curvo",
+  "name": "Lying Cambered Barbell Row",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Trapezius",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Trapezius",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1377658894.glb",
+    "bytes": 1369624,
+    "duration": 4.433,
+    "sha256": "3b5fb0618bedc17f1c0f6d3c95fe29c73f7e64a36dcfa8010250b9fbe43f2f13"
+  },
+  "video": "Esercizi/1377658894/1377658894.mp4",
+  "thumbnail": "Esercizi/1377658894/1377658894.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.434,
+  "bytes": 770178,
+  "sha256": "95ff4a6336206e4da41d41ef6a95becaeb846dc68c8166219e01178297005fa2",
+  "metadata_file": "Esercizi/1377658894/metadata.json"
+}

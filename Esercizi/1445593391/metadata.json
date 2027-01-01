@@ -1,0 +1,47 @@
+{
+  "id": 1445593391,
+  "slug": "jefferson-curl-con-manubri",
+  "name": "Dumbbell Spinal Jefferson Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1445593391.glb",
+    "bytes": 1423592,
+    "duration": 6.133,
+    "sha256": "5e68f9c4923042702cdbfb489a3aed1de15eb61a400892285df345199a283b84"
+  },
+  "video": "Esercizi/1445593391/1445593391.mp4",
+  "thumbnail": "Esercizi/1445593391/1445593391.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.134,
+  "bytes": 519511,
+  "sha256": "6fb211fed393ef204d7ac322e163917cc6b0eb490fa50936f806321e92e07539",
+  "metadata_file": "Esercizi/1445593391/metadata.json"
+}

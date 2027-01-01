@@ -1,0 +1,51 @@
+{
+  "id": 1356524223,
+  "slug": "alzate-posteriori-con-manubri-a-busto-inclinato",
+  "name": "Dumbbell Rear Delt Fly",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1356524223.glb",
+    "bytes": 1412144,
+    "duration": 2.567,
+    "sha256": "98841ec0c4cf3c4e98961de7c539fb9bdad8990aa0b8eee0d5a1167e77a2d85b"
+  },
+  "video": "Esercizi/1356524223/1356524223.mp4",
+  "thumbnail": "Esercizi/1356524223/1356524223.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.567,
+  "bytes": 509825,
+  "sha256": "6f9a1819c77e69f8a2ab02b1f13a9525ff27e921c56e443b24073424f9b822f1",
+  "metadata_file": "Esercizi/1356524223/metadata.json"
+}

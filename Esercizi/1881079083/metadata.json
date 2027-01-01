@@ -1,0 +1,55 @@
+{
+  "id": 1881079083,
+  "slug": "tenuta-sopra-la-testa-con-manubri",
+  "name": "Overhead Hold with Load",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1881079083.glb",
+    "bytes": 1432096,
+    "duration": 7.733,
+    "sha256": "b16d38fc92244c844325e8077a4ead1aa9a46faa7dec3c334bebdc5e07a9529b"
+  },
+  "video": "Esercizi/1881079083/1881079083.mp4",
+  "thumbnail": "Esercizi/1881079083/1881079083.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.74,
+  "duration_seconds": 7.734,
+  "bytes": 410567,
+  "sha256": "330df38208ef4db720c35aefa5751a68b876f7c9277251956d454080c75a1fb3",
+  "metadata_file": "Esercizi/1881079083/metadata.json"
+}

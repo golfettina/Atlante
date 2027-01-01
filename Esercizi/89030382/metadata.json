@@ -1,0 +1,56 @@
+{
+  "id": 89030382,
+  "slug": "croci-su-panca-inclinata-con-manubri-e-rotazione",
+  "name": "Incline Dumbbell Flyes With A Twist",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/89030382.glb",
+    "bytes": 1406188,
+    "duration": 6.4,
+    "sha256": "0a01e1d619ebcfd4d9e876af992b742c7b5ee03c67565be21d3903eecc7cd9d6"
+  },
+  "video": "Esercizi/89030382/89030382.mp4",
+  "thumbnail": "Esercizi/89030382/89030382.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.4,
+  "bytes": 640958,
+  "sha256": "1ab114508ecf44c711e7916b8b9c8eb7a1cf3e6e4cbf71e0b9e2bbb563115b5c",
+  "metadata_file": "Esercizi/89030382/metadata.json"
+}

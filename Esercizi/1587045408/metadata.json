@@ -1,0 +1,54 @@
+{
+  "id": 1587045408,
+  "slug": "salto-dalle-ginocchia-in-squat-con-bilanciere",
+  "name": "Kneeling jump squat",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1587045408.glb",
+    "bytes": 1403896,
+    "duration": 3.0,
+    "sha256": "13d6ef20d177eb7760c4768feeb4de76e4c17efd1e3980b659bfee536a99dd3b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/1587045408/1587045408.mp4",
+  "thumbnail": "Esercizi/1587045408/1587045408.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 687701,
+  "sha256": "ab163822aee3818898c216543b85035f8b20dced4257c0e2653e21977e6c9b55",
+  "metadata_file": "Esercizi/1587045408/metadata.json"
+}

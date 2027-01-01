@@ -1,0 +1,59 @@
+{
+  "id": 1829327531,
+  "slug": "turkish-get-up-con-kettlebell-a-braccio-sempre-teso",
+  "name": "Turkish Get-Up",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core",
+    "Shoulders",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core",
+      "Shoulders",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Back"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1829327531.glb",
+    "bytes": 1430324,
+    "duration": 9.867,
+    "sha256": "902091cf294d97d981fcd145e53fd0a9fd6e39a31565dd53e4e6157b657ec74a"
+  },
+  "video": "Esercizi/1829327531/1829327531.mp4",
+  "thumbnail": "Esercizi/1829327531/1829327531.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.867,
+  "bytes": 1020880,
+  "sha256": "5d5f2430035b945b3e79c789c58945bf3ca4297995e138710e2c36c86ab582bd",
+  "metadata_file": "Esercizi/1829327531/metadata.json"
+}

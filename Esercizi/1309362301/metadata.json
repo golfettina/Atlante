@@ -1,0 +1,54 @@
+{
+  "id": 1309362301,
+  "slug": "teaser-di-pilates",
+  "name": "Teaser",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Adductors",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Adductors",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1309362301.glb",
+    "bytes": 1397204,
+    "duration": 5.867,
+    "sha256": "3d0af5b91ce97dee00cf27b0bbe2e565b9a214e933c517593787e7f99d0d66de"
+  },
+  "video": "Esercizi/1309362301/1309362301.mp4",
+  "thumbnail": "Esercizi/1309362301/1309362301.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.867,
+  "bytes": 878230,
+  "sha256": "4edd68c1061727b59ae1b5af8eb4c18b535b62bbee5b0f9f1da9f838d9dafcac",
+  "metadata_file": "Esercizi/1309362301/metadata.json"
+}

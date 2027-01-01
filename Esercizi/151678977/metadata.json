@@ -1,0 +1,57 @@
+{
+  "id": 151678977,
+  "slug": "hack-squat-con-bilanciere",
+  "name": "Barbell Hack Squat",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/151678977.glb",
+    "bytes": 1448948,
+    "duration": 5.967,
+    "sha256": "b03b0ca7df09c7e2be7a83a25923894dfa5bf5b6618647912c0aae5c4b583537"
+  },
+  "video": "Esercizi/151678977/151678977.mp4",
+  "thumbnail": "Esercizi/151678977/151678977.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.967,
+  "bytes": 1431563,
+  "sha256": "4697474cd9d9d5074346ce55662c812f1d0370800a360b7a563d57699f2911ca",
+  "metadata_file": "Esercizi/151678977/metadata.json"
+}

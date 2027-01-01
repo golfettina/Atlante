@@ -1,0 +1,58 @@
+{
+  "id": 1905417976,
+  "slug": "rematore-a-busto-inclinato-al-multipower",
+  "name": "Smith Machine Bent-Over Row",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1905417976.glb",
+    "bytes": 1322812,
+    "duration": 2.367,
+    "sha256": "ae364d1247b124826cf0de0351ff979d84e80670c2bef7d0ea6be300601d31ef"
+  },
+  "video": "Esercizi/1905417976/1905417976.mp4",
+  "thumbnail": "Esercizi/1905417976/1905417976.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.367,
+  "bytes": 413679,
+  "sha256": "6b1deededc7c13577154869c26881b8b2c7fd843412a4aa30602d69354e57e83",
+  "metadata_file": "Esercizi/1905417976/metadata.json"
+}

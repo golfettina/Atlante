@@ -1,0 +1,55 @@
+{
+  "id": 1847228001,
+  "slug": "distensioni-sopra-la-testa-al-multipower-da-seduti-senza-schienale",
+  "name": "Smith Machine Seated Overhead Press",
+  "equipment": [
+    "Machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1847228001.glb",
+    "bytes": 1335268,
+    "duration": 3.0,
+    "sha256": "88ddf2b1fee3c1f969a11efa30b018023ee3c0cdd8eb6aaec8e8fc683adb4143"
+  },
+  "video": "Esercizi/1847228001/1847228001.mp4",
+  "thumbnail": "Esercizi/1847228001/1847228001.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 872064,
+  "sha256": "532520599ed837a91c329da87123b3ea48b1d758884f80a831d2e7dccb0f6a61",
+  "metadata_file": "Esercizi/1847228001/metadata.json"
+}

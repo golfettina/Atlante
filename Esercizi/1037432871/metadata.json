@@ -1,0 +1,50 @@
+{
+  "id": 1037432871,
+  "slug": "leg-curl-in-piedi-a-corpo-libero",
+  "name": "Standing single leg curl",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1037432871.glb",
+    "bytes": 1371692,
+    "duration": 3.0,
+    "sha256": "c954b58385f08c500659b03aba05f7f88790444277cf70c32a64bfc56bb5e302"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1037432871/1037432871.mp4",
+  "thumbnail": "Esercizi/1037432871/1037432871.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 92412,
+  "sha256": "7f7867c45001be3c9397aa6fecb56ec886a70bea34a179fb351850e0590127f1",
+  "metadata_file": "Esercizi/1037432871/metadata.json"
+}

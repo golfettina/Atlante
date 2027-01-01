@@ -1,0 +1,52 @@
+{
+  "id": 2082925790,
+  "slug": "trazioni-dall-alto-con-elastico-da-seduti",
+  "name": "Band Seated Pulldown",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2082925790.glb",
+    "bytes": 1314088,
+    "duration": 2.067,
+    "sha256": "2dad6388223c92df999aa493654aca1b1622e5fa770104526dec917a5d01e9b8"
+  },
+  "video": "Esercizi/2082925790/2082925790.mp4",
+  "thumbnail": "Esercizi/2082925790/2082925790.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.067,
+  "bytes": 339766,
+  "sha256": "83cbdafd0a5d917a12c673d41f0f7d4ac067014e1c8dfe5482a91ec141c62a44",
+  "metadata_file": "Esercizi/2082925790/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 562895951,
+  "slug": "curl-scott-a-un-braccio-con-manubrio-su-panca-inclinata",
+  "name": "Single-Arm Dumbbell Preacher Curl on an Incline Bench Backrest",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/562895951.glb",
+    "bytes": 1399148,
+    "duration": 3.467,
+    "sha256": "86dd714aa7ca6636c68e8b9ffef0d29b8ce92daf1d015c924ab0258129c049a0"
+  },
+  "video": "Esercizi/562895951/562895951.mp4",
+  "thumbnail": "Esercizi/562895951/562895951.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.467,
+  "bytes": 290022,
+  "sha256": "ea669d79cf2b5daa0b84c9bd67fca72a74f6504b175d3a8ea621012f6ab7a851",
+  "metadata_file": "Esercizi/562895951/metadata.json"
+}

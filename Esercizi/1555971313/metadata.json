@@ -1,0 +1,58 @@
+{
+  "id": 1555971313,
+  "slug": "vogatore-a-ritmo-costante",
+  "name": "Steady-State Rowing Machine",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Biceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Biceps",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1555971313.glb",
+    "bytes": 1411212,
+    "duration": 5.033,
+    "sha256": "2278cd8113b576fd762e9cf80eaecbc65b844b736a7520b4f7f708aa9e754226"
+  },
+  "video": "Esercizi/1555971313/1555971313.mp4",
+  "thumbnail": "Esercizi/1555971313/1555971313.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.034,
+  "bytes": 841556,
+  "sha256": "cba862bdb16ad90141328bd67637731a4f297e9f6df9d3b2af11a200ddba8b8e",
+  "metadata_file": "Esercizi/1555971313/metadata.json"
+}

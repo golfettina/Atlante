@@ -1,0 +1,53 @@
+{
+  "id": 2086327190,
+  "slug": "chest-press-ai-cavi-in-piedi",
+  "name": "Cable Chest Press",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2086327190.glb",
+    "bytes": 1405248,
+    "duration": 2.5,
+    "sha256": "9764f4fb34652d049582ab225068c4f83368643b70a1190f9b3b3d5af3f737d5"
+  },
+  "video": "Esercizi/2086327190/2086327190.mp4",
+  "thumbnail": "Esercizi/2086327190/2086327190.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.5,
+  "bytes": 450029,
+  "sha256": "b1081d59fdc3d47cce48f98b9a880cf5b52c738cc2c43405cf663165daff1c62",
+  "metadata_file": "Esercizi/2086327190/metadata.json"
+}

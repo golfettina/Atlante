@@ -1,0 +1,54 @@
+{
+  "id": 2071535293,
+  "slug": "planche-completa",
+  "name": "Full planche",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2071535293.glb",
+    "bytes": 1367800,
+    "duration": 2.1,
+    "sha256": "5d53a76fd98e4971fe124b4b3b5e517af5d160daddb8e3fbfa15494bcab76739"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/2071535293/2071535293.mp4",
+  "thumbnail": "Esercizi/2071535293/2071535293.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 168595,
+  "sha256": "8915de7c205073bc6062ca1115ab40f8c2b52f56caff55e428282bd70eb5acb8",
+  "metadata_file": "Esercizi/2071535293/metadata.json"
+}

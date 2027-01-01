@@ -1,0 +1,51 @@
+{
+  "id": 1818534839,
+  "slug": "circonduzioni-della-caviglia-da-seduti",
+  "name": "Seated Ankle Circles",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Calves",
+    "Tibialis Anterior"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves",
+      "Tibialis Anterior"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1818534839.glb",
+    "bytes": 1386092,
+    "duration": 6.633,
+    "sha256": "e61a3f1fcbb8a4334283d814923fd5dc910af156ae737aadaa7b5ca07af96bcf"
+  },
+  "video": "Esercizi/1818534839/1818534839.mp4",
+  "thumbnail": "Esercizi/1818534839/1818534839.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.242,
+  "duration_seconds": 6.634,
+  "bytes": 318088,
+  "sha256": "3c18e2273a184ec06b1087e8aa3ae565d797b4f0b7f0492a7b20422945221c5b",
+  "metadata_file": "Esercizi/1818534839/metadata.json"
+}

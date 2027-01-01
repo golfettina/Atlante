@@ -1,0 +1,54 @@
+{
+  "id": 1284793551,
+  "slug": "squat-pliometrico-con-manubri",
+  "name": "Dumbbell plyo squat",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1284793551.glb",
+    "bytes": 1405232,
+    "duration": 3.0,
+    "sha256": "1dd8818e441d1d177634844f77516ab984fc1aa518c18bcaf9d918984db2958d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1284793551/1284793551.mp4",
+  "thumbnail": "Esercizi/1284793551/1284793551.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 330764,
+  "sha256": "a265228162191d85ca137e54c42dac71e0c923a30958d5dc6461f91395182775",
+  "metadata_file": "Esercizi/1284793551/metadata.json"
+}

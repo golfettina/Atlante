@@ -1,0 +1,50 @@
+{
+  "id": 2142415477,
+  "slug": "flessioni-laterali-del-busto-con-bilanciere",
+  "name": "Barbell side bent",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2142415477.glb",
+    "bytes": 1385212,
+    "duration": 3.0,
+    "sha256": "40aad9bd4a0239e6af7efe5c4f693fb9b36289ade1053362fa1b5941f0ebe11d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/2142415477/2142415477.mp4",
+  "thumbnail": "Esercizi/2142415477/2142415477.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 203567,
+  "sha256": "c13a45049863b207c7870e1571336ff2c025f4a2e19dd6ec9eaa0ab63b5534f1",
+  "metadata_file": "Esercizi/2142415477/metadata.json"
+}

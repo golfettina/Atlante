@@ -1,0 +1,55 @@
+{
+  "id": 792728521,
+  "slug": "piegamenti-sulle-braccia-con-mani-rialzate",
+  "name": "Incline Push Up",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/792728521.glb",
+    "bytes": 1388352,
+    "duration": 3.8,
+    "sha256": "ecec1093e9169efca2bd1ea481653e81bb5303ca9c4a71e4aa1ba53e71659191"
+  },
+  "video": "Esercizi/792728521/792728521.mp4",
+  "thumbnail": "Esercizi/792728521/792728521.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.8,
+  "bytes": 498365,
+  "sha256": "cbadb096701a6d7d5441d3d0a440822b57f60a3f6f75718bcd29bffc25c74396",
+  "metadata_file": "Esercizi/792728521/metadata.json"
+}

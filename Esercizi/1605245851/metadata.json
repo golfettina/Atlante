@@ -1,0 +1,50 @@
+{
+  "id": 1605245851,
+  "slug": "estensioni-del-busto-alla-macchina-da-seduti",
+  "name": "Machine Back Extension",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1605245851.glb",
+    "bytes": 1393076,
+    "duration": 6.033,
+    "sha256": "d19b247c167556db2da94457d702eab5528ef9e9872b59ffd25ffdca50fb1636"
+  },
+  "video": "Esercizi/1605245851/1605245851.mp4",
+  "thumbnail": "Esercizi/1605245851/1605245851.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.034,
+  "bytes": 414496,
+  "sha256": "dfaae6e7dc581a555e403b076104c826061dbe0172acb6ddd9cdd272120277c5",
+  "metadata_file": "Esercizi/1605245851/metadata.json"
+}

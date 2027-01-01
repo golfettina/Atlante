@@ -1,0 +1,57 @@
+{
+  "id": 2045654881,
+  "slug": "mobilizzazione-in-dorsiflessione-della-caviglia-con-elastico",
+  "name": "Banded Ankle Dorsiflexion Mobilization",
+  "equipment": [
+    "Resistance band",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Shoulders",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Resistance band",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2045654881.glb",
+    "bytes": 1401352,
+    "duration": 3.367,
+    "sha256": "6d03e2d74d87af11791aa3f72072c374ece887920c4f50ad3ea1058e3d214092"
+  },
+  "video": "Esercizi/2045654881/2045654881.mp4",
+  "thumbnail": "Esercizi/2045654881/2045654881.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.367,
+  "bytes": 251802,
+  "sha256": "ec413a53f1d73a70aa500c213dd8528476ef9c4be1a3bcbb904e8550d68d55c2",
+  "metadata_file": "Esercizi/2045654881/metadata.json"
+}

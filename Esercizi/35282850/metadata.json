@@ -1,0 +1,55 @@
+{
+  "id": 35282850,
+  "slug": "suitcase-carry-con-manubrio",
+  "name": "Dumbbell Suitcase Carry",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Trapezius",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Trapezius",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Loaded or locomotor movement",
+  "description": "A locomotor or load-moving exercise. The named variant specifies the support or equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/35282850.glb",
+    "bytes": 1417532,
+    "duration": 4.267,
+    "sha256": "6653eb10fae8d792e454be3145dfcebe4cbf0d0f200315ba39f56ff7131c35ba"
+  },
+  "video": "Esercizi/35282850/35282850.mp4",
+  "thumbnail": "Esercizi/35282850/35282850.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.267,
+  "bytes": 542226,
+  "sha256": "e12d4a6f57616abb7c39af165d4c342fd1544c5a1ef9d3371cb722fd7d98cbef",
+  "metadata_file": "Esercizi/35282850/metadata.json"
+}

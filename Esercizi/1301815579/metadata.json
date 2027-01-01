@@ -1,0 +1,52 @@
+{
+  "id": 1301815579,
+  "slug": "test-di-resistenza-della-cuffia-dei-rotatori-con-elastico-in-intrarotazione",
+  "name": "Rotator Cuff Endurance Test (internal rotation, resistance band)",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Back"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1301815579.glb",
+    "bytes": 1319296,
+    "duration": 1.833,
+    "sha256": "e0a6185627747fe37ade023979daa0c3acc975f172913dc8c75a326cc401fc3b"
+  },
+  "video": "Esercizi/1301815579/1301815579.mp4",
+  "thumbnail": "Esercizi/1301815579/1301815579.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.834,
+  "bytes": 116837,
+  "sha256": "579820b7c093f01aed4df14bb4355fb5257cdaf51f297797d12a1ccd59faac84",
+  "metadata_file": "Esercizi/1301815579/metadata.json"
+}

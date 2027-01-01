@@ -1,0 +1,56 @@
+{
+  "id": 1779975264,
+  "slug": "corsa-sul-posto-a-ginocchia-alte",
+  "name": "High-Knees Running",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1779975264.glb",
+    "bytes": 1386484,
+    "duration": 1.667,
+    "sha256": "36453b239afaa9f72fe810a15c10fbb6a3686d9335c1804eeb4ac73bd8e45f82"
+  },
+  "video": "Esercizi/1779975264/1779975264.mp4",
+  "thumbnail": "Esercizi/1779975264/1779975264.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 1.667,
+  "bytes": 268517,
+  "sha256": "a7b6ce195fab5077d2a703e6bc55c1652592408684d0ce6244f59f3a501c2d63",
+  "metadata_file": "Esercizi/1779975264/metadata.json"
+}

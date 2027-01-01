@@ -1,0 +1,54 @@
+{
+  "id": 1599198209,
+  "slug": "affondi-con-il-piede-posteriore-in-sospensione",
+  "name": "Suspension Lunge",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1599198209.glb",
+    "bytes": 1439628,
+    "duration": 4.8,
+    "sha256": "8ad926c885fd2af5a873ea2ed2e5f51a310dfcdada1099bbb762820d9fb7fa97"
+  },
+  "video": "Esercizi/1599198209/1599198209.mp4",
+  "thumbnail": "Esercizi/1599198209/1599198209.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.8,
+  "bytes": 517258,
+  "sha256": "6921e670c3112e0f8b839e76b4fc9c5f7a149250755a9039c133808350381b94",
+  "metadata_file": "Esercizi/1599198209/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 1988694974,
+  "slug": "piegamenti-sulle-braccia-a-presa-molto-larga",
+  "name": "Wide Push-Ups",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1988694974.glb",
+    "bytes": 1376352,
+    "duration": 1.933,
+    "sha256": "b82cfc7a95f0b3a388710cb4f209087eb26b8516588890f29da1816c7e78fdda"
+  },
+  "video": "Esercizi/1988694974/1988694974.mp4",
+  "thumbnail": "Esercizi/1988694974/1988694974.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.934,
+  "bytes": 390041,
+  "sha256": "25671507f6b311ee5d4153bef0f9891c03bbc83d2c04946a691c2d20e8000467",
+  "metadata_file": "Esercizi/1988694974/metadata.json"
+}

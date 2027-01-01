@@ -1,0 +1,53 @@
+{
+  "id": 1275583944,
+  "slug": "farmer-walk-con-kettlebell",
+  "name": "Kettlebell Farmers Carry",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Loaded or locomotor movement",
+  "description": "A locomotor or load-moving exercise. The named variant specifies the support or equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1275583944.glb",
+    "bytes": 1374048,
+    "duration": 5.033,
+    "sha256": "71d7a687a46d7626a698770d90ff4acbfb5a215a4fe6aa01d769b0b50eb117e0"
+  },
+  "video": "Esercizi/1275583944/1275583944.mp4",
+  "thumbnail": "Esercizi/1275583944/1275583944.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 448315,
+  "sha256": "ce48f3482835bf3258f3ffdfec5d88ceb550163a2288b271c5e91b069eb705e5",
+  "metadata_file": "Esercizi/1275583944/metadata.json"
+}

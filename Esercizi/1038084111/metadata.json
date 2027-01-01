@@ -1,0 +1,53 @@
+{
+  "id": 1038084111,
+  "slug": "flessione-laterale-del-collo-da-seduti-con-tenuta",
+  "name": "Seated Lateral Neck Flexion (Hold)",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Neck"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Neck movement",
+  "description": "A controlled movement of the neck. The range and load of this particular variation remain under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1038084111.glb",
+    "bytes": 1411048,
+    "duration": 10.0,
+    "sha256": "11333843c6cab7e7e908e783af44bb7436e015d6f2d8cbbc31a9b111914ffaf0"
+  },
+  "video": "Esercizi/1038084111/1038084111.mp4",
+  "thumbnail": "Esercizi/1038084111/1038084111.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 10,
+  "bytes": 594176,
+  "sha256": "f8ad24c607c9f3f9df716d5f59d23b797bea252cdd204bf67034dae949f04ec4",
+  "metadata_file": "Esercizi/1038084111/metadata.json"
+}

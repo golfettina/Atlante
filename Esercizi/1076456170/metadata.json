@@ -1,0 +1,54 @@
+{
+  "id": 1076456170,
+  "slug": "croci-su-panca-declinata-con-manubri",
+  "name": "Dumbbell Decline Chest Fly",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1076456170.glb",
+    "bytes": 1410480,
+    "duration": 4.933,
+    "sha256": "e6d3379c7773d355a6e486fb7c57c0f592b2101d63ad9023aa8a575ffd592051"
+  },
+  "video": "Esercizi/1076456170/1076456170.mp4",
+  "thumbnail": "Esercizi/1076456170/1076456170.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.934,
+  "bytes": 1209185,
+  "sha256": "42c80da8501a594a22761a78ca88cf1f5733378518f4d65b1f78bb778b6df77b",
+  "metadata_file": "Esercizi/1076456170/metadata.json"
+}

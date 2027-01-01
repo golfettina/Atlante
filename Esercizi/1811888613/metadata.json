@@ -1,0 +1,52 @@
+{
+  "id": 1811888613,
+  "slug": "estensioni-dei-tricipiti-a-corpo-libero-dal-plank",
+  "name": "Body-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1811888613.glb",
+    "bytes": 1373284,
+    "duration": 3.0,
+    "sha256": "3c11845329c43a91d11971078ac75c9192ab1b1dc1818d430769dc8e44dbae34"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "video": "Esercizi/1811888613/1811888613.mp4",
+  "thumbnail": "Esercizi/1811888613/1811888613.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 573590,
+  "sha256": "865898be15129ef38f215f9dca7baae5ed57092fb19e9ee097d9c7ebc950fda0",
+  "metadata_file": "Esercizi/1811888613/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 946460599,
+  "slug": "pushdown-per-tricipiti-al-cavo-con-corda-a-un-braccio",
+  "name": "Cable Single Arm Rope Pushdown",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/946460599.glb",
+    "bytes": 1356216,
+    "duration": 2.5,
+    "sha256": "68b89b5c83fd0c42bfbce2ebd3556d09b4c48b6a4969a65b463a697d84bdc861"
+  },
+  "video": "Esercizi/946460599/946460599.mp4",
+  "thumbnail": "Esercizi/946460599/946460599.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.5,
+  "bytes": 241907,
+  "sha256": "4d06fefd03a6ea2b15213f6528dba6600f282628b1e409e7aef848d7c2695990",
+  "metadata_file": "Esercizi/946460599/metadata.json"
+}

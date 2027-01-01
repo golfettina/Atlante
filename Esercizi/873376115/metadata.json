@@ -1,0 +1,52 @@
+{
+  "id": 873376115,
+  "slug": "leg-curl-da-proni",
+  "name": "Lying Leg Curl",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Glutes"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/873376115.glb",
+    "bytes": 1408848,
+    "duration": 3.9,
+    "sha256": "6df2197ed1efd6d05d7a0d97a2b2eda6338fdbc7c7d551908cd6a2fbdca44706"
+  },
+  "video": "Esercizi/873376115/873376115.mp4",
+  "thumbnail": "Esercizi/873376115/873376115.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.9,
+  "bytes": 722122,
+  "sha256": "3bd7016946f4d8104272d58ad694b55b3d516f4a8680d62764d12502750cdf78",
+  "metadata_file": "Esercizi/873376115/metadata.json"
+}

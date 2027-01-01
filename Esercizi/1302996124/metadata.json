@@ -1,0 +1,46 @@
+{
+  "id": 1302996124,
+  "slug": "crunch-con-torsione-in-piedi-con-elastico",
+  "name": "Band standing twisting crunch",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1302996124.glb",
+    "bytes": 1387196,
+    "duration": 3.0,
+    "sha256": "b1ade05334a41efdb817063f6a07313541d9b386d399c6def2e382305874b88f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1302996124/1302996124.mp4",
+  "thumbnail": "Esercizi/1302996124/1302996124.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 221746,
+  "sha256": "5fab06168518afb06a0919aaf988dc483e45a1cff21e78f6e27cf71f102e86e1",
+  "metadata_file": "Esercizi/1302996124/metadata.json"
+}

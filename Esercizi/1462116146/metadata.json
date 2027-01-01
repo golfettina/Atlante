@@ -1,0 +1,54 @@
+{
+  "id": 1462116146,
+  "slug": "step-up-con-sollevamento-del-ginocchio-e-bilanciere-sulle-spalle",
+  "name": "Barbell Step Up Knee Drive",
+  "equipment": [
+    "Barbell",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Barbell",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1462116146.glb",
+    "bytes": 1400060,
+    "duration": 3.367,
+    "sha256": "867cccca549e8efdaecd519383b2ebe7e959510c8593b56cb2839a15de92da64"
+  },
+  "video": "Esercizi/1462116146/1462116146.mp4",
+  "thumbnail": "Esercizi/1462116146/1462116146.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.367,
+  "bytes": 411349,
+  "sha256": "4b872ac97f32ca451023dd3581c77f64998b0351ca105fe90656be75f28ca8e2",
+  "metadata_file": "Esercizi/1462116146/metadata.json"
+}

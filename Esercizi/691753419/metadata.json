@@ -1,0 +1,53 @@
+{
+  "id": 691753419,
+  "slug": "calf-raise-in-piedi-al-cavo-su-rialzo",
+  "name": "Cable standing calf raise",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/691753419.glb",
+    "bytes": 1373020,
+    "duration": 3.0,
+    "sha256": "3be6c7ad81707d1f5fbcca4670b72f0cad3e25c28c56730deb280a3ed736555e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/691753419/691753419.mp4",
+  "thumbnail": "Esercizi/691753419/691753419.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 173772,
+  "sha256": "a32d60a10294a82bb2663f0d4f2c768acd2196ba62ef85b9fd62a981f2556202",
+  "metadata_file": "Esercizi/691753419/metadata.json"
+}

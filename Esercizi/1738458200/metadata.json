@@ -1,0 +1,54 @@
+{
+  "id": 1738458200,
+  "slug": "leg-curl-a-una-gamba-con-disco-scorrevole",
+  "name": "Slider Leg Curl",
+  "equipment": [
+    "Slider"
+  ],
+  "equipment_taxonomy": [
+    "Slider"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Slider"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1738458200.glb",
+    "bytes": 1395452,
+    "duration": 5.033,
+    "sha256": "68e41f54eab609029524f7971dbe8a9a158208c784d00fd8613947cfe37a79c9"
+  },
+  "video": "Esercizi/1738458200/1738458200.mp4",
+  "thumbnail": "Esercizi/1738458200/1738458200.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 491409,
+  "sha256": "528e8d8de3506d64a4c137d67b80a32f36c678e7ee4d9dc9c0b22e1f4612863b",
+  "metadata_file": "Esercizi/1738458200/metadata.json"
+}

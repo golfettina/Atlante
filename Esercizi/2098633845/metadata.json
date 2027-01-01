@@ -1,0 +1,54 @@
+{
+  "id": 2098633845,
+  "slug": "alzate-laterali-con-manubrio-a-un-braccio-con-busto-inclinato",
+  "name": "Leaning Single Arm Lateral Raise",
+  "equipment": [
+    "Dumbbells",
+    "Trekking pole"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Trekking pole",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Trekking pole"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2098633845.glb",
+    "bytes": 1299000,
+    "duration": 2.3,
+    "sha256": "a83d610526f822edbbf2c021fd91fef0fe8c7dbde0695432e012102cd42050e3"
+  },
+  "video": "Esercizi/2098633845/2098633845.mp4",
+  "thumbnail": "Esercizi/2098633845/2098633845.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.3,
+  "bytes": 244505,
+  "sha256": "afbfe314b566c902e626fe2593d8bb086ea620ba3a31bb1ddc446a4996457152",
+  "metadata_file": "Esercizi/2098633845/metadata.json"
+}

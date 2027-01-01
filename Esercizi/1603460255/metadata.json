@@ -1,0 +1,46 @@
+{
+  "id": 1603460255,
+  "slug": "calf-raise-da-seduti-alla-macchina-a-leva-con-dischi",
+  "name": "Machine Seated Calf Raises",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1603460255.glb",
+    "bytes": 1372760,
+    "duration": 4.467,
+    "sha256": "04dc6c31a24039cbe536d964f79728a43828b00d9442ee832645b8d2df87525b"
+  },
+  "video": "Esercizi/1603460255/1603460255.mp4",
+  "thumbnail": "Esercizi/1603460255/1603460255.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.467,
+  "bytes": 642267,
+  "sha256": "433fdc321206629d889aa01943302176eb439502ed6bc98e0d0a4d64a1b33c3f",
+  "metadata_file": "Esercizi/1603460255/metadata.json"
+}

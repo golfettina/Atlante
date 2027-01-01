@@ -1,0 +1,55 @@
+{
+  "id": 450929453,
+  "slug": "iperestensioni-inverse-su-panca",
+  "name": "Reverse Hyperextension",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/450929453.glb",
+    "bytes": 1358636,
+    "duration": 3.733,
+    "sha256": "1ae4c5a63b2a07c4eefd5f434fdd472865b69f00c7d292762e05dc0c12d744ad"
+  },
+  "video": "Esercizi/450929453/450929453.mp4",
+  "thumbnail": "Esercizi/450929453/450929453.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.734,
+  "bytes": 565837,
+  "sha256": "7a78a474e371846f3614f7c6e235e36f9873ce84b54f8ba94dc9c0cda34395a2",
+  "metadata_file": "Esercizi/450929453/metadata.json"
+}

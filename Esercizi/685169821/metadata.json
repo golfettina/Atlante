@@ -1,0 +1,55 @@
+{
+  "id": 685169821,
+  "slug": "alzate-frontali-e-pullover-da-terra-con-manubri",
+  "name": "Front Raise And Pullover",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/685169821.glb",
+    "bytes": 1442944,
+    "duration": 9.067,
+    "sha256": "615eca5c587a13f4adaf64ea29aed1fe018bb447d81f4d4a6e81b0f9db06d6fd"
+  },
+  "video": "Esercizi/685169821/685169821.mp4",
+  "thumbnail": "Esercizi/685169821/685169821.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.067,
+  "bytes": 1806218,
+  "sha256": "5d0dadd8846b9f80c27f3601b8df07b1b32305f42b7d28c6b486cadbc6f89156",
+  "metadata_file": "Esercizi/685169821/metadata.json"
+}

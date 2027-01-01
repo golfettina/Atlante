@@ -1,0 +1,61 @@
+{
+  "id": 2053094558,
+  "slug": "stacco-da-terra-con-trap-bar",
+  "name": "Trap Bar Deadlift",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Trapezius",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Trapezius",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2053094558.glb",
+    "bytes": 1464412,
+    "duration": 3.033,
+    "sha256": "f5b70751ee3d824394cc50a1e5e3b8c823d1a696800dd8b21180f783d7e6bcb5"
+  },
+  "video": "Esercizi/2053094558/2053094558.mp4",
+  "thumbnail": "Esercizi/2053094558/2053094558.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.034,
+  "bytes": 806135,
+  "sha256": "4ba9ab0cf42b3a9e54d44ecd386a5fd053fbb21b742cbaf94619380b86dc1abe",
+  "metadata_file": "Esercizi/2053094558/metadata.json"
+}

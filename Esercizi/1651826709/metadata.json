@@ -1,0 +1,60 @@
+{
+  "id": 1651826709,
+  "slug": "step-up-con-manubri-su-box-basso",
+  "name": "Dumbbell Step-Up (Low)",
+  "equipment": [
+    "Dumbbells",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1651826709.glb",
+    "bytes": 1435768,
+    "duration": 2.4,
+    "sha256": "15250b971874cf501cd573f401e91cda10fe9724c2860aef9df858583690120a"
+  },
+  "video": "Esercizi/1651826709/1651826709.mp4",
+  "thumbnail": "Esercizi/1651826709/1651826709.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.4,
+  "bytes": 259736,
+  "sha256": "0fcba7eccd50b1a5275d140a958e32a1e4caf38b4449dbb7581efda74b7befac",
+  "metadata_file": "Esercizi/1651826709/metadata.json"
+}

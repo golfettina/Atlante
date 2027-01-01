@@ -1,0 +1,54 @@
+{
+  "id": 945992959,
+  "slug": "croci-ai-cavi-da-seduti-su-panca-piana",
+  "name": "Cable Bench Chest Fly",
+  "equipment": [
+    "Cable machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Bench",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/945992959.glb",
+    "bytes": 1410260,
+    "duration": 2.933,
+    "sha256": "297a1c602f349c3b957f6218c5ff13ace16ba5564e23f829f39b54136a98ddb2"
+  },
+  "video": "Esercizi/945992959/945992959.mp4",
+  "thumbnail": "Esercizi/945992959/945992959.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.934,
+  "bytes": 701089,
+  "sha256": "bfea772e9d5e392b3bfc7b833ce95da1ba6abe2d3e1ab83050f3afc5f0688511",
+  "metadata_file": "Esercizi/945992959/metadata.json"
+}

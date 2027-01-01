@@ -1,0 +1,46 @@
+{
+  "id": 2138836665,
+  "slug": "calf-raise-alla-leg-press-con-pedana-fissa",
+  "name": "Leg Press Calf Raise",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2138836665.glb",
+    "bytes": 1395528,
+    "duration": 4.0,
+    "sha256": "61bd72d766e9b5d21c94b4bfcfbf1a07e5e34944e70a0a7260c1520271f84305"
+  },
+  "video": "Esercizi/2138836665/2138836665.mp4",
+  "thumbnail": "Esercizi/2138836665/2138836665.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 278231,
+  "sha256": "61dc17767379540a57fc618c784dbef01573efcd5c46b5d222bed5b02ef53d70",
+  "metadata_file": "Esercizi/2138836665/metadata.json"
+}

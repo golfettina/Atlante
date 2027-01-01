@@ -1,0 +1,53 @@
+{
+  "id": 583878037,
+  "slug": "bradford-press-con-bilanciere",
+  "name": "Bradford/Rocky Presses",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/583878037.glb",
+    "bytes": 1455588,
+    "duration": 9.867,
+    "sha256": "2abc03cbec475aa19c9c4d7abfab271a135830866aeb8fe42e98d0293bc70dab"
+  },
+  "video": "Esercizi/583878037/583878037.mp4",
+  "thumbnail": "Esercizi/583878037/583878037.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.867,
+  "bytes": 1160271,
+  "sha256": "248a35fd95e1d30ffc9ebe7392aafe44473349365851ab4c6b29d54025e21a44",
+  "metadata_file": "Esercizi/583878037/metadata.json"
+}

@@ -1,0 +1,53 @@
+{
+  "id": 465078751,
+  "slug": "dragon-flag-con-presa-alla-panca",
+  "name": "Dragon Flag (bench-anchored)",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Back"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/465078751.glb",
+    "bytes": 1349420,
+    "duration": 6.333,
+    "sha256": "4721ef1cb8441706fd4222c7e1cd1564b63f3d05b0f90799377cb21d126b80e6"
+  },
+  "video": "Esercizi/465078751/465078751.mp4",
+  "thumbnail": "Esercizi/465078751/465078751.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.683,
+  "duration_seconds": 6.334,
+  "bytes": 326787,
+  "sha256": "c8815dc99529f54454d86c602d40b10c3797e93023d0ca57484759e19f2aa22a",
+  "metadata_file": "Esercizi/465078751/metadata.json"
+}

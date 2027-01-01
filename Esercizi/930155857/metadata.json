@@ -1,0 +1,53 @@
+{
+  "id": 930155857,
+  "slug": "plank-laterale-con-manubrio",
+  "name": "Dumbbell Side Plank",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Glutes"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/930155857.glb",
+    "bytes": 1436780,
+    "duration": 9.6,
+    "sha256": "3bd29451c7d3cd83a0425a5a8f826e300444af97ef0d7d5a7517bd1e1575f424"
+  },
+  "video": "Esercizi/930155857/930155857.mp4",
+  "thumbnail": "Esercizi/930155857/930155857.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.6,
+  "bytes": 776909,
+  "sha256": "78cd78a54282c3d9020afb5e4cf06ede1c949dede6d401419b1dc6abc22f318d",
+  "metadata_file": "Esercizi/930155857/metadata.json"
+}

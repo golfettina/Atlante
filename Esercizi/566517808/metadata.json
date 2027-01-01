@@ -1,0 +1,50 @@
+{
+  "id": 566517808,
+  "slug": "woodchopper-orizzontale-con-elastico",
+  "name": "Band Wood Chopper",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/566517808.glb",
+    "bytes": 1387048,
+    "duration": 2.933,
+    "sha256": "cfd012f2245a1ff7c334a032cb3e6a425eb5e0e4d5c5fc2d48a80c142d5198e3"
+  },
+  "video": "Esercizi/566517808/566517808.mp4",
+  "thumbnail": "Esercizi/566517808/566517808.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.934,
+  "bytes": 425850,
+  "sha256": "e8f6acf7dfa1814cb5439af592ab8fbb9d578b077596e443efedd0eb33f68b27",
+  "metadata_file": "Esercizi/566517808/metadata.json"
+}

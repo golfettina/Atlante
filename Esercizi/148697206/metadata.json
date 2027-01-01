@@ -1,0 +1,54 @@
+{
+  "id": 148697206,
+  "slug": "planche-lean",
+  "name": "Lean planche",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/148697206.glb",
+    "bytes": 1370972,
+    "duration": 2.1,
+    "sha256": "1b4318ec7eae152c05513c1e60e7d5903d48c2031edbf380f0b412a2e48e38c1"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/148697206/148697206.mp4",
+  "thumbnail": "Esercizi/148697206/148697206.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 198991,
+  "sha256": "9c52da27818e5b7e1ee83f81d4367e6b6241aa8ed9f2a0b0645d5d2261056962",
+  "metadata_file": "Esercizi/148697206/metadata.json"
+}

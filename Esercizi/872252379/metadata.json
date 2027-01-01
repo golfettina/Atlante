@@ -1,0 +1,52 @@
+{
+  "id": 872252379,
+  "slug": "alzate-a-w-in-sospensione",
+  "name": "Suspension W Fly",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Back"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/872252379.glb",
+    "bytes": 1423428,
+    "duration": 2.567,
+    "sha256": "f0338407e372d043129d14dcd0a5cbd029a4bb9fa1dab9890fcfe9964ee3e04d"
+  },
+  "video": "Esercizi/872252379/872252379.mp4",
+  "thumbnail": "Esercizi/872252379/872252379.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.567,
+  "bytes": 256935,
+  "sha256": "5ce0e457fa1f17c3f83dd15eda6385dbcb45d9564ea8d3b8fa5dad49213bf2c7",
+  "metadata_file": "Esercizi/872252379/metadata.json"
+}

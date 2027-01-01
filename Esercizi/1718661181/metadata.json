@@ -1,0 +1,50 @@
+{
+  "id": 1718661181,
+  "slug": "dead-bug",
+  "name": "Dead Bug",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1718661181.glb",
+    "bytes": 1405788,
+    "duration": 5.967,
+    "sha256": "b9c131b847ce011901377ad61c87581b715ccad8138d953ac719c575f35c36c8"
+  },
+  "video": "Esercizi/1718661181/1718661181.mp4",
+  "thumbnail": "Esercizi/1718661181/1718661181.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.663,
+  "duration_seconds": 5.967,
+  "bytes": 802213,
+  "sha256": "afe051ef96197ec7521a2a65371a304241e00f836487a7836d8d8cbb5ded4b06",
+  "metadata_file": "Esercizi/1718661181/metadata.json"
+}

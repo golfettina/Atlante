@@ -1,0 +1,54 @@
+{
+  "id": 1977880889,
+  "slug": "distensioni-sopra-la-testa-da-seduti-con-manubri",
+  "name": "Dumbbell Seated Overhead Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1977880889.glb",
+    "bytes": 1400256,
+    "duration": 7.3,
+    "sha256": "886ff69449e84bd97d3744acac69cd127f99e7b20dc78ced4248d5a42a15a7a6"
+  },
+  "video": "Esercizi/1977880889/1977880889.mp4",
+  "thumbnail": "Esercizi/1977880889/1977880889.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.3,
+  "bytes": 848033,
+  "sha256": "0cee506371954656560ae89ac6743903d94940a65fccd426d54dcd7a930e6840",
+  "metadata_file": "Esercizi/1977880889/metadata.json"
+}

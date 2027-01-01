@@ -1,0 +1,50 @@
+{
+  "id": 310617563,
+  "slug": "flessione-diagonale-d2-della-spalla-con-elastico",
+  "name": "Band D2 Flexion",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/310617563.glb",
+    "bytes": 1443264,
+    "duration": 6.133,
+    "sha256": "cc006a6bd90e33a48797a55c7f0980801c46bfa26926643c303555c53cbde8eb"
+  },
+  "video": "Esercizi/310617563/310617563.mp4",
+  "thumbnail": "Esercizi/310617563/310617563.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.134,
+  "bytes": 342264,
+  "sha256": "e474421c5248a8dff204220bb7cf41ec18c97a766b2972b73b6d91b8e195fb32",
+  "metadata_file": "Esercizi/310617563/metadata.json"
+}

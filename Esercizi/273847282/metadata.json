@@ -1,0 +1,50 @@
+{
+  "id": 273847282,
+  "slug": "clamshell-con-elastico",
+  "name": "Banded Clamshell",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/273847282.glb",
+    "bytes": 1421576,
+    "duration": 2.133,
+    "sha256": "e9b423e76c9a53d83a91d59a7738ec4b2ec05c8d678b4cda0a6aede712c8e347"
+  },
+  "video": "Esercizi/273847282/273847282.mp4",
+  "thumbnail": "Esercizi/273847282/273847282.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.134,
+  "bytes": 494818,
+  "sha256": "22b4fa99b9c0695076a4abdfda6910d037a5d21b973e88fd322bd6b0d384f503",
+  "metadata_file": "Esercizi/273847282/metadata.json"
+}

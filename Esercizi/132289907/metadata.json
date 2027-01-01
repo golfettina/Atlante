@@ -1,0 +1,52 @@
+{
+  "id": 132289907,
+  "slug": "pallof-press-con-elastico",
+  "name": "Pallof Press",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/132289907.glb",
+    "bytes": 1329016,
+    "duration": 4.667,
+    "sha256": "6dfccad6ae93139ef7553a979ac7d3282f9377a99bb0b700b513c987ed910869"
+  },
+  "video": "Esercizi/132289907/132289907.mp4",
+  "thumbnail": "Esercizi/132289907/132289907.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.784,
+  "duration_seconds": 4.667,
+  "bytes": 363639,
+  "sha256": "dd6ab07f40ff862ae89d290d6a9094b36ab95e90adbde58d1f868dc484bc9690",
+  "metadata_file": "Esercizi/132289907/metadata.json"
+}

@@ -1,0 +1,63 @@
+{
+  "id": 1981714710,
+  "slug": "muscle-up-alla-sbarra",
+  "name": "Muscle-up",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Chest",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1981714710.glb",
+    "bytes": 1291756,
+    "duration": 3.733,
+    "sha256": "b30a36c62caad8b132012aad4525506f08ad253241c8b85a2cca1b89abb6946d"
+  },
+  "video": "Esercizi/1981714710/1981714710.mp4",
+  "thumbnail": "Esercizi/1981714710/1981714710.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.734,
+  "bytes": 256343,
+  "sha256": "df21f8d92a5549d81b177ecaa39c299526b444290143d61e2b1af169438515fc",
+  "metadata_file": "Esercizi/1981714710/metadata.json"
+}

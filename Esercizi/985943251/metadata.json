@@ -1,0 +1,50 @@
+{
+  "id": 985943251,
+  "slug": "intrarotazione-ed-extrarotazione-delle-anche-da-seduti",
+  "name": "Seated Hip Rotation (internal/external rotation range)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Adductors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/985943251.glb",
+    "bytes": 1402516,
+    "duration": 6.933,
+    "sha256": "1dae6b096eede62de7ddbbc278e200358c39424a63645b75957ef70a6972992b"
+  },
+  "video": "Esercizi/985943251/985943251.mp4",
+  "thumbnail": "Esercizi/985943251/985943251.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.275,
+  "duration_seconds": 6.934,
+  "bytes": 1023838,
+  "sha256": "292b8e718956d761eb7b329afe2af2caf59439b27abadc870851aee7968b3439",
+  "metadata_file": "Esercizi/985943251/metadata.json"
+}

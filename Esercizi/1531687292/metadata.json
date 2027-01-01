@@ -1,0 +1,58 @@
+{
+  "id": 1531687292,
+  "slug": "distensioni-su-panca-piana-con-bilanciere-a-presa-supina",
+  "name": "Reverse-Grip Barbell Bench Press",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Biceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1531687292.glb",
+    "bytes": 1377184,
+    "duration": 5.033,
+    "sha256": "03016b4e256c052d7b073697e3d95832eb52eba5b92119d10b97b7f3d21578f2"
+  },
+  "video": "Esercizi/1531687292/1531687292.mp4",
+  "thumbnail": "Esercizi/1531687292/1531687292.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 1214468,
+  "sha256": "466e4a35e074c457c060b713f010755e7ee04577c0a47f6e666f64c72c8966ed",
+  "metadata_file": "Esercizi/1531687292/metadata.json"
+}

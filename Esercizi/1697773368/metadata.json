@@ -1,0 +1,53 @@
+{
+  "id": 1697773368,
+  "slug": "alzate-frontali-con-manubri",
+  "name": "Dumbbell Front Raise",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Trapezius"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1697773368.glb",
+    "bytes": 1416456,
+    "duration": 5.2,
+    "sha256": "6f206b99ed0de495d4b339fdb2d5ef37d1eb49416f72eb03dbbd5dab34e9875a"
+  },
+  "video": "Esercizi/1697773368/1697773368.mp4",
+  "thumbnail": "Esercizi/1697773368/1697773368.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.2,
+  "bytes": 886673,
+  "sha256": "3d7c85218fa7cf7465cd682a18f42ca2dad53e1c8ce4d43981e1d9da4d749566",
+  "metadata_file": "Esercizi/1697773368/metadata.json"
+}

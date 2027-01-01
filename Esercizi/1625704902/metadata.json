@@ -1,0 +1,54 @@
+{
+  "id": 1625704902,
+  "slug": "monster-walk-con-elastico",
+  "name": "Banded Monster Walk",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1625704902.glb",
+    "bytes": 1441752,
+    "duration": 2.933,
+    "sha256": "caecacedaeffa593bf7a7602753036e1cacf4927fb87e407205414e26887b34d"
+  },
+  "video": "Esercizi/1625704902/1625704902.mp4",
+  "thumbnail": "Esercizi/1625704902/1625704902.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 414295,
+  "sha256": "e4c098a94d466782a7d0bcdeeff0375fedd2fe0496c70143576d4e25d043157c",
+  "metadata_file": "Esercizi/1625704902/metadata.json"
+}

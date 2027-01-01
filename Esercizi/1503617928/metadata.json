@@ -1,0 +1,56 @@
+{
+  "id": 1503617928,
+  "slug": "salto-in-lungo-da-fermo",
+  "name": "Broad Jump",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1503617928.glb",
+    "bytes": 1402880,
+    "duration": 2.933,
+    "sha256": "e6956da2e8db8bbfca92991ae889e8a52fb0e41cec324d15ebc63c7a9d693698"
+  },
+  "video": "Esercizi/1503617928/1503617928.mp4",
+  "thumbnail": "Esercizi/1503617928/1503617928.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 293566,
+  "sha256": "3ec69566fa58a2c33da418b4f265d74e79896474ddc884a3f068d91af6d0b70a",
+  "metadata_file": "Esercizi/1503617928/metadata.json"
+}

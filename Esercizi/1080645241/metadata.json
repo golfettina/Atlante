@@ -1,0 +1,53 @@
+{
+  "id": 1080645241,
+  "slug": "curl-ai-cavi-alti-da-seduto",
+  "name": "Cable seated overhead curl",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1080645241.glb",
+    "bytes": 1404328,
+    "duration": 3.0,
+    "sha256": "19d812e7e4c2ec5f96ca36726906329af5c7ee4b736f2dc98202464712fa243d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1080645241/1080645241.mp4",
+  "thumbnail": "Esercizi/1080645241/1080645241.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 329322,
+  "sha256": "9ddba4f1a14a2ed198701e67b8d8681a64da64f2d26a682f6456b0e6891f9a9d",
+  "metadata_file": "Esercizi/1080645241/metadata.json"
+}

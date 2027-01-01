@@ -1,0 +1,55 @@
+{
+  "id": 2146307600,
+  "slug": "distensioni-su-panca-piana-al-multipower",
+  "name": "Smith Machine Bench Press",
+  "equipment": [
+    "Machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2146307600.glb",
+    "bytes": 1327264,
+    "duration": 2.4,
+    "sha256": "63bc8bdad01272a186ae2d62de1149850561cd2c08ae5cc9a24b33ef2839def1"
+  },
+  "video": "Esercizi/2146307600/2146307600.mp4",
+  "thumbnail": "Esercizi/2146307600/2146307600.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.4,
+  "bytes": 510754,
+  "sha256": "164c788b9dfcc69d6cdde5ae93df7dc5fc426c99c2647411ee71df958cd676f9",
+  "metadata_file": "Esercizi/2146307600/metadata.json"
+}

@@ -1,0 +1,62 @@
+{
+  "id": 1404365905,
+  "slug": "box-squat-con-bilanciere",
+  "name": "Box Squats",
+  "equipment": [
+    "Barbell",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Lower Back",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Lower Back",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1404365905.glb",
+    "bytes": 1432952,
+    "duration": 4.167,
+    "sha256": "2d372e03d6d0ca7739ccc35854cd8ccf31dfbb5b6e8e830d736373dfdde5a3f6"
+  },
+  "video": "Esercizi/1404365905/1404365905.mp4",
+  "thumbnail": "Esercizi/1404365905/1404365905.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.167,
+  "bytes": 729070,
+  "sha256": "b2fbf21aa18db22024be1f811fa7a6a8bba134c9ba2151bc3e1eef4489a92904",
+  "metadata_file": "Esercizi/1404365905/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 1342497016,
+  "slug": "good-morning-con-elastico",
+  "name": "Band Good Morning",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Core"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1342497016.glb",
+    "bytes": 1410640,
+    "duration": 3.567,
+    "sha256": "84a2b462a279c0d55f664ec7d442d0f5220c713201716850bbc03235517106fa"
+  },
+  "video": "Esercizi/1342497016/1342497016.mp4",
+  "thumbnail": "Esercizi/1342497016/1342497016.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.567,
+  "bytes": 539903,
+  "sha256": "8031e5d44ad39f9ad3115f4af4a5cfda4cbade6e6929d49ba4e0e177005dd9b5",
+  "metadata_file": "Esercizi/1342497016/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 188946535,
+  "slug": "curl-zottman",
+  "name": "Zottman Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/188946535.glb",
+    "bytes": 1420204,
+    "duration": 5.333,
+    "sha256": "7f1bc6f6fa8a4cf51bc730f0d6e8ca64e42cdffe492d1b259b00cc3343469ded"
+  },
+  "video": "Esercizi/188946535/188946535.mp4",
+  "thumbnail": "Esercizi/188946535/188946535.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.334,
+  "bytes": 733719,
+  "sha256": "7be4047856762c5bcc383b0f902464c00b601000456a357513dd3cda94f50451",
+  "metadata_file": "Esercizi/188946535/metadata.json"
+}

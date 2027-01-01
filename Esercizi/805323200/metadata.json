@@ -1,0 +1,58 @@
+{
+  "id": 805323200,
+  "slug": "squat-frontale-al-multipower",
+  "name": "Smith Machine Front Squat",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Calves",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Calves",
+      "Adductors"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/805323200.glb",
+    "bytes": 1335088,
+    "duration": 4.933,
+    "sha256": "ef331184e77024d6e490b853dc90fa34f32901aa37973aa42bbe7658bd0bcb31"
+  },
+  "video": "Esercizi/805323200/805323200.mp4",
+  "thumbnail": "Esercizi/805323200/805323200.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.592,
+  "duration_seconds": 4.934,
+  "bytes": 1267249,
+  "sha256": "01efa3460105451c68dabb0f81674ce40b728cee433b1cdbba28bb79933a43ec",
+  "metadata_file": "Esercizi/805323200/metadata.json"
+}

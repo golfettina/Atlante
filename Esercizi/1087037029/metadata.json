@@ -1,0 +1,54 @@
+{
+  "id": 1087037029,
+  "slug": "aperture-verticali-alternate-in-sospensione",
+  "name": "Suspension Split Fly",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Exercise movement",
+  "description": "The listed movement and equipment identify this exercise. Detailed technique is pending review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1087037029.glb",
+    "bytes": 1447828,
+    "duration": 4.767,
+    "sha256": "c78ccf99cd71698b9efe3804b44ed8291fb33b5bac1a667978cfea764e9fb09b"
+  },
+  "video": "Esercizi/1087037029/1087037029.mp4",
+  "thumbnail": "Esercizi/1087037029/1087037029.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.767,
+  "bytes": 483151,
+  "sha256": "a86fa4745b410427fede52d04490106afa83f8d6f47ac7eb81896eec2ac02310",
+  "metadata_file": "Esercizi/1087037029/metadata.json"
+}

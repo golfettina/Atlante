@@ -1,0 +1,56 @@
+{
+  "id": 670410483,
+  "slug": "piegamenti-con-calcio-interno-della-gamba",
+  "name": "Push-up inside leg kick",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/670410483.glb",
+    "bytes": 1379816,
+    "duration": 3.0,
+    "sha256": "8da41b7e495efef2d4a14630cd8b20842368d1aee850336cac4beeb664fa4273"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/670410483/670410483.mp4",
+  "thumbnail": "Esercizi/670410483/670410483.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 596870,
+  "sha256": "ac96af9237edb0eaf169a514a1787b1d33c86d07f18d766d5c4cd843a4cb78d9",
+  "metadata_file": "Esercizi/670410483/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 243137749,
+  "slug": "piegamenti-a-v",
+  "name": "Pike Push-Up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/243137749.glb",
+    "bytes": 1415412,
+    "duration": 6.667,
+    "sha256": "44647fb44301fb9b9a13391497d9f318c2738106b2192cc6d009ec584edf6341"
+  },
+  "video": "Esercizi/243137749/243137749.mp4",
+  "thumbnail": "Esercizi/243137749/243137749.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.698,
+  "duration_seconds": 6.667,
+  "bytes": 936074,
+  "sha256": "3d2f40322afe88459783debde97b63c4c97bc4ef5a811db58b23fc0490027778",
+  "metadata_file": "Esercizi/243137749/metadata.json"
+}

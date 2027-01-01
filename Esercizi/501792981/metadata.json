@@ -1,0 +1,55 @@
+{
+  "id": 501792981,
+  "slug": "stacco-a-gambe-tese-con-bilanciere",
+  "name": "Barbell Stiff Leg Deadlifts",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/501792981.glb",
+    "bytes": 1434464,
+    "duration": 4.0,
+    "sha256": "3843ef90c1bc65af26674bc4a36de15ecc17957f363173dce826cf3f268eb87d"
+  },
+  "video": "Esercizi/501792981/501792981.mp4",
+  "thumbnail": "Esercizi/501792981/501792981.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 711576,
+  "sha256": "c89767ebbb04af878ac11f57d3d0221a18f086211a4a08cf6f77cb9ee83262b8",
+  "metadata_file": "Esercizi/501792981/metadata.json"
+}

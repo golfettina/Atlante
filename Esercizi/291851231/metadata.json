@@ -1,0 +1,55 @@
+{
+  "id": 291851231,
+  "slug": "distensioni-su-panca-con-elastico",
+  "name": "Band bench press",
+  "equipment": [
+    "Resistance band",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/291851231.glb",
+    "bytes": 1338384,
+    "duration": 3.0,
+    "sha256": "c2d7a2faad697f0fcc66730ab83dc900c210c29087e73a6f7430bdfde3012b30"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Resistance band",
+      "Bench"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/291851231/291851231.mp4",
+  "thumbnail": "Esercizi/291851231/291851231.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 259043,
+  "sha256": "4b8e022d4f42adc294c6d59dfdd4acddd1b5271d4009b691e50d1086672ff6cb",
+  "metadata_file": "Esercizi/291851231/metadata.json"
+}

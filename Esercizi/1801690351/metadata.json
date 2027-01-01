@@ -1,0 +1,53 @@
+{
+  "id": 1801690351,
+  "slug": "sollevamenti-delle-ginocchia-alla-sbarra",
+  "name": "Hanging Knee Raises",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1801690351.glb",
+    "bytes": 1285196,
+    "duration": 4.333,
+    "sha256": "ebe7060af69d750cace40a36691d9c51cfa725dbdaf8818e835cebca96c8eaf8"
+  },
+  "video": "Esercizi/1801690351/1801690351.mp4",
+  "thumbnail": "Esercizi/1801690351/1801690351.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.334,
+  "bytes": 272034,
+  "sha256": "b030864c4246b5f4b4f9fae43e770ec9da07e3787f9c69441bab0280f6eb0fff",
+  "metadata_file": "Esercizi/1801690351/metadata.json"
+}

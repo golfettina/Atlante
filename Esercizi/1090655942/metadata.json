@@ -1,0 +1,51 @@
+{
+  "id": 1090655942,
+  "slug": "distensioni-ai-cavi-da-seduti-su-panca",
+  "name": "Cable Bench Press",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1090655942.glb",
+    "bytes": 1443812,
+    "duration": 2.833,
+    "sha256": "c488f6786f189f14337ce2dec0c088a5673e22d5f1d35290bf4df02cea093298"
+  },
+  "video": "Esercizi/1090655942/1090655942.mp4",
+  "thumbnail": "Esercizi/1090655942/1090655942.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.834,
+  "bytes": 680571,
+  "sha256": "b7dfc4f692b0dfb3f09e1a236d4eacc514a20fcbb87e2c90461947ddfeba8f17",
+  "metadata_file": "Esercizi/1090655942/metadata.json"
+}

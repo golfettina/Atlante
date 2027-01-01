@@ -1,0 +1,52 @@
+{
+  "id": 269802762,
+  "slug": "ponte-per-i-glutei-con-elastico",
+  "name": "Band Glute Bridge",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/269802762.glb",
+    "bytes": 1457964,
+    "duration": 5.033,
+    "sha256": "93e462ed346b80b8a45c0580dd9d6580e090865221b89663d86ce58babafafbb"
+  },
+  "video": "Esercizi/269802762/269802762.mp4",
+  "thumbnail": "Esercizi/269802762/269802762.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 542105,
+  "sha256": "bf9326e580d293df973f07c40cd8105601fb18e4612a3068758524d6ba0bf88d",
+  "metadata_file": "Esercizi/269802762/metadata.json"
+}

@@ -1,0 +1,53 @@
+{
+  "id": 518021137,
+  "slug": "face-pull-al-cavo-con-corda-in-piedi",
+  "name": "Cable Rope Face Pulls",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/518021137.glb",
+    "bytes": 1373460,
+    "duration": 3.167,
+    "sha256": "6f0c67dd1824786b0bb24278b4bb045837a1b47a3de1ab87613e7e19a8d2bce9"
+  },
+  "video": "Esercizi/518021137/518021137.mp4",
+  "thumbnail": "Esercizi/518021137/518021137.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.167,
+  "bytes": 371924,
+  "sha256": "d0c7b5564c25cee8d21806bfc02f25ed83dcb08b7f322859497bd097cce65b4e",
+  "metadata_file": "Esercizi/518021137/metadata.json"
+}

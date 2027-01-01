@@ -1,0 +1,54 @@
+{
+  "id": 127343011,
+  "slug": "plank-laterale-in-sospensione",
+  "name": "Suspension Side Plank",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Lower Back",
+      "Glutes"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/127343011.glb",
+    "bytes": 1449608,
+    "duration": 6.4,
+    "sha256": "635c23e4819cca1167dd1a654d4d95c889aa40b4292f58a6709abcb43a24b3d7"
+  },
+  "video": "Esercizi/127343011/127343011.mp4",
+  "thumbnail": "Esercizi/127343011/127343011.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.4,
+  "bytes": 690367,
+  "sha256": "9e3a00505e6fe5378ebee9a766a3d8a87443b61b59d64dc3612404c77b9f8731",
+  "metadata_file": "Esercizi/127343011/metadata.json"
+}

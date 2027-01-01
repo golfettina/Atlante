@@ -1,0 +1,59 @@
+{
+  "id": 1750207339,
+  "slug": "tirata-alta-con-presa-da-strappo",
+  "name": "Snatch-Grip High Pull",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Quadriceps",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Quadriceps",
+      "Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1750207339.glb",
+    "bytes": 1455052,
+    "duration": 5.1,
+    "sha256": "87e3b5f81b2a7e07dc6e92eb148dd88cbffff2aff5451f4e138d3e5c42ab47ab"
+  },
+  "video": "Esercizi/1750207339/1750207339.mp4",
+  "thumbnail": "Esercizi/1750207339/1750207339.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.1,
+  "bytes": 1160571,
+  "sha256": "cd48aeadd90f59867a1203f6e826d59402e09a32344d2a68faa645762f77b598",
+  "metadata_file": "Esercizi/1750207339/metadata.json"
+}

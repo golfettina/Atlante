@@ -1,0 +1,56 @@
+{
+  "id": 1057468136,
+  "slug": "distensioni-su-panca-declinata-con-manubri",
+  "name": "Dumbbell Decline Bench Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1057468136.glb",
+    "bytes": 1428668,
+    "duration": 4.4,
+    "sha256": "280baddc688dd882d06a6918a73cb2842f76f47020ca23f13abac5dec98b1970"
+  },
+  "video": "Esercizi/1057468136/1057468136.mp4",
+  "thumbnail": "Esercizi/1057468136/1057468136.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.4,
+  "bytes": 687248,
+  "sha256": "91c20d2a9fe34f726075352000e1c0cdc52bc3edfec1e97f82894f70020e47da",
+  "metadata_file": "Esercizi/1057468136/metadata.json"
+}

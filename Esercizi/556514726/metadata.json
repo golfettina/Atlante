@@ -1,0 +1,52 @@
+{
+  "id": 556514726,
+  "slug": "ponte-per-i-glutei-a-una-gamba",
+  "name": "Single Leg Glute Bridge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/556514726.glb",
+    "bytes": 1379548,
+    "duration": 2.6,
+    "sha256": "ce58a60cbb994c8607d0b461f2710aa212a76531ef966a49eb3d837eee48b332"
+  },
+  "video": "Esercizi/556514726/556514726.mp4",
+  "thumbnail": "Esercizi/556514726/556514726.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.6,
+  "bytes": 280279,
+  "sha256": "c98a7dbb9f665bda54c0b36a2cc21f2e1a31381be15faa6023cdad8dde74c57d",
+  "metadata_file": "Esercizi/556514726/metadata.json"
+}

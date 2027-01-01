@@ -1,0 +1,62 @@
+{
+  "id": 1513890862,
+  "slug": "versaclimber",
+  "name": "VersaClimber",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core",
+    "Calves",
+    "Biceps",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core",
+      "Calves",
+      "Biceps",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1513890862.glb",
+    "bytes": 1347704,
+    "duration": 5.867,
+    "sha256": "4ee3b25fdb3edb3c8fdb93c3c71092db6e6dfe621c831dc1116cdc5b2595c28a"
+  },
+  "video": "Esercizi/1513890862/1513890862.mp4",
+  "thumbnail": "Esercizi/1513890862/1513890862.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.867,
+  "bytes": 848456,
+  "sha256": "6796288f82f2286d1f143180b79aa5ce0747cfc3fb0c645ade1e412ebfd23a61",
+  "metadata_file": "Esercizi/1513890862/metadata.json"
+}

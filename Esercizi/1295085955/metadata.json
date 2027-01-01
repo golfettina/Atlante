@@ -1,0 +1,54 @@
+{
+  "id": 1295085955,
+  "slug": "ponte-per-i-glutei-in-sospensione",
+  "name": "Suspension Hip Press",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1295085955.glb",
+    "bytes": 1437204,
+    "duration": 4.267,
+    "sha256": "bd0d03065787f349b156093e40c65768d75e356931abe44d4fc708eadefa5bb4"
+  },
+  "video": "Esercizi/1295085955/1295085955.mp4",
+  "thumbnail": "Esercizi/1295085955/1295085955.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.267,
+  "bytes": 515809,
+  "sha256": "f7d20b79346607cc4701932dea279082e95023182f7fdbd82347e0c5184546f5",
+  "metadata_file": "Esercizi/1295085955/metadata.json"
+}

@@ -1,0 +1,53 @@
+{
+  "id": 1049881184,
+  "slug": "trazioni-alla-sbarra-a-presa-supina",
+  "name": "Chin Ups",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1049881184.glb",
+    "bytes": 1287572,
+    "duration": 3.2,
+    "sha256": "7ad95fe327b39d35351cf6b7c99092c87f3be613b545c0f0eb88f16310371bc7"
+  },
+  "video": "Esercizi/1049881184/1049881184.mp4",
+  "thumbnail": "Esercizi/1049881184/1049881184.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 278081,
+  "sha256": "b0002b605236cdf6a3d19bad1ca030a7b2664f31e012a1977eb2ce81714b9bec",
+  "metadata_file": "Esercizi/1049881184/metadata.json"
+}

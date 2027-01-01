@@ -1,0 +1,51 @@
+{
+  "id": 1833322225,
+  "slug": "kickback-per-tricipiti-al-cavo-a-un-braccio",
+  "name": "Cable Tricep Kickback",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1833322225.glb",
+    "bytes": 1387636,
+    "duration": 6.667,
+    "sha256": "b36023c900827e507aaecece0a56610bb99ab861a47afbefb17dc32d87d19bf3"
+  },
+  "video": "Esercizi/1833322225/1833322225.mp4",
+  "thumbnail": "Esercizi/1833322225/1833322225.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 712492,
+  "sha256": "0173d638d1741bd29240178d9e5858abd38bc265fff00d76d6f4537c7e3c2761",
+  "metadata_file": "Esercizi/1833322225/metadata.json"
+}

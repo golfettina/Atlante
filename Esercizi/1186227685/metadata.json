@@ -1,0 +1,53 @@
+{
+  "id": 1186227685,
+  "slug": "pallof-press-al-cavo",
+  "name": "Cable Pallof Press",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1186227685.glb",
+    "bytes": 1364124,
+    "duration": 3.433,
+    "sha256": "4a06c50a853f86c1a0f4a64925de842a94247d39f26c00ceff63ee5659235e3e"
+  },
+  "video": "Esercizi/1186227685/1186227685.mp4",
+  "thumbnail": "Esercizi/1186227685/1186227685.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.434,
+  "bytes": 200199,
+  "sha256": "b1a5b0ba05be81e1a8ef01535a991fea2c87c8a340eade40614aaca3f4d45571",
+  "metadata_file": "Esercizi/1186227685/metadata.json"
+}

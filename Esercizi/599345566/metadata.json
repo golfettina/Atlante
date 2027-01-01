@@ -1,0 +1,52 @@
+{
+  "id": 599345566,
+  "slug": "piegamenti-sulle-braccia-a-presa-stretta",
+  "name": "Close-Grip Push-Up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/599345566.glb",
+    "bytes": 1376952,
+    "duration": 2.033,
+    "sha256": "3b3d20c981c8a435e56b0847364d1df70b954007f46f9a7838128b3ce697f740"
+  },
+  "video": "Esercizi/599345566/599345566.mp4",
+  "thumbnail": "Esercizi/599345566/599345566.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.034,
+  "bytes": 489242,
+  "sha256": "0fb5de7010648ececa2e864ca909ea2e41c0bd704752fe5d00345a2b566df59b",
+  "metadata_file": "Esercizi/599345566/metadata.json"
+}

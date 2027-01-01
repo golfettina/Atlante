@@ -1,0 +1,55 @@
+{
+  "id": 702349039,
+  "slug": "piegamenti-sulle-braccia-con-piedi-rialzati",
+  "name": "Decline Push Up",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/702349039.glb",
+    "bytes": 1364560,
+    "duration": 1.267,
+    "sha256": "ba189f08cb39e5ed794e708335df3245a50522e64de9fc90181eb3427f1d33e5"
+  },
+  "video": "Esercizi/702349039/702349039.mp4",
+  "thumbnail": "Esercizi/702349039/702349039.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.267,
+  "bytes": 243220,
+  "sha256": "86517d309533e546330a63fbbe95412fd80e9f5bd94dbea1fde70cb5c1e7859b",
+  "metadata_file": "Esercizi/702349039/metadata.json"
+}

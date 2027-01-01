@@ -1,0 +1,52 @@
+{
+  "id": 1186801717,
+  "slug": "camminata-con-manubrio-sopra-la-testa-a-un-braccio",
+  "name": "Dumbbell single arm overhead carry",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1186801717.glb",
+    "bytes": 1404628,
+    "duration": 3.0,
+    "sha256": "082a133b86035dd93fd325592d615e859e13e288678a53cf76796e6624f06ff5"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1186801717/1186801717.mp4",
+  "thumbnail": "Esercizi/1186801717/1186801717.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 245030,
+  "sha256": "63377b9861dc5a5f6925b1933971cbcf6da0d0902ea48999569bd162239b64a7",
+  "metadata_file": "Esercizi/1186801717/metadata.json"
+}

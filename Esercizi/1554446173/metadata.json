@@ -1,0 +1,59 @@
+{
+  "id": 1554446173,
+  "slug": "affondi-in-camminata-con-manubri",
+  "name": "Dumbbell Walking Lunges",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core",
+      "Adductors"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1554446173.glb",
+    "bytes": 1452888,
+    "duration": 6.933,
+    "sha256": "aaeddb9477002cc79dd471913b2fac9961ff07b0f8033988573f9204c1a95caa"
+  },
+  "video": "Esercizi/1554446173/1554446173.mp4",
+  "thumbnail": "Esercizi/1554446173/1554446173.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.934,
+  "bytes": 1005700,
+  "sha256": "7acf38909dad3892e69794d8f1469d17fb418bccf001dc0f0147ba73ebf3e42f",
+  "metadata_file": "Esercizi/1554446173/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1672076152,
+  "slug": "rematore-a-corpo-libero-in-accosciata-alla-spalliera",
+  "name": "Bodyweight squatting row",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1672076152.glb",
+    "bytes": 1322916,
+    "duration": 3.0,
+    "sha256": "83f82c61ef5a3604c21c19d26c1ef238915cc1fdd48cdad65e3d692c82c7d19a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/1672076152/1672076152.mp4",
+  "thumbnail": "Esercizi/1672076152/1672076152.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 156220,
+  "sha256": "ee6434dfd5a7efd09cd72728e3e92ed9380d6193b3aad3bdce1addf88d668d35",
+  "metadata_file": "Esercizi/1672076152/metadata.json"
+}

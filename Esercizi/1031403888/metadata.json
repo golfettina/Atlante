@@ -1,0 +1,50 @@
+{
+  "id": 1031403888,
+  "slug": "piegamenti-sulle-braccia-con-ginocchia-a-terra",
+  "name": "Bodyweight Knee Push Ups",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1031403888.glb",
+    "bytes": 1368832,
+    "duration": 2.067,
+    "sha256": "c890471072267efc21b1d710fce5584ddc9e61c6cd6a6d652ef6a217bc65560c"
+  },
+  "video": "Esercizi/1031403888/1031403888.mp4",
+  "thumbnail": "Esercizi/1031403888/1031403888.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.067,
+  "bytes": 423474,
+  "sha256": "3c3b0aaff758906c97cfa3c96981e278f260b19214713de5f5e00fbc0fa0a4b1",
+  "metadata_file": "Esercizi/1031403888/metadata.json"
+}

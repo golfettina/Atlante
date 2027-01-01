@@ -1,0 +1,59 @@
+{
+  "id": 896750518,
+  "slug": "squat-frontale-con-bilanciere",
+  "name": "Front Squat",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core",
+    "Trapezius",
+    "Hamstrings",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core",
+      "Trapezius",
+      "Hamstrings",
+      "Adductors"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/896750518.glb",
+    "bytes": 1437168,
+    "duration": 4.9,
+    "sha256": "c0a595fbf46141ba80a0d0c36802efa74c12e092280206bd1a700f3a996e9a3c"
+  },
+  "video": "Esercizi/896750518/896750518.mp4",
+  "thumbnail": "Esercizi/896750518/896750518.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.9,
+  "bytes": 697225,
+  "sha256": "1362b064c629916ddce9c743508e88a1898408fdeab708d1ebac8dedbddeb90a",
+  "metadata_file": "Esercizi/896750518/metadata.json"
+}

@@ -1,0 +1,58 @@
+{
+  "id": 1930884924,
+  "slug": "affondo-profondo-con-rotazione-toracica",
+  "name": "Worlds Greatest Stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Chest",
+    "Shoulders",
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Chest",
+      "Shoulders",
+      "Quadriceps",
+      "Adductors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1930884924.glb",
+    "bytes": 1403596,
+    "duration": 5.4,
+    "sha256": "10d0adb623c1178cddc12c0ce05c587b28950332d3e091d75ea4e092ef0a6a55"
+  },
+  "video": "Esercizi/1930884924/1930884924.mp4",
+  "thumbnail": "Esercizi/1930884924/1930884924.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.814,
+  "duration_seconds": 5.4,
+  "bytes": 569383,
+  "sha256": "48bca5e041f589b059271c8cf92763834ec5c071fc05717dd88c0b3077022153",
+  "metadata_file": "Esercizi/1930884924/metadata.json"
+}

@@ -1,0 +1,53 @@
+{
+  "id": 35748075,
+  "slug": "sollevamenti-delle-gambe-tese-alla-sbarra",
+  "name": "Hanging Leg Raise",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/35748075.glb",
+    "bytes": 1279940,
+    "duration": 2.833,
+    "sha256": "9b06b6b308d2f735c831215421e80298a53a2336d4c29dd459b1a46791444336"
+  },
+  "video": "Esercizi/35748075/35748075.mp4",
+  "thumbnail": "Esercizi/35748075/35748075.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.834,
+  "bytes": 186363,
+  "sha256": "a71bae0df447eabdfef89f8833435528bfb76c43c242ec3b269897ad40bd1d2d",
+  "metadata_file": "Esercizi/35748075/metadata.json"
+}

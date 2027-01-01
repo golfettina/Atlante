@@ -1,0 +1,49 @@
+{
+  "id": 21336214,
+  "slug": "allungamento-degli-estensori-del-polso-da-seduti",
+  "name": "Seated Wrist Extensor Stretch",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/21336214.glb",
+    "bytes": 1416244,
+    "duration": 6.933,
+    "sha256": "c9892a107329e4ed6630138e3aaf6479e1bd94b6db49a1c4a60ec070ae23d7ec"
+  },
+  "video": "Esercizi/21336214/21336214.mp4",
+  "thumbnail": "Esercizi/21336214/21336214.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.71,
+  "duration_seconds": 6.934,
+  "bytes": 551811,
+  "sha256": "6135a4ea4e547f28ff83e11b8ad9d0f421b11465e3a6dcf52aa694516312dcb3",
+  "metadata_file": "Esercizi/21336214/metadata.json"
+}

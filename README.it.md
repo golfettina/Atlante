@@ -14,7 +14,9 @@ Video Full HD gratuiti · gruppi muscolari evidenziati · sorgenti Blender modif
 
 [Guida per sviluppatori](https://golfettina.github.io/Atlante/developers/it/) · [Catalogo JSON in italiano](locales/it/catalog.json) · [Scarica i video](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-it.zip)
 
-**IN SVILUPPO** · **1.116 esercizi 3D interattivi · 22 video Full HD disponibili** · [CC BY 4.0](LICENSE)
+**IN SVILUPPO** · **1.116 esercizi 3D interattivi · 887 video Full HD disponibili** · [CC BY 4.0](LICENSE)
+
+[Indice dei video gratuiti — Italiano](videos/it.json) · [English](videos/en.json) · [Español](videos/es.json). Include tutti gli 887 MP4 completati, ID, percorsi e checksum. I 22 originali hanno classificazioni revisionate; gli altri 865 hanno metadati preliminari del registro. Il catalogo SDK dei 22 e i pacchetti sorgente rimangono invariati.
 
 [Manifest dei modelli GLB interattivi](models3d.json) — 1.116 modelli, durata e checksum.
 

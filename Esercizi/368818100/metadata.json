@@ -1,0 +1,51 @@
+{
+  "id": 368818100,
+  "slug": "flessioni-laterali-del-busto-con-due-manubri",
+  "name": "Dumbbell Side Bend",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/368818100.glb",
+    "bytes": 1433228,
+    "duration": 9.867,
+    "sha256": "adbdbd9d1cec1288c04004827cd05e3fb75961bc53636d2c6971da6aaa03c3c2"
+  },
+  "video": "Esercizi/368818100/368818100.mp4",
+  "thumbnail": "Esercizi/368818100/368818100.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.867,
+  "bytes": 1249668,
+  "sha256": "5f66b836630dc3cc64cd4d4937d9fb665a4c93bebb37379def98eb100a4ea771",
+  "metadata_file": "Esercizi/368818100/metadata.json"
+}

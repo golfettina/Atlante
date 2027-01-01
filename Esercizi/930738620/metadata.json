@@ -1,0 +1,55 @@
+{
+  "id": 930738620,
+  "slug": "pullover-al-cavo-alto-con-corda",
+  "name": "Cable Rope Pullover",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/930738620.glb",
+    "bytes": 1384560,
+    "duration": 4.5,
+    "sha256": "63c018843484de61c1a7d1339e1d4a46f17da5e90a13438e720b40ff5ef497ec"
+  },
+  "video": "Esercizi/930738620/930738620.mp4",
+  "thumbnail": "Esercizi/930738620/930738620.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.5,
+  "bytes": 494987,
+  "sha256": "9615410e6e8eb6162b2a38599d8215ce1bc2ab205eecc61dcb04695b06172bf5",
+  "metadata_file": "Esercizi/930738620/metadata.json"
+}

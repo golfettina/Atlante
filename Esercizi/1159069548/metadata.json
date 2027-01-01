@@ -1,0 +1,50 @@
+{
+  "id": 1159069548,
+  "slug": "rollout-con-ruota-assistito-da-elastico",
+  "name": "Band Assisted Wheel Rollout",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1159069548.glb",
+    "bytes": 1391088,
+    "duration": 3.0,
+    "sha256": "ace59eaf826adbd97199855b253402e34b06f9e125d4e724b30a1d67be8fe265"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1159069548/1159069548.mp4",
+  "thumbnail": "Esercizi/1159069548/1159069548.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 468021,
+  "sha256": "593d83065887898777db4c11209b0715145e63c36818f6b26a8242848744ca91",
+  "metadata_file": "Esercizi/1159069548/metadata.json"
+}

@@ -1,0 +1,59 @@
+{
+  "id": 78806390,
+  "slug": "rematore-al-pulley-a-presa-larga",
+  "name": "Wide-Grip Seated Cable Row",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Biceps",
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Biceps",
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/78806390.glb",
+    "bytes": 1381800,
+    "duration": 2.567,
+    "sha256": "596c3634d09abe84ce25fc53acf397c65abdc66c35fe88333636596e7a738c0f"
+  },
+  "video": "Esercizi/78806390/78806390.mp4",
+  "thumbnail": "Esercizi/78806390/78806390.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.567,
+  "bytes": 792116,
+  "sha256": "edcdf4b68e8e43b7513b98ded28d569ce67a2af641259083a92a09bd84eebfa7",
+  "metadata_file": "Esercizi/78806390/metadata.json"
+}

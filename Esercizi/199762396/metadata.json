@@ -1,0 +1,54 @@
+{
+  "id": 199762396,
+  "slug": "estensioni-per-tricipiti-in-sospensione-con-ginocchia-a-terra",
+  "name": "Suspension Kneeling Triceps Extension",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/199762396.glb",
+    "bytes": 1537072,
+    "duration": 3.1,
+    "sha256": "97ad41ee680abac5cc89173b55aff2e193bea3cc3b381333c9f768621a08af85"
+  },
+  "video": "Esercizi/199762396/199762396.mp4",
+  "thumbnail": "Esercizi/199762396/199762396.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.1,
+  "bytes": 454748,
+  "sha256": "2e944e19330a927b2d4afcda6d2478461650ca0615ab97cd9a1e33c8067482d7",
+  "metadata_file": "Esercizi/199762396/metadata.json"
+}

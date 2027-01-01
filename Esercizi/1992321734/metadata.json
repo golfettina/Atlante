@@ -1,0 +1,54 @@
+{
+  "id": 1992321734,
+  "slug": "defaticamento-in-bicicletta",
+  "name": "Cycling Cooldown",
+  "equipment": [
+    "Bicycle"
+  ],
+  "equipment_taxonomy": [
+    "Bicycle"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bicycle"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1992321734.glb",
+    "bytes": 1447468,
+    "duration": 1.3,
+    "sha256": "9b0c213a5907f89eb712f18415752fa3522d842ebb488c3f575f26a215ccbf48"
+  },
+  "video": "Esercizi/1992321734/1992321734.mp4",
+  "thumbnail": "Esercizi/1992321734/1992321734.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.3,
+  "bytes": 475395,
+  "sha256": "8c57189d4cd706b74c84727216c0fd967fccc02778dbcc64cf3467a5837b433f",
+  "metadata_file": "Esercizi/1992321734/metadata.json"
+}

@@ -1,0 +1,55 @@
+{
+  "id": 882148340,
+  "slug": "leg-press-da-sdraiato-al-multipower",
+  "name": "Smith leg press",
+  "equipment": [
+    "Smith machine"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/882148340.glb",
+    "bytes": 1320908,
+    "duration": 3.0,
+    "sha256": "fcad2131c5648a32c2e12dc40a25f9c4db73d6e793bfecff645c1fc96d475cf7"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Smith machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/882148340/882148340.mp4",
+  "thumbnail": "Esercizi/882148340/882148340.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 306916,
+  "sha256": "60e40773ce5d1c849f1d365215cae6ac67a59c5e2f499e76971b5a3881263257",
+  "metadata_file": "Esercizi/882148340/metadata.json"
+}

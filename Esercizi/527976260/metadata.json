@@ -1,0 +1,53 @@
+{
+  "id": 527976260,
+  "slug": "trazioni-scapolari-alla-sbarra",
+  "name": "Scapular Pull-up",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/527976260.glb",
+    "bytes": 1331720,
+    "duration": 5.033,
+    "sha256": "eba69bfe8407eea682d0d15161bd622c379d541762c2101ff9954c6004a5c5ed"
+  },
+  "video": "Esercizi/527976260/527976260.mp4",
+  "thumbnail": "Esercizi/527976260/527976260.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 184091,
+  "sha256": "fb08334203d8f08f6c2d5309b39adf9a1a5ad5f16bc510a42cedbd99141cb356",
+  "metadata_file": "Esercizi/527976260/metadata.json"
+}

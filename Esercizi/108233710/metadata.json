@@ -1,0 +1,52 @@
+{
+  "id": 108233710,
+  "slug": "sirena-nel-pilates",
+  "name": "Mermaid",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/108233710.glb",
+    "bytes": 1408732,
+    "duration": 5.733,
+    "sha256": "0fb94a5bdfd7767b4d63d3bfadddae3d33472659563919c48eb94da8220e0965"
+  },
+  "video": "Esercizi/108233710/108233710.mp4",
+  "thumbnail": "Esercizi/108233710/108233710.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.734,
+  "bytes": 576548,
+  "sha256": "2fbe3380514ef93b3abf291ef4dd980875e8adde7acceff66ebe688a3b411d75",
+  "metadata_file": "Esercizi/108233710/metadata.json"
+}

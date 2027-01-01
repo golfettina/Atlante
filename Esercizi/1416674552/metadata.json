@@ -1,0 +1,52 @@
+{
+  "id": 1416674552,
+  "slug": "alzate-posteriori-con-bilanciere-dietro-il-corpo",
+  "name": "Barbell rear delt raise",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1416674552.glb",
+    "bytes": 1395300,
+    "duration": 3.0,
+    "sha256": "70c26e84569d0a4d95cd4097a38b0b8cddde2d94052ee580ce68c5a7f2e38813"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/1416674552/1416674552.mp4",
+  "thumbnail": "Esercizi/1416674552/1416674552.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 277064,
+  "sha256": "4ed7f5bb46455c4a5a63034472f34725c39e793364e4099c920f8ce37be7ec5d",
+  "metadata_file": "Esercizi/1416674552/metadata.json"
+}

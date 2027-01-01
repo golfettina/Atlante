@@ -1,0 +1,59 @@
+{
+  "id": 178542107,
+  "slug": "rematore-a-busto-inclinato-con-bilanciere-a-presa-prona",
+  "name": "Barbell Bent Over Row - Overhand",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/178542107.glb",
+    "bytes": 1453264,
+    "duration": 5.7,
+    "sha256": "a16f01dfd862012d02e0a5a0e7ae93833072f5231b3fcbb1aae88cd9afed9a8c"
+  },
+  "video": "Esercizi/178542107/178542107.mp4",
+  "thumbnail": "Esercizi/178542107/178542107.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.7,
+  "bytes": 1227164,
+  "sha256": "be58520e5298173b45169c1995a1613d9848e457421d701086a9bd9e714cf610",
+  "metadata_file": "Esercizi/178542107/metadata.json"
+}

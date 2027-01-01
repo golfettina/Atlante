@@ -1,0 +1,55 @@
+{
+  "id": 1700681645,
+  "slug": "trazione-a-un-braccio-con-sovraccarico",
+  "name": "Weighted One Hand Pull-Up",
+  "equipment": [
+    "Weight plates",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1700681645.glb",
+    "bytes": 1345692,
+    "duration": 3.0,
+    "sha256": "edae957f5e251f76441d166a69310be2d7616499961c2a2f2a579dccee6ae791"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Weight plates",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/1700681645/1700681645.mp4",
+  "thumbnail": "Esercizi/1700681645/1700681645.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 217260,
+  "sha256": "67d913548c896a339f2d571099a5c91ee810e783445ccaf91880a8617b9df29e",
+  "metadata_file": "Esercizi/1700681645/metadata.json"
+}

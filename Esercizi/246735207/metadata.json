@@ -1,0 +1,54 @@
+{
+  "id": 246735207,
+  "slug": "dip-assistiti-alla-macchina",
+  "name": "Assisted Dip Machine",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Triceps",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/246735207.glb",
+    "bytes": 1347744,
+    "duration": 3.0,
+    "sha256": "f387e97a1cf0d128ad33d56875cc0c1bc55bff750c2ba42a5b6412ab9693f1c8"
+  },
+  "video": "Esercizi/246735207/246735207.mp4",
+  "thumbnail": "Esercizi/246735207/246735207.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 194512,
+  "sha256": "5da47a075942655da50a36769466b61a4704b69824ae132508ad561ad2a900b6",
+  "metadata_file": "Esercizi/246735207/metadata.json"
+}

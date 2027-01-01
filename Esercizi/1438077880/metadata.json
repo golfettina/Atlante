@@ -1,0 +1,56 @@
+{
+  "id": 1438077880,
+  "slug": "affondi-incrociati-all-indietro-in-sospensione-con-equilibrio-su-una-gamba",
+  "name": "Suspension Crossing Balance Lunge",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1438077880.glb",
+    "bytes": 1434376,
+    "duration": 2.8,
+    "sha256": "2ad8bcdc2899ab7dfa6ddf46f4cdab3aa28881bd0c8be92e9a141ecc9a32dbe5"
+  },
+  "video": "Esercizi/1438077880/1438077880.mp4",
+  "thumbnail": "Esercizi/1438077880/1438077880.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.8,
+  "bytes": 475150,
+  "sha256": "6562ae424a41b0fd97908d9c000cc7b4d919f931bacd98fbd3d3cb884e182d79",
+  "metadata_file": "Esercizi/1438077880/metadata.json"
+}

@@ -1,0 +1,61 @@
+{
+  "id": 257091656,
+  "slug": "slancio-con-bilanciere",
+  "name": "Barbell Clean And Jerk",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Trapezius",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Trapezius",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/257091656.glb",
+    "bytes": 1492620,
+    "duration": 9.867,
+    "sha256": "acc2c4d3b663a3a2e8ad6eab94531c0a4f70fc2fad1f4fb687ef54bf249f94ab"
+  },
+  "video": "Esercizi/257091656/257091656.mp4",
+  "thumbnail": "Esercizi/257091656/257091656.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "bytes": 777497,
+  "sha256": "041350a1f30cb801691715bc28f7cff648dde491ddbbcc6c1a174fe09b646c14",
+  "metadata_file": "Esercizi/257091656/metadata.json"
+}

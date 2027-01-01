@@ -1,0 +1,57 @@
+{
+  "id": 1276773222,
+  "slug": "back-lever",
+  "name": "Back lever",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1276773222.glb",
+    "bytes": 1304768,
+    "duration": 2.1,
+    "sha256": "7d6643d541fbb3c6fd9673dbc959db84e54d0d21074f756f07d48ec9d0ffb453"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1276773222/1276773222.mp4",
+  "thumbnail": "Esercizi/1276773222/1276773222.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 98357,
+  "sha256": "971da1c48fba74255f33a601c6ab27c03800398f33b3915867034ee4f187d553",
+  "metadata_file": "Esercizi/1276773222/metadata.json"
+}

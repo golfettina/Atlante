@@ -1,0 +1,55 @@
+{
+  "id": 1294637287,
+  "slug": "piegamenti-pliometrici-alternati-con-kettlebell",
+  "name": "Plyo Kettlebell Pushups",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1294637287.glb",
+    "bytes": 1377816,
+    "duration": 3.6,
+    "sha256": "82b243c00465e3825d8d6fe11e70ffb4322529f0de49ffa1f164aa2819f895fe"
+  },
+  "video": "Esercizi/1294637287/1294637287.mp4",
+  "thumbnail": "Esercizi/1294637287/1294637287.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.6,
+  "bytes": 1165747,
+  "sha256": "6236aac5223ec364b609172eaeb69a31d0f77cae0cb0260aa0d6f0848fb3758e",
+  "metadata_file": "Esercizi/1294637287/metadata.json"
+}

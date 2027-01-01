@@ -1,0 +1,52 @@
+{
+  "id": 2129191760,
+  "slug": "chest-press-su-panca-piana-alla-macchina-a-leve-con-dischi",
+  "name": "Lever Lying Chest Press (plate loaded)",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2129191760.glb",
+    "bytes": 1367356,
+    "duration": 1.6,
+    "sha256": "47d904849e9d6b323c9014dc167d027da8b86d8817485eb135aac1c800edfa3c"
+  },
+  "video": "Esercizi/2129191760/2129191760.mp4",
+  "thumbnail": "Esercizi/2129191760/2129191760.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.6,
+  "bytes": 255078,
+  "sha256": "8b10319c2d5916c5e18e0a10434424ca6ae03b5574053555de2d9bc1298cedf2",
+  "metadata_file": "Esercizi/2129191760/metadata.json"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 407684586,
+  "slug": "goblet-squat-con-manubrio",
+  "name": "Dumbbell Goblet Squat",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/407684586.glb",
+    "bytes": 1411652,
+    "duration": 3.467,
+    "sha256": "a06be0d6c129ec42ec86ec8f7e9b92d41c38b04a5c7518e61968bb532d5c504a"
+  },
+  "video": "Esercizi/407684586/407684586.mp4",
+  "thumbnail": "Esercizi/407684586/407684586.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.467,
+  "bytes": 258712,
+  "sha256": "3759a447aea0a77095ac4f0d02b7830adfd6b0de96079df43ec3ff998eb968b1",
+  "metadata_file": "Esercizi/407684586/metadata.json"
+}

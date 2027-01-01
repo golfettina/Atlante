@@ -1,0 +1,52 @@
+{
+  "id": 47665924,
+  "slug": "estensioni-dellanca-in-ginocchio-con-elastico",
+  "name": "Band Hip Thrusts On Knees",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/47665924.glb",
+    "bytes": 1331724,
+    "duration": 3.0,
+    "sha256": "9c0b580d1cd5162891678eb34fc520e6c62601e30832e1645b50a8cf31c3a801"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/47665924/47665924.mp4",
+  "thumbnail": "Esercizi/47665924/47665924.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 286505,
+  "sha256": "1c61a0c331431f5ce62e7832432f7c969d13c0dc0bc04f1f26734ca78e140ef0",
+  "metadata_file": "Esercizi/47665924/metadata.json"
+}

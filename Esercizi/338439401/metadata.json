@@ -1,0 +1,58 @@
+{
+  "id": 338439401,
+  "slug": "squat-con-rematore-in-sospensione",
+  "name": "Suspension Squat Row",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Biceps",
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Biceps",
+      "Shoulders",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/338439401.glb",
+    "bytes": 1433516,
+    "duration": 3.067,
+    "sha256": "ae584ec196002df291677ea8c106483617141ea7dee8a3f02f791fd6bb2fa708"
+  },
+  "video": "Esercizi/338439401/338439401.mp4",
+  "thumbnail": "Esercizi/338439401/338439401.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.067,
+  "bytes": 451130,
+  "sha256": "1e9f902215573d984387ded624ae23eeed1ad525208fc9dd0c3b7e4a1ec7fa60",
+  "metadata_file": "Esercizi/338439401/metadata.json"
+}

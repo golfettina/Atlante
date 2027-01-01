@@ -1,0 +1,47 @@
+{
+  "id": 1551972876,
+  "slug": "pronazione-e-supinazione-controllate-dell-avambraccio",
+  "name": "Controlled Forearm Pronation and Supination",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Wrist and forearm",
+  "description": "An exercise focusing on wrist or forearm control, as indicated by the movement name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1551972876.glb",
+    "bytes": 1427276,
+    "duration": 9.067,
+    "sha256": "0b61fe40ef0a00a0ef0e30051054b087e57a4d2210914cbb379fafc8faeea29f"
+  },
+  "video": "Esercizi/1551972876/1551972876.mp4",
+  "thumbnail": "Esercizi/1551972876/1551972876.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.067,
+  "bytes": 728801,
+  "sha256": "506f04ecf3b0da4943f73c06a312bc421a0eee1ae7034f72434e514024255547",
+  "metadata_file": "Esercizi/1551972876/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 2131920169,
+  "slug": "drag-curl-con-bilanciere",
+  "name": "Barbell Drag Curl",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2131920169.glb",
+    "bytes": 1449092,
+    "duration": 8.767,
+    "sha256": "5659175340a8c7509b88777c1926d273d961640d30842b27732d57fcad51b27f"
+  },
+  "video": "Esercizi/2131920169/2131920169.mp4",
+  "thumbnail": "Esercizi/2131920169/2131920169.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.767,
+  "bytes": 1762946,
+  "sha256": "eb5fdf86200849ff1a12d64b89b219a17ff6102e85975192c3815ce01fd83214",
+  "metadata_file": "Esercizi/2131920169/metadata.json"
+}

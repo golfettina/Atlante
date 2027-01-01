@@ -1,0 +1,57 @@
+{
+  "id": 188121944,
+  "slug": "piegamenti-sulle-braccia-con-piedi-su-fitball",
+  "name": "Push-Ups Feet On Exercise Ball",
+  "equipment": [
+    "Bodyweight",
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/188121944.glb",
+    "bytes": 1358428,
+    "duration": 2.9,
+    "sha256": "8574a28851fcf8c262c7f6fe8f5249c1c0d164ce6e147bb0f56de230099892e6"
+  },
+  "video": "Esercizi/188121944/188121944.mp4",
+  "thumbnail": "Esercizi/188121944/188121944.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.9,
+  "bytes": 438966,
+  "sha256": "96cb6dc58f885ac5660f353c1c47e9bb37d6b19ffc4dbc32c06e48d7f9569a25",
+  "metadata_file": "Esercizi/188121944/metadata.json"
+}

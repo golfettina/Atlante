@@ -1,0 +1,56 @@
+{
+  "id": 1840595051,
+  "slug": "salti-con-ginocchia-al-petto",
+  "name": "Tuck Jumps",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1840595051.glb",
+    "bytes": 1406660,
+    "duration": 4.867,
+    "sha256": "b85cb6eb27999a4638ecfdb7a8b89b107e8585873da4e35e54903b331865939a"
+  },
+  "video": "Esercizi/1840595051/1840595051.mp4",
+  "thumbnail": "Esercizi/1840595051/1840595051.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.867,
+  "bytes": 734121,
+  "sha256": "b1291c507d4606c7610dbf71140b2d146d99e0bb42bc45b91a9a681bc94f5128",
+  "metadata_file": "Esercizi/1840595051/metadata.json"
+}

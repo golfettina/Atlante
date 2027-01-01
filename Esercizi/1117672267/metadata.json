@@ -1,0 +1,50 @@
+{
+  "id": 1117672267,
+  "slug": "test-cronometrato-dei-saltelli-laterali-a-una-gamba",
+  "name": "Timed Side Hop Test",
+  "equipment": [
+    "Towel"
+  ],
+  "equipment_taxonomy": [
+    "Towel"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Towel"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1117672267.glb",
+    "bytes": 1438512,
+    "duration": 8.8,
+    "sha256": "fc6ab82985a82b95b096ef6159e198cef6f9091a977f652991ba47447001ad02"
+  },
+  "video": "Esercizi/1117672267/1117672267.mp4",
+  "thumbnail": "Esercizi/1117672267/1117672267.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.8,
+  "bytes": 1740338,
+  "sha256": "3ceefa22fa92772b64b3af35d13229d150c017d0407a4cf178dbc4d72f02bfd0",
+  "metadata_file": "Esercizi/1117672267/metadata.json"
+}

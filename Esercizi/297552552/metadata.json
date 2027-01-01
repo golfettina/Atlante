@@ -1,0 +1,54 @@
+{
+  "id": 297552552,
+  "slug": "rematore-con-barra-a-t-con-il-petto-in-appoggio",
+  "name": "Chest-Supported T-Bar Row",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/297552552.glb",
+    "bytes": 1412316,
+    "duration": 4.033,
+    "sha256": "289c80040f4622057fdd3d6ebf3ec8c632980b5db841e99b26e30e405cf12cd8"
+  },
+  "video": "Esercizi/297552552/297552552.mp4",
+  "thumbnail": "Esercizi/297552552/297552552.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.034,
+  "bytes": 705991,
+  "sha256": "2160844b3d620f783eec4e690849534b7b5c8a8a2194245e98ace4bd612449d2",
+  "metadata_file": "Esercizi/297552552/metadata.json"
+}

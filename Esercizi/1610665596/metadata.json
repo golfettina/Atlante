@@ -1,0 +1,52 @@
+{
+  "id": 1610665596,
+  "slug": "pullover-con-elastico",
+  "name": "Band Pullover",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1610665596.glb",
+    "bytes": 1290328,
+    "duration": 2.667,
+    "sha256": "93688914e55249a8e9938ffa337cd7c8767b0c18006463630d1fc66421962a13"
+  },
+  "video": "Esercizi/1610665596/1610665596.mp4",
+  "thumbnail": "Esercizi/1610665596/1610665596.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.667,
+  "bytes": 208968,
+  "sha256": "cbb05a58d5342d9e566cbb715d9321dd18a11768fbfeefc3670975b6fee60a82",
+  "metadata_file": "Esercizi/1610665596/metadata.json"
+}

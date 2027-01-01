@@ -1,0 +1,50 @@
+{
+  "id": 979340495,
+  "slug": "estensioni-dei-tricipiti-a-corpo-libero-alla-sbarra",
+  "name": "Triceps press",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/979340495.glb",
+    "bytes": 1319480,
+    "duration": 3.0,
+    "sha256": "352e06f388b5e636b7ca8fc15187678386138c93916df37502e4ac80eff1e01b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "video": "Esercizi/979340495/979340495.mp4",
+  "thumbnail": "Esercizi/979340495/979340495.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 189402,
+  "sha256": "bf934d53327f243ce93441c711bf2ee0b9a6589aa8a4e376dde16e5909119620",
+  "metadata_file": "Esercizi/979340495/metadata.json"
+}

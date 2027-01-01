@@ -1,0 +1,50 @@
+{
+  "id": 2124740486,
+  "slug": "military-press-frontale-alla-macchina-a-dischi",
+  "name": "Machine Plate Loaded Front Military Press",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2124740486.glb",
+    "bytes": 1380076,
+    "duration": 2.4,
+    "sha256": "0dafb22d78dad9b8a920393a2b765c07ee51c6bed3411ebf381f0b1731726b96"
+  },
+  "video": "Esercizi/2124740486/2124740486.mp4",
+  "thumbnail": "Esercizi/2124740486/2124740486.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.4,
+  "bytes": 299337,
+  "sha256": "6462b1a3f19ebced32ab5ca8feaf9980157a416c9788022ed1910424721ce67a",
+  "metadata_file": "Esercizi/2124740486/metadata.json"
+}

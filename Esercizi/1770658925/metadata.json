@@ -1,0 +1,57 @@
+{
+  "id": 1770658925,
+  "slug": "squat-cosacco-con-manubri",
+  "name": "Dumbbell Cossack Squat",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1770658925.glb",
+    "bytes": 1448692,
+    "duration": 6.767,
+    "sha256": "ac2afe87b1776829c6332ebab46ed4bdddbfb3946d4fa554319e13db26250093"
+  },
+  "video": "Esercizi/1770658925/1770658925.mp4",
+  "thumbnail": "Esercizi/1770658925/1770658925.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.767,
+  "bytes": 1078326,
+  "sha256": "104725b09a3d0d99dc87c6e39e01482711669141d76cb828cb83d483fa85753b",
+  "metadata_file": "Esercizi/1770658925/metadata.json"
+}

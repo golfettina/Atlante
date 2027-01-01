@@ -1,0 +1,59 @@
+{
+  "id": 2033307969,
+  "slug": "stacco-sumo-con-bilanciere",
+  "name": "Sumo Deadlift",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Lower Back",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2033307969.glb",
+    "bytes": 1429808,
+    "duration": 2.767,
+    "sha256": "3a78fd8df7acf318a9f41c139e0ad8dd7aeadf4d94cef1018da58c5b19b6dbc2"
+  },
+  "video": "Esercizi/2033307969/2033307969.mp4",
+  "thumbnail": "Esercizi/2033307969/2033307969.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.767,
+  "bytes": 501734,
+  "sha256": "bb492bcb829e431470d8c4afaf952775a511b531a321bfd94792c664941921d7",
+  "metadata_file": "Esercizi/2033307969/metadata.json"
+}

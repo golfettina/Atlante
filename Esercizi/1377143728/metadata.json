@@ -1,0 +1,53 @@
+{
+  "id": 1377143728,
+  "slug": "rematore-al-cavo-a-un-braccio-con-supinazione",
+  "name": "Cable Supinating Row",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Biceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1377143728.glb",
+    "bytes": 1357248,
+    "duration": 2.0,
+    "sha256": "0e49c1d3248fd7ecc3603a8a9bc12140b879d64b3ebff90a9781a42cdd9f37b6"
+  },
+  "video": "Esercizi/1377143728/1377143728.mp4",
+  "thumbnail": "Esercizi/1377143728/1377143728.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2,
+  "bytes": 237875,
+  "sha256": "ae6964cf28d90dd4c66c565f75e4c94f93930a1008917fec05fefe5717638d6c",
+  "metadata_file": "Esercizi/1377143728/metadata.json"
+}

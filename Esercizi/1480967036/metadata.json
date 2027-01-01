@@ -1,0 +1,51 @@
+{
+  "id": 1480967036,
+  "slug": "curl-dei-polsi-da-seduto-al-multipower",
+  "name": "Smith seated wrist curl",
+  "equipment": [
+    "Smith machine"
+  ],
+  "equipment_taxonomy": [
+    "Smith machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1480967036.glb",
+    "bytes": 1325648,
+    "duration": 3.0,
+    "sha256": "1ad712bff4f48761ba018f0faf99f5415ea390e3de375268167370cf532dfa98"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Smith machine"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1480967036/1480967036.mp4",
+  "thumbnail": "Esercizi/1480967036/1480967036.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 174344,
+  "sha256": "c86207f65acfb85aaa59eb13ed7e348b670235a14736117dccae691641835062",
+  "metadata_file": "Esercizi/1480967036/metadata.json"
+}

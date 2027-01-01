@@ -1,0 +1,54 @@
+{
+  "id": 2062295025,
+  "slug": "french-press-da-sdraiati-con-bilanciere-ez",
+  "name": "EZ Bar Skullcrusher",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2062295025.glb",
+    "bytes": 1383240,
+    "duration": 8.8,
+    "sha256": "c1489e2917ac83ec9bdc5c182ffa897c14ca75e2da8b1dd5e8372e2ede6722d3"
+  },
+  "video": "Esercizi/2062295025/2062295025.mp4",
+  "thumbnail": "Esercizi/2062295025/2062295025.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.8,
+  "bytes": 1331828,
+  "sha256": "2e193494c40e6549583a2ada049a024b2869465760f31f9b0d424c6f3dadb42a",
+  "metadata_file": "Esercizi/2062295025/metadata.json"
+}

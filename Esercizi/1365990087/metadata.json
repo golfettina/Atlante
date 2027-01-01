@@ -1,0 +1,55 @@
+{
+  "id": 1365990087,
+  "slug": "salti-sul-box",
+  "name": "Box Jump",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1365990087.glb",
+    "bytes": 1382032,
+    "duration": 2.467,
+    "sha256": "c5e1810c4136746597348ccec696328fe5f792282d3707fdcd16ca607668828a"
+  },
+  "video": "Esercizi/1365990087/1365990087.mp4",
+  "thumbnail": "Esercizi/1365990087/1365990087.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.467,
+  "bytes": 340457,
+  "sha256": "c08d80e532d8ef376bf92c521cf2897a915a18da1a8b9b066114e05ac362f83f",
+  "metadata_file": "Esercizi/1365990087/metadata.json"
+}

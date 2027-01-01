@@ -1,0 +1,55 @@
+{
+  "id": 327352678,
+  "slug": "sollevamenti-delle-ginocchia-alle-parallele",
+  "name": "Dip-Bar Knee Raise",
+  "equipment": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Parallel bars"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/327352678.glb",
+    "bytes": 1400856,
+    "duration": 4.533,
+    "sha256": "74005fe460ca9e53692c0b1e23e1b55b2130ae717b257b893d27943c55e3db90"
+  },
+  "video": "Esercizi/327352678/327352678.mp4",
+  "thumbnail": "Esercizi/327352678/327352678.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.534,
+  "bytes": 229047,
+  "sha256": "87ec3c9c611a864e3e46f75eca6f950298830d8a04481c0d9df68de441aeeb87",
+  "metadata_file": "Esercizi/327352678/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1511842738,
+  "slug": "rollout-in-sospensione-con-ginocchia-a-terra",
+  "name": "Suspension Kneeling Rollout",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1511842738.glb",
+    "bytes": 1451728,
+    "duration": 5.633,
+    "sha256": "32f675ce4a8c07f5f52a39f6745fd09d9906a2f13911cae8b3209f5f8c19a969"
+  },
+  "video": "Esercizi/1511842738/1511842738.mp4",
+  "thumbnail": "Esercizi/1511842738/1511842738.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.634,
+  "bytes": 1016601,
+  "sha256": "abd2ca6b30a208063e9f1c21f0efc4d35b18cdb805bec7d2a5b03a2b81cbb766",
+  "metadata_file": "Esercizi/1511842738/metadata.json"
+}

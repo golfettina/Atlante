@@ -1,0 +1,54 @@
+{
+  "id": 978829651,
+  "slug": "squat-con-calf-raise",
+  "name": "Squat to Calf Raise",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/978829651.glb",
+    "bytes": 1401532,
+    "duration": 4.067,
+    "sha256": "fd531413959beb003d3cc3147822946c4c3e8de73e6f9b90b6530fe4279722dc"
+  },
+  "video": "Esercizi/978829651/978829651.mp4",
+  "thumbnail": "Esercizi/978829651/978829651.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.067,
+  "bytes": 366565,
+  "sha256": "985fb9fadef3350a1763b85d120bf1b4ce1476efc4c9b7ecbe61335e3806d952",
+  "metadata_file": "Esercizi/978829651/metadata.json"
+}

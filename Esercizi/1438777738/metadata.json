@@ -1,0 +1,62 @@
+{
+  "id": 1438777738,
+  "slug": "stacco-dai-supporti-del-rack-con-bilanciere",
+  "name": "Barbell Rack Pull",
+  "equipment": [
+    "Barbell",
+    "Squat rack"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Squat rack",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Back",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Back",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell",
+      "Squat rack"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1438777738.glb",
+    "bytes": 1388416,
+    "duration": 3.7,
+    "sha256": "564b03a81c7f0b4ad5a9dbab8c58e55f01f24dfa2deacaa3054384779d3a2c36"
+  },
+  "video": "Esercizi/1438777738/1438777738.mp4",
+  "thumbnail": "Esercizi/1438777738/1438777738.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.7,
+  "bytes": 677359,
+  "sha256": "e9b5ccc1d41bcb878f1bc909d650dabc568dd657783eeb9f04186a9aa38dc047",
+  "metadata_file": "Esercizi/1438777738/metadata.json"
+}

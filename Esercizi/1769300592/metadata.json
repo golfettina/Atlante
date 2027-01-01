@@ -1,0 +1,56 @@
+{
+  "id": 1769300592,
+  "slug": "affondi-in-camminata",
+  "name": "Walking Lunge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1769300592.glb",
+    "bytes": 1437408,
+    "duration": 9.867,
+    "sha256": "485dd20001b5fc657d688af0cc5507738df43f2401a15c0029317ba46ef9471e"
+  },
+  "video": "Esercizi/1769300592/1769300592.mp4",
+  "thumbnail": "Esercizi/1769300592/1769300592.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "bytes": 1887362,
+  "sha256": "fce92b04a495a0de6a0c3fee960e08aee838907b4f45d31a6310fb862bf1d6f6",
+  "metadata_file": "Esercizi/1769300592/metadata.json"
+}

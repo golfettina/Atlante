@@ -1,0 +1,50 @@
+{
+  "id": 1834856486,
+  "slug": "estensioni-della-colonna-da-proni",
+  "name": "Spinal Extension Mobility (prone press-up)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1834856486.glb",
+    "bytes": 1394868,
+    "duration": 7.467,
+    "sha256": "b1ab9e1cd1381a7344ef9fef6c0e885b2e5cd3660dc8ccb5a68fc0bd8fa73b1f"
+  },
+  "video": "Esercizi/1834856486/1834856486.mp4",
+  "thumbnail": "Esercizi/1834856486/1834856486.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "bytes": 509340,
+  "sha256": "895e151c064eee86f3b0eb164159ce94da4205fbd4e9770e114979a23b5642de",
+  "metadata_file": "Esercizi/1834856486/metadata.json"
+}

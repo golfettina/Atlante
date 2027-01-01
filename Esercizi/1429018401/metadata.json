@@ -1,0 +1,52 @@
+{
+  "id": 1429018401,
+  "slug": "stacco-a-una-gamba-con-bilanciere",
+  "name": "Barbell single leg deadlift",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1429018401.glb",
+    "bytes": 1423816,
+    "duration": 3.0,
+    "sha256": "850309c287414eb64da39bb495b4e7bb47990e46cd8e22b3a8a5f6d1c004fcf6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/1429018401/1429018401.mp4",
+  "thumbnail": "Esercizi/1429018401/1429018401.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 343615,
+  "sha256": "591708533caa8a7414fb0066efc658d4304f6ec6b9591af43847bcc5fa3d68ab",
+  "metadata_file": "Esercizi/1429018401/metadata.json"
+}

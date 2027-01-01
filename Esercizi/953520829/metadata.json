@@ -1,0 +1,46 @@
+{
+  "id": 953520829,
+  "slug": "leg-extension-con-carico-a-dischi",
+  "name": "Machine Plate Loaded Leg Extension",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Knee extension",
+  "description": "A knee-extension exercise focusing on the quadriceps.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/953520829.glb",
+    "bytes": 1398104,
+    "duration": 2.2,
+    "sha256": "cc161ebefcffd90f9a5f3fe7bd223df69fe6cfc656e2b54c4ceff616b9328912"
+  },
+  "video": "Esercizi/953520829/953520829.mp4",
+  "thumbnail": "Esercizi/953520829/953520829.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.2,
+  "bytes": 429512,
+  "sha256": "ef4c30940853ce107c301b296ac9a006cd2ce089a648b2a8f25f0d4536e858e9",
+  "metadata_file": "Esercizi/953520829/metadata.json"
+}

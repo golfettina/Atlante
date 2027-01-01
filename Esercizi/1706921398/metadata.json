@@ -1,0 +1,47 @@
+{
+  "id": 1706921398,
+  "slug": "torsioni-del-busto-al-cavo-da-seduto",
+  "name": "Cable seated twist",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1706921398.glb",
+    "bytes": 1361640,
+    "duration": 3.0,
+    "sha256": "0b55c5c82e8473d0fc9d2917e25b1935ca10f31289bdd1b5bff066526802d110"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1706921398/1706921398.mp4",
+  "thumbnail": "Esercizi/1706921398/1706921398.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 340477,
+  "sha256": "43b1ce78761b569d602de9650f915f6c27c978e9ea6b890843147fd86caabc72",
+  "metadata_file": "Esercizi/1706921398/metadata.json"
+}

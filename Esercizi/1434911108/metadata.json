@@ -1,0 +1,58 @@
+{
+  "id": 1434911108,
+  "slug": "corsa-a-ritmo-di-soglia",
+  "name": "Tempo Run",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Tibialis Anterior"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Tibialis Anterior"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1434911108.glb",
+    "bytes": 1320584,
+    "duration": 1.3,
+    "sha256": "43b618dc44049499255b684f05b8d94f7dd17ab97ba6021e4d06cb52e5b39455"
+  },
+  "video": "Esercizi/1434911108/1434911108.mp4",
+  "thumbnail": "Esercizi/1434911108/1434911108.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.3,
+  "bytes": 324474,
+  "sha256": "c5c12b6fbc14c6451f66931451d87f3a86618c42c4e150356c14b24451571e6d",
+  "metadata_file": "Esercizi/1434911108/metadata.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 840954683,
+  "slug": "distensioni-sopra-la-testa-da-seduti-con-kettlebell",
+  "name": "Kettlebell Seated Overhead Press",
+  "equipment": [
+    "Kettlebell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Back"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/840954683.glb",
+    "bytes": 1367992,
+    "duration": 2.967,
+    "sha256": "c46f3b4237a75df5a2be53ac9d76f6adee0c6e512265e154111db30b354cd7aa"
+  },
+  "video": "Esercizi/840954683/840954683.mp4",
+  "thumbnail": "Esercizi/840954683/840954683.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.967,
+  "bytes": 281343,
+  "sha256": "ec67e77a58051ed6222fcea054dee541e3e40e042630504a394f5dcb3024788d",
+  "metadata_file": "Esercizi/840954683/metadata.json"
+}

@@ -1,0 +1,47 @@
+{
+  "id": 664328987,
+  "slug": "calf-raise-a-una-gamba-a-terra-con-due-manubri",
+  "name": "Single-Leg Standing Calf Raise",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/664328987.glb",
+    "bytes": 1437588,
+    "duration": 8.8,
+    "sha256": "d610c262a42c99115d223f2defeb7aff0a91c70dd73a32a14befe0c5f32e0f55"
+  },
+  "video": "Esercizi/664328987/664328987.mp4",
+  "thumbnail": "Esercizi/664328987/664328987.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.8,
+  "bytes": 663818,
+  "sha256": "07361bd1c385d0bab07eb1c69405fe51c491e066757520f7f7b9b72d538ea698",
+  "metadata_file": "Esercizi/664328987/metadata.json"
+}

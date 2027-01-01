@@ -1,0 +1,59 @@
+{
+  "id": 782515038,
+  "slug": "rematore-inverso-con-asciugamano-alla-porta",
+  "name": "Towel Doorframe Row",
+  "equipment": [
+    "Towel",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Towel",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Trapezius",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Trapezius",
+      "Forearms"
+    ],
+    "equipment": [
+      "Towel",
+      "Wall"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/782515038.glb",
+    "bytes": 1307268,
+    "duration": 3.2,
+    "sha256": "eb442226ef7a44cc6d76bc77e9c871a2e9b2b7c5cee70b583ac5ac48eadf25bb"
+  },
+  "video": "Esercizi/782515038/782515038.mp4",
+  "thumbnail": "Esercizi/782515038/782515038.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 414246,
+  "sha256": "07bee8aab3782b9b012626e5a12b3a6862e6ee0bea14575ede0eb5a0ce9e98ab",
+  "metadata_file": "Esercizi/782515038/metadata.json"
+}

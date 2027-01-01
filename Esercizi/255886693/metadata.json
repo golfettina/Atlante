@@ -1,0 +1,54 @@
+{
+  "id": 255886693,
+  "slug": "alzate-laterali-complete-con-manubri-da-seduti",
+  "name": "Dumbbell Seated Full Lateral Raise",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/255886693.glb",
+    "bytes": 1373356,
+    "duration": 6.4,
+    "sha256": "9cace74b0be56fe6e0fc0c9f58caf2aa8aa512bdbefbd52c4d75a6fe16badf19"
+  },
+  "video": "Esercizi/255886693/255886693.mp4",
+  "thumbnail": "Esercizi/255886693/255886693.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.4,
+  "bytes": 704892,
+  "sha256": "8fc8fc3d77dc5787df67ee62d653c0861f1f83ca84f9f3b5700e0dd5bf1d89cb",
+  "metadata_file": "Esercizi/255886693/metadata.json"
+}

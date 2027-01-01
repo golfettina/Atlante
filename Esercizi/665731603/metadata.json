@@ -1,0 +1,50 @@
+{
+  "id": 665731603,
+  "slug": "stacco-rumeno-sumo-al-multipower",
+  "name": "Smith Machine Sumo Romanian Deadlift",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/665731603.glb",
+    "bytes": 1315352,
+    "duration": 3.033,
+    "sha256": "fd8204698dce890d9db5653cb06c015349e09316a9d12a2181bd21f62e552a33"
+  },
+  "video": "Esercizi/665731603/665731603.mp4",
+  "thumbnail": "Esercizi/665731603/665731603.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.034,
+  "bytes": 534879,
+  "sha256": "0cc71e2076c3fb3a5f8db8bd0345d850c248e261fbcf5752ada63cf88329b4f2",
+  "metadata_file": "Esercizi/665731603/metadata.json"
+}

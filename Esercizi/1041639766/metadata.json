@@ -1,0 +1,52 @@
+{
+  "id": 1041639766,
+  "slug": "calf-raise-a-busto-flesso-a-corpo-libero",
+  "name": "Bodyweight Donkey Calf Raise",
+  "equipment": [
+    "Bodyweight",
+    "Bench",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Bench",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1041639766.glb",
+    "bytes": 1334136,
+    "duration": 2.433,
+    "sha256": "f214a8ffb32c98060f7758679c7272f12ca4cba4dc193e52173ae6c8509dc634"
+  },
+  "video": "Esercizi/1041639766/1041639766.mp4",
+  "thumbnail": "Esercizi/1041639766/1041639766.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.434,
+  "bytes": 128182,
+  "sha256": "6ba4158c388d760aea13addc723bb2fd91c04b703e7e84523a720c747a1ec4ce",
+  "metadata_file": "Esercizi/1041639766/metadata.json"
+}

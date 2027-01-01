@@ -1,0 +1,52 @@
+{
+  "id": 1812454938,
+  "slug": "scott-press-con-manubri",
+  "name": "Dumbbell scott press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1812454938.glb",
+    "bytes": 1409996,
+    "duration": 3.0,
+    "sha256": "9b100a157b41d7ba6c014bcb814b86b78e91afe84dea6546a63b7cdcc7716809"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Chest"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1812454938/1812454938.mp4",
+  "thumbnail": "Esercizi/1812454938/1812454938.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 167100,
+  "sha256": "2997eac228705d73a50093eb3ed982acee607188c971ebcd7b8c048c64667307",
+  "metadata_file": "Esercizi/1812454938/metadata.json"
+}

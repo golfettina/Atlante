@@ -1,0 +1,50 @@
+{
+  "id": 296664722,
+  "slug": "leg-curl-da-proni-a-una-gamba-alla-macchina",
+  "name": "Machine Single Leg Lying Leg Curl",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/296664722.glb",
+    "bytes": 1390108,
+    "duration": 5.833,
+    "sha256": "add76af8c6dcaac7a7e9e72d508e2be5b88b62519ed1a60a4124e8b833de83ba"
+  },
+  "video": "Esercizi/296664722/296664722.mp4",
+  "thumbnail": "Esercizi/296664722/296664722.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.834,
+  "bytes": 778688,
+  "sha256": "6807e6dec64cad49a0c362d05a6b84cbc1b002c0465c84d5cbb315af1bbcd2ca",
+  "metadata_file": "Esercizi/296664722/metadata.json"
+}

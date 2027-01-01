@@ -1,0 +1,53 @@
+{
+  "id": 1005223285,
+  "slug": "sollevamenti-delle-ginocchia-alla-stazione-con-schienale",
+  "name": "Captain's Chair Knee Raise",
+  "equipment": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Parallel bars"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1005223285.glb",
+    "bytes": 1409020,
+    "duration": 2.3,
+    "sha256": "81e6709900512b027dea2014da38c1de67cf1800999dd37c589ddc2f1d71d448"
+  },
+  "video": "Esercizi/1005223285/1005223285.mp4",
+  "thumbnail": "Esercizi/1005223285/1005223285.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.3,
+  "bytes": 219084,
+  "sha256": "585f024479c95e150679a611bf0ef8ff5dd33b84408bdfa5a98b3d34dad4ddc6",
+  "metadata_file": "Esercizi/1005223285/metadata.json"
+}

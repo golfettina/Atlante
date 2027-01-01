@@ -1,0 +1,53 @@
+{
+  "id": 153894431,
+  "slug": "split-squat-con-bilanciere",
+  "name": "Barbell Split Squat",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/153894431.glb",
+    "bytes": 1463616,
+    "duration": 9.6,
+    "sha256": "609f650ff22b648da3e2a5ad49178e57a92fe7badfcee2081658497d244b8b0c"
+  },
+  "video": "Esercizi/153894431/153894431.mp4",
+  "thumbnail": "Esercizi/153894431/153894431.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.6,
+  "bytes": 2558176,
+  "sha256": "49fea016d46e8a736969d26f0c3e1b6405a267b319311ac227889b1f3894f87d",
+  "metadata_file": "Esercizi/153894431/metadata.json"
+}

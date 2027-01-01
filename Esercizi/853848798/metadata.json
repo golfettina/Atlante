@@ -1,0 +1,51 @@
+{
+  "id": 853848798,
+  "slug": "affondi-incrociati-all-indietro-alternati-con-manubrio-in-presa-goblet",
+  "name": "Dumbbell Goblet Alternating Curtsy Lunge",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/853848798.glb",
+    "bytes": 1421416,
+    "duration": 4.933,
+    "sha256": "2f64e54e07fba15c1b50c45012ff247e8de7d105c373a360d93c33486b17f584"
+  },
+  "video": "Esercizi/853848798/853848798.mp4",
+  "thumbnail": "Esercizi/853848798/853848798.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.934,
+  "bytes": 736124,
+  "sha256": "024cec33a80001b6896b0e2730c91b20da03c92b6f9c0daa29e05a074c707af5",
+  "metadata_file": "Esercizi/853848798/metadata.json"
+}

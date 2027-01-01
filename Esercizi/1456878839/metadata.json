@@ -1,0 +1,50 @@
+{
+  "id": 1456878839,
+  "slug": "alzate-laterali-alla-macchina-in-piedi",
+  "name": "Machine Lateral Raise",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1456878839.glb",
+    "bytes": 1341920,
+    "duration": 2.9,
+    "sha256": "ea48cd6ac86f72a9398dc1f8c4e1fc65f20620d53fccbe58ded559432f88b57b"
+  },
+  "video": "Esercizi/1456878839/1456878839.mp4",
+  "thumbnail": "Esercizi/1456878839/1456878839.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.9,
+  "bytes": 411711,
+  "sha256": "ff36c84e351f624a351a6b99bf5f287c9a875a5ec439f980c3c06f733fd193cf",
+  "metadata_file": "Esercizi/1456878839/metadata.json"
+}

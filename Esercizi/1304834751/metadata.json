@@ -1,0 +1,53 @@
+{
+  "id": 1304834751,
+  "slug": "deviazioni-dei-polsi-a-presa-neutra-con-manubri-su-panca",
+  "name": "Dumbbell over bench neutral wrist curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1304834751.glb",
+    "bytes": 1355028,
+    "duration": 3.0,
+    "sha256": "294d54c38f9b1f67cefcd3c2d930ccf45e44db1897430e452ae027d46b060834"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1304834751/1304834751.mp4",
+  "thumbnail": "Esercizi/1304834751/1304834751.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 260686,
+  "sha256": "26e48b409fd55912eb0458bccdb60341d6832fd2bd400a3e3063e76589bb4553",
+  "metadata_file": "Esercizi/1304834751/metadata.json"
+}

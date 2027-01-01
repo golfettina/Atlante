@@ -1,0 +1,52 @@
+{
+  "id": 1001722897,
+  "slug": "rollout-con-bilanciere-partendo-in-piedi",
+  "name": "Barbell Standing Ab Rollout",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1001722897.glb",
+    "bytes": 1432312,
+    "duration": 3.0,
+    "sha256": "e20c631db4c6bbe5e5c5733be92aff2f503284dc3407da17fc081f95c1fc276b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1001722897/1001722897.mp4",
+  "thumbnail": "Esercizi/1001722897/1001722897.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 527679,
+  "sha256": "9b94e3617f61f6c577c1278262798a315b17bf844f7681705b3ef9fa857044fa",
+  "metadata_file": "Esercizi/1001722897/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 440544302,
+  "slug": "alzate-a-i-in-sospensione",
+  "name": "Suspension I Raise",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/440544302.glb",
+    "bytes": 1426156,
+    "duration": 3.133,
+    "sha256": "137cf008a820225463e1c4d215aadb60f1c822efd44da5854cae286cea6c0e68"
+  },
+  "video": "Esercizi/440544302/440544302.mp4",
+  "thumbnail": "Esercizi/440544302/440544302.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.134,
+  "bytes": 294899,
+  "sha256": "cc6f30ee5c59360611793afb043c6fe26925623a6a133b26edb01756c1519114",
+  "metadata_file": "Esercizi/440544302/metadata.json"
+}

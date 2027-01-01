@@ -1,0 +1,50 @@
+{
+  "id": 1045596725,
+  "slug": "allungamento-dinamico-a-rana",
+  "name": "Frog Rock-Backs",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1045596725.glb",
+    "bytes": 1381200,
+    "duration": 3.3,
+    "sha256": "9055fa886beb1460afcea2280a672cecb40570604c9c86818c8ebd1dd172f946"
+  },
+  "video": "Esercizi/1045596725/1045596725.mp4",
+  "thumbnail": "Esercizi/1045596725/1045596725.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 643909,
+  "sha256": "f86ab1efa29003f7e17fea1e7eae4594fef1b3932f6052c8d02a07b6760ca539",
+  "metadata_file": "Esercizi/1045596725/metadata.json"
+}

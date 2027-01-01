@@ -1,0 +1,52 @@
+{
+  "id": 509315804,
+  "slug": "calf-raise-in-piedi-con-elastico-sotto-entrambi-i-piedi",
+  "name": "Band Two-Leg Calf Raise - (Band Under Both Legs)",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Ankles",
+    "Feet"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/509315804.glb",
+    "bytes": 1394272,
+    "duration": 3.0,
+    "sha256": "d56bba872a5379861da3aa9aa6e5d64984164240be66a7113c8bb84eb2f44dca"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Ankles",
+      "Feet"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/509315804/509315804.mp4",
+  "thumbnail": "Esercizi/509315804/509315804.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 277929,
+  "sha256": "4d08969fe6232b7471bffe0692b00a9ed64bb8a28fe0cf20ce43fd49734b9f77",
+  "metadata_file": "Esercizi/509315804/metadata.json"
+}

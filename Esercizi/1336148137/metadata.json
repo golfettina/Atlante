@@ -1,0 +1,57 @@
+{
+  "id": 1336148137,
+  "slug": "rematore-in-plank-con-kettlebell",
+  "name": "Kettlebell Renegade Rows",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Biceps",
+    "Shoulders",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Biceps",
+      "Shoulders",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1336148137.glb",
+    "bytes": 1391500,
+    "duration": 5.333,
+    "sha256": "4d6c414cbd47a676a107701fa20e18c9368a83cb3cc296b68ca741d627f64714"
+  },
+  "video": "Esercizi/1336148137/1336148137.mp4",
+  "thumbnail": "Esercizi/1336148137/1336148137.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.334,
+  "bytes": 587403,
+  "sha256": "48f41fd4ac00a423d5975362dfa40c1a762b6d3b4c36bdb861ff819a398ee22b",
+  "metadata_file": "Esercizi/1336148137/metadata.json"
+}

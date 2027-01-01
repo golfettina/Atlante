@@ -1,0 +1,52 @@
+{
+  "id": 1032358310,
+  "slug": "plank-sulle-mani",
+  "name": "Hand Plank",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1032358310.glb",
+    "bytes": 1400464,
+    "duration": 6.667,
+    "sha256": "8e832bda7e478d334d523871d20ef512cb16b5b976dedda79e742c8e37a94b48"
+  },
+  "video": "Esercizi/1032358310/1032358310.mp4",
+  "thumbnail": "Esercizi/1032358310/1032358310.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 327894,
+  "sha256": "6065b999b7aa15c88d76290cecf629037217d8c3871595484c43550e7774d20d",
+  "metadata_file": "Esercizi/1032358310/metadata.json"
+}

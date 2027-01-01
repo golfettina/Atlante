@@ -1,0 +1,53 @@
+{
+  "id": 1068222087,
+  "slug": "panca-piana-con-bilanciere-dai-supporti",
+  "name": "Barbell pin presses",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1068222087.glb",
+    "bytes": 1386044,
+    "duration": 3.0,
+    "sha256": "4718b7429ec1aa23e7afe087f2c2780864c47fb4d2dd6dff54f407a3866dc88b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1068222087/1068222087.mp4",
+  "thumbnail": "Esercizi/1068222087/1068222087.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 258182,
+  "sha256": "d9a9f1179552d9b3d22df3211a609a855005a48a06a3d21354e0875cdee00ca0",
+  "metadata_file": "Esercizi/1068222087/metadata.json"
+}

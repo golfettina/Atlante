@@ -1,0 +1,46 @@
+{
+  "id": 1529145976,
+  "slug": "estensioni-dei-polsi-con-elastico",
+  "name": "Band reverse wrist curl",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1529145976.glb",
+    "bytes": 1374100,
+    "duration": 3.0,
+    "sha256": "7a945d0b04ee6ef128aeeae2bbbb21b39357fea54d579a6f58c1e4de8ceeafe3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1529145976/1529145976.mp4",
+  "thumbnail": "Esercizi/1529145976/1529145976.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 158594,
+  "sha256": "a96e660702c9a5ca78fdb0f76cfd023566e6ab2370e23195c887ef9f6cf44606",
+  "metadata_file": "Esercizi/1529145976/metadata.json"
+}

@@ -1,0 +1,55 @@
+{
+  "id": 141273381,
+  "slug": "thruster-con-due-kettlebell",
+  "name": "Kettlebell Thruster",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Shoulders",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Shoulders",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/141273381.glb",
+    "bytes": 1385112,
+    "duration": 4.2,
+    "sha256": "68092500763c3149227c59405de111f6a3bd54eb6a5f50ff2d704616a89da329"
+  },
+  "video": "Esercizi/141273381/141273381.mp4",
+  "thumbnail": "Esercizi/141273381/141273381.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.2,
+  "bytes": 580466,
+  "sha256": "d7bce907bce7d6ec90d2e10e0ee30872ce2366e4d107afc6ff97844ee5df53af",
+  "metadata_file": "Esercizi/141273381/metadata.json"
+}

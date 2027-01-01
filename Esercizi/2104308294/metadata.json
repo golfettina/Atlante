@@ -1,0 +1,52 @@
+{
+  "id": 2104308294,
+  "slug": "chest-press-iso-laterale-hammer-strength",
+  "name": "Iso-Lateral Bench Press (Hammer Strength)",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2104308294.glb",
+    "bytes": 1393176,
+    "duration": 3.1,
+    "sha256": "b0e82dd5b31a2281702b5368a15bc136baf2bac63f476cc3f6039ce478986d3b"
+  },
+  "video": "Esercizi/2104308294/2104308294.mp4",
+  "thumbnail": "Esercizi/2104308294/2104308294.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.1,
+  "bytes": 296046,
+  "sha256": "0fdcd83a1f4061c86bbd9f39fcfd9b6d1861c3eb6d9ec9e26539030ee6ff6c0a",
+  "metadata_file": "Esercizi/2104308294/metadata.json"
+}

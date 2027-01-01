@@ -1,0 +1,54 @@
+{
+  "id": 1627184266,
+  "slug": "ripetute-in-salita-in-bicicletta",
+  "name": "Hill Climb Repeats",
+  "equipment": [
+    "Bicycle"
+  ],
+  "equipment_taxonomy": [
+    "Bicycle"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bicycle"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1627184266.glb",
+    "bytes": 1455352,
+    "duration": 2.2,
+    "sha256": "3707bc5df35d2e034d8280817d6bf2d613427b112074d0495668f73ebc49837d"
+  },
+  "video": "Esercizi/1627184266/1627184266.mp4",
+  "thumbnail": "Esercizi/1627184266/1627184266.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.2,
+  "bytes": 727366,
+  "sha256": "ed92e3120f9ea8d3a3aac002548d7c550acdbed5095420c3e4b7959fee168584",
+  "metadata_file": "Esercizi/1627184266/metadata.json"
+}

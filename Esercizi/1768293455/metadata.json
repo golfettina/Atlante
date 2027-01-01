@@ -1,0 +1,46 @@
+{
+  "id": 1768293455,
+  "slug": "jefferson-curl-a-corpo-libero",
+  "name": "Bodyweight Spinal Jefferson Curl",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1768293455.glb",
+    "bytes": 1398264,
+    "duration": 7.467,
+    "sha256": "3347162eabc80889f050191d9d4f6aa6e344b222ef60c0f605aea370b4ff1630"
+  },
+  "video": "Esercizi/1768293455/1768293455.mp4",
+  "thumbnail": "Esercizi/1768293455/1768293455.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "bytes": 603282,
+  "sha256": "ae3563e6785e80692fb3cb5b6e42f1d1dd5bbd7c4a75b84d605e5f6a868f2314",
+  "metadata_file": "Esercizi/1768293455/metadata.json"
+}

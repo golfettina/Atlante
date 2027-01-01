@@ -1,0 +1,55 @@
+{
+  "id": 73118822,
+  "slug": "dip-agli-anelli",
+  "name": "Ring dips",
+  "equipment": [
+    "Bodyweight",
+    "Gymnastic rings"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Gymnastic rings"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/73118822.glb",
+    "bytes": 1401592,
+    "duration": 3.0,
+    "sha256": "c976f96b66be048d8a629da66311a91d972a46fdad322b2e1dc00169839bd434"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Gymnastic rings"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/73118822/73118822.mp4",
+  "thumbnail": "Esercizi/73118822/73118822.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 170807,
+  "sha256": "e6cc59a1ac10f6df94e8d182d97d8bd55716bc6610297fe544d71568ee4bedda",
+  "metadata_file": "Esercizi/73118822/metadata.json"
+}

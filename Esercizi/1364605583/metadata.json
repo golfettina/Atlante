@@ -1,0 +1,52 @@
+{
+  "id": 1364605583,
+  "slug": "chest-press-inclinata-a-un-braccio-alla-macchina-a-leve",
+  "name": "Lever Incline Single Arm Chest Press",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1364605583.glb",
+    "bytes": 1394800,
+    "duration": 2.733,
+    "sha256": "ac0885686dd021f246aa9606fee0b90924d1e9955946589f7a9a2630767d19b2"
+  },
+  "video": "Esercizi/1364605583/1364605583.mp4",
+  "thumbnail": "Esercizi/1364605583/1364605583.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.734,
+  "bytes": 286469,
+  "sha256": "6ce5bc7d7c0527f0907bac5b5c70ce3c5f97f010f7c92be3e1d4a55a97321d2c",
+  "metadata_file": "Esercizi/1364605583/metadata.json"
+}

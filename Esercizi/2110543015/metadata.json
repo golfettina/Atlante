@@ -1,0 +1,54 @@
+{
+  "id": 2110543015,
+  "slug": "squat-al-pendolo",
+  "name": "Pendulum Squat",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2110543015.glb",
+    "bytes": 1380084,
+    "duration": 3.867,
+    "sha256": "74cc1292b14b66e973f00d417a3b0e4d9390060f61d7781650f873ea411a239b"
+  },
+  "video": "Esercizi/2110543015/2110543015.mp4",
+  "thumbnail": "Esercizi/2110543015/2110543015.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.867,
+  "bytes": 657584,
+  "sha256": "8ef69270559c3b67ed36d06d348718a44cf42e13ee6be018e4e458d6a0900961",
+  "metadata_file": "Esercizi/2110543015/metadata.json"
+}

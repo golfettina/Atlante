@@ -1,0 +1,51 @@
+{
+  "id": 1467733723,
+  "slug": "kickback-per-tricipiti-con-manubri-a-due-braccia",
+  "name": "Dumbbell Tricep Kickback",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1467733723.glb",
+    "bytes": 1410896,
+    "duration": 2.3,
+    "sha256": "3c819db48e1f87d1dfc13948f3c78101ed25b57c679da6c74ca927ee915d0054"
+  },
+  "video": "Esercizi/1467733723/1467733723.mp4",
+  "thumbnail": "Esercizi/1467733723/1467733723.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.3,
+  "bytes": 336691,
+  "sha256": "05887ed020f005b305845d716d14185aa0edf756c067973821cdf4537dc1ba24",
+  "metadata_file": "Esercizi/1467733723/metadata.json"
+}

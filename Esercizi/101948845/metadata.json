@@ -1,0 +1,50 @@
+{
+  "id": 101948845,
+  "slug": "estensioni-dei-tricipiti-sopra-la-testa-a-presa-stretta-da-seduto-con-bilanciere",
+  "name": "Barbell Seated Close-Grip Behind Neck Triceps Extension",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/101948845.glb",
+    "bytes": 1365436,
+    "duration": 3.0,
+    "sha256": "0a4d56a92f5c54f558c28b046bf0aab242d198479ff0a5b2d63b5d2cf07be2bb"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/101948845/101948845.mp4",
+  "thumbnail": "Esercizi/101948845/101948845.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 297023,
+  "sha256": "1e0842cc8a35adbe7582c511290f2ddb4bf5713de10290090ca7b2fd00c789e6",
+  "metadata_file": "Esercizi/101948845/metadata.json"
+}

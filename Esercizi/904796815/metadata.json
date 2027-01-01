@@ -1,0 +1,52 @@
+{
+  "id": 904796815,
+  "slug": "rematore-a-presa-stretta-a-corpo-libero-alla-spalliera",
+  "name": "Bodyweight standing close-grip row",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/904796815.glb",
+    "bytes": 1316696,
+    "duration": 3.0,
+    "sha256": "fde324cf141dd66468ea8c794269b955c9e607fcb215e271c5ed119e3916f97f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/904796815/904796815.mp4",
+  "thumbnail": "Esercizi/904796815/904796815.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 174148,
+  "sha256": "f765988ebb32d07ba9523e485f50f6d678cc45fc8d96e8d1eb9791d05b6fa15d",
+  "metadata_file": "Esercizi/904796815/metadata.json"
+}

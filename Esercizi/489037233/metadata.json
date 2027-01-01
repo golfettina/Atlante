@@ -1,0 +1,56 @@
+{
+  "id": 489037233,
+  "slug": "distensioni-su-panca-piana-con-manubri-a-presa-neutra",
+  "name": "Neutral-Grip Dumbbell Bench Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/489037233.glb",
+    "bytes": 1355100,
+    "duration": 2.567,
+    "sha256": "ebed77541d2e7a6d0e6f7c7aaa157bb68908bfa279f3d8d27389ab97d8aaf578"
+  },
+  "video": "Esercizi/489037233/489037233.mp4",
+  "thumbnail": "Esercizi/489037233/489037233.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.567,
+  "bytes": 578526,
+  "sha256": "e886c00de8b9d5bd5111afa17d9315bbd0fe4dd9ac2aa9df9eacd9b3774c31d8",
+  "metadata_file": "Esercizi/489037233/metadata.json"
+}

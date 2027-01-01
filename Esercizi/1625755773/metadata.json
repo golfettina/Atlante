@@ -1,0 +1,60 @@
+{
+  "id": 1625755773,
+  "slug": "battuta-di-gambe-a-stile-libero",
+  "name": "Swim Kick Drill",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Calves",
+    "Back",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Calves",
+      "Back",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1625755773.glb",
+    "bytes": 1394424,
+    "duration": 2.333,
+    "sha256": "a68813f8da8ab8f6b0a086a32f6b6f159e2f8fa2429773cc0e9d6c65d8914aca"
+  },
+  "video": "Esercizi/1625755773/1625755773.mp4",
+  "thumbnail": "Esercizi/1625755773/1625755773.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.334,
+  "bytes": 720995,
+  "sha256": "3332bda506f0657d798b1b4ff1a74f4f83addcf459eba3c3a3a621bc51a5fc76",
+  "metadata_file": "Esercizi/1625755773/metadata.json"
+}

@@ -1,0 +1,61 @@
+{
+  "id": 72941691,
+  "slug": "calf-raise-con-fitball-al-muro-e-pallina-tra-le-caviglie",
+  "name": "Exercise ball on the wall calf raise (tennis ball between ankles)",
+  "equipment": [
+    "Dumbbells",
+    "Stability ball",
+    "Tennis ball",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Stability ball",
+    "Tennis ball",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/72941691.glb",
+    "bytes": 1345968,
+    "duration": 3.0,
+    "sha256": "5df999262fba81d116d09eb374d35ec04ccf0d9fb6c1f84643c92a972844aa06"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Stability ball",
+      "Tennis ball",
+      "Wall"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/72941691/72941691.mp4",
+  "thumbnail": "Esercizi/72941691/72941691.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 184902,
+  "sha256": "612d75f8a378a3be5f206914ad50d1d5e48617bdbb8012e76fe4e63960681f3c",
+  "metadata_file": "Esercizi/72941691/metadata.json"
+}

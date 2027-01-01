@@ -1,0 +1,62 @@
+{
+  "id": 1300988251,
+  "slug": "nuoto-a-rana",
+  "name": "Breaststroke Swim",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Chest",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Shoulders",
+    "Hamstrings",
+    "Triceps",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Chest",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulders",
+      "Hamstrings",
+      "Triceps",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1300988251.glb",
+    "bytes": 1394960,
+    "duration": 4.2,
+    "sha256": "0b1f4fd938366bc5685878304eed9892a893f4cba5fc6b3fed69762d64b9dedc"
+  },
+  "video": "Esercizi/1300988251/1300988251.mp4",
+  "thumbnail": "Esercizi/1300988251/1300988251.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.2,
+  "bytes": 739972,
+  "sha256": "dc0d9055648a757647e96211cbc76d52febda9688070204a76579ee9c57ffb6b",
+  "metadata_file": "Esercizi/1300988251/metadata.json"
+}

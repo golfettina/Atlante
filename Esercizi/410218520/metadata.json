@@ -1,0 +1,54 @@
+{
+  "id": 410218520,
+  "slug": "distensioni-su-panca-piana-con-bilanciere-a-presa-stretta",
+  "name": "Barbell Close Grip Bench Press",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/410218520.glb",
+    "bytes": 1380880,
+    "duration": 6.4,
+    "sha256": "5f303e60a8afcca0cb1b5c0a2afc0d5b6a53de49262eae0c601cf9d910256b73"
+  },
+  "video": "Esercizi/410218520/410218520.mp4",
+  "thumbnail": "Esercizi/410218520/410218520.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.4,
+  "bytes": 949700,
+  "sha256": "8e413fe78fa7636b3179729726e5c2145daa7e87744c588b1d9e827d230f8fc0",
+  "metadata_file": "Esercizi/410218520/metadata.json"
+}

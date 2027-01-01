@@ -1,0 +1,54 @@
+{
+  "id": 768614101,
+  "slug": "leg-press-orizzontale",
+  "name": "Machine Horizontal Leg Press",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/768614101.glb",
+    "bytes": 1402836,
+    "duration": 2.4,
+    "sha256": "4a58e5bcb8335ace04125e78fbf874c5d7a80eb33a7e9e3434b6b7ebdb36e45e"
+  },
+  "video": "Esercizi/768614101/768614101.mp4",
+  "thumbnail": "Esercizi/768614101/768614101.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.4,
+  "bytes": 473858,
+  "sha256": "117374f5bae9742779dca0d3f1cff00cb153f5a155d5afd9f9a124ba3208dabe",
+  "metadata_file": "Esercizi/768614101/metadata.json"
+}

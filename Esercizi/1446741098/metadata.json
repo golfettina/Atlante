@@ -1,0 +1,51 @@
+{
+  "id": 1446741098,
+  "slug": "woodchopper-in-piedi-al-cavo-dal-basso-verso-l-alto",
+  "name": "Standing low-to-high cable woodchopper",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1446741098.glb",
+    "bytes": 1366520,
+    "duration": 4.0,
+    "sha256": "72b250eefba604c6052a5d6fbc5ec6705e7540e508950c7d6853d831d3d089c7"
+  },
+  "video": "Esercizi/1446741098/1446741098.mp4",
+  "thumbnail": "Esercizi/1446741098/1446741098.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 625922,
+  "sha256": "13f03bcb1550b719071d4ea4f794a4e43c7c517227e837611031bbb63a7a31e5",
+  "metadata_file": "Esercizi/1446741098/metadata.json"
+}

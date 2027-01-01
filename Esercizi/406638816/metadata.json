@@ -1,0 +1,62 @@
+{
+  "id": 406638816,
+  "slug": "stacco-rumeno-con-manubri-e-piedi-su-rialzo",
+  "name": "Deficit Dumbbell Romanian Deadlift",
+  "equipment": [
+    "Dumbbells",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Trapezius",
+    "Calves",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Trapezius",
+      "Calves",
+      "Adductors"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/406638816.glb",
+    "bytes": 1431428,
+    "duration": 3.3,
+    "sha256": "a03320342b027eff18ad1e14ab55ccfd1b1cf86f585cda25a1382780684c83b0"
+  },
+  "video": "Esercizi/406638816/406638816.mp4",
+  "thumbnail": "Esercizi/406638816/406638816.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.3,
+  "bytes": 335708,
+  "sha256": "94a20cdc0c8d5f3dd4a040ec2b22881dc09efff15287a96fdd9e09d5209a4c8b",
+  "metadata_file": "Esercizi/406638816/metadata.json"
+}

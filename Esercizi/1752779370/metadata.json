@@ -1,0 +1,50 @@
+{
+  "id": 1752779370,
+  "slug": "leg-curl-da-proni-su-panca-con-manubrio",
+  "name": "Dumbbell Leg Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1752779370.glb",
+    "bytes": 1345388,
+    "duration": 3.3,
+    "sha256": "eb831189713065a4088d7fa6a81aadb851a3b83bebe8f894dba4541562e56f44"
+  },
+  "video": "Esercizi/1752779370/1752779370.mp4",
+  "thumbnail": "Esercizi/1752779370/1752779370.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 344945,
+  "sha256": "c22e57b0b3b4e54d68f28ec7949a5a2600fb35fc4fb20f071714e4ab829b8586",
+  "metadata_file": "Esercizi/1752779370/metadata.json"
+}

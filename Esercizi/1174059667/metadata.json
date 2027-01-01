@@ -1,0 +1,52 @@
+{
+  "id": 1174059667,
+  "slug": "maltese-a-gambe-divaricate",
+  "name": "Straddle maltese",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1174059667.glb",
+    "bytes": 1364924,
+    "duration": 2.1,
+    "sha256": "81c06b575111c8661e2ef475464595f20252bd053dfb7ea66576aa8d80af93e1"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1174059667/1174059667.mp4",
+  "thumbnail": "Esercizi/1174059667/1174059667.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 201623,
+  "sha256": "02732ef4956a56169f95a78a454093889753c2417c0eaed6929108fae6f9a0e1",
+  "metadata_file": "Esercizi/1174059667/metadata.json"
+}

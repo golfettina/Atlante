@@ -1,0 +1,53 @@
+{
+  "id": 1025510995,
+  "slug": "alzate-laterali-con-passaggio-in-avanti",
+  "name": "Side Laterals to Front Raise",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1025510995.glb",
+    "bytes": 1424672,
+    "duration": 5.6,
+    "sha256": "e6baa3f86021f6e7a8b7c8bf7b3eb84448bc6ae35744a19ce7c27983df724fcc"
+  },
+  "video": "Esercizi/1025510995/1025510995.mp4",
+  "thumbnail": "Esercizi/1025510995/1025510995.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.6,
+  "bytes": 704294,
+  "sha256": "a8f76ad2e55261bfc061645879bb211fe4ef11112dbc1a27276ffba8b2ac97e5",
+  "metadata_file": "Esercizi/1025510995/metadata.json"
+}

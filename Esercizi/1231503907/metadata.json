@@ -1,0 +1,52 @@
+{
+  "id": 1231503907,
+  "slug": "croci-inverse-con-elastico",
+  "name": "Band reverse fly",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1231503907.glb",
+    "bytes": 1396904,
+    "duration": 3.0,
+    "sha256": "2dc1ee2a51fdfe45c7c31c376ef02a047182e6198a9e22ed5dfa2872b529d233"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/1231503907/1231503907.mp4",
+  "thumbnail": "Esercizi/1231503907/1231503907.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 174002,
+  "sha256": "296f541c095782471bfdac102a3ff9b644a9a67d96935d9f29feb66ff1e391c4",
+  "metadata_file": "Esercizi/1231503907/metadata.json"
+}

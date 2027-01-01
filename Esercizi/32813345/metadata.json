@@ -1,0 +1,50 @@
+{
+  "id": 32813345,
+  "slug": "curl-per-bicipiti-da-supini-in-sospensione",
+  "name": "Suspension Inverted Biceps Curl",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/32813345.glb",
+    "bytes": 1433296,
+    "duration": 3.733,
+    "sha256": "80a9507bb4f34b083a111b1a0d694b25f656bb773f7953a5616becaa0d2c929d"
+  },
+  "video": "Esercizi/32813345/32813345.mp4",
+  "thumbnail": "Esercizi/32813345/32813345.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.734,
+  "bytes": 441131,
+  "sha256": "1e5a0674be346ec01ef87ba71e179fd0452bfc4bfafcb2c49ee5ef7b4b50981e",
+  "metadata_file": "Esercizi/32813345/metadata.json"
+}

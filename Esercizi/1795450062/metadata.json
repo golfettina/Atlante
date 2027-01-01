@@ -1,0 +1,53 @@
+{
+  "id": 1795450062,
+  "slug": "curl-con-bilanciere-da-prono-su-panca-piana",
+  "name": "Barbell lying preacher curl",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1795450062.glb",
+    "bytes": 1363568,
+    "duration": 3.0,
+    "sha256": "65855601e21701ba1687651f79143f36c13bde92517777de665e8e7afa9f0b55"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1795450062/1795450062.mp4",
+  "thumbnail": "Esercizi/1795450062/1795450062.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 634868,
+  "sha256": "741732c6556a7bf6ea2a62bfe99e491df6f8b18e4e003e41a4869c99342239ff",
+  "metadata_file": "Esercizi/1795450062/metadata.json"
+}

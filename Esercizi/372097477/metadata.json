@@ -1,0 +1,55 @@
+{
+  "id": 372097477,
+  "slug": "antiversione-e-retroversione-del-bacino-da-seduti",
+  "name": "Seated Pelvic Tilt (Anterior / Posterior)",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/372097477.glb",
+    "bytes": 1408216,
+    "duration": 7.2,
+    "sha256": "6b21a784643cadd83b035e5aef280391a5523a12c98186b9f77d10ede9d0e70f"
+  },
+  "video": "Esercizi/372097477/372097477.mp4",
+  "thumbnail": "Esercizi/372097477/372097477.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.2,
+  "bytes": 284660,
+  "sha256": "6c39e1cc375075de27b7fe4952df1ffa19d6659252e8a7c7b024ae1b00c7caed",
+  "metadata_file": "Esercizi/372097477/metadata.json"
+}

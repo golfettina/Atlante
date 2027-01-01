@@ -1,0 +1,50 @@
+{
+  "id": 1757866456,
+  "slug": "flessioni-del-polso-con-bilanciere",
+  "name": "Barbell Wrist Curl",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Wrist and forearm",
+  "description": "An exercise focusing on wrist or forearm control, as indicated by the movement name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1757866456.glb",
+    "bytes": 1373196,
+    "duration": 5.333,
+    "sha256": "24ec0ece31901de6a99900d1d40c4a8c52e9ad0ade8aee0bb9fa361da81eb0a1"
+  },
+  "video": "Esercizi/1757866456/1757866456.mp4",
+  "thumbnail": "Esercizi/1757866456/1757866456.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.623,
+  "duration_seconds": 5.334,
+  "bytes": 561727,
+  "sha256": "b9cb12182425a6de742f87d1b3b71d3629952fb02989a8e61623d25da2466cfb",
+  "metadata_file": "Esercizi/1757866456/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 431816325,
+  "slug": "estensioni-per-tricipiti-sopra-la-testa-al-cavo-con-barra-dritta",
+  "name": "Cable Overhead Straight Bar Extensions",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/431816325.glb",
+    "bytes": 1371252,
+    "duration": 3.833,
+    "sha256": "b929a45fee6387b803ca98525feeaaccf598e76b062c9a87b83c8e8b4e83fced"
+  },
+  "video": "Esercizi/431816325/431816325.mp4",
+  "thumbnail": "Esercizi/431816325/431816325.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.834,
+  "bytes": 248383,
+  "sha256": "202ef94c7abaf8127569521e74b872e1f43f16be15b5e75de2b5a4bdbd22cde1",
+  "metadata_file": "Esercizi/431816325/metadata.json"
+}

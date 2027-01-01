@@ -1,0 +1,54 @@
+{
+  "id": 476890658,
+  "slug": "riscaldamento-in-bicicletta",
+  "name": "Cycling Warmup",
+  "equipment": [
+    "Bicycle"
+  ],
+  "equipment_taxonomy": [
+    "Bicycle"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bicycle"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/476890658.glb",
+    "bytes": 1448968,
+    "duration": 1.233,
+    "sha256": "99befc32598452ec4d6ce45739ebbdf75a43ca6fcff3b4aef7df64eff9167ffc"
+  },
+  "video": "Esercizi/476890658/476890658.mp4",
+  "thumbnail": "Esercizi/476890658/476890658.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.234,
+  "bytes": 476086,
+  "sha256": "0e7aa0d0f016c2b3d893a9c58eebb4365ac442543d0776957b79d8e890b4dc18",
+  "metadata_file": "Esercizi/476890658/metadata.json"
+}

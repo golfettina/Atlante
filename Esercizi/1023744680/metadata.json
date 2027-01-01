@@ -1,0 +1,50 @@
+{
+  "id": 1023744680,
+  "slug": "torsioni-del-busto-da-prono-su-fitball",
+  "name": "Prone twist on stability ball",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1023744680.glb",
+    "bytes": 1356640,
+    "duration": 3.0,
+    "sha256": "3626d4d7851c223815ccaae6466eb2d814b80d88ea6d704dae2ece5a000abcfd"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1023744680/1023744680.mp4",
+  "thumbnail": "Esercizi/1023744680/1023744680.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 464506,
+  "sha256": "79ac62f91ce2dbdf532ae8ee47c592843b6e11e2dd1d791d4b8263f6f4552e59",
+  "metadata_file": "Esercizi/1023744680/metadata.json"
+}

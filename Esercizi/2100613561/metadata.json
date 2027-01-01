@@ -1,0 +1,56 @@
+{
+  "id": 2100613561,
+  "slug": "sissy-squat-alla-macchina-con-manubrio-in-presa-goblet",
+  "name": "Machine Goblet Sissy Squat",
+  "equipment": [
+    "Machine",
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipment": [
+      "Machine",
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2100613561.glb",
+    "bytes": 1426448,
+    "duration": 3.167,
+    "sha256": "d0a7e028e6ab0837f111f67db649cd0d13b1ba65937e70a7d146d6e2a82c7ec0"
+  },
+  "video": "Esercizi/2100613561/2100613561.mp4",
+  "thumbnail": "Esercizi/2100613561/2100613561.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.167,
+  "bytes": 358595,
+  "sha256": "3d494c44f0b015aa2fb10d4e932f96ce4eebd187569224c28040a65784730c91",
+  "metadata_file": "Esercizi/2100613561/metadata.json"
+}

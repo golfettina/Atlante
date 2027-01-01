@@ -1,0 +1,51 @@
+{
+  "id": 1231406276,
+  "slug": "estensioni-incrociate-per-tricipiti-al-cavo-a-un-braccio",
+  "name": "Cross-Body Cable Tricep Extension",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1231406276.glb",
+    "bytes": 1356004,
+    "duration": 2.1,
+    "sha256": "1f905af252cc68b3d8240868a616a13b4ee18c6a547601f188375753fc5d368c"
+  },
+  "video": "Esercizi/1231406276/1231406276.mp4",
+  "thumbnail": "Esercizi/1231406276/1231406276.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 376373,
+  "sha256": "092e871652db9614f8f549533431c2c1aa85de8018116ac4f90ed3875c705e6e",
+  "metadata_file": "Esercizi/1231406276/metadata.json"
+}

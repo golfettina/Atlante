@@ -1,0 +1,52 @@
+{
+  "id": 603609558,
+  "slug": "plank-rkc",
+  "name": "RKC Plank",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/603609558.glb",
+    "bytes": 1390280,
+    "duration": 4.8,
+    "sha256": "019b15785c6f47405e12ca2913515330d08df902f42f91ee75ea66b296fa7492"
+  },
+  "video": "Esercizi/603609558/603609558.mp4",
+  "thumbnail": "Esercizi/603609558/603609558.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.8,
+  "bytes": 373465,
+  "sha256": "3fcb8612143efb96d60945d413b75f4e4b18fb910c40ed6e50c44468b664264e",
+  "metadata_file": "Esercizi/603609558/metadata.json"
+}

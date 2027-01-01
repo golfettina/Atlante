@@ -1,0 +1,46 @@
+{
+  "id": 88492868,
+  "slug": "flessioni-delle-dita-con-bilanciere",
+  "name": "Finger curls",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/88492868.glb",
+    "bytes": 1359680,
+    "duration": 3.0,
+    "sha256": "ea32518fafe3c016313be07e11b626de627a47ca73472c2e44a1067f8483728c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/88492868/88492868.mp4",
+  "thumbnail": "Esercizi/88492868/88492868.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 258030,
+  "sha256": "8608d6fb3149be28ed480e9894b8e7eb2cdfb6f6e77d9be1297d01a48085b2f3",
+  "metadata_file": "Esercizi/88492868/metadata.json"
+}

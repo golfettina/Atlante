@@ -1,0 +1,54 @@
+{
+  "id": 1190624753,
+  "slug": "ciclismo-indoor-su-bici-a-volano",
+  "name": "Indoor Cycling (Spin Bike)",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1190624753.glb",
+    "bytes": 1468872,
+    "duration": 8.867,
+    "sha256": "3525f504e8d45a7828d92ed9a91f377583473c4d62fca4a11f466b4157161c82"
+  },
+  "video": "Esercizi/1190624753/1190624753.mp4",
+  "thumbnail": "Esercizi/1190624753/1190624753.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.867,
+  "bytes": 1437950,
+  "sha256": "8f8d80b1b791cc173f8961f5ebc490340d4e75b3b148e90b5e7671d5c8b8ed22",
+  "metadata_file": "Esercizi/1190624753/metadata.json"
+}

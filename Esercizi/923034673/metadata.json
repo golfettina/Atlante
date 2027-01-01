@@ -1,0 +1,57 @@
+{
+  "id": 923034673,
+  "slug": "tenuta-in-appoggio-a-braccia-tese-alle-parallele-o-su-sedie",
+  "name": "Parallel Support Hold (chairs or parallel bars)",
+  "equipment": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Parallel bars"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/923034673.glb",
+    "bytes": 1405332,
+    "duration": 5.9,
+    "sha256": "00105617103016f96b9a4a2268c57c03a09b598a628cfba03a581c74ed446f16"
+  },
+  "video": "Esercizi/923034673/923034673.mp4",
+  "thumbnail": "Esercizi/923034673/923034673.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.83,
+  "duration_seconds": 5.9,
+  "bytes": 112574,
+  "sha256": "f367d34d6228a670a6a791d5ad35207d9f3e7e1c38330f5382bb3ec4226fc4b4",
+  "metadata_file": "Esercizi/923034673/metadata.json"
+}

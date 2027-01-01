@@ -1,0 +1,46 @@
+{
+  "id": 1278889601,
+  "slug": "calf-raise-alla-macchina-orizzontale",
+  "name": "Horizontal machine calf raise",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1278889601.glb",
+    "bytes": 1397552,
+    "duration": 5.733,
+    "sha256": "31039d8327caff00b6cb95bdc4d886c285ae4e72ad773bb3c0d8aa367c4ae3bf"
+  },
+  "video": "Esercizi/1278889601/1278889601.mp4",
+  "thumbnail": "Esercizi/1278889601/1278889601.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.649,
+  "duration_seconds": 5.734,
+  "bytes": 396945,
+  "sha256": "0c115ccec81ac616313b7c493159d64b167ce8af23bedd3cf3092b81697df247",
+  "metadata_file": "Esercizi/1278889601/metadata.json"
+}

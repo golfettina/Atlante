@@ -1,0 +1,53 @@
+{
+  "id": 1533325801,
+  "slug": "lat-machine-dietro-la-nuca",
+  "name": "Cable rear pulldown",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1533325801.glb",
+    "bytes": 1354328,
+    "duration": 3.0,
+    "sha256": "2d1a0134facecdc2ddb4fcb2c4097fdcfa34f0f08dc228ffde49849675e1a0e9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/1533325801/1533325801.mp4",
+  "thumbnail": "Esercizi/1533325801/1533325801.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 209257,
+  "sha256": "c0cf1508924e23af2f934324d3cb9a0cf12c6b05791198b1611772d7fec545cb",
+  "metadata_file": "Esercizi/1533325801/metadata.json"
+}

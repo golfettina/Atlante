@@ -1,0 +1,53 @@
+{
+  "id": 1394980311,
+  "slug": "jefferson-curl-con-bilanciere",
+  "name": "Barbell Spinal Jefferson Curl",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1394980311.glb",
+    "bytes": 1446036,
+    "duration": 7.0,
+    "sha256": "f2344212d883e96b27ad0a794aa56bec1d48a1b7631f9772386a133ffa1d3a52"
+  },
+  "video": "Esercizi/1394980311/1394980311.mp4",
+  "thumbnail": "Esercizi/1394980311/1394980311.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7,
+  "bytes": 723244,
+  "sha256": "282f45e1732af79b9819a0acec874515e4b219b304bf9618f1a45c2deb560c5d",
+  "metadata_file": "Esercizi/1394980311/metadata.json"
+}

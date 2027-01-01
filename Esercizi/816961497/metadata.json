@@ -1,0 +1,55 @@
+{
+  "id": 816961497,
+  "slug": "rollout-con-bilanciere-in-appoggio-su-panca",
+  "name": "Barbell Rollout From Bench",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/816961497.glb",
+    "bytes": 1368508,
+    "duration": 3.0,
+    "sha256": "850eaa0bdc9de3b039ac028758da8cf5da252721b4a9567e1c398067c2e88966"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/816961497/816961497.mp4",
+  "thumbnail": "Esercizi/816961497/816961497.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 662736,
+  "sha256": "f942b622a74d06a97d689b77608ec57758cfe985e26fad32433fa233aca0dd62",
+  "metadata_file": "Esercizi/816961497/metadata.json"
+}

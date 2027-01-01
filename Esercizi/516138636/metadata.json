@@ -1,0 +1,52 @@
+{
+  "id": 516138636,
+  "slug": "flessione-delle-spalle-da-supini-con-braccia-sopra-la-testa",
+  "name": "Supine Shoulder Flexion (arms overhead to the floor)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/516138636.glb",
+    "bytes": 1399456,
+    "duration": 5.3,
+    "sha256": "d80f0f8f379083058ef4583c60e3c816b7bf06cc38a3bc58560fa0663531867e"
+  },
+  "video": "Esercizi/516138636/516138636.mp4",
+  "thumbnail": "Esercizi/516138636/516138636.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.3,
+  "bytes": 453275,
+  "sha256": "be5c32441bab85e734b7d2e8c2932589895cc4331be8c563e02e103d9ff55787",
+  "metadata_file": "Esercizi/516138636/metadata.json"
+}

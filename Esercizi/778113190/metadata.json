@@ -1,0 +1,63 @@
+{
+  "id": 778113190,
+  "slug": "escursionismo-con-bastoncini",
+  "name": "Hiking",
+  "equipment": [
+    "Bodyweight",
+    "Trekking pole"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Trekking pole"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Back",
+    "Tibialis Anterior"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Back",
+      "Tibialis Anterior"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Trekking pole"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/778113190.glb",
+    "bytes": 1336612,
+    "duration": 1.067,
+    "sha256": "f90b736c9ab8c3dea44992473f08fbb9c89d286492747d80f2f9b9ef62ec6d96"
+  },
+  "video": "Esercizi/778113190/778113190.mp4",
+  "thumbnail": "Esercizi/778113190/778113190.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.067,
+  "bytes": 323632,
+  "sha256": "e06b11116cc77563fe60983d27ea790a37e98279fb308a1a12a7404bf4335764",
+  "metadata_file": "Esercizi/778113190/metadata.json"
+}

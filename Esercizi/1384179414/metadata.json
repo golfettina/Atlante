@@ -1,0 +1,54 @@
+{
+  "id": 1384179414,
+  "slug": "arc-trainer",
+  "name": "Arc Trainer",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1384179414.glb",
+    "bytes": 1355408,
+    "duration": 1.133,
+    "sha256": "fe0f671bc7bd570015f72f51d5d00fa0bc7ce8f1df077b5ade4e3180c010cd66"
+  },
+  "video": "Esercizi/1384179414/1384179414.mp4",
+  "thumbnail": "Esercizi/1384179414/1384179414.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.134,
+  "bytes": 330131,
+  "sha256": "f709260c1691dce08d6217ef9b6999b30ce760a7fcb0b8aeff3ddea824465d56",
+  "metadata_file": "Esercizi/1384179414/metadata.json"
+}

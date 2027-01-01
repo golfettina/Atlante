@@ -1,0 +1,53 @@
+{
+  "id": 1119808535,
+  "slug": "distensioni-da-terra-con-bilanciere",
+  "name": "Barbell Floor Press",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1119808535.glb",
+    "bytes": 1423208,
+    "duration": 2.833,
+    "sha256": "467b7ff1107d23965406840bcaa6111f57ff0e8aef8c5fe175f1ebc7e7883670"
+  },
+  "video": "Esercizi/1119808535/1119808535.mp4",
+  "thumbnail": "Esercizi/1119808535/1119808535.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.834,
+  "bytes": 867987,
+  "sha256": "b58ed63d0ba6de306faf87fa2a665008159ccef4624cb8452d55c7f17232486f",
+  "metadata_file": "Esercizi/1119808535/metadata.json"
+}

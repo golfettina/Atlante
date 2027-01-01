@@ -1,0 +1,47 @@
+{
+  "id": 1558889454,
+  "slug": "jefferson-curl-con-kettlebell",
+  "name": "Kettlebell Spinal Jefferson Curl",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1558889454.glb",
+    "bytes": 1383376,
+    "duration": 7.2,
+    "sha256": "51e080acf9c6f5978bed7c79afc7017a992b898c70c93c312fcca608c51673b4"
+  },
+  "video": "Esercizi/1558889454/1558889454.mp4",
+  "thumbnail": "Esercizi/1558889454/1558889454.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.302,
+  "duration_seconds": 7.2,
+  "bytes": 641635,
+  "sha256": "605e0de0d91a476bd901d2b7fb66fc0dec82188dc48d3c1ccc20b20f36f7c488",
+  "metadata_file": "Esercizi/1558889454/metadata.json"
+}

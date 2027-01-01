@@ -1,0 +1,55 @@
+{
+  "id": 1335197682,
+  "slug": "woodchopper-al-cavo-alto-in-piedi-con-rotazione-delle-anche",
+  "name": "Standing Cable Chop",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Quadriceps",
+      "Glutes"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1335197682.glb",
+    "bytes": 1364080,
+    "duration": 2.133,
+    "sha256": "4ead28b13690469283d4ef4b0690855155dbeb8d94b1a08591a1ab6de04803af"
+  },
+  "video": "Esercizi/1335197682/1335197682.mp4",
+  "thumbnail": "Esercizi/1335197682/1335197682.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.134,
+  "bytes": 590977,
+  "sha256": "5ac420d1a5e20645a31b429db5264bd33f156a302150f6e8a60e2914aed79502",
+  "metadata_file": "Esercizi/1335197682/metadata.json"
+}

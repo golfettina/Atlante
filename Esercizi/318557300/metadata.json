@@ -1,0 +1,51 @@
+{
+  "id": 318557300,
+  "slug": "windmill-con-kettlebell",
+  "name": "Kettlebell Windmill",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/318557300.glb",
+    "bytes": 1374404,
+    "duration": 4.2,
+    "sha256": "a740d9e1b31cea1f5a8ce6c4eb22a2865c20d744663503f4b71eb6e7300f5d91"
+  },
+  "video": "Esercizi/318557300/318557300.mp4",
+  "thumbnail": "Esercizi/318557300/318557300.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.2,
+  "bytes": 369388,
+  "sha256": "f18952fa579a66b1c9f72d74992f7da7a412ed137d580bc88db74ea58a43ef4f",
+  "metadata_file": "Esercizi/318557300/metadata.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 1109591205,
+  "slug": "curl-ai-cavi-alti-da-seduto-su-fitball",
+  "name": "Cable overhead curl on exercise ball",
+  "equipment": [
+    "Cable machine",
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Stability ball",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1109591205.glb",
+    "bytes": 1395936,
+    "duration": 3.0,
+    "sha256": "80406ad7b5918cd70d6387f8fb7c72cc4fe75acda0d2ae58bd1bba24daf39fcb"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine",
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1109591205/1109591205.mp4",
+  "thumbnail": "Esercizi/1109591205/1109591205.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 363634,
+  "sha256": "bbc5feaab8b744b9179c4ec7d786642e14c9da1f43980d9afa716f449f7c2e74",
+  "metadata_file": "Esercizi/1109591205/metadata.json"
+}

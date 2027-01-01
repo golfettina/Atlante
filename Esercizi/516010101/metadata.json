@@ -1,0 +1,54 @@
+{
+  "id": 516010101,
+  "slug": "curl-su-panca-inclinata-con-manubri",
+  "name": "Dumbbell Incline Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/516010101.glb",
+    "bytes": 1402788,
+    "duration": 7.467,
+    "sha256": "6a3e0c96e3ad48ee9790e14901d8681ded013dafca183ce25c82273024b8443f"
+  },
+  "video": "Esercizi/516010101/516010101.mp4",
+  "thumbnail": "Esercizi/516010101/516010101.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "bytes": 778132,
+  "sha256": "8a413ead756884f6188a41a82a53585dd668de085fc3431c575b770d7570b5e8",
+  "metadata_file": "Esercizi/516010101/metadata.json"
+}

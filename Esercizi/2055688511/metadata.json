@@ -1,0 +1,50 @@
+{
+  "id": 2055688511,
+  "slug": "saltelli-pogo",
+  "name": "Pogo Hops",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2055688511.glb",
+    "bytes": 1410128,
+    "duration": 6.933,
+    "sha256": "c6f6aa1b5cd49989b77f9c474b63559505e2aeef7e1b9bd2d14721f7dc6d87bf"
+  },
+  "video": "Esercizi/2055688511/2055688511.mp4",
+  "thumbnail": "Esercizi/2055688511/2055688511.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.934,
+  "bytes": 813196,
+  "sha256": "386db811c8d8758abc11a1e942c6f5096306845246354012334f8f35c88a1166",
+  "metadata_file": "Esercizi/2055688511/metadata.json"
+}

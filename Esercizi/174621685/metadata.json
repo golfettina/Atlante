@@ -1,0 +1,54 @@
+{
+  "id": 174621685,
+  "slug": "rematore-a-un-braccio-con-manubrio-e-sola-mano-su-panca",
+  "name": "One-arm dumbbell row with hand on bench",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/174621685.glb",
+    "bytes": 1348524,
+    "duration": 2.233,
+    "sha256": "98e411ee4bb269b994c582b51e2945a0ecd315b0f58a219842202c878b4d2970"
+  },
+  "video": "Esercizi/174621685/174621685.mp4",
+  "thumbnail": "Esercizi/174621685/174621685.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.234,
+  "bytes": 488567,
+  "sha256": "c996151d63ddd4317f5da02e1984e26a1eb803a807e33c0714a7ff115749876e",
+  "metadata_file": "Esercizi/174621685/metadata.json"
+}

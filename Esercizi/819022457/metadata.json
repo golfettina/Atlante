@@ -1,0 +1,46 @@
+{
+  "id": 819022457,
+  "slug": "eversione-della-caviglia-con-elastico",
+  "name": "Ankle Eversion",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/819022457.glb",
+    "bytes": 1388340,
+    "duration": 3.267,
+    "sha256": "4d5a77974b50919a78a5d2f2d8c501116c801fd5fe2bc5db7bc7c3f43a42644d"
+  },
+  "video": "Esercizi/819022457/819022457.mp4",
+  "thumbnail": "Esercizi/819022457/819022457.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.267,
+  "bytes": 298298,
+  "sha256": "0a3f77719bd1257e12d2d880c57ffbf410159560d34cd37c36eb881cd5642758",
+  "metadata_file": "Esercizi/819022457/metadata.json"
+}

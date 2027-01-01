@@ -1,0 +1,52 @@
+{
+  "id": 1268514415,
+  "slug": "scrollate-alla-macchina-per-calf-raise-in-piedi",
+  "name": "Shrug on a standing calf raise machine",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Back"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1268514415.glb",
+    "bytes": 1335776,
+    "duration": 1.733,
+    "sha256": "84a793b93bf81e6b3ef5c43e691ce5904c35340a763a31916d096061ccfe68a9"
+  },
+  "video": "Esercizi/1268514415/1268514415.mp4",
+  "thumbnail": "Esercizi/1268514415/1268514415.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.734,
+  "bytes": 192061,
+  "sha256": "095d9ac017eda6f83d8df7c28cf4f0fafba107212c2d6024264235804d8c1306",
+  "metadata_file": "Esercizi/1268514415/metadata.json"
+}

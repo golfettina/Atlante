@@ -1,0 +1,58 @@
+{
+  "id": 1548661586,
+  "slug": "hack-squat-alla-macchina",
+  "name": "Machine Hack Squat",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core",
+      "Adductors"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1548661586.glb",
+    "bytes": 1379156,
+    "duration": 4.467,
+    "sha256": "41dd0a1366fe142fdfdd14de342846ab2b279756d4779e4c4ab3fa6cf0284047"
+  },
+  "video": "Esercizi/1548661586/1548661586.mp4",
+  "thumbnail": "Esercizi/1548661586/1548661586.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.467,
+  "bytes": 546061,
+  "sha256": "71c1b89c2cfc53dcd46b85f52b2cd89441946a7780d1e66de8a49c37493e523d",
+  "metadata_file": "Esercizi/1548661586/metadata.json"
+}

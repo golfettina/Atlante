@@ -1,0 +1,51 @@
+{
+  "id": 1687088968,
+  "slug": "croci-ai-cavi-dal-basso-verso-l-alto",
+  "name": "Cable Low-to-High Fly",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1687088968.glb",
+    "bytes": 1408840,
+    "duration": 4.133,
+    "sha256": "fc1fc8282be067adc153d7d0ca3466482de366a8086434df00a09ab640abcbb6"
+  },
+  "video": "Esercizi/1687088968/1687088968.mp4",
+  "thumbnail": "Esercizi/1687088968/1687088968.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.134,
+  "bytes": 813182,
+  "sha256": "23c3b3cc465e073998ff5b9900a12841eebfa6bbb1f8854651485a5431fdfbe2",
+  "metadata_file": "Esercizi/1687088968/metadata.json"
+}

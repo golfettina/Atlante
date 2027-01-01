@@ -1,0 +1,55 @@
+{
+  "id": 477001646,
+  "slug": "estensioni-del-busto-a-corpo-libero-su-panca-a-45",
+  "name": "Back Extension",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/477001646.glb",
+    "bytes": 1388928,
+    "duration": 9.067,
+    "sha256": "a8936539b2b5aaacf649bb36073099a3d5aa301ef8a985c0ea6c42f70af41e9e"
+  },
+  "video": "Esercizi/477001646/477001646.mp4",
+  "thumbnail": "Esercizi/477001646/477001646.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.067,
+  "bytes": 560563,
+  "sha256": "d63af42a080f3940b8a03e4cb87e08439634aa877689134c1a7c84de8a9171bf",
+  "metadata_file": "Esercizi/477001646/metadata.json"
+}

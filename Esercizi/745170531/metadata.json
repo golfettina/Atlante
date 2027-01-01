@@ -1,0 +1,52 @@
+{
+  "id": 745170531,
+  "slug": "adduzioni-dellanca-sul-fianco",
+  "name": "Side-Lying Hip Adduction",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/745170531.glb",
+    "bytes": 1370696,
+    "duration": 3.0,
+    "sha256": "7ed8bd21e214939383208ce7bb1f0af67a3289072dce712d9f99978dbabc808c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "video": "Esercizi/745170531/745170531.mp4",
+  "thumbnail": "Esercizi/745170531/745170531.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 320399,
+  "sha256": "ac9e294989ffc4b893812f5a36f612cb9def2a8fae70ea71b5e07d1114d8266e",
+  "metadata_file": "Esercizi/745170531/metadata.json"
+}

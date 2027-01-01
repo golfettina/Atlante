@@ -1,0 +1,52 @@
+{
+  "id": 1125385208,
+  "slug": "donkey-calf-raise-alla-macchina",
+  "name": "Machine Donkey Calf Raise",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1125385208.glb",
+    "bytes": 1350916,
+    "duration": 3.0,
+    "sha256": "ecf8901e1d991c795283e8680bedf1e0a678b3c54df5c2362987595686fd479c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/1125385208/1125385208.mp4",
+  "thumbnail": "Esercizi/1125385208/1125385208.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 343557,
+  "sha256": "9a75356768f5b4a78ff84c0e83f8aac36f525d83e41718926434f4d535d83474",
+  "metadata_file": "Esercizi/1125385208/metadata.json"
+}

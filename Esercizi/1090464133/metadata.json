@@ -1,0 +1,58 @@
+{
+  "id": 1090464133,
+  "slug": "balzi-laterali-del-pattinatore",
+  "name": "Skater Bound",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core",
+    "Tibialis Anterior"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core",
+      "Tibialis Anterior"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1090464133.glb",
+    "bytes": 1444004,
+    "duration": 9.867,
+    "sha256": "f00d1264c3170c901f836604725b5c042c310ca8b713a29a7325ffb318e32987"
+  },
+  "video": "Esercizi/1090464133/1090464133.mp4",
+  "thumbnail": "Esercizi/1090464133/1090464133.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.867,
+  "bytes": 1648709,
+  "sha256": "5f09eb1277e304700e76abd897b3d0e20984f4e485273bd06823eca7a309f199",
+  "metadata_file": "Esercizi/1090464133/metadata.json"
+}

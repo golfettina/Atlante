@@ -1,0 +1,51 @@
+{
+  "id": 1135935194,
+  "slug": "allungamento-in-piedi-di-spalla-e-pettorale-alla-parete",
+  "name": "Standing Wall Shoulder Opening Stretch",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1135935194.glb",
+    "bytes": 1291632,
+    "duration": 6.667,
+    "sha256": "253f875822e7885766e4fcaf567ff0c481e3a5879c001c8b3a2661c6dcbbd4c0"
+  },
+  "video": "Esercizi/1135935194/1135935194.mp4",
+  "thumbnail": "Esercizi/1135935194/1135935194.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 278330,
+  "sha256": "128e886ad86ac106acb6e04815c894ccad2879ed7d7377d4afb42a49c784440d",
+  "metadata_file": "Esercizi/1135935194/metadata.json"
+}

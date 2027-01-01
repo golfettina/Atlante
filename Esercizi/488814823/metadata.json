@@ -1,0 +1,64 @@
+{
+  "id": 488814823,
+  "slug": "stacco-rumeno-con-bilanciere-e-piedi-su-rialzo",
+  "name": "Romanian Deadlift from Deficit",
+  "equipment": [
+    "Barbell",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Trapezius",
+    "Forearms",
+    "Adductors",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Trapezius",
+      "Forearms",
+      "Adductors",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/488814823.glb",
+    "bytes": 1440000,
+    "duration": 3.867,
+    "sha256": "ad03fe2bbd20783cc2623fee9e175119e93f58755d212d2f0e6b75edeb194b43"
+  },
+  "video": "Esercizi/488814823/488814823.mp4",
+  "thumbnail": "Esercizi/488814823/488814823.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.867,
+  "bytes": 588213,
+  "sha256": "c62a889c89b013d12ac73fddb94f12fe20a89f8d6067ea77a6c1228639f57f75",
+  "metadata_file": "Esercizi/488814823/metadata.json"
+}

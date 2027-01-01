@@ -1,0 +1,52 @@
+{
+  "id": 1315914784,
+  "slug": "passaggi-a-otto-del-kettlebell-tra-le-gambe",
+  "name": "Kettlebell figure 8",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1315914784.glb",
+    "bytes": 1376280,
+    "duration": 3.0,
+    "sha256": "62c1587b87b86b130cbb4696ace66281367431beb477d46b4a5ede7076a52955"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1315914784/1315914784.mp4",
+  "thumbnail": "Esercizi/1315914784/1315914784.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 906094,
+  "sha256": "b7457c74434830c0e61b10a10d4207c37b24b1519ed87fbadc5f569a48676def",
+  "metadata_file": "Esercizi/1315914784/metadata.json"
+}

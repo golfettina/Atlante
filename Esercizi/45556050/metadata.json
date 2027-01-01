@@ -1,0 +1,54 @@
+{
+  "id": 45556050,
+  "slug": "squat-con-elastico-sopra-le-ginocchia",
+  "name": "Band Squat",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/45556050.glb",
+    "bytes": 1438076,
+    "duration": 2.3,
+    "sha256": "e0f351c6acf9afbec25ceb22b2d13acb94f1a43f2291504115bb53a9b1afee3d"
+  },
+  "video": "Esercizi/45556050/45556050.mp4",
+  "thumbnail": "Esercizi/45556050/45556050.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.3,
+  "bytes": 286201,
+  "sha256": "f98d6e0cbc386390d1d0ddc663bedb1016c32610c010d9de7d4116536472e845",
+  "metadata_file": "Esercizi/45556050/metadata.json"
+}

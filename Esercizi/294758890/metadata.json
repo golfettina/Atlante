@@ -1,0 +1,53 @@
+{
+  "id": 294758890,
+  "slug": "cuban-press-con-manubri",
+  "name": "Cuban Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/294758890.glb",
+    "bytes": 1425332,
+    "duration": 7.2,
+    "sha256": "e8bfbca2cd3a4f2a40373dab380fc84a20b8df1375da6ddb2f35001c2d6afcec"
+  },
+  "video": "Esercizi/294758890/294758890.mp4",
+  "thumbnail": "Esercizi/294758890/294758890.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.2,
+  "bytes": 744579,
+  "sha256": "c0bd98b9bf400603697883a75a3779f0427a51c91be8f159c05f0f5103447a62",
+  "metadata_file": "Esercizi/294758890/metadata.json"
+}

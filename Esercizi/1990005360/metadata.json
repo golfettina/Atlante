@@ -1,0 +1,50 @@
+{
+  "id": 1990005360,
+  "slug": "sit-up",
+  "name": "Sit-Up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1990005360.glb",
+    "bytes": 1404876,
+    "duration": 5.867,
+    "sha256": "8889a6433ecce118f5051fe56aaeebb7c4fad4d7f2cef689a5103200f9a624ef"
+  },
+  "video": "Esercizi/1990005360/1990005360.mp4",
+  "thumbnail": "Esercizi/1990005360/1990005360.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.867,
+  "bytes": 2347280,
+  "sha256": "1ee252392633a8822766ba9658c5e66def708cdd486178db05df4dbce8a0500d",
+  "metadata_file": "Esercizi/1990005360/metadata.json"
+}

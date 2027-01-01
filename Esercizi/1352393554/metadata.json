@@ -1,0 +1,49 @@
+{
+  "id": 1352393554,
+  "slug": "curl-a-martello-a-un-braccio-in-piedi-con-manubrio",
+  "name": "Dumbbell Standing Single Arm Hammer Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1352393554.glb",
+    "bytes": 1400316,
+    "duration": 3.2,
+    "sha256": "ea8f215ed244d3a07b288d2ae45505e0ca0ddf8a2f8de20d694813810f6549b0"
+  },
+  "video": "Esercizi/1352393554/1352393554.mp4",
+  "thumbnail": "Esercizi/1352393554/1352393554.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 390500,
+  "sha256": "5286fdb7042c846f619e01ee245bdb020d03c88f9d127adda1c1c02a36ca5912",
+  "metadata_file": "Esercizi/1352393554/metadata.json"
+}

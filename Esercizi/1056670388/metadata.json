@@ -1,0 +1,52 @@
+{
+  "id": 1056670388,
+  "slug": "piegamenti-superman",
+  "name": "Superman push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1056670388.glb",
+    "bytes": 1375512,
+    "duration": 3.0,
+    "sha256": "2348b3ee7700a1f3a2a248f4c04748bd6096edad018f912f00c3552c9ae79b53"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1056670388/1056670388.mp4",
+  "thumbnail": "Esercizi/1056670388/1056670388.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 361455,
+  "sha256": "67254d901933d78f9cb7637da5129ab3d0790b4b25400904f48eb82f81e09fb1",
+  "metadata_file": "Esercizi/1056670388/metadata.json"
+}

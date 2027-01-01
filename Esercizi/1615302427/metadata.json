@@ -1,0 +1,50 @@
+{
+  "id": 1615302427,
+  "slug": "leg-curl-da-seduti",
+  "name": "Seated Leg Curl",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Calves"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1615302427.glb",
+    "bytes": 1402696,
+    "duration": 4.533,
+    "sha256": "283c741f3c798a6459e76f8cba927c82b71f4fc8fa35ce29b7bab409fe7a1ccd"
+  },
+  "video": "Esercizi/1615302427/1615302427.mp4",
+  "thumbnail": "Esercizi/1615302427/1615302427.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.534,
+  "bytes": 457286,
+  "sha256": "2e0c5854c1c17759ed82d32910e9f8473c03ef33d24854604db6f0093a8d6463",
+  "metadata_file": "Esercizi/1615302427/metadata.json"
+}

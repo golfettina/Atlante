@@ -1,0 +1,57 @@
+{
+  "id": 231466860,
+  "slug": "squat-con-bilanciere-sulle-spalle-ed-elastici",
+  "name": "Barbell Banded Back Squat",
+  "equipment": [
+    "Barbell",
+    "Resistance band",
+    "Squat rack"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Resistance band",
+    "Squat rack",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Barbell",
+      "Resistance band",
+      "Squat rack"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/231466860.glb",
+    "bytes": 1353976,
+    "duration": 3.367,
+    "sha256": "feb93a4a619a21ce590eb40255aa22bcc12dfe4890bcb44fb827c7776570aef1"
+  },
+  "video": "Esercizi/231466860/231466860.mp4",
+  "thumbnail": "Esercizi/231466860/231466860.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.367,
+  "bytes": 501896,
+  "sha256": "5873860be82efe4e3f3884b50ec8d95a84aa11a3b9749cea0a01af0e51abfda0",
+  "metadata_file": "Esercizi/231466860/metadata.json"
+}

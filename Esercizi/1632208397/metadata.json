@@ -1,0 +1,55 @@
+{
+  "id": 1632208397,
+  "slug": "piegamenti-sulle-braccia-a-presa-stretta-con-mani-rialzate",
+  "name": "Incline Push-Up Close-Grip",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1632208397.glb",
+    "bytes": 1320516,
+    "duration": 2.233,
+    "sha256": "51e6d3eca6e27ac6ff546b6c2678d32c1b8dbf782107cc2c8f8c9180b2967cde"
+  },
+  "video": "Esercizi/1632208397/1632208397.mp4",
+  "thumbnail": "Esercizi/1632208397/1632208397.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.234,
+  "bytes": 295236,
+  "sha256": "9cde1319b960949d1a7910d921671e875b5dbe7b60add7f235786b9ed16f35a8",
+  "metadata_file": "Esercizi/1632208397/metadata.json"
+}

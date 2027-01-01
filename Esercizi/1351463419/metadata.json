@@ -1,0 +1,50 @@
+{
+  "id": 1351463419,
+  "slug": "rotazioni-diagonali-del-busto-con-manubri",
+  "name": "Spell caster",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1351463419.glb",
+    "bytes": 1411876,
+    "duration": 3.0,
+    "sha256": "af97741fe118522fcfabd4947001f024a881b5bab247f0e67b18921f290b8db6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1351463419/1351463419.mp4",
+  "thumbnail": "Esercizi/1351463419/1351463419.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 424116,
+  "sha256": "85781009676469098b40904e7161ccb864a0eafc3ba11f28fc8ec6af9ca9cd2e",
+  "metadata_file": "Esercizi/1351463419/metadata.json"
+}

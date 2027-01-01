@@ -1,0 +1,60 @@
+{
+  "id": 1331328264,
+  "slug": "rematore-a-un-braccio-con-kettlebell-e-mano-su-panca",
+  "name": "Kettlebell Row (Single)",
+  "equipment": [
+    "Kettlebell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Triceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Triceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1331328264.glb",
+    "bytes": 1338392,
+    "duration": 2.033,
+    "sha256": "570ae448324f89c03325cb64fb2ed937f31684f4d44496d0828e96ccf12e558a"
+  },
+  "video": "Esercizi/1331328264/1331328264.mp4",
+  "thumbnail": "Esercizi/1331328264/1331328264.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.034,
+  "bytes": 386586,
+  "sha256": "956935b5ec407910ce3acb9165324bf59569e869cda2a6b46e2d049a684b830c",
+  "metadata_file": "Esercizi/1331328264/metadata.json"
+}

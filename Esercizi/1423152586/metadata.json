@@ -1,0 +1,51 @@
+{
+  "id": 1423152586,
+  "slug": "curl-con-bilanciere-a-presa-stretta",
+  "name": "Close-Grip Barbell Curl",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1423152586.glb",
+    "bytes": 1435352,
+    "duration": 6.133,
+    "sha256": "7d44d261c20da592d1d14919c093ffa2ee3ae0093cfa406723cd014fe1dcd433"
+  },
+  "video": "Esercizi/1423152586/1423152586.mp4",
+  "thumbnail": "Esercizi/1423152586/1423152586.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.134,
+  "bytes": 810486,
+  "sha256": "060d4438e5911bd59fd641b149c871b873931c77b4be01ba40628b32bb89962e",
+  "metadata_file": "Esercizi/1423152586/metadata.json"
+}

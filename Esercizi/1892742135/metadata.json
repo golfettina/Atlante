@@ -1,0 +1,52 @@
+{
+  "id": 1892742135,
+  "slug": "w-press-con-manubri",
+  "name": "Dumbbell w-press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1892742135.glb",
+    "bytes": 1411296,
+    "duration": 3.0,
+    "sha256": "307769404eb5f54d84fe78846290480ec22b91202ec98e5a4c76e079a072e617"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Chest"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1892742135/1892742135.mp4",
+  "thumbnail": "Esercizi/1892742135/1892742135.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 218575,
+  "sha256": "24adad43004e57260134283d65b35c516f148157473b449dd06094d66474d0cb",
+  "metadata_file": "Esercizi/1892742135/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 605678642,
+  "slug": "piegamenti-con-spostamento-laterale-in-tenuta-bassa",
+  "name": "Isometric wipers",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/605678642.glb",
+    "bytes": 1373928,
+    "duration": 3.0,
+    "sha256": "9f92f3c831fc023e30dafcdc3474d00effedb3c7befb9266b828693ea6cd4dc9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/605678642/605678642.mp4",
+  "thumbnail": "Esercizi/605678642/605678642.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 471648,
+  "sha256": "26c361cdb95563c80d2a4264ec12639f3358ad6a16730585d890bd3e1eee6ae4",
+  "metadata_file": "Esercizi/605678642/metadata.json"
+}

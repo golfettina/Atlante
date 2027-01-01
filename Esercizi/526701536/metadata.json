@@ -1,0 +1,57 @@
+{
+  "id": 526701536,
+  "slug": "stacco-rumeno-esplosivo-con-manubri",
+  "name": "Hip Hinge Speed Romanian Deadlift",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Calves",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Calves",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/526701536.glb",
+    "bytes": 1417504,
+    "duration": 3.3,
+    "sha256": "0d53558d11bdcbd92160bbafb3ed20a60c548ffceecbbecd4a8c6b2270f19f71"
+  },
+  "video": "Esercizi/526701536/526701536.mp4",
+  "thumbnail": "Esercizi/526701536/526701536.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 442870,
+  "sha256": "bb1fab67df6b6a6077b9de19e8d4f07012a1a0de498f9dd7e71b5418ca249473",
+  "metadata_file": "Esercizi/526701536/metadata.json"
+}

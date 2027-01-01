@@ -1,0 +1,57 @@
+{
+  "id": 1523228933,
+  "slug": "affondi-in-avanti-alternati-con-manubri",
+  "name": "Dumbbell Alternating Forward Lunge",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1523228933.glb",
+    "bytes": 1464584,
+    "duration": 9.867,
+    "sha256": "8e398d5ad07861beaa8dcb4e4a953eafb52977f2e83a5672e8f8e368dbc71e88"
+  },
+  "video": "Esercizi/1523228933/1523228933.mp4",
+  "thumbnail": "Esercizi/1523228933/1523228933.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.867,
+  "bytes": 1949272,
+  "sha256": "c183051317916f2a5c2a3c78c04946e42df648fb86a62ca56e88f1a2ae3d7adb",
+  "metadata_file": "Esercizi/1523228933/metadata.json"
+}

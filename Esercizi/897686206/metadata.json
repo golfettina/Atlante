@@ -1,0 +1,54 @@
+{
+  "id": 897686206,
+  "slug": "leg-curl-con-fitball",
+  "name": "Stability Ball Leg Curl",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/897686206.glb",
+    "bytes": 1362652,
+    "duration": 3.0,
+    "sha256": "950e8cf83a31c11964e89bf42e521f0da7b9dcb1a1dc5de48bea966370bda35e"
+  },
+  "video": "Esercizi/897686206/897686206.mp4",
+  "thumbnail": "Esercizi/897686206/897686206.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 438757,
+  "sha256": "ba7ed08e6faa01c2dc115eb52d375f19c20b958f393ff962c05536be950dc907",
+  "metadata_file": "Esercizi/897686206/metadata.json"
+}

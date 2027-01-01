@@ -1,0 +1,55 @@
+{
+  "id": 797563600,
+  "slug": "trazioni-supine-a-un-braccio",
+  "name": "Single-Arm Chin-Up",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/797563600.glb",
+    "bytes": 1322156,
+    "duration": 3.0,
+    "sha256": "7d294fa768a7d006d7dbabfe249dff6021479a8f2c4e4901a90562b07b7cd97e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/797563600/797563600.mp4",
+  "thumbnail": "Esercizi/797563600/797563600.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 156531,
+  "sha256": "e31318f440123f42dcd32f500f7c2166f0400be94aa7db5105df9d08b807a29a",
+  "metadata_file": "Esercizi/797563600/metadata.json"
+}

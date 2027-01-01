@@ -1,0 +1,56 @@
+{
+  "id": 1382368766,
+  "slug": "squat-con-salto-assistito-con-cinghie-da-sospensione",
+  "name": "Suspension Assisted Jump Squat",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1382368766.glb",
+    "bytes": 1423772,
+    "duration": 1.433,
+    "sha256": "e0d4e96e39a0ef97bc11703c0e6730b964fe7176040f4176eb09050a63a27e5e"
+  },
+  "video": "Esercizi/1382368766/1382368766.mp4",
+  "thumbnail": "Esercizi/1382368766/1382368766.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.434,
+  "bytes": 229258,
+  "sha256": "8c112ffe1b52f567033e7a3ee798fca1ef73352f6fd7dcdad78ab395df172ca8",
+  "metadata_file": "Esercizi/1382368766/metadata.json"
+}

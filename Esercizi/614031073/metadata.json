@@ -1,0 +1,52 @@
+{
+  "id": 614031073,
+  "slug": "croci-a-terra-in-scivolamento-sui-bilancieri",
+  "name": "Floor fly (with barbell)",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/614031073.glb",
+    "bytes": 1436160,
+    "duration": 3.0,
+    "sha256": "fa53165f95057ff8ade5b90a69d1296947bce2a153863f4f062eb9226b6dba9e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/614031073/614031073.mp4",
+  "thumbnail": "Esercizi/614031073/614031073.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 582047,
+  "sha256": "ca69eaec9ea6ed251ac51b420d1c759ed14d2eaaa00816cd397b3a185b9050aa",
+  "metadata_file": "Esercizi/614031073/metadata.json"
+}

@@ -1,0 +1,55 @@
+{
+  "id": 231409613,
+  "slug": "dip-su-panca",
+  "name": "Bench Dips",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/231409613.glb",
+    "bytes": 1322036,
+    "duration": 2.733,
+    "sha256": "bca1e5f9e5199f97f31b5e86e985d4a625ad6128dac160c4c8e9037629a8039c"
+  },
+  "video": "Esercizi/231409613/231409613.mp4",
+  "thumbnail": "Esercizi/231409613/231409613.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.734,
+  "bytes": 244949,
+  "sha256": "936e19f31eea98e54c25f866c7a72ec0f7154ce256b673901aee1c3e10d6d99a",
+  "metadata_file": "Esercizi/231409613/metadata.json"
+}

@@ -1,0 +1,59 @@
+{
+  "id": 787087210,
+  "slug": "spinta-con-incastro-a-piedi-paralleli",
+  "name": "Push Jerk",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius",
+    "Glutes",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Trapezius",
+      "Glutes",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Loaded or locomotor movement",
+  "description": "A locomotor or load-moving exercise. The named variant specifies the support or equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/787087210.glb",
+    "bytes": 1456060,
+    "duration": 5.6,
+    "sha256": "f55573fc9a188f109d4c911efd296f5eb05676913f1663858f60868d6dee6809"
+  },
+  "video": "Esercizi/787087210/787087210.mp4",
+  "thumbnail": "Esercizi/787087210/787087210.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.6,
+  "bytes": 1204046,
+  "sha256": "fed026eb1d770bb48d8941cd67f4919c722a786215e45e181c1759979442631a",
+  "metadata_file": "Esercizi/787087210/metadata.json"
+}

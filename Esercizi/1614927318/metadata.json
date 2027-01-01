@@ -1,0 +1,56 @@
+{
+  "id": 1614927318,
+  "slug": "allungamento-dinamico-degli-ischiocrurali-con-stacco-rumeno-a-corpo-libero",
+  "name": "Romanian Deadlift Hamstring Sweeps",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves",
+    "Core",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Calves",
+      "Core",
+      "Adductors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1614927318.glb",
+    "bytes": 1403088,
+    "duration": 4.467,
+    "sha256": "ee8566cbea3c2c35eecdc0841c83df6517c6aa9a59a4fbb83237bc67bcbffa90"
+  },
+  "video": "Esercizi/1614927318/1614927318.mp4",
+  "thumbnail": "Esercizi/1614927318/1614927318.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.467,
+  "bytes": 631295,
+  "sha256": "b7e035d4be76e84e623f59d301a10283660320229fe8e36dc37c7b73b88531cd",
+  "metadata_file": "Esercizi/1614927318/metadata.json"
+}

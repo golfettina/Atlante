@@ -1,0 +1,57 @@
+{
+  "id": 1281948129,
+  "slug": "strappo-di-forza-con-bilanciere",
+  "name": "Barbell Muscle Snatch",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1281948129.glb",
+    "bytes": 1443460,
+    "duration": 5.233,
+    "sha256": "4be67a5af51fb6f7fcd4251d8337761392225fa12ab55ed85a2349d9cf1f69a4"
+  },
+  "video": "Esercizi/1281948129/1281948129.mp4",
+  "thumbnail": "Esercizi/1281948129/1281948129.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.234,
+  "bytes": 657331,
+  "sha256": "3ff6d748a3d800cf25d0680c525ca4225e807e660ffe1bb48aa71f55fdba1c2b",
+  "metadata_file": "Esercizi/1281948129/metadata.json"
+}

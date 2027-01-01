@@ -1,0 +1,52 @@
+{
+  "id": 348723824,
+  "slug": "rotazioni-interne-dellanca-da-sdraiato-con-elastico",
+  "name": "Band lying hip internal rotation",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/348723824.glb",
+    "bytes": 1380852,
+    "duration": 3.0,
+    "sha256": "0802f9cd20c89c670e2911e7498fee4fe8543103dffe386efad3dd3cc712aefb"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/348723824/348723824.mp4",
+  "thumbnail": "Esercizi/348723824/348723824.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 262429,
+  "sha256": "4b6327bc37003b72354f136816a547edf09a024703fff04f991505527826c72f",
+  "metadata_file": "Esercizi/348723824/metadata.json"
+}

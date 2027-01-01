@@ -1,0 +1,51 @@
+{
+  "id": 252473766,
+  "slug": "curl-a-martello-alternato-con-manubri",
+  "name": "Alternate Hammer Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/252473766.glb",
+    "bytes": 1443348,
+    "duration": 9.667,
+    "sha256": "e302782d6ce83941151d1f0196dd9a8ff7b318c550cb5e868d1998fc8728e5e3"
+  },
+  "video": "Esercizi/252473766/252473766.mp4",
+  "thumbnail": "Esercizi/252473766/252473766.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.667,
+  "bytes": 1376091,
+  "sha256": "7af131cb57a78a2cd1f31516dad82f366466a32cc13719688c70c187d93d0794",
+  "metadata_file": "Esercizi/252473766/metadata.json"
+}

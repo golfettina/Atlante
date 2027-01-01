@@ -1,0 +1,54 @@
+{
+  "id": 1062562516,
+  "slug": "estensione-dell-anca-in-quadrupedia-a-ginocchio-flesso",
+  "name": "Quadruped Bent-Knee Hip Extension",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1062562516.glb",
+    "bytes": 1421256,
+    "duration": 9.167,
+    "sha256": "410a6665f79457ab03447b2d37778b69049ce9f68e27515bbfee5a0638f647e1"
+  },
+  "video": "Esercizi/1062562516/1062562516.mp4",
+  "thumbnail": "Esercizi/1062562516/1062562516.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.167,
+  "bytes": 1301550,
+  "sha256": "0398fe0397025b7bff1e7dfa4b31c1d27d964081e599fa54237416ff09e3b216",
+  "metadata_file": "Esercizi/1062562516/metadata.json"
+}

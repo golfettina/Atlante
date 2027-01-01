@@ -1,0 +1,63 @@
+{
+  "id": 1052559727,
+  "slug": "girata-in-semipiegata-dalla-sospensione",
+  "name": "Hang Power Clean",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Shoulders",
+    "Core",
+    "Calves",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Shoulders",
+      "Core",
+      "Calves",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1052559727.glb",
+    "bytes": 1443016,
+    "duration": 4.0,
+    "sha256": "2406871d85d3390e47cf629422458bed770aeb62550c7fef4182ade1e66b1828"
+  },
+  "video": "Esercizi/1052559727/1052559727.mp4",
+  "thumbnail": "Esercizi/1052559727/1052559727.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 794182,
+  "sha256": "1153e441fda6d59e15eef9d1adb5b74218812b32b62d3428a702a28dbf51f04d",
+  "metadata_file": "Esercizi/1052559727/metadata.json"
+}

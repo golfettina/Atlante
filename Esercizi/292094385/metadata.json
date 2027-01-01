@@ -1,0 +1,53 @@
+{
+  "id": 292094385,
+  "slug": "sospensione-alla-sbarra-con-due-asciugamani",
+  "name": "Towel Hang",
+  "equipment": [
+    "Towel",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Towel",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Back"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Back"
+    ],
+    "equipment": [
+      "Towel",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/292094385.glb",
+    "bytes": 1289812,
+    "duration": 2.367,
+    "sha256": "8ad560f99a691f817622f572c69a3864be657278830ff36b2fabeb504a296633"
+  },
+  "video": "Esercizi/292094385/292094385.mp4",
+  "thumbnail": "Esercizi/292094385/292094385.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.367,
+  "bytes": 191582,
+  "sha256": "25854c9536a3e3b1c70438c419dd7675d119815b9ee1fded89673aae5eedf763",
+  "metadata_file": "Esercizi/292094385/metadata.json"
+}

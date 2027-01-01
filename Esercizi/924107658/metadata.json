@@ -1,0 +1,54 @@
+{
+  "id": 924107658,
+  "slug": "atterraggio-rapido-in-un-quarto-di-squat",
+  "name": "Snap-Down Landing",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/924107658.glb",
+    "bytes": 1399020,
+    "duration": 4.533,
+    "sha256": "a314c6975eb5a5744e63b5e7ba8b42c61e4a6a5bf5c86a424d092554130d18c4"
+  },
+  "video": "Esercizi/924107658/924107658.mp4",
+  "thumbnail": "Esercizi/924107658/924107658.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.534,
+  "bytes": 449991,
+  "sha256": "18de804d2d3bf8e8e179e8444a5135ceb990a7b37c1aa10a3240da5771021837",
+  "metadata_file": "Esercizi/924107658/metadata.json"
+}

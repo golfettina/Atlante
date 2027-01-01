@@ -1,0 +1,58 @@
+{
+  "id": 1967952755,
+  "slug": "assault-bike",
+  "name": "Assault Bike",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1967952755.glb",
+    "bytes": 1420852,
+    "duration": 1.433,
+    "sha256": "dd75369dabe1b7954f427071edb26feb4532182f8d092acd9204eaa9d3ec3de2"
+  },
+  "video": "Esercizi/1967952755/1967952755.mp4",
+  "thumbnail": "Esercizi/1967952755/1967952755.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.434,
+  "bytes": 487748,
+  "sha256": "fe465340ec339e473f5f63c6d570ad7c4cef9c00c2c0ffecb8a71e9d62cc7c86",
+  "metadata_file": "Esercizi/1967952755/metadata.json"
+}

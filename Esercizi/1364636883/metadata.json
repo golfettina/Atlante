@@ -1,0 +1,59 @@
+{
+  "id": 1364636883,
+  "slug": "squat-con-manubri-sopra-la-testa",
+  "name": "Dumbbell Overhead Squat",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core",
+    "Hamstrings",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core",
+      "Hamstrings",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1364636883.glb",
+    "bytes": 1427120,
+    "duration": 4.467,
+    "sha256": "eeba16eda0ee31ffd81f435867f9aa924b9c3dd089102e774cd64bbb8c148ffa"
+  },
+  "video": "Esercizi/1364636883/1364636883.mp4",
+  "thumbnail": "Esercizi/1364636883/1364636883.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.467,
+  "bytes": 539490,
+  "sha256": "f39890aeaa89fe1ef166779a8db0e3ad7cbdb36909f000cb46910c227dc555c2",
+  "metadata_file": "Esercizi/1364636883/metadata.json"
+}

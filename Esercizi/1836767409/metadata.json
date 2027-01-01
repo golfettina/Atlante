@@ -1,0 +1,56 @@
+{
+  "id": 1836767409,
+  "slug": "squat-bulgaro-con-manubrio-in-presa-goblet",
+  "name": "Dumbbell Goblet Bulgarian Split Squat",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1836767409.glb",
+    "bytes": 1355676,
+    "duration": 3.167,
+    "sha256": "8e32d8accaf1231fd2c915d43e5549137ebd74412adfe96dd7f205e2027290d3"
+  },
+  "video": "Esercizi/1836767409/1836767409.mp4",
+  "thumbnail": "Esercizi/1836767409/1836767409.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.167,
+  "bytes": 437574,
+  "sha256": "78c430468137000947e840af89a28623810cc9a8872834704735c554619124a1",
+  "metadata_file": "Esercizi/1836767409/metadata.json"
+}

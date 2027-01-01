@@ -1,0 +1,50 @@
+{
+  "id": 851218520,
+  "slug": "distensioni-sopra-la-testa-alla-macchina-con-pacco-pesi",
+  "name": "Selectorized Overhead Press Machine",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/851218520.glb",
+    "bytes": 1379000,
+    "duration": 3.467,
+    "sha256": "63cda3279510f34f23643358cad021110d932e0dd5fb13dbf3c5b92782b9a474"
+  },
+  "video": "Esercizi/851218520/851218520.mp4",
+  "thumbnail": "Esercizi/851218520/851218520.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.467,
+  "bytes": 305265,
+  "sha256": "bcd5302a84b2e030c6c4c3c9dfd1afa695e471413a8456f869f86cdec4df0269",
+  "metadata_file": "Esercizi/851218520/metadata.json"
+}

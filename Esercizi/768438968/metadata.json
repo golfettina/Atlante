@@ -1,0 +1,53 @@
+{
+  "id": 768438968,
+  "slug": "flessioni-laterali-su-fitball-con-sovraccarico",
+  "name": "Weighted side bend (on stability ball)",
+  "equipment": [
+    "Weight plates",
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates",
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/768438968.glb",
+    "bytes": 1373740,
+    "duration": 3.0,
+    "sha256": "1c29ad8296969bdf8aad56ab016811125c8f7ba144f15379b13502e37dc09073"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Weight plates",
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/768438968/768438968.mp4",
+  "thumbnail": "Esercizi/768438968/768438968.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 232600,
+  "sha256": "d85a44cd14cbd40bad324f432db27e8d794598983fa176cfe2b7183206d553c7",
+  "metadata_file": "Esercizi/768438968/metadata.json"
+}

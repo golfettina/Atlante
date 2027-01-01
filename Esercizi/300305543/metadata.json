@@ -1,0 +1,56 @@
+{
+  "id": 300305543,
+  "slug": "distensioni-su-panca-inclinata-a-60-con-bilanciere",
+  "name": "Barbell High Incline Bench Press",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/300305543.glb",
+    "bytes": 1395768,
+    "duration": 2.933,
+    "sha256": "ee3346dff64fd8b84aaa478e5e1857fa34471fbfa1609a528ae8247cec1b0a55"
+  },
+  "video": "Esercizi/300305543/300305543.mp4",
+  "thumbnail": "Esercizi/300305543/300305543.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 426258,
+  "sha256": "fe462890a423f07c26ba122e7b9f9a45ac4a537ac76bbce3223bef68e117f79a",
+  "metadata_file": "Esercizi/300305543/metadata.json"
+}

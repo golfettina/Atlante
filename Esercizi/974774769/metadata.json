@@ -1,0 +1,56 @@
+{
+  "id": 974774769,
+  "slug": "rematore-con-extrarotazione-in-sospensione",
+  "name": "Suspension Shoulder Scarecrow",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Biceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Biceps",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/974774769.glb",
+    "bytes": 1445792,
+    "duration": 4.8,
+    "sha256": "fdbc678de95c8b68a8f8b6fabf8df662b743df9a8f0f1704cbda2d9e6e68f32b"
+  },
+  "video": "Esercizi/974774769/974774769.mp4",
+  "thumbnail": "Esercizi/974774769/974774769.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.8,
+  "bytes": 485158,
+  "sha256": "71b13e2bee2b954a0b51031ed85ff68171b43c43e158b707c02df70ed163be72",
+  "metadata_file": "Esercizi/974774769/metadata.json"
+}

@@ -1,0 +1,50 @@
+{
+  "id": 1481704910,
+  "slug": "leg-extension-con-elastico",
+  "name": "Band Leg Extension",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1481704910.glb",
+    "bytes": 1329916,
+    "duration": 3.0,
+    "sha256": "5ccec461edabb1e9f01e33282ad38895321b75820aaae56ea19e0cc7e0c3166d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1481704910/1481704910.mp4",
+  "thumbnail": "Esercizi/1481704910/1481704910.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 181609,
+  "sha256": "c0d6efe7a3e92e988af4bda0efcacf09510663e8f977905035f6219b849028db",
+  "metadata_file": "Esercizi/1481704910/metadata.json"
+}

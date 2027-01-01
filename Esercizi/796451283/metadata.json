@@ -1,0 +1,56 @@
+{
+  "id": 796451283,
+  "slug": "distensioni-ai-cavi-su-fitball",
+  "name": "Cable press on exercise ball",
+  "equipment": [
+    "Cable machine",
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Stability ball",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/796451283.glb",
+    "bytes": 1401108,
+    "duration": 3.0,
+    "sha256": "e20b091be1e46052022e53056fb94f7af29e078c98fcf7794abe18eb3ea21f57"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine",
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/796451283/796451283.mp4",
+  "thumbnail": "Esercizi/796451283/796451283.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 355592,
+  "sha256": "8ca4ab01a8a261eaad8abe376ae7833e1f83161c6c55c421d107d0a8c852178f",
+  "metadata_file": "Esercizi/796451283/metadata.json"
+}

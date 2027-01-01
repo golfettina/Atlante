@@ -1,0 +1,61 @@
+{
+  "id": 1191860995,
+  "slug": "man-maker",
+  "name": "Man Maker",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Shoulders",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps",
+    "Core",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Shoulders",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps",
+      "Core",
+      "Glutes"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1191860995.glb",
+    "bytes": 1474168,
+    "duration": 9.567,
+    "sha256": "6d1d517756d944fa64b5d97d5e7719bcc7efdff27231740feda011fe467d0f99"
+  },
+  "video": "Esercizi/1191860995/1191860995.mp4",
+  "thumbnail": "Esercizi/1191860995/1191860995.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.567,
+  "bytes": 1402088,
+  "sha256": "5d8a5ea4c91fa41c10eacf36a78a3b6c8bb5f3839518bf52c67104146eb947b3",
+  "metadata_file": "Esercizi/1191860995/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 951928394,
+  "slug": "sollevamenti-del-bacino-da-seduto-con-rullo-sotto-le-gambe",
+  "name": "Seated Roller Shoulder Flexion And Retraction",
+  "equipment": [
+    "Foam roller"
+  ],
+  "equipment_taxonomy": [
+    "Foam roller"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/951928394.glb",
+    "bytes": 1400452,
+    "duration": 3.0,
+    "sha256": "1bb3f815025c3dc3948efa0c1bbe19dd4b2cd8b68dc571d4986194d1f1c2fe34"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Foam roller"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/951928394/951928394.mp4",
+  "thumbnail": "Esercizi/951928394/951928394.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 498141,
+  "sha256": "2ac10281662e691a5f13e105fdccbd8f2f73af2c57e9e177ab9b2f20d1763522",
+  "metadata_file": "Esercizi/951928394/metadata.json"
+}

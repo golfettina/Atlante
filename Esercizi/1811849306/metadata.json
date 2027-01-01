@@ -1,0 +1,54 @@
+{
+  "id": 1811849306,
+  "slug": "balzi-alternati-in-diagonale",
+  "name": "Bounds",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1811849306.glb",
+    "bytes": 1392832,
+    "duration": 2.933,
+    "sha256": "841bc10863047bb808ab803ace3f55d51d3dd45cb283cb56206e70e1818213b7"
+  },
+  "video": "Esercizi/1811849306/1811849306.mp4",
+  "thumbnail": "Esercizi/1811849306/1811849306.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 428897,
+  "sha256": "c5b4dc2967cbcf87e7a4d9eceaf469ecc2fdf7ffbe87f5969916ef9429d49a54",
+  "metadata_file": "Esercizi/1811849306/metadata.json"
+}

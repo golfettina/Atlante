@@ -1,0 +1,58 @@
+{
+  "id": 1794546515,
+  "slug": "burpee-in-sospensione",
+  "name": "Suspension Burpee",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1794546515.glb",
+    "bytes": 1446072,
+    "duration": 3.5,
+    "sha256": "c097021007dd32bd9ba3d52ba4ab13002ccc4fd3428f7d5015ecc687ed1d2829"
+  },
+  "video": "Esercizi/1794546515/1794546515.mp4",
+  "thumbnail": "Esercizi/1794546515/1794546515.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.5,
+  "bytes": 448704,
+  "sha256": "703235515989ddb79b9531e8c234930dbde45bb13ae4305dfc440518f5792856",
+  "metadata_file": "Esercizi/1794546515/metadata.json"
+}

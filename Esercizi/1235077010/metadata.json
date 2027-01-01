@@ -1,0 +1,50 @@
+{
+  "id": 1235077010,
+  "slug": "curl-per-bicipiti-alla-macchina-con-braccia-alte",
+  "name": "Machine Biceps Curl",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1235077010.glb",
+    "bytes": 1397976,
+    "duration": 3.0,
+    "sha256": "d6470b461255dd8b815c62c5717252e9deb5ef51c49ebd4270cd28cdead68e00"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1235077010/1235077010.mp4",
+  "thumbnail": "Esercizi/1235077010/1235077010.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 386637,
+  "sha256": "0a6f6dea91188e17381b89533a9ce1caeeb5e9a49541f5c078930464c454eb39",
+  "metadata_file": "Esercizi/1235077010/metadata.json"
+}

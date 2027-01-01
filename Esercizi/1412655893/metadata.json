@@ -1,0 +1,53 @@
+{
+  "id": 1412655893,
+  "slug": "estensioni-del-collo-da-proni-su-panca",
+  "name": "Neck Extension",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Neck"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Neck movement",
+  "description": "A controlled movement of the neck. The range and load of this particular variation remain under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1412655893.glb",
+    "bytes": 1398404,
+    "duration": 3.267,
+    "sha256": "35d34cbe328f8c3fe1558909996b0c0a59bd471027993cfa6921d6c451f94307"
+  },
+  "video": "Esercizi/1412655893/1412655893.mp4",
+  "thumbnail": "Esercizi/1412655893/1412655893.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.267,
+  "bytes": 257150,
+  "sha256": "7b5380e660c63f69d7905f162db076bc80dd461f1442b7cb5c94ee6ca70ce55f",
+  "metadata_file": "Esercizi/1412655893/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 314251341,
+  "slug": "alzate-posteriori-ai-cavi-incrociati-all-altezza-delle-spalle",
+  "name": "Cable Rear Delt Fly (crossover, shoulder height)",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/314251341.glb",
+    "bytes": 1401580,
+    "duration": 3.2,
+    "sha256": "1aee572fcb0c01d811b790880ac372f71d714b5670d6a48cf96c56e995b670ea"
+  },
+  "video": "Esercizi/314251341/314251341.mp4",
+  "thumbnail": "Esercizi/314251341/314251341.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 492101,
+  "sha256": "4342f33f23e2cb779c8176c017cfa8d141bbf609d37c37bad573bced31c92c47",
+  "metadata_file": "Esercizi/314251341/metadata.json"
+}

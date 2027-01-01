@@ -1,0 +1,58 @@
+{
+  "id": 69398262,
+  "slug": "stacco-rumeno-a-una-gamba-su-rialzo-con-kettlebell",
+  "name": "Single-Leg Kettlebell Romanian Deadlift (Deficit)",
+  "equipment": [
+    "Kettlebell",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/69398262.glb",
+    "bytes": 1393260,
+    "duration": 4.4,
+    "sha256": "09e3d3bcb35075129d9f0a81143f61c5c3bca221e6021622378b137cff3b8494"
+  },
+  "video": "Esercizi/69398262/69398262.mp4",
+  "thumbnail": "Esercizi/69398262/69398262.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.4,
+  "bytes": 566526,
+  "sha256": "0b425a6f5ac70d12bc0e33b86f9aa10fd661f63ad301b563a2c11d0e50b62e7d",
+  "metadata_file": "Esercizi/69398262/metadata.json"
+}

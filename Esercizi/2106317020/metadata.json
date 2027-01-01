@@ -1,0 +1,53 @@
+{
+  "id": 2106317020,
+  "slug": "halo-con-kettlebell",
+  "name": "Kettlebell Halo",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2106317020.glb",
+    "bytes": 1389156,
+    "duration": 6.2,
+    "sha256": "6757454873d7d6142e099e773da4d41f1e52d0f7cb36210110c7bc3c0e0d5992"
+  },
+  "video": "Esercizi/2106317020/2106317020.mp4",
+  "thumbnail": "Esercizi/2106317020/2106317020.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.189,
+  "duration_seconds": 6.2,
+  "bytes": 598878,
+  "sha256": "7be33b33417dfc6c87207ef468e39d98c7f08263c0a09eda9650f1dd378e426f",
+  "metadata_file": "Esercizi/2106317020/metadata.json"
+}

@@ -1,0 +1,58 @@
+{
+  "id": 749326995,
+  "slug": "affondi-al-multipower",
+  "name": "Smith Machine Lunge",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Adductors",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Adductors",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/749326995.glb",
+    "bytes": 1326896,
+    "duration": 4.1,
+    "sha256": "d93bdf84213d6d7fcfc151a4c62355ebc92d3d269f80cce01d0226e3085f7179"
+  },
+  "video": "Esercizi/749326995/749326995.mp4",
+  "thumbnail": "Esercizi/749326995/749326995.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.1,
+  "bytes": 819621,
+  "sha256": "98c6f10cb67270566bb609ca8c72e2c29efa3d191cf7381114948c98db7ecb66",
+  "metadata_file": "Esercizi/749326995/metadata.json"
+}

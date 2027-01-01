@@ -1,0 +1,51 @@
+{
+  "id": 662964279,
+  "slug": "estensioni-dei-tricipiti-al-cavo-con-gomito-sul-ginocchio",
+  "name": "Cable concentration extension (on knee)",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/662964279.glb",
+    "bytes": 1357888,
+    "duration": 3.0,
+    "sha256": "284b4bbc51b353ecf7e96abbdd4b282542a36bd6c3123e3ed65b8fff5c65194a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "video": "Esercizi/662964279/662964279.mp4",
+  "thumbnail": "Esercizi/662964279/662964279.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 319054,
+  "sha256": "aa64d0d830ab1ba6f80fa4fdaa58e9a8f48be053f9b83e40cde9ea1db1c82189",
+  "metadata_file": "Esercizi/662964279/metadata.json"
+}

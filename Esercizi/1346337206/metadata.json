@@ -1,0 +1,59 @@
+{
+  "id": 1346337206,
+  "slug": "toes-to-bar",
+  "name": "Toes-to-Bar",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Forearms",
+    "Shoulders",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Forearms",
+      "Shoulders",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1346337206.glb",
+    "bytes": 1306388,
+    "duration": 6.667,
+    "sha256": "278ec11fe2b25701ab912e15c15e8f4e9605634e6682ef883995c7c6ce12cfaf"
+  },
+  "video": "Esercizi/1346337206/1346337206.mp4",
+  "thumbnail": "Esercizi/1346337206/1346337206.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 639279,
+  "sha256": "ae52668d4b850676b6c6909ef31edf156070a38516188f7d27bc1744d122661c",
+  "metadata_file": "Esercizi/1346337206/metadata.json"
+}

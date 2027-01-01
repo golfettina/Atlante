@@ -1,0 +1,52 @@
+{
+  "id": 249275400,
+  "slug": "contrazione-isometrica-dei-pettorali-con-palmi-uniti",
+  "name": "Isometric chest squeeze",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/249275400.glb",
+    "bytes": 1369864,
+    "duration": 3.0,
+    "sha256": "c1bbb3e6cb7b518f854be7a2627e8fb14c4c8cfdde1690618e6e16976d29255c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/249275400/249275400.mp4",
+  "thumbnail": "Esercizi/249275400/249275400.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 199067,
+  "sha256": "3032157a30501965b3a8b5af32f0d2238837024c313ad6987d4b97b232bed0f6",
+  "metadata_file": "Esercizi/249275400/metadata.json"
+}

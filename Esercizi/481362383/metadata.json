@@ -1,0 +1,54 @@
+{
+  "id": 481362383,
+  "slug": "scrollate-con-manubri-da-seduti",
+  "name": "Dumbbell Seated Shrug",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/481362383.glb",
+    "bytes": 1380680,
+    "duration": 7.2,
+    "sha256": "ec974a7dd4337d3cb3d19dec17895fe214763947b402f5998a2f6c6040c113d9"
+  },
+  "video": "Esercizi/481362383/481362383.mp4",
+  "thumbnail": "Esercizi/481362383/481362383.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 7.2,
+  "bytes": 776837,
+  "sha256": "19958b3f7547bc743b3823fd34640988bd872436d6e1c7aef441ead295d624a7",
+  "metadata_file": "Esercizi/481362383/metadata.json"
+}

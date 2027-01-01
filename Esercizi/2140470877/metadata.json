@@ -1,0 +1,58 @@
+{
+  "id": 2140470877,
+  "slug": "piegamenti-sulle-braccia-con-mani-rialzate-a-presa-supina",
+  "name": "Incline Push-Up Reverse Grip",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2140470877.glb",
+    "bytes": 1349576,
+    "duration": 5.233,
+    "sha256": "a5a066b4d31433f6cacb5c093f452bf2ed090ef70851f4b7a85ff5b26014abd0"
+  },
+  "video": "Esercizi/2140470877/2140470877.mp4",
+  "thumbnail": "Esercizi/2140470877/2140470877.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.038,
+  "duration_seconds": 5.234,
+  "bytes": 766903,
+  "sha256": "3856e91e468c6d1d459f72c02e016ede13b6badd2cdae1fe9b61962c1f0f8e88",
+  "metadata_file": "Esercizi/2140470877/metadata.json"
+}

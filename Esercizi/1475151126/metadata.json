@@ -1,0 +1,52 @@
+{
+  "id": 1475151126,
+  "slug": "chest-press-da-seduto-con-elastico",
+  "name": "Band Seated Chest Press",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1475151126.glb",
+    "bytes": 1379832,
+    "duration": 3.0,
+    "sha256": "293efb04b201df83dab82afccdd1b7db1b0dde7c513728f1f3a2cb2be29c92e6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1475151126/1475151126.mp4",
+  "thumbnail": "Esercizi/1475151126/1475151126.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 219404,
+  "sha256": "2824807afec90cfcc9d6c417b86bd041a66aaecf877524bddc8683c3d390feb9",
+  "metadata_file": "Esercizi/1475151126/metadata.json"
+}

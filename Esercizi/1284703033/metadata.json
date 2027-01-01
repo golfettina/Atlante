@@ -1,0 +1,55 @@
+{
+  "id": 1284703033,
+  "slug": "rematore-yates-con-bilanciere-a-presa-prona",
+  "name": "Yates Row",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Biceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Biceps",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1284703033.glb",
+    "bytes": 1452612,
+    "duration": 5.4,
+    "sha256": "16f89ebba07d72645dd28216b6f2a4b19cd044a255cf48f2ab8ed041f7c71c16"
+  },
+  "video": "Esercizi/1284703033/1284703033.mp4",
+  "thumbnail": "Esercizi/1284703033/1284703033.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.4,
+  "bytes": 1559430,
+  "sha256": "152fe68d404c092bbbfa9fec06d8483bc6803fad40674df7330aea2a5bfa9af5",
+  "metadata_file": "Esercizi/1284703033/metadata.json"
+}

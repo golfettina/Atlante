@@ -1,0 +1,56 @@
+{
+  "id": 2015743673,
+  "slug": "affondi-all-indietro-a-corpo-libero",
+  "name": "Bodyweight Reverse Lunge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2015743673.glb",
+    "bytes": 1429232,
+    "duration": 8.533,
+    "sha256": "bcbe031ff9d4cc8b438236170b24e25fe99f8995c6a24b8db77b86a83a02a16f"
+  },
+  "video": "Esercizi/2015743673/2015743673.mp4",
+  "thumbnail": "Esercizi/2015743673/2015743673.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.534,
+  "bytes": 793746,
+  "sha256": "bcef9109f3fa43c2f5f96ae1cd109b47f46ce7db5838608aaa52f2a5755cac39",
+  "metadata_file": "Esercizi/2015743673/metadata.json"
+}

@@ -1,0 +1,62 @@
+{
+  "id": 463674581,
+  "slug": "rematore-meadows",
+  "name": "Meadows Row",
+  "equipment": [
+    "Barbell",
+    "Landmine"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Landmine",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Biceps",
+    "Shoulders",
+    "Core",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Biceps",
+      "Shoulders",
+      "Core",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Landmine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/463674581.glb",
+    "bytes": 1324056,
+    "duration": 2.133,
+    "sha256": "068f3ab39051b0400a540eaf24aabc8c9799c7705e40104733d1efab824169e1"
+  },
+  "video": "Esercizi/463674581/463674581.mp4",
+  "thumbnail": "Esercizi/463674581/463674581.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.134,
+  "bytes": 402381,
+  "sha256": "06fdb2d527986cb633bdd739a03ae87678bce34340c9b90c5793c17b29f5f721",
+  "metadata_file": "Esercizi/463674581/metadata.json"
+}

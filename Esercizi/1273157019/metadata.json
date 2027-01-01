@@ -1,0 +1,56 @@
+{
+  "id": 1273157019,
+  "slug": "estensioni-del-busto-con-manubri-su-panca-a-45",
+  "name": "Dumbbell Back Extension",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Lower Back"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Spinal movement",
+  "description": "A controlled trunk or spinal movement. The direction, support and equipment distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1273157019.glb",
+    "bytes": 1391360,
+    "duration": 2.467,
+    "sha256": "ca6edccf4dfbdb4ace24c7a568ee286962a5e03f9ce596b8979ffac1ad58ee97"
+  },
+  "video": "Esercizi/1273157019/1273157019.mp4",
+  "thumbnail": "Esercizi/1273157019/1273157019.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.467,
+  "bytes": 327728,
+  "sha256": "8cc243dff713abfde705c2141a1d241704cf93d18a02eb13a34c6424b4f63ed6",
+  "metadata_file": "Esercizi/1273157019/metadata.json"
+}

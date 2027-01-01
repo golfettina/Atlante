@@ -1,0 +1,64 @@
+{
+  "id": 986198006,
+  "slug": "stacco-da-terra-con-piedi-su-rialzo",
+  "name": "Deficit Deadlift",
+  "equipment": [
+    "Barbell",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Back",
+    "Trapezius",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Back",
+      "Trapezius",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/986198006.glb",
+    "bytes": 1454980,
+    "duration": 3.033,
+    "sha256": "d51d34e4c66b6e92604df3a0cc83991cf9836604c367c66760f9c0dbd62524e3"
+  },
+  "video": "Esercizi/986198006/986198006.mp4",
+  "thumbnail": "Esercizi/986198006/986198006.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.034,
+  "bytes": 687925,
+  "sha256": "d6aa1e9af2ab1f5ae09e3910ed2a9fe89c629831f9112017b1d4c0f92db3fb41",
+  "metadata_file": "Esercizi/986198006/metadata.json"
+}

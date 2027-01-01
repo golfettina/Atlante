@@ -1,0 +1,50 @@
+{
+  "id": 1206395643,
+  "slug": "abduzioni-dell-anca-in-quadrupedia",
+  "name": "Fire Hydrants",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1206395643.glb",
+    "bytes": 1378332,
+    "duration": 2.467,
+    "sha256": "ddaf6245c1a10fcfa04d608ad37c97cdd3158af3003701b8545ab36f91011927"
+  },
+  "video": "Esercizi/1206395643/1206395643.mp4",
+  "thumbnail": "Esercizi/1206395643/1206395643.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.467,
+  "bytes": 474220,
+  "sha256": "a655ed492c1f97b1903a9d61fd0f5034a2d79132b07d9dab457ce0f562304f7b",
+  "metadata_file": "Esercizi/1206395643/metadata.json"
+}

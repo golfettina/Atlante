@@ -1,0 +1,55 @@
+{
+  "id": 1792161269,
+  "slug": "thruster-con-bilanciere",
+  "name": "Barbell Thruster",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Shoulders",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Shoulders",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1792161269.glb",
+    "bytes": 1451816,
+    "duration": 4.2,
+    "sha256": "21429b0e13c8944fda726cf8cd337d9629a14ea1aded0dc1d98bbf9da77275da"
+  },
+  "video": "Esercizi/1792161269/1792161269.mp4",
+  "thumbnail": "Esercizi/1792161269/1792161269.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.2,
+  "bytes": 679813,
+  "sha256": "9eb291d495dc2b38b760fc29f1da4e2124f58918d5d556b4e647f1da1e3632f2",
+  "metadata_file": "Esercizi/1792161269/metadata.json"
+}

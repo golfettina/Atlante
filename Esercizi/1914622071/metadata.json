@@ -1,0 +1,53 @@
+{
+  "id": 1914622071,
+  "slug": "step-down-in-equilibrio-con-tallone-sospeso",
+  "name": "Step-Down to Balance",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1914622071.glb",
+    "bytes": 1406076,
+    "duration": 4.8,
+    "sha256": "dc82e888500a6170eb622a173b139dab9b34ac6bff4576810a2b52a7c1b73bba"
+  },
+  "video": "Esercizi/1914622071/1914622071.mp4",
+  "thumbnail": "Esercizi/1914622071/1914622071.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.8,
+  "bytes": 313748,
+  "sha256": "e8070718cc86a07a58b47f2db073ca2a07849db0555a528c5a3708bc00b0b019",
+  "metadata_file": "Esercizi/1914622071/metadata.json"
+}

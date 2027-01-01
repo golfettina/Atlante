@@ -1,0 +1,50 @@
+{
+  "id": 1081673995,
+  "slug": "alzate-laterali-con-elastico",
+  "name": "Band Lateral Raise",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1081673995.glb",
+    "bytes": 1394580,
+    "duration": 2.8,
+    "sha256": "7f3c4b823d6df5d24da843759a2b9056be5e6fff17269494fd055e23e7336b88"
+  },
+  "video": "Esercizi/1081673995/1081673995.mp4",
+  "thumbnail": "Esercizi/1081673995/1081673995.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.8,
+  "bytes": 456075,
+  "sha256": "14dc91190428f64279837afc36be31793d1c12973f7c683c7589e6fb63a9122e",
+  "metadata_file": "Esercizi/1081673995/metadata.json"
+}

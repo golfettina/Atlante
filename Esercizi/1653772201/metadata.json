@@ -1,0 +1,51 @@
+{
+  "id": 1653772201,
+  "slug": "estensioni-per-tricipiti-sopra-la-testa-con-corda-al-cavo-alto",
+  "name": "Cable Rope Overhead Tricep Extension",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1653772201.glb",
+    "bytes": 1365992,
+    "duration": 2.5,
+    "sha256": "3d06330b754c3046d1c5822697c9653ef1739be9cc250731e3c3b4d57b987483"
+  },
+  "video": "Esercizi/1653772201/1653772201.mp4",
+  "thumbnail": "Esercizi/1653772201/1653772201.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.5,
+  "bytes": 339926,
+  "sha256": "c7e102f0d2710062757ac51a122f2bdd4159680b6410cdd98a57a1368a020a14",
+  "metadata_file": "Esercizi/1653772201/metadata.json"
+}

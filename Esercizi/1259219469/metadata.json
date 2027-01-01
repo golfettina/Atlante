@@ -1,0 +1,56 @@
+{
+  "id": 1259219469,
+  "slug": "distensioni-su-panca-inclinata-ai-cavi",
+  "name": "Cable Incline Bench Press",
+  "equipment": [
+    "Cable machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Bench",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1259219469.glb",
+    "bytes": 1445796,
+    "duration": 3.033,
+    "sha256": "51b797a80cdf9f069b80ad88d54863272ec45c58104bffc0b2e0eae32c8b30d0"
+  },
+  "video": "Esercizi/1259219469/1259219469.mp4",
+  "thumbnail": "Esercizi/1259219469/1259219469.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.034,
+  "bytes": 627797,
+  "sha256": "62b42c679b7646835cd9ba4cba885364f8ab743acac3be72ba40f0744f28e9ec",
+  "metadata_file": "Esercizi/1259219469/metadata.json"
+}

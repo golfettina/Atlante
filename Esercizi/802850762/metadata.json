@@ -1,0 +1,55 @@
+{
+  "id": 802850762,
+  "slug": "stacco-sumo-con-kettlebell",
+  "name": "Kettlebell Sumo Deadlift",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Quadriceps",
+      "Adductors"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/802850762.glb",
+    "bytes": 1370464,
+    "duration": 3.3,
+    "sha256": "4b7386dd796fa02eb1296243d8966bab81a6befb3d1488925fddac3a02256f45"
+  },
+  "video": "Esercizi/802850762/802850762.mp4",
+  "thumbnail": "Esercizi/802850762/802850762.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 454799,
+  "sha256": "9a8b03991211dd8f827d43793980d3d7c395ada9025e791023cf9f921c002178",
+  "metadata_file": "Esercizi/802850762/metadata.json"
+}

@@ -1,0 +1,51 @@
+{
+  "id": 1226912779,
+  "slug": "distensioni-alternate-sopra-la-testa-in-piedi-con-manubri",
+  "name": "Standing Alternating Dumbbell Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1226912779.glb",
+    "bytes": 1421964,
+    "duration": 5.2,
+    "sha256": "b2f160d07739ce1eed3a4d9cc682a7c45de5d779dc0232da1a53fa3f7db03471"
+  },
+  "video": "Esercizi/1226912779/1226912779.mp4",
+  "thumbnail": "Esercizi/1226912779/1226912779.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.2,
+  "bytes": 481504,
+  "sha256": "eced625c55410b39b5517213d506c30ca5aca069bbcec767e518ed3c12158dc2",
+  "metadata_file": "Esercizi/1226912779/metadata.json"
+}

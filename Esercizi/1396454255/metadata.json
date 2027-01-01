@@ -1,0 +1,58 @@
+{
+  "id": 1396454255,
+  "slug": "rematore-inverso-in-sospensione-a-gambe-tese",
+  "name": "Suspension Inverted Row",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Forearms",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Forearms",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1396454255.glb",
+    "bytes": 1433080,
+    "duration": 3.467,
+    "sha256": "40b4f03de5a1bd5359b0931e88f08f44f436bc640abae78813124d637a9744dc"
+  },
+  "video": "Esercizi/1396454255/1396454255.mp4",
+  "thumbnail": "Esercizi/1396454255/1396454255.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.467,
+  "bytes": 437155,
+  "sha256": "d082af1f006b230632d5c287d378410b9937b647101f0890f6adcebca4372577",
+  "metadata_file": "Esercizi/1396454255/metadata.json"
+}

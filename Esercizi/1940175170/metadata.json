@@ -1,0 +1,53 @@
+{
+  "id": 1940175170,
+  "slug": "rematore-al-cavo-a-un-braccio-per-i-deltoidi-posteriori",
+  "name": "Cable Single Arm Rear Delt Row",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1940175170.glb",
+    "bytes": 1364092,
+    "duration": 3.233,
+    "sha256": "8a22a497cdae5658ac94db8c688f0cac00518e8efe162499a6112b0aefcc62f8"
+  },
+  "video": "Esercizi/1940175170/1940175170.mp4",
+  "thumbnail": "Esercizi/1940175170/1940175170.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.234,
+  "bytes": 353871,
+  "sha256": "b6a0fc0638f7e02892e8c30fcb316d0901de3b594571e205697b34615ae39783",
+  "metadata_file": "Esercizi/1940175170/metadata.json"
+}

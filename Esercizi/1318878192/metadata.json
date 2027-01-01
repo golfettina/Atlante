@@ -1,0 +1,54 @@
+{
+  "id": 1318878192,
+  "slug": "distensioni-su-panca-piana-con-kettlebell",
+  "name": "Kettlebell Bench Press",
+  "equipment": [
+    "Kettlebell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1318878192.glb",
+    "bytes": 1335612,
+    "duration": 3.3,
+    "sha256": "94f213826a7ab4bfacc277fdd73a4ae0c15abff9d896ba2d3350d3da4bfb09cd"
+  },
+  "video": "Esercizi/1318878192/1318878192.mp4",
+  "thumbnail": "Esercizi/1318878192/1318878192.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 325008,
+  "sha256": "81e13d405b88c69409d66abc009c983c5cfc5c6e03b6f544190f347d2d93febd",
+  "metadata_file": "Esercizi/1318878192/metadata.json"
+}

@@ -1,0 +1,61 @@
+{
+  "id": 1746865377,
+  "slug": "tirata-di-strappo",
+  "name": "Snatch Pull",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Trapezius",
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Back",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius",
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Back",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1746865377.glb",
+    "bytes": 1466332,
+    "duration": 6.133,
+    "sha256": "bf696d752c70d10b1daa816e750f3932d0e850dcd7d373692aa31229ec9f4854"
+  },
+  "video": "Esercizi/1746865377/1746865377.mp4",
+  "thumbnail": "Esercizi/1746865377/1746865377.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.134,
+  "bytes": 1749696,
+  "sha256": "11c064fe6690bbfd2a77d1a4e5cdb30a101458c74fed265bd47c09bb5a319adc",
+  "metadata_file": "Esercizi/1746865377/metadata.json"
+}

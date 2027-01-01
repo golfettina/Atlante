@@ -1,0 +1,54 @@
+{
+  "id": 1467957128,
+  "slug": "curl-a-martello-su-panca-inclinata-con-manubri",
+  "name": "Dumbbell Incline Hammer Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1467957128.glb",
+    "bytes": 1384952,
+    "duration": 5.0,
+    "sha256": "60b0089586f5c3f15654e057f51871a43746c59dfaa900610bc071a0ae50ea66"
+  },
+  "video": "Esercizi/1467957128/1467957128.mp4",
+  "thumbnail": "Esercizi/1467957128/1467957128.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 638814,
+  "sha256": "920d2a7516943fe46f34461c3e3db37102d4ea8a2b5472feca9f64b4c4b2eb42",
+  "metadata_file": "Esercizi/1467957128/metadata.json"
+}

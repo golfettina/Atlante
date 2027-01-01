@@ -1,0 +1,50 @@
+{
+  "id": 1238757887,
+  "slug": "estensioni-dei-tricipiti-sopra-la-testa-con-bilanciere-da-seduto",
+  "name": "Barbell seated overhead triceps extension",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1238757887.glb",
+    "bytes": 1363112,
+    "duration": 3.0,
+    "sha256": "2fdb50a06ae67b43b9cb35f65c67e4e2070c2abc7b718c32571a4bd8ed966460"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1238757887/1238757887.mp4",
+  "thumbnail": "Esercizi/1238757887/1238757887.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 302983,
+  "sha256": "7a5ef9a521c7a74abdbee72750ecc4731919b48bc59fd5997a56b7ce4c1ef03b",
+  "metadata_file": "Esercizi/1238757887/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 376929566,
+  "slug": "stacco-da-terra-a-corpo-libero",
+  "name": "Bodyweight Deadlift",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/376929566.glb",
+    "bytes": 1397476,
+    "duration": 3.633,
+    "sha256": "91919de94413ca8f49eb84bd7403dbb04dbdea4415838e6287c2ffd92090ba51"
+  },
+  "video": "Esercizi/376929566/376929566.mp4",
+  "thumbnail": "Esercizi/376929566/376929566.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.634,
+  "bytes": 320093,
+  "sha256": "f6f175a8d9a0fe9093b1f992081486aa0aafb13f6c0ebeaeb4f911c8ba9d81d9",
+  "metadata_file": "Esercizi/376929566/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 910428648,
+  "slug": "squat-sul-bosu",
+  "name": "Squat on bosu ball",
+  "equipment": [
+    "BOSU"
+  ],
+  "equipment_taxonomy": [
+    "BOSU"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/910428648.glb",
+    "bytes": 1412952,
+    "duration": 3.0,
+    "sha256": "b27ce51f219878bdb7c5bb28132003282cbc9b106d9c073a996c112ede9b0d91"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "BOSU"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/910428648/910428648.mp4",
+  "thumbnail": "Esercizi/910428648/910428648.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 225126,
+  "sha256": "2ffbbf4cfa3edf9b05da8f2916738f015b9b3f182d01ec44c4e0b619bd758b84",
+  "metadata_file": "Esercizi/910428648/metadata.json"
+}

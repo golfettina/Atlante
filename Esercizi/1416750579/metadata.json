@@ -1,0 +1,52 @@
+{
+  "id": 1416750579,
+  "slug": "hip-hinge-assistito-con-cinghie-da-sospensione",
+  "name": "Suspension Assisted Hip Hinge",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1416750579.glb",
+    "bytes": 1427148,
+    "duration": 3.667,
+    "sha256": "a0a47371616c1113266631f191f3b37a0aa1c779cbae26bdb1f7b8b522358fc6"
+  },
+  "video": "Esercizi/1416750579/1416750579.mp4",
+  "thumbnail": "Esercizi/1416750579/1416750579.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.667,
+  "bytes": 390278,
+  "sha256": "73c45b97b8a5cc59705342d25b039d4886519b27d743908a3a2944695ee4ca32",
+  "metadata_file": "Esercizi/1416750579/metadata.json"
+}

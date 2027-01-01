@@ -1,0 +1,61 @@
+{
+  "id": 1869282937,
+  "slug": "squat-bulgaro-al-multipower-con-piede-posteriore-su-panca",
+  "name": "Smith Machine Bulgarian Split Squat (rear foot on bench)",
+  "equipment": [
+    "Machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Adductors",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Adductors",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1869282937.glb",
+    "bytes": 1335848,
+    "duration": 2.833,
+    "sha256": "2a129d1df55d622727ec4e53fc071425a0526c88712fe1215102be0075196fad"
+  },
+  "video": "Esercizi/1869282937/1869282937.mp4",
+  "thumbnail": "Esercizi/1869282937/1869282937.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.834,
+  "bytes": 404602,
+  "sha256": "49de07648be31491eaf40b13131add8309693e0ea861d0b626673ce215c89641",
+  "metadata_file": "Esercizi/1869282937/metadata.json"
+}

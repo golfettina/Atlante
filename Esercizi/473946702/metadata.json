@@ -1,0 +1,50 @@
+{
+  "id": 473946702,
+  "slug": "curl-con-manubri-a-braccia-alte-e-aperte",
+  "name": "Dumbbell high curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/473946702.glb",
+    "bytes": 1400904,
+    "duration": 3.0,
+    "sha256": "b5b3145b0497262944e7b864b326cfd27648c85852935606ef97f451df3212ae"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/473946702/473946702.mp4",
+  "thumbnail": "Esercizi/473946702/473946702.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 152202,
+  "sha256": "d004db3bab1d370cc0a993c527693c7bb26e8cb42c5426144e16fdc33f7bcc31",
+  "metadata_file": "Esercizi/473946702/metadata.json"
+}

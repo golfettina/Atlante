@@ -1,0 +1,52 @@
+{
+  "id": 2082088148,
+  "slug": "abduzioni-dellanca-sul-fianco",
+  "name": "Side hip abduction",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Abductors"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2082088148.glb",
+    "bytes": 1369948,
+    "duration": 3.0,
+    "sha256": "9ace343e6a64b6b7041d10ffd40f02f560f27efcf945191b9491c03ae69fe722"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Abductors"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "video": "Esercizi/2082088148/2082088148.mp4",
+  "thumbnail": "Esercizi/2082088148/2082088148.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 273857,
+  "sha256": "abd61ebf0c4e75f472ac7331666fa1f94fd8c39f6938d24422347e67f057ab52",
+  "metadata_file": "Esercizi/2082088148/metadata.json"
+}

@@ -1,0 +1,50 @@
+{
+  "id": 577230203,
+  "slug": "curl-isometrico-da-seduti-con-asciugamano",
+  "name": "Towel Isometric Curls",
+  "equipment": [
+    "Towel"
+  ],
+  "equipment_taxonomy": [
+    "Towel"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Towel"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/577230203.glb",
+    "bytes": 1410624,
+    "duration": 4.2,
+    "sha256": "a816c7a7b55e8ad93ced47e84cbfb523e6166ad25e4c642aeb83f80196472a14"
+  },
+  "video": "Esercizi/577230203/577230203.mp4",
+  "thumbnail": "Esercizi/577230203/577230203.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.2,
+  "bytes": 807801,
+  "sha256": "0917eec0b090fde1ffa90084d26371565f7b717abf03895a5c49f1ae4fd29725",
+  "metadata_file": "Esercizi/577230203/metadata.json"
+}

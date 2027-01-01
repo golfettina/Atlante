@@ -1,0 +1,51 @@
+{
+  "id": 465693157,
+  "slug": "distensioni-sopra-la-testa-in-piedi-con-manubri-a-presa-neutra",
+  "name": "Standing Palms-In Dumbbell Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/465693157.glb",
+    "bytes": 1433352,
+    "duration": 8.267,
+    "sha256": "af626f5b042a4b366c0e9f53ff6916fd285cd57f7fb65c04595ebd955f08ba19"
+  },
+  "video": "Esercizi/465693157/465693157.mp4",
+  "thumbnail": "Esercizi/465693157/465693157.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.267,
+  "bytes": 639486,
+  "sha256": "c14b8fca9cfc92f710da281400440493ee189be4dcab4ac99a73c66e6317bda5",
+  "metadata_file": "Esercizi/465693157/metadata.json"
+}

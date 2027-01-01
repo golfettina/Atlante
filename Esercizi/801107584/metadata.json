@@ -1,0 +1,53 @@
+{
+  "id": 801107584,
+  "slug": "piegamenti-sulle-braccia-con-mani-rialzate-e-discesa-profonda",
+  "name": "Deep elevated-hands push-up",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/801107584.glb",
+    "bytes": 1383840,
+    "duration": 2.8,
+    "sha256": "33e325a2c4e1e2bc4db8d8dea03229f8011f1b7773eaabdfc26fadaf983f1e29"
+  },
+  "video": "Esercizi/801107584/801107584.mp4",
+  "thumbnail": "Esercizi/801107584/801107584.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.8,
+  "bytes": 384511,
+  "sha256": "fe3269566361a8a0cb87d3d177f9b110b7ea422fbeb7a9121101c7bb1e5ecb42",
+  "metadata_file": "Esercizi/801107584/metadata.json"
+}

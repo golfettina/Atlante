@@ -1,0 +1,52 @@
+{
+  "id": 633812214,
+  "slug": "passaggi-mani-avambracci-dal-plank",
+  "name": "Push-up on lower arms",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/633812214.glb",
+    "bytes": 1374392,
+    "duration": 3.0,
+    "sha256": "5c4fca3af2e79038ef9fcc45cbc7003636fe37fc73acc08e85616f4bfed90fbc"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/633812214/633812214.mp4",
+  "thumbnail": "Esercizi/633812214/633812214.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 429724,
+  "sha256": "892e86e13be2b7753ba08c565c85db67001c6dc5a6c081e7339402913e39a0be",
+  "metadata_file": "Esercizi/633812214/metadata.json"
+}

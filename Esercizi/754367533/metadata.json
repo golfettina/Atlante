@@ -1,0 +1,51 @@
+{
+  "id": 754367533,
+  "slug": "curl-a-martello-al-cavo-basso-con-corda",
+  "name": "Cable Rope Hammer Curl",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/754367533.glb",
+    "bytes": 1361384,
+    "duration": 2.3,
+    "sha256": "224e4b64684b31abee87e0c07e34607edfb965fe87045f44e02bc08a3b8a85ad"
+  },
+  "video": "Esercizi/754367533/754367533.mp4",
+  "thumbnail": "Esercizi/754367533/754367533.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.3,
+  "bytes": 268662,
+  "sha256": "a75ca2aaf8330dcfde9151590a82721a350550fdccafa0255f736cfa8dd2ccb4",
+  "metadata_file": "Esercizi/754367533/metadata.json"
+}

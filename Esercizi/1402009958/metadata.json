@@ -1,0 +1,56 @@
+{
+  "id": 1402009958,
+  "slug": "distensioni-su-panca-molto-inclinata-con-manubri-a-presa-neutra",
+  "name": "Dumbbell Neutral High Incline Bench Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1402009958.glb",
+    "bytes": 1392228,
+    "duration": 2.8,
+    "sha256": "59cc12acb6a75e8f3eeb80008aa4bdc0e8505f1c0a886b9a2a4accfc8fdae1a3"
+  },
+  "video": "Esercizi/1402009958/1402009958.mp4",
+  "thumbnail": "Esercizi/1402009958/1402009958.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.8,
+  "bytes": 422650,
+  "sha256": "3934d67ae322965679a4c2f20c651d8e7be327b9e9b78503a3643e2bb917aab7",
+  "metadata_file": "Esercizi/1402009958/metadata.json"
+}

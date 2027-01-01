@@ -1,0 +1,54 @@
+{
+  "id": 1060022139,
+  "slug": "affondi-da-velocista",
+  "name": "Lunge Sprint",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1060022139.glb",
+    "bytes": 1433392,
+    "duration": 7.2,
+    "sha256": "5952faca1ceb817b1c0c8dddcb0176212b0c6b87e15a0feb9af000ff9629a85e"
+  },
+  "video": "Esercizi/1060022139/1060022139.mp4",
+  "thumbnail": "Esercizi/1060022139/1060022139.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.2,
+  "bytes": 1117771,
+  "sha256": "bbb37f275930cde4c7df3b98b80e94f32c26b265b4795431d2d4df30f5d69dbe",
+  "metadata_file": "Esercizi/1060022139/metadata.json"
+}

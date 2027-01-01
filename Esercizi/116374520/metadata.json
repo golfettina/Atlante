@@ -1,0 +1,51 @@
+{
+  "id": 116374520,
+  "slug": "french-press-al-cavo-da-sdraiato-a-terra",
+  "name": "Cable lying triceps extension",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/116374520.glb",
+    "bytes": 1359992,
+    "duration": 3.0,
+    "sha256": "6d5ba6dd391edc19571527bf66aa39139646c1c0d0b01ac5835980fa214ea5fe"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "video": "Esercizi/116374520/116374520.mp4",
+  "thumbnail": "Esercizi/116374520/116374520.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 261096,
+  "sha256": "c28500341aab0c897aa0bbd43c7d970007b90075151201b00bead43156eb529f",
+  "metadata_file": "Esercizi/116374520/metadata.json"
+}

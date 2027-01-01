@@ -1,0 +1,50 @@
+{
+  "id": 992783437,
+  "slug": "alzate-laterali-alla-macchina-da-seduti-con-appoggi-ai-gomiti",
+  "name": "Seated machine lateral raise with elbow pads",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/992783437.glb",
+    "bytes": 1415584,
+    "duration": 6.533,
+    "sha256": "9a5c1e47207cc291fc1c18b09d98f1b345d0f3654959f80d14780b8ebe3d7e14"
+  },
+  "video": "Esercizi/992783437/992783437.mp4",
+  "thumbnail": "Esercizi/992783437/992783437.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.534,
+  "bytes": 563231,
+  "sha256": "e221816fc41598acc08fee2194e420a5dab09d14eb8f19db783eb09b58863f69",
+  "metadata_file": "Esercizi/992783437/metadata.json"
+}

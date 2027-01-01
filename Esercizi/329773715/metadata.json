@@ -1,0 +1,50 @@
+{
+  "id": 329773715,
+  "slug": "estensioni-dei-tricipiti-sopra-la-testa-con-bilanciere-in-piedi",
+  "name": "Barbell standing overhead triceps extension",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/329773715.glb",
+    "bytes": 1408088,
+    "duration": 3.0,
+    "sha256": "1e6b6c607f4bb8c344cae57f6ac9ab32723db89bf32d9da51319e17335fe0c18"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/329773715/329773715.mp4",
+  "thumbnail": "Esercizi/329773715/329773715.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 239370,
+  "sha256": "b92e18c1737a5c64f14c10d0f2d6f5bcf4517a9c725dddcd073ece6befb93261",
+  "metadata_file": "Esercizi/329773715/metadata.json"
+}

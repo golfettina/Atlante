@@ -1,0 +1,60 @@
+{
+  "id": 2006527312,
+  "slug": "squat-bulgaro-con-manubri",
+  "name": "Dumbbell Bulgarian Split Squat",
+  "equipment": [
+    "Dumbbells",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2006527312.glb",
+    "bytes": 1414596,
+    "duration": 3.333,
+    "sha256": "c7be9dd235fd9420fb8ae6e3f40659744a5f2d36172e2c19388181cf39349b26"
+  },
+  "video": "Esercizi/2006527312/2006527312.mp4",
+  "thumbnail": "Esercizi/2006527312/2006527312.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 535401,
+  "sha256": "50ab8181d7487738a0d9ca3ec23eaeb164ccfb829adf19027527d477f40edf16",
+  "metadata_file": "Esercizi/2006527312/metadata.json"
+}

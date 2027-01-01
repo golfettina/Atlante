@@ -1,0 +1,51 @@
+{
+  "id": 549001161,
+  "slug": "rematore-al-cavo-in-piedi-a-presa-neutra",
+  "name": "Cable Row Bar Standing Row",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/549001161.glb",
+    "bytes": 1367448,
+    "duration": 2.9,
+    "sha256": "07366d8e5ddb4ae72eafeb059637b921032aba06f736dad543c03a808513398a"
+  },
+  "video": "Esercizi/549001161/549001161.mp4",
+  "thumbnail": "Esercizi/549001161/549001161.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.9,
+  "bytes": 283763,
+  "sha256": "006eaccf070471881883d785512aa24d9190344c203f4d78fa5951dd17a9f5fc",
+  "metadata_file": "Esercizi/549001161/metadata.json"
+}

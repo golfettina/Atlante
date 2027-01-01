@@ -1,0 +1,54 @@
+{
+  "id": 1415127489,
+  "slug": "rematore-con-barra-a-t-alla-landmine",
+  "name": "Landmine T Bar Rows",
+  "equipment": [
+    "Barbell",
+    "Landmine"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Landmine",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Landmine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1415127489.glb",
+    "bytes": 1311976,
+    "duration": 3.1,
+    "sha256": "a47de48f433f2a4bd63f823a3ca368d79cbd4ab8eb64b128bbb2074a790937f9"
+  },
+  "video": "Esercizi/1415127489/1415127489.mp4",
+  "thumbnail": "Esercizi/1415127489/1415127489.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.1,
+  "bytes": 515276,
+  "sha256": "5393a993c94c648dd4202b3bd27d708a6f57e2537630431c1097c1c410f946fa",
+  "metadata_file": "Esercizi/1415127489/metadata.json"
+}

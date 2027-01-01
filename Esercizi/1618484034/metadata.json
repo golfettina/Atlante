@@ -1,0 +1,54 @@
+{
+  "id": 1618484034,
+  "slug": "tirate-alte-sumo-con-kettlebell",
+  "name": "Kettlebell sumo high pull",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1618484034.glb",
+    "bytes": 1366944,
+    "duration": 3.0,
+    "sha256": "3faa7a7e022b61a11965219c6377d4c7a90189e3a2ada82282d07c48be9558f8"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Glutes",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/1618484034/1618484034.mp4",
+  "thumbnail": "Esercizi/1618484034/1618484034.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 369707,
+  "sha256": "3a644210be36fb07fe879444d54075f963dd84b4e9fee086e02898fa942e0e2f",
+  "metadata_file": "Esercizi/1618484034/metadata.json"
+}

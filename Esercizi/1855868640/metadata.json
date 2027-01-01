@@ -1,0 +1,62 @@
+{
+  "id": 1855868640,
+  "slug": "traino-della-slitta-con-corda",
+  "name": "Sled Pull",
+  "equipment": [
+    "Sled"
+  ],
+  "equipment_taxonomy": [
+    "Sled"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Biceps",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Forearms",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Biceps",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Forearms",
+      "Calves"
+    ],
+    "equipment": [
+      "Sled"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1855868640.glb",
+    "bytes": 1305700,
+    "duration": 3.333,
+    "sha256": "c21dfdcb6dbb52d7816b81bef30d21fd221510024b845d87507c4dbfe70c1aec"
+  },
+  "video": "Esercizi/1855868640/1855868640.mp4",
+  "thumbnail": "Esercizi/1855868640/1855868640.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 365080,
+  "sha256": "ae73e893ac649b31b967249da38c4e05c29c529efaa29c4732f7465171ed60a9",
+  "metadata_file": "Esercizi/1855868640/metadata.json"
+}

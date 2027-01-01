@@ -1,0 +1,55 @@
+{
+  "id": 1493655860,
+  "slug": "pulldown-a-braccia-tese",
+  "name": "Straight-Arm Lat Pulldown",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1493655860.glb",
+    "bytes": 1367544,
+    "duration": 2.467,
+    "sha256": "8a296451b64fb7bd1045b9c17e36bda17e2d257b4c1630647b97ab7469f601ee"
+  },
+  "video": "Esercizi/1493655860/1493655860.mp4",
+  "thumbnail": "Esercizi/1493655860/1493655860.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.467,
+  "bytes": 375825,
+  "sha256": "44835c2ac280743589340fc7dbfaa3de90834121986551fe7fb7a9ffb5468d93",
+  "metadata_file": "Esercizi/1493655860/metadata.json"
+}

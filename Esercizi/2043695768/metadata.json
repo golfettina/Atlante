@@ -1,0 +1,55 @@
+{
+  "id": 2043695768,
+  "slug": "stacco-rumeno-con-kettlebell",
+  "name": "Kettlebell Romanian Deadlift",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2043695768.glb",
+    "bytes": 1370964,
+    "duration": 3.733,
+    "sha256": "19a6da7b0e0b16924e68997cc657901c27ff851c93dbbb028affa73512014ec0"
+  },
+  "video": "Esercizi/2043695768/2043695768.mp4",
+  "thumbnail": "Esercizi/2043695768/2043695768.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.734,
+  "bytes": 304099,
+  "sha256": "e46864e0a2b9699401601a9e300e192f9ec91b726f61bb75bccff73719339a41",
+  "metadata_file": "Esercizi/2043695768/metadata.json"
+}

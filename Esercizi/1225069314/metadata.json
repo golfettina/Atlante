@@ -1,0 +1,62 @@
+{
+  "id": 1225069314,
+  "slug": "rematore-alla-landmine-con-bilanciere-a-un-braccio-verso-le-costole",
+  "name": "Barbell Landmine Row",
+  "equipment": [
+    "Barbell",
+    "Landmine"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Landmine",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Trapezius",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Trapezius",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell",
+      "Landmine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1225069314.glb",
+    "bytes": 1358832,
+    "duration": 8.533,
+    "sha256": "a95b8f91d5c701fd230eb5a670c42753a32ac9951b09a9405d2e2bcde92dd5ca"
+  },
+  "video": "Esercizi/1225069314/1225069314.mp4",
+  "thumbnail": "Esercizi/1225069314/1225069314.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.534,
+  "bytes": 1641212,
+  "sha256": "3ab353ae32da0b1f7a8bfcde06df982f3ccbefe17e09e6a4a1eb2138d06944a1",
+  "metadata_file": "Esercizi/1225069314/metadata.json"
+}

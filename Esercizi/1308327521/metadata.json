@@ -1,0 +1,50 @@
+{
+  "id": 1308327521,
+  "slug": "trazioni-dall-alto-con-elastico-in-ginocchio",
+  "name": "Band Kneeling Pulldown",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1308327521.glb",
+    "bytes": 1314196,
+    "duration": 3.2,
+    "sha256": "1174a1bb866a6437ff8be1c03686e69926bac95a08182224d4177ce5f6a48a86"
+  },
+  "video": "Esercizi/1308327521/1308327521.mp4",
+  "thumbnail": "Esercizi/1308327521/1308327521.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 412233,
+  "sha256": "ae9c9d95b9a02e781025fa6005711fbe02d00da6338835372e52c1370ecfb0a2",
+  "metadata_file": "Esercizi/1308327521/metadata.json"
+}

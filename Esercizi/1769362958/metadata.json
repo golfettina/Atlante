@@ -1,0 +1,53 @@
+{
+  "id": 1769362958,
+  "slug": "sollevamento-delle-gambe-da-seduto-su-panca",
+  "name": "Seated leg raise",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1769362958.glb",
+    "bytes": 1318764,
+    "duration": 3.0,
+    "sha256": "233a74b6e6169085cf26e550855317028070a55edffe8f2ad7f1578787357ea3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1769362958/1769362958.mp4",
+  "thumbnail": "Esercizi/1769362958/1769362958.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 306406,
+  "sha256": "3995727fded42f3b76787b6598924d2f9a314fcaf5d2cc08150be1e33139387c",
+  "metadata_file": "Esercizi/1769362958/metadata.json"
+}

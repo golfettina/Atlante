@@ -1,0 +1,53 @@
+{
+  "id": 1926449046,
+  "slug": "squat-isometrico-al-muro",
+  "name": "Wall Sit",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1926449046.glb",
+    "bytes": 1282024,
+    "duration": 5.333,
+    "sha256": "0d985307bd0f1941682728c2f0da7ba341e0fe002831510cfdead5eab0605c17"
+  },
+  "video": "Esercizi/1926449046/1926449046.mp4",
+  "thumbnail": "Esercizi/1926449046/1926449046.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.623,
+  "duration_seconds": 5.334,
+  "bytes": 292484,
+  "sha256": "c6404e05840e6f4074f693d8d17d31ab8088e249edcd5d61411526106d543444",
+  "metadata_file": "Esercizi/1926449046/metadata.json"
+}

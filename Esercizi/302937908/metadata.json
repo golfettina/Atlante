@@ -1,0 +1,54 @@
+{
+  "id": 302937908,
+  "slug": "atterraggio-su-un-piede-con-partenza-su-due-piedi",
+  "name": "2-to-1 Landing",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/302937908.glb",
+    "bytes": 1434880,
+    "duration": 9.6,
+    "sha256": "4b1eef9fb5c6a77fd48a9e6302feb590ba0c661a9221fc7183f9b65bb3b3ddf9"
+  },
+  "video": "Esercizi/302937908/302937908.mp4",
+  "thumbnail": "Esercizi/302937908/302937908.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.6,
+  "bytes": 913262,
+  "sha256": "ffdb720946140a687a3ca8f6037a3063fbd93490c3d72b2795095909956a0c93",
+  "metadata_file": "Esercizi/302937908/metadata.json"
+}

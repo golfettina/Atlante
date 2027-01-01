@@ -1,0 +1,51 @@
+{
+  "id": 250088603,
+  "slug": "distensioni-sopra-la-testa-in-piedi-con-bilanciere",
+  "name": "Barbell Overhead Press",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/250088603.glb",
+    "bytes": 1457620,
+    "duration": 8.267,
+    "sha256": "62ddba0b6dbb826131cf10331a662f568782da3ffe4733bed54afcdb067dc9a5"
+  },
+  "video": "Esercizi/250088603/250088603.mp4",
+  "thumbnail": "Esercizi/250088603/250088603.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.267,
+  "bytes": 1566828,
+  "sha256": "a47c88a1d7336ee6dacdbca5de364a7fac0956dbbf60df92043f36354c5d43d7",
+  "metadata_file": "Esercizi/250088603/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 1586998968,
+  "slug": "corsa-di-defaticamento",
+  "name": "Running Cooldown",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Glutes"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1586998968.glb",
+    "bytes": 1376112,
+    "duration": 1.533,
+    "sha256": "6003547d61e1fbf40020ef0166c06b005f797dad63f5f57cdc6cffddd4307c6b"
+  },
+  "video": "Esercizi/1586998968/1586998968.mp4",
+  "thumbnail": "Esercizi/1586998968/1586998968.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 1.534,
+  "bytes": 323751,
+  "sha256": "f9c41ff5a9da3a9609e821fa6d81f0133e95380421ad64543a59fd965100ec87",
+  "metadata_file": "Esercizi/1586998968/metadata.json"
+}

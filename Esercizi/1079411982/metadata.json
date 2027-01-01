@@ -1,0 +1,59 @@
+{
+  "id": 1079411982,
+  "slug": "affondi-laterali-con-manubri",
+  "name": "Dumbbell Lateral Lunge",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1079411982.glb",
+    "bytes": 1427424,
+    "duration": 3.233,
+    "sha256": "cff5e26e538373f2d8a2bf9d68c5ab4c00fd413fb6a96cea8f8427f9de5705fb"
+  },
+  "video": "Esercizi/1079411982/1079411982.mp4",
+  "thumbnail": "Esercizi/1079411982/1079411982.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.234,
+  "bytes": 693541,
+  "sha256": "fed8db50b0af9d0c0550d7e453f67085a73110d495eee0ef5a2a66eeb7cea906",
+  "metadata_file": "Esercizi/1079411982/metadata.json"
+}

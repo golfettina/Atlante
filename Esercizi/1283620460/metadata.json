@@ -1,0 +1,53 @@
+{
+  "id": 1283620460,
+  "slug": "test-ginocchio-alla-parete-per-la-dorsiflessione-della-caviglia",
+  "name": "Knee-to-Wall Test (weight-bearing ankle dorsiflexion lunge)",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Tibialis Anterior"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Tibialis Anterior"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1283620460.glb",
+    "bytes": 1278580,
+    "duration": 3.933,
+    "sha256": "b0ee89773c28e463156cd979005d2722c00889b9051dfe3961c1ba4e285c924a"
+  },
+  "video": "Esercizi/1283620460/1283620460.mp4",
+  "thumbnail": "Esercizi/1283620460/1283620460.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.934,
+  "bytes": 902057,
+  "sha256": "f6f881194df6046ef37f7bdd7ce86f17cb158b57b36351cf233715ebecf6ddd9",
+  "metadata_file": "Esercizi/1283620460/metadata.json"
+}

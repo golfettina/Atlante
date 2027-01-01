@@ -1,0 +1,50 @@
+{
+  "id": 217431349,
+  "slug": "body-saw-con-dischi-scorrevoli",
+  "name": "Body Saw",
+  "equipment": [
+    "Slider"
+  ],
+  "equipment_taxonomy": [
+    "Slider"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Slider"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/217431349.glb",
+    "bytes": 1381584,
+    "duration": 3.667,
+    "sha256": "0451249ef0f7b9057012c570fc6fa4f7b9f766a3bb2c83465a1354c9fd8782e9"
+  },
+  "video": "Esercizi/217431349/217431349.mp4",
+  "thumbnail": "Esercizi/217431349/217431349.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.667,
+  "bytes": 383847,
+  "sha256": "35387b876020f24adca80d49bf3143c37fb433036a9096a7901219f7c2e85376",
+  "metadata_file": "Esercizi/217431349/metadata.json"
+}

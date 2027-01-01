@@ -1,0 +1,54 @@
+{
+  "id": 1153011396,
+  "slug": "pullover-con-bilanciere",
+  "name": "Barbell Pullover",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Chest"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1153011396.glb",
+    "bytes": 1346708,
+    "duration": 4.267,
+    "sha256": "c14ddf062471b6247f132475b4511cce9eada0c7f71db68cf58cdcdf699873a6"
+  },
+  "video": "Esercizi/1153011396/1153011396.mp4",
+  "thumbnail": "Esercizi/1153011396/1153011396.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.267,
+  "bytes": 562537,
+  "sha256": "b37a51efe9d64f73ad283b7d2ec69e7173d07aa2fbca8e7234376b58ffb7dda8",
+  "metadata_file": "Esercizi/1153011396/metadata.json"
+}

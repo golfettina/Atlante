@@ -1,0 +1,50 @@
+{
+  "id": 247908980,
+  "slug": "ponte-per-i-glutei-a-rana",
+  "name": "Frog Pump",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/247908980.glb",
+    "bytes": 1386488,
+    "duration": 4.2,
+    "sha256": "ec960bd43ff33cfdffe83c1ad5f51583c40c2525dc7a65347161ace0c9e3cadd"
+  },
+  "video": "Esercizi/247908980/247908980.mp4",
+  "thumbnail": "Esercizi/247908980/247908980.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.2,
+  "bytes": 401554,
+  "sha256": "e7bd88d7ce536977366a2a2a131ddb05d3fc4ca856fec8414100702f895b0227",
+  "metadata_file": "Esercizi/247908980/metadata.json"
+}

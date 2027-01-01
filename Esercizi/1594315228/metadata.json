@@ -1,0 +1,52 @@
+{
+  "id": 1594315228,
+  "slug": "chest-press-inclinata-alla-macchina",
+  "name": "Incline Machine Chest Press",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1594315228.glb",
+    "bytes": 1384388,
+    "duration": 3.267,
+    "sha256": "45b8dab2ff71e41a736ce9f1945f2ea17100a9926ba99b6d7a0b20652b9597b9"
+  },
+  "video": "Esercizi/1594315228/1594315228.mp4",
+  "thumbnail": "Esercizi/1594315228/1594315228.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.267,
+  "bytes": 375858,
+  "sha256": "54d659551c58f88ef377676e9f6ad3bb909acf40c3b57310a18033a0ef67d8ae",
+  "metadata_file": "Esercizi/1594315228/metadata.json"
+}

@@ -1,0 +1,49 @@
+{
+  "id": 1949064791,
+  "slug": "allungamento-dei-flessori-del-polso-da-seduti",
+  "name": "Seated Wrist Flexor Stretch",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1949064791.glb",
+    "bytes": 1412444,
+    "duration": 6.933,
+    "sha256": "e6c8ab63440b755fa39b44244d52256dc52de878b29ca3981e51d2853c5b3d8f"
+  },
+  "video": "Esercizi/1949064791/1949064791.mp4",
+  "thumbnail": "Esercizi/1949064791/1949064791.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.71,
+  "duration_seconds": 6.934,
+  "bytes": 531801,
+  "sha256": "d62d3e87f81427b7f9296c5260239293a2594d303310c4ab245a161c8032c71a",
+  "metadata_file": "Esercizi/1949064791/metadata.json"
+}

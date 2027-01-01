@@ -14,7 +14,9 @@ Free full-HD video · highlighted muscle groups · optional editable Blender sou
 
 [Developer guide](https://golfettina.github.io/Atlante/developers/) · [Free videos](#exercise-library) · [Download collection](https://github.com/golfettina/Atlante/releases/tag/v0.3.2) · [Catalog JSON](catalog.json)
 
-**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 22 Full HD videos available** · [CC BY 4.0](LICENSE)
+**WORK IN PROGRESS** · **1,116 interactive 3D exercises · 887 Full HD videos available** · [CC BY 4.0](LICENSE)
+
+[Free video manifest — English](videos/en.json) · [Italiano](videos/it.json) · [Español](videos/es.json). The manifests list all 887 completed MP4s, IDs, direct video/thumbnail paths and checksums. The original 22 have independently reviewed classifications; the additional 865 have preliminary project-registry metadata. The 22-record SDK catalog and original source packs remain unchanged.
 
 [Interactive GLB model manifest](models3d.json) — 1,116 models, animation duration and checksums.
 
@@ -31,11 +33,11 @@ Developing a fitness app is hard enough without having to assemble hundreds of i
 
 Each exercise is animated in Blender with an anatomically styled 3D character and muscle highlights. Every finished MP4 is free. Editable Blender source files are optional: the barbell bench press is provided as a free example, and additional exercise-source packs are available separately in the [Atlante store](https://payhip.com/AtlanteRender) to support the creation of new animations.
 
-> **WORK IN PROGRESS:** Atlante is in active development. The library now contains 22 published exercises (10 in the first release and 12 in the second). The 900+ figure is a roadmap, not a claim that the full catalog is already available.
+> **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 887 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 865 have preliminary classification. A further 229 videos are still in preparation.
 
 ## Use Atlante in your app
 
-**22 free Full HD MP4 animations, with an expanding 900+ exercise roadmap.** A stable JSON catalog is available without API keys or accounts. Each published exercise has its own video, thumbnail, primary and secondary muscles, equipment and an original three-step tutorial. Choose the clips you need; none of the SDKs requires purchasing Blender sources.
+**Reviewed SDK catalog: 22 free Full HD MP4 animations.** A stable JSON catalog is available without API keys or accounts. Each published exercise has its own video, thumbnail, primary and secondary muscles, equipment and an original three-step tutorial. Choose the clips you need; none of the SDKs requires purchasing Blender sources.
 
 | Platform | Player & library | Minimum |
 |:--|:--|:--|
@@ -119,7 +121,7 @@ These are created 3D visual demonstrations, not footage of an athlete and not me
 
 ## Free videos, optional source packs
 
-Every exercise video is free. Editable Blender sources are optional: the free bench press sample lets you inspect the workflow. The [Atlante store](https://payhip.com/AtlanteRender) offers 21 verified individual source packs (€3 each) and the [first collection of 10 exercises](https://payhip.com/b/RBiq7) (€10). All 22 published videos now have a matching editable source: the bench press demo is free, while the other 21 are optional paid packs. Applicable taxes may be added at checkout. The 100-exercise pack and full source collection are coming soon and are not available for purchase or preorder. The 900+ exercise library remains a roadmap, not a finished product.
+Every exercise video is free. Editable Blender sources are optional: the free bench press sample lets you inspect the workflow. The [Atlante store](https://payhip.com/AtlanteRender) offers 21 verified individual source packs (€3 each) and the [first collection of 10 exercises](https://payhip.com/b/RBiq7) (€10). The original 22 videos have a matching editable source: the bench press demo is free, while the other 21 are optional paid packs. Applicable taxes may be added at checkout. The 100-exercise pack and full source collection are coming soon and are not available for purchase or preorder. More exercise videos are free; not all have optional editable source packs.
 
 ## Licensing
 

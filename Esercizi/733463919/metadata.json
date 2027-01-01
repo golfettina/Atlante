@@ -1,0 +1,56 @@
+{
+  "id": 733463919,
+  "slug": "corsa-in-piano",
+  "name": "Running",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/733463919.glb",
+    "bytes": 1385804,
+    "duration": 1.333,
+    "sha256": "aef68843fa171bd4794bb5815e858fb956bcc855ea178dd5e344fed12c8da599"
+  },
+  "video": "Esercizi/733463919/733463919.mp4",
+  "thumbnail": "Esercizi/733463919/733463919.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 1.334,
+  "bytes": 374999,
+  "sha256": "dd7d24237c59be314e97d6a45ae98b9a10015852ed8b9572375cd49cc5161edb",
+  "metadata_file": "Esercizi/733463919/metadata.json"
+}

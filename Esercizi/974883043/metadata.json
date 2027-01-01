@@ -1,0 +1,54 @@
+{
+  "id": 974883043,
+  "slug": "piegamenti-a-un-braccio",
+  "name": "Single arm push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/974883043.glb",
+    "bytes": 1375704,
+    "duration": 3.0,
+    "sha256": "3c29be1778991fa74373eb17f764086e13a5297ce70b16690bab292e78c9e09f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/974883043/974883043.mp4",
+  "thumbnail": "Esercizi/974883043/974883043.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 499812,
+  "sha256": "cc595aea550405f37b150d83134c3a07675757b0ea8d5a663166fcae7b9d74af",
+  "metadata_file": "Esercizi/974883043/metadata.json"
+}

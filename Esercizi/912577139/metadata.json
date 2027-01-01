@@ -1,0 +1,53 @@
+{
+  "id": 912577139,
+  "slug": "torsioni-landmine-a-180",
+  "name": "Landmine 180",
+  "equipment": [
+    "Barbell",
+    "Landmine"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Landmine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/912577139.glb",
+    "bytes": 1407792,
+    "duration": 3.0,
+    "sha256": "30950f1b241f44b85fbcbafa9855bb176c3fc9b9141af5d42684ab01b599ec7a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Landmine"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/912577139/912577139.mp4",
+  "thumbnail": "Esercizi/912577139/912577139.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 314091,
+  "sha256": "04f333dace830905b34f7c257456107a3c4ed45c4f2b92ed78c69a6e1045d9e2",
+  "metadata_file": "Esercizi/912577139/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 1819426251,
+  "slug": "distensioni-ai-cavi-da-seduti-verso-il-basso",
+  "name": "Seated Cable Decline Press",
+  "equipment": [
+    "Cable machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Bench",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1819426251.glb",
+    "bytes": 1445940,
+    "duration": 2.933,
+    "sha256": "08d4a16a82beee511755a5e98f4fbd0d7c338f8079e1743f263cfc0ec749c8ac"
+  },
+  "video": "Esercizi/1819426251/1819426251.mp4",
+  "thumbnail": "Esercizi/1819426251/1819426251.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 696878,
+  "sha256": "faac7b3085bb283b98303706bd5d32d7346f4c236ecde6788ace9d4147e58668",
+  "metadata_file": "Esercizi/1819426251/metadata.json"
+}

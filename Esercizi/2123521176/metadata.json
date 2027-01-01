@@ -1,0 +1,52 @@
+{
+  "id": 2123521176,
+  "slug": "sollevamenti-delle-gambe-tese-da-supini",
+  "name": "Lying Leg Raise, straight legs",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Adductors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2123521176.glb",
+    "bytes": 1373876,
+    "duration": 3.4,
+    "sha256": "43aeca3aa4e021cbbac619870f53b0b92dc7033d0c154e1004697ec039c89280"
+  },
+  "video": "Esercizi/2123521176/2123521176.mp4",
+  "thumbnail": "Esercizi/2123521176/2123521176.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.4,
+  "bytes": 310383,
+  "sha256": "6bf2908678602dc3c46e343edbde77db4b411ce7e3d3312c28d81f9dabd792c1",
+  "metadata_file": "Esercizi/2123521176/metadata.json"
+}

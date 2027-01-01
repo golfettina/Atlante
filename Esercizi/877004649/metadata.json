@@ -1,0 +1,52 @@
+{
+  "id": 877004649,
+  "slug": "rematore-a-corpo-libero-alla-spalliera",
+  "name": "Bodyweight standing row",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/877004649.glb",
+    "bytes": 1320400,
+    "duration": 3.0,
+    "sha256": "f62a96fa6d190504149c88101c86340feebfc4be84001e3bb512a26984b94d4a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/877004649/877004649.mp4",
+  "thumbnail": "Esercizi/877004649/877004649.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 185660,
+  "sha256": "5a764a298fba2a080b39fd173bdeb8bb0146e0b6214eabe57d274012422e59ae",
+  "metadata_file": "Esercizi/877004649/metadata.json"
+}

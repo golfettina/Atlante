@@ -1,0 +1,50 @@
+{
+  "id": 1604590514,
+  "slug": "sit-up-a-libro-con-elastico",
+  "name": "Band jack knife sit-up",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1604590514.glb",
+    "bytes": 1398440,
+    "duration": 3.0,
+    "sha256": "0dea45f9b9ef2fb17fb24fb09f4c7a7c855c41e0391be611bd8593e64976ad24"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1604590514/1604590514.mp4",
+  "thumbnail": "Esercizi/1604590514/1604590514.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 486674,
+  "sha256": "f4d22594a4f8ea366d96b17aacc0bfe5079d5c84c43c890aa15ae271b2f37fb5",
+  "metadata_file": "Esercizi/1604590514/metadata.json"
+}

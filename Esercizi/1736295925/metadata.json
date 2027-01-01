@@ -1,0 +1,52 @@
+{
+  "id": 1736295925,
+  "slug": "stacco-rumeno-a-una-gamba-a-corpo-libero",
+  "name": "Single Legged Romanian Deadlifts",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1736295925.glb",
+    "bytes": 1382368,
+    "duration": 3.133,
+    "sha256": "c8e07a9665f9fb9e3d82bce1f2d9961c5e1f10a1c98d09171977b01f3f6936dd"
+  },
+  "video": "Esercizi/1736295925/1736295925.mp4",
+  "thumbnail": "Esercizi/1736295925/1736295925.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.134,
+  "bytes": 358898,
+  "sha256": "1d7e455fd9ff80da9d89db2bf9d76bb6f33007f335137d01f1ba7348c6f81ad5",
+  "metadata_file": "Esercizi/1736295925/metadata.json"
+}

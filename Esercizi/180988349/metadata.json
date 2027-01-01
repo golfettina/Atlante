@@ -1,0 +1,53 @@
+{
+  "id": 180988349,
+  "slug": "split-squat-con-manubrio-in-presa-goblet",
+  "name": "Dumbbell Goblet Split Squat",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/180988349.glb",
+    "bytes": 1411376,
+    "duration": 4.267,
+    "sha256": "0717165117e42931ae1ac64a3586e176e17070eacdf903add17d31af5e3b6a2e"
+  },
+  "video": "Esercizi/180988349/180988349.mp4",
+  "thumbnail": "Esercizi/180988349/180988349.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.267,
+  "bytes": 448969,
+  "sha256": "5dc7bbc387319a38d243425e13ef31e8d76d2912b16887067a97286815fa7f76",
+  "metadata_file": "Esercizi/180988349/metadata.json"
+}

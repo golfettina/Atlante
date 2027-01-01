@@ -1,0 +1,52 @@
+{
+  "id": 1333731237,
+  "slug": "pulldown-a-braccia-tese-con-elastico",
+  "name": "Band Straight Arm Pulldown",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1333731237.glb",
+    "bytes": 1271824,
+    "duration": 2.533,
+    "sha256": "72d10e89ba7f43735af2d00d46f717871e131eb39bbe91184437354bba8d7dd6"
+  },
+  "video": "Esercizi/1333731237/1333731237.mp4",
+  "thumbnail": "Esercizi/1333731237/1333731237.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.534,
+  "bytes": 344271,
+  "sha256": "cc5db76c6e73bedc96317a0c8c3fb52afd38460f1d40cf26527f7aa16de3b86c",
+  "metadata_file": "Esercizi/1333731237/metadata.json"
+}

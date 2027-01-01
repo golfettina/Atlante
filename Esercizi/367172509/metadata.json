@@ -1,0 +1,57 @@
+{
+  "id": 367172509,
+  "slug": "tenuta-in-l-sit-alle-parallele",
+  "name": "L-Sit Hold (parallel bars)",
+  "equipment": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Parallel bars"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/367172509.glb",
+    "bytes": 1415420,
+    "duration": 4.4,
+    "sha256": "183c6205dabecb1257bc8f1ce949495c8c97bf7371cf68ec4e4eb6f8f3612c8c"
+  },
+  "video": "Esercizi/367172509/367172509.mp4",
+  "thumbnail": "Esercizi/367172509/367172509.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.4,
+  "bytes": 160190,
+  "sha256": "faefa45ce1ac9785ae96b431d8c91162eeb0251e08516968b636e154611e626c",
+  "metadata_file": "Esercizi/367172509/metadata.json"
+}

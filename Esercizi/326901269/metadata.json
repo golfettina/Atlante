@@ -1,0 +1,54 @@
+{
+  "id": 326901269,
+  "slug": "piegamenti-sul-fianco",
+  "name": "Side push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/326901269.glb",
+    "bytes": 1374872,
+    "duration": 3.0,
+    "sha256": "177ecd9c3f0b1b6102f19ad0f867f3406a60619509f830dd6893d5c8ce990cf7"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/326901269/326901269.mp4",
+  "thumbnail": "Esercizi/326901269/326901269.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 831299,
+  "sha256": "0b5a9c4cfe224bf09f548b4792a6343d975a46ba6e9ae132b4112560d44d64e5",
+  "metadata_file": "Esercizi/326901269/metadata.json"
+}

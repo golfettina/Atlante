@@ -1,0 +1,59 @@
+{
+  "id": 816725311,
+  "slug": "lat-machine-al-petto-a-un-braccio",
+  "name": "Single-Arm Lat Pulldown",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Trapezius",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Trapezius",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/816725311.glb",
+    "bytes": 1363904,
+    "duration": 2.567,
+    "sha256": "f67b6366636b0bee91b625daa0e89017023367e79eb9b205f265c3217aaf6f31"
+  },
+  "video": "Esercizi/816725311/816725311.mp4",
+  "thumbnail": "Esercizi/816725311/816725311.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.567,
+  "bytes": 343879,
+  "sha256": "b9e3c1ef212d8f25bae6881e99050019ed57b46e0f6d33758f76d66b27f4ed54",
+  "metadata_file": "Esercizi/816725311/metadata.json"
+}

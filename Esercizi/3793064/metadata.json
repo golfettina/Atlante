@@ -1,0 +1,56 @@
+{
+  "id": 3793064,
+  "slug": "salita-sulla-scala-rotante",
+  "name": "Stair Climber",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/3793064.glb",
+    "bytes": 1374560,
+    "duration": 4.267,
+    "sha256": "ae3b809dee7ec12f691c4f45b9b1cdbb66478132b85f6b35ae724f401211e2b8"
+  },
+  "video": "Esercizi/3793064/3793064.mp4",
+  "thumbnail": "Esercizi/3793064/3793064.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.267,
+  "bytes": 547280,
+  "sha256": "c4a494379aa827147c0b510c7e8993966a9ea4e2b933d026a21d6db7922eee09",
+  "metadata_file": "Esercizi/3793064/metadata.json"
+}

@@ -1,0 +1,55 @@
+{
+  "id": 1656594896,
+  "slug": "dip-coreane-su-barra-dietro-il-corpo",
+  "name": "Korean dips",
+  "equipment": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Parallel bars"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1656594896.glb",
+    "bytes": 1302024,
+    "duration": 3.0,
+    "sha256": "458c346c8d4c821c7703282e55a6965e6ceed4fdad0f984cb2640713f28fc214"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Parallel bars"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1656594896/1656594896.mp4",
+  "thumbnail": "Esercizi/1656594896/1656594896.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 219860,
+  "sha256": "fb7f43e510e7e78f27049b7baf2486287d9341de830231656550b3a2a47916cb",
+  "metadata_file": "Esercizi/1656594896/metadata.json"
+}

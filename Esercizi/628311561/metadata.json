@@ -1,0 +1,56 @@
+{
+  "id": 628311561,
+  "slug": "pedalata-a-ritmo-costante",
+  "name": "Steady State Ride",
+  "equipment": [
+    "Bicycle"
+  ],
+  "equipment_taxonomy": [
+    "Bicycle"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bicycle"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/628311561.glb",
+    "bytes": 1466392,
+    "duration": 1.233,
+    "sha256": "3f7d835d335611589578a9c4fd94288a183dd9c9e0768ae4f85c3625f8b6cb97"
+  },
+  "video": "Esercizi/628311561/628311561.mp4",
+  "thumbnail": "Esercizi/628311561/628311561.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 1.234,
+  "bytes": 515388,
+  "sha256": "5b3f40b15e93dcb100c78c633209fec4c47182117268caec197c087a2c216f3d",
+  "metadata_file": "Esercizi/628311561/metadata.json"
+}

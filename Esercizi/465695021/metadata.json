@@ -1,0 +1,57 @@
+{
+  "id": 465695021,
+  "slug": "affondi-in-camminata-con-bilanciere",
+  "name": "Barbell Walking Lunge",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/465695021.glb",
+    "bytes": 1442372,
+    "duration": 6.667,
+    "sha256": "4d5b14c9fa32026d9f0b08423b502116dbf6fe9daba597309176953a685677bc"
+  },
+  "video": "Esercizi/465695021/465695021.mp4",
+  "thumbnail": "Esercizi/465695021/465695021.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.667,
+  "bytes": 996529,
+  "sha256": "64c2bf74f65fc9d4cc5c270b515914f968804660792501a39f4b7649045e8eff",
+  "metadata_file": "Esercizi/465695021/metadata.json"
+}

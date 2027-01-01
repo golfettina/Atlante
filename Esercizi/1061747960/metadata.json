@@ -1,0 +1,49 @@
+{
+  "id": 1061747960,
+  "slug": "sollevamenti-delle-punte-per-il-tibiale-anteriore",
+  "name": "Tibialis Raise",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Tibialis Anterior"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Tibialis Anterior"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1061747960.glb",
+    "bytes": 1288984,
+    "duration": 8.033,
+    "sha256": "144e79420e6f48b3ae8134407b8b62c2285a86353035a5318f2bde7b64f42fcf"
+  },
+  "video": "Esercizi/1061747960/1061747960.mp4",
+  "thumbnail": "Esercizi/1061747960/1061747960.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.75,
+  "duration_seconds": 8.034,
+  "bytes": 349322,
+  "sha256": "b25c4f882c629d2a50d704e5856c7bd48114d07d2abad78fd46970ad210c1152",
+  "metadata_file": "Esercizi/1061747960/metadata.json"
+}

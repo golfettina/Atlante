@@ -1,0 +1,56 @@
+{
+  "id": 145678527,
+  "slug": "overhead-squat-con-bilanciere",
+  "name": "Barbell overhead squat",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/145678527.glb",
+    "bytes": 1398224,
+    "duration": 3.0,
+    "sha256": "7cf1b03ad3372e77e5e94161990fe3826659496471c44f05645b130a929906e7"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/145678527/145678527.mp4",
+  "thumbnail": "Esercizi/145678527/145678527.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 250806,
+  "sha256": "859796ab3c6173565bd02e2b96d5c2d8966a74b8164cd542486bfd92e0880fd1",
+  "metadata_file": "Esercizi/145678527/metadata.json"
+}

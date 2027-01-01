@@ -1,0 +1,54 @@
+{
+  "id": 2029356028,
+  "slug": "rematore-a-busto-inclinato-con-zaino",
+  "name": "Backpack Row",
+  "equipment": [
+    "Backpack"
+  ],
+  "equipment_taxonomy": [
+    "Backpack"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Forearms"
+    ],
+    "equipment": [
+      "Backpack"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2029356028.glb",
+    "bytes": 1416420,
+    "duration": 7.7,
+    "sha256": "36002a86491317fed05713ed75ea5dcef5013250b4d9b3cd0811117ec4f7d512"
+  },
+  "video": "Esercizi/2029356028/2029356028.mp4",
+  "thumbnail": "Esercizi/2029356028/2029356028.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.7,
+  "bytes": 1155708,
+  "sha256": "9641d95874de7e9ff81ff6e6d314648066a6631a41cb86c981635de7538dd7a0",
+  "metadata_file": "Esercizi/2029356028/metadata.json"
+}

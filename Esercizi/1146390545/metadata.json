@@ -1,0 +1,49 @@
+{
+  "id": 1146390545,
+  "slug": "test-di-thomas-per-l-estensione-dell-anca",
+  "name": "Hip Extension Test (Thomas Test)",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1146390545.glb",
+    "bytes": 1404572,
+    "duration": 7.133,
+    "sha256": "840b3e7dde0468dc27265e514c6ebe74f8d3225ce07f53d23ec30d03b0a3de17"
+  },
+  "video": "Esercizi/1146390545/1146390545.mp4",
+  "thumbnail": "Esercizi/1146390545/1146390545.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.134,
+  "bytes": 929331,
+  "sha256": "4b1c5705ef3b0182be083837b7cccabe73b5316df4b3b779e80c38af0209ea56",
+  "metadata_file": "Esercizi/1146390545/metadata.json"
+}

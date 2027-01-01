@@ -1,0 +1,50 @@
+{
+  "id": 991909092,
+  "slug": "ab-wheel-in-ginocchio",
+  "name": "Wheel rollout",
+  "equipment": [
+    "Ab wheel"
+  ],
+  "equipment_taxonomy": [
+    "Ab wheel"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/991909092.glb",
+    "bytes": 1381344,
+    "duration": 3.0,
+    "sha256": "229d75315a95c556067648157808af90d8e9487c435ea06b106b0a5203d0f349"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Ab wheel"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/991909092/991909092.mp4",
+  "thumbnail": "Esercizi/991909092/991909092.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 453925,
+  "sha256": "831ee76c226ab6be929ba90f21bb8363e940be2d2800bf530d7096c1fd727833",
+  "metadata_file": "Esercizi/991909092/metadata.json"
+}

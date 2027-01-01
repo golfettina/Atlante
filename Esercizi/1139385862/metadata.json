@@ -1,0 +1,49 @@
+{
+  "id": 1139385862,
+  "slug": "tirate-al-mento-con-manubri",
+  "name": "Dumbbell Upright Row",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Trapezius"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1139385862.glb",
+    "bytes": 1431684,
+    "duration": 6.867,
+    "sha256": "5c8174990fbd87aec0a548c7748c7656126932b2d1acd221d4f1ffbf2d686092"
+  },
+  "video": "Esercizi/1139385862/1139385862.mp4",
+  "thumbnail": "Esercizi/1139385862/1139385862.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 6.867,
+  "bytes": 1152976,
+  "sha256": "1927799dc149840152e911ad965ba24bdfad050d083f76c48eec09919fcd1b5b",
+  "metadata_file": "Esercizi/1139385862/metadata.json"
+}

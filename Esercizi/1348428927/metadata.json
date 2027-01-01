@@ -1,0 +1,60 @@
+{
+  "id": 1348428927,
+  "slug": "onde-con-la-battle-rope",
+  "name": "Battle Ropes",
+  "equipment": [
+    "Battle rope"
+  ],
+  "equipment_taxonomy": [
+    "Battle rope"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Trapezius",
+    "Glutes",
+    "Quadriceps",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Trapezius",
+      "Glutes",
+      "Quadriceps",
+      "Triceps"
+    ],
+    "equipment": [
+      "Battle rope"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1348428927.glb",
+    "bytes": 1322728,
+    "duration": 1.367,
+    "sha256": "ff2ce992675368969b19d738f06a917e4aaa58df960bd94d4061a8c9530eaf62"
+  },
+  "video": "Esercizi/1348428927/1348428927.mp4",
+  "thumbnail": "Esercizi/1348428927/1348428927.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.367,
+  "bytes": 332867,
+  "sha256": "0ba7476af30b0ce915a69a0adb691ea4385215b3e2491b9dd0e22f3dc7484050",
+  "metadata_file": "Esercizi/1348428927/metadata.json"
+}

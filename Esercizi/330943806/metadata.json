@@ -1,0 +1,58 @@
+{
+  "id": 330943806,
+  "slug": "pullover-su-panca-piana-con-manubrio",
+  "name": "Dumbbell Pullover",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/330943806.glb",
+    "bytes": 1359288,
+    "duration": 4.233,
+    "sha256": "bd5a9dd3967baa1c7ec5fe0e3004906766fbaba0329cbdb71c3a23ad61b18f9e"
+  },
+  "video": "Esercizi/330943806/330943806.mp4",
+  "thumbnail": "Esercizi/330943806/330943806.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.234,
+  "bytes": 376724,
+  "sha256": "1a7d8610ffb1cdb763ebc6bea7c022e83da875e0bbb86f43ee6775714ffb02ff",
+  "metadata_file": "Esercizi/330943806/metadata.json"
+}

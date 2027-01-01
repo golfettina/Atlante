@@ -1,0 +1,53 @@
+{
+  "id": 51280768,
+  "slug": "swing-con-kettlebell",
+  "name": "Kettlebell Swing",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/51280768.glb",
+    "bytes": 1370712,
+    "duration": 2.8,
+    "sha256": "0b7747609cd923bcab4a81bfe147381f0ca82e29203fbe856041ea24474f51c6"
+  },
+  "video": "Esercizi/51280768/51280768.mp4",
+  "thumbnail": "Esercizi/51280768/51280768.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.8,
+  "bytes": 342070,
+  "sha256": "5c362115c3f498e8918554a09577d38edb12555a804a7c7f9b142afb87cbd8ab",
+  "metadata_file": "Esercizi/51280768/metadata.json"
+}

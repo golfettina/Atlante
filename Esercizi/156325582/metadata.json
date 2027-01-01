@@ -1,0 +1,59 @@
+{
+  "id": 156325582,
+  "slug": "hip-thrust-con-manubrio-e-piedi-rialzati",
+  "name": "Dumbbell Feet-Elevated Hip Thrust",
+  "equipment": [
+    "Dumbbells",
+    "Bench",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/156325582.glb",
+    "bytes": 1366524,
+    "duration": 4.0,
+    "sha256": "638b52487923c682e8684c4da49d6cb453bcc128211dbe7dcb678baa18b6e008"
+  },
+  "video": "Esercizi/156325582/156325582.mp4",
+  "thumbnail": "Esercizi/156325582/156325582.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 506491,
+  "sha256": "c840de5f6f754b9c090f64869f27c185c019afd3bcf54c7feec05a1757d5b5b4",
+  "metadata_file": "Esercizi/156325582/metadata.json"
+}

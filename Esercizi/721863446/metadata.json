@@ -1,0 +1,51 @@
+{
+  "id": 721863446,
+  "slug": "estensioni-dell-anca-all-indietro-al-cavo",
+  "name": "Cable Kickback",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/721863446.glb",
+    "bytes": 1366420,
+    "duration": 2.6,
+    "sha256": "afc85fb3ee3608b416936690bf24f1a1c50b0161aa6f0c52f7c0f20183fb286f"
+  },
+  "video": "Esercizi/721863446/721863446.mp4",
+  "thumbnail": "Esercizi/721863446/721863446.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.6,
+  "bytes": 468147,
+  "sha256": "8fae8da816cb5f8aa5dd2b843dfedef697a5cc9c10cab87cfa35b1dd55cf9a19",
+  "metadata_file": "Esercizi/721863446/metadata.json"
+}

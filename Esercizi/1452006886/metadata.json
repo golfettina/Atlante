@@ -1,0 +1,55 @@
+{
+  "id": 1452006886,
+  "slug": "croci-al-cavo-a-un-braccio-in-piedi",
+  "name": "Single-Arm Cable Fly",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1452006886.glb",
+    "bytes": 1410436,
+    "duration": 9.6,
+    "sha256": "09d76eff92f5802218d2377f707c6a0ac8106fb597eb3c43d4a7a68ad42245b7"
+  },
+  "video": "Esercizi/1452006886/1452006886.mp4",
+  "thumbnail": "Esercizi/1452006886/1452006886.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.6,
+  "bytes": 1057529,
+  "sha256": "f87bd59a259346f6e26fe47b02b7d7a76f2880a433196170a1ee91433677cb5d",
+  "metadata_file": "Esercizi/1452006886/metadata.json"
+}

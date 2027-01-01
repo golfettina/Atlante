@@ -1,0 +1,56 @@
+{
+  "id": 2060407482,
+  "slug": "distensioni-su-panca-inclinata-con-manubri",
+  "name": "Dumbbell Incline Bench Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2060407482.glb",
+    "bytes": 1390204,
+    "duration": 4.333,
+    "sha256": "98d47c377517ecf2fad1bccbb3fd03e72e78b43994cdd769d80e5b40ead155f2"
+  },
+  "video": "Esercizi/2060407482/2060407482.mp4",
+  "thumbnail": "Esercizi/2060407482/2060407482.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.334,
+  "bytes": 461485,
+  "sha256": "17f0b7b9da9d5359bd06bb86e86b7565d2a164d4050d660bf22a0155a297ae68",
+  "metadata_file": "Esercizi/2060407482/metadata.json"
+}

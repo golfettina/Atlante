@@ -1,0 +1,63 @@
+{
+  "id": 678647303,
+  "slug": "strappo-in-semipiegata-dalla-sospensione",
+  "name": "Hang Snatch",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Hamstrings",
+    "Back",
+    "Core",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Hamstrings",
+      "Back",
+      "Core",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/678647303.glb",
+    "bytes": 1484188,
+    "duration": 9.6,
+    "sha256": "604c0519ffa6b7152a7ff6dcd0ffaf66db34da011ea522e08eddd6bbf9d0cea8"
+  },
+  "video": "Esercizi/678647303/678647303.mp4",
+  "thumbnail": "Esercizi/678647303/678647303.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.6,
+  "bytes": 1625178,
+  "sha256": "8e4e62b9cb3863aa6188ed2019446807686bb917abcb56ba12d9c25b4db61ff7",
+  "metadata_file": "Esercizi/678647303/metadata.json"
+}

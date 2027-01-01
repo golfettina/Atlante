@@ -1,0 +1,52 @@
+{
+  "id": 199926019,
+  "slug": "ginocchia-al-petto-in-camminata",
+  "name": "Walking Knee Hugs",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/199926019.glb",
+    "bytes": 1404576,
+    "duration": 7.2,
+    "sha256": "ed91796a23a7ed28a1652feecd170deb5b94a1bf1ad2227cf4fb24faa2f66ee3"
+  },
+  "video": "Esercizi/199926019/199926019.mp4",
+  "thumbnail": "Esercizi/199926019/199926019.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.2,
+  "bytes": 773846,
+  "sha256": "458e08c9c43f4e78230e3b4ab3830dc9db2356ec0fd3ef65cda0a6244c117af0",
+  "metadata_file": "Esercizi/199926019/metadata.json"
+}

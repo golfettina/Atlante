@@ -1,0 +1,50 @@
+{
+  "id": 1772417787,
+  "slug": "torsioni-del-busto-in-piedi-con-bilanciere",
+  "name": "Barbell standing twist",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1772417787.glb",
+    "bytes": 1418732,
+    "duration": 3.0,
+    "sha256": "279f74afc6ce21a68aa06958658bf0b0d7b930ae627772e16a954fb9b788f2ae"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1772417787/1772417787.mp4",
+  "thumbnail": "Esercizi/1772417787/1772417787.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 427337,
+  "sha256": "5f893b0c18508f663dbe8d038c6da39d6dfeeb3a19f165d20586bf51f23ca3da",
+  "metadata_file": "Esercizi/1772417787/metadata.json"
+}

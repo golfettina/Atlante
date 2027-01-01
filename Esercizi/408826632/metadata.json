@@ -1,0 +1,58 @@
+{
+  "id": 408826632,
+  "slug": "squat-frontale-con-manubri-e-talloni-rialzati",
+  "name": "Heel Elevated Dumbbell Front Squat",
+  "equipment": [
+    "Dumbbells",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/408826632.glb",
+    "bytes": 1436844,
+    "duration": 3.1,
+    "sha256": "f394feee7941f920e751235b6b724870b49e8eb5858bf49e3f0cbae0cf14d214"
+  },
+  "video": "Esercizi/408826632/408826632.mp4",
+  "thumbnail": "Esercizi/408826632/408826632.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.1,
+  "bytes": 570160,
+  "sha256": "8c53aae3f4fdac14d80ccd06e9abb4adba533d54ee60277122dea0fe9e87749d",
+  "metadata_file": "Esercizi/408826632/metadata.json"
+}

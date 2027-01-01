@@ -1,0 +1,54 @@
+{
+  "id": 1710205587,
+  "slug": "croci-su-panca-inclinata-con-manubri",
+  "name": "Dumbbell Incline Chest Fly",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Chest fly",
+  "description": "An arm-adduction movement targeting the chest, with the angle and resistance defined by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1710205587.glb",
+    "bytes": 1391612,
+    "duration": 5.267,
+    "sha256": "54aff03e23b5e6cc1d2ddf916783449c1bd7d5d15c315fd1d5ecc479581bde39"
+  },
+  "video": "Esercizi/1710205587/1710205587.mp4",
+  "thumbnail": "Esercizi/1710205587/1710205587.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.267,
+  "bytes": 592794,
+  "sha256": "bbeb2c5afca9a78e5223a1a6c0e0d4fbe55e073e5ddccfc507a4cec36bd6848f",
+  "metadata_file": "Esercizi/1710205587/metadata.json"
+}

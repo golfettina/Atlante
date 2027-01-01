@@ -1,0 +1,51 @@
+{
+  "id": 225773707,
+  "slug": "affondi-in-avanti-con-disco",
+  "name": "Plate Forward Lunge",
+  "equipment": [
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes"
+    ],
+    "equipment": [
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/225773707.glb",
+    "bytes": 1418088,
+    "duration": 3.6,
+    "sha256": "5e34c1615db346bfe33e3ac1ab6fda6c8342127e4035e46b8885d03c500271c9"
+  },
+  "video": "Esercizi/225773707/225773707.mp4",
+  "thumbnail": "Esercizi/225773707/225773707.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.6,
+  "bytes": 599651,
+  "sha256": "ffdfb50333e98246f44992e33eb1ff508f0619765269a7ae1c456f8bf103ed08",
+  "metadata_file": "Esercizi/225773707/metadata.json"
+}

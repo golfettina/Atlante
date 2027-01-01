@@ -1,0 +1,63 @@
+{
+  "id": 655527781,
+  "slug": "girata-dalla-sospensione",
+  "name": "Hang Clean",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Hamstrings",
+    "Back",
+    "Core",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Hamstrings",
+      "Back",
+      "Core",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/655527781.glb",
+    "bytes": 1453940,
+    "duration": 6.667,
+    "sha256": "57792020915d213b6713f11d132f24688903be3694727373a827c4ceb50bbb49"
+  },
+  "video": "Esercizi/655527781/655527781.mp4",
+  "thumbnail": "Esercizi/655527781/655527781.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 1227831,
+  "sha256": "8823729c30991bcfa3b92452829e7bbd3b330f4ec8d87ae303cbbec1250d9c09",
+  "metadata_file": "Esercizi/655527781/metadata.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 458274743,
+  "slug": "ponte-per-i-glutei-con-manubrio-e-piedi-rialzati",
+  "name": "Dumbbell Feet Elevated Glute Bridge",
+  "equipment": [
+    "Dumbbells",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/458274743.glb",
+    "bytes": 1408732,
+    "duration": 3.9,
+    "sha256": "d8cfc8817801a16255148d671d2dec474c49b45c422ca807b9ee21439da9f7f3"
+  },
+  "video": "Esercizi/458274743/458274743.mp4",
+  "thumbnail": "Esercizi/458274743/458274743.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.9,
+  "bytes": 697517,
+  "sha256": "44da5ad2bfdaa5ff1c78e045da30af808c836841e09ff7f18f7b53aa52b4753b",
+  "metadata_file": "Esercizi/458274743/metadata.json"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1119186072,
+  "slug": "trazioni-alla-sbarra-con-zavorra",
+  "name": "Weighted Pull Ups",
+  "equipment": [
+    "Pull-up bar",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Pull-up bar",
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Pull-up bar",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1119186072.glb",
+    "bytes": 1307232,
+    "duration": 3.867,
+    "sha256": "061373b85dcb1c4dc53f782d7e3a3ceaa04eadb5debabb369f4b02342b5b9938"
+  },
+  "video": "Esercizi/1119186072/1119186072.mp4",
+  "thumbnail": "Esercizi/1119186072/1119186072.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.867,
+  "bytes": 433816,
+  "sha256": "87ca7633f876ef58dd5567a08e61c4f6db486f935ae8995d4deca1f710346360",
+  "metadata_file": "Esercizi/1119186072/metadata.json"
+}

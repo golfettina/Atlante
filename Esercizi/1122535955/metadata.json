@@ -1,0 +1,52 @@
+{
+  "id": 1122535955,
+  "slug": "planche-maltese",
+  "name": "Full maltese",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1122535955.glb",
+    "bytes": 1365568,
+    "duration": 2.1,
+    "sha256": "9573e4f894bc1741357355a4527d8986a812989dd066bce0b8c390eb6c72e487"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1122535955/1122535955.mp4",
+  "thumbnail": "Esercizi/1122535955/1122535955.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 166115,
+  "sha256": "febcbbc351803fe75b27dfb11f5a173595c279dda93847edace7fe61b62a0a60",
+  "metadata_file": "Esercizi/1122535955/metadata.json"
+}

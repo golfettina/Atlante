@@ -1,0 +1,52 @@
+{
+  "id": 1049128181,
+  "slug": "chest-press-declinata-alla-macchina",
+  "name": "Decline Machine Chest Press",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1049128181.glb",
+    "bytes": 1413692,
+    "duration": 9.867,
+    "sha256": "9796c1ada8941842e4db2632ca4508aefb5fa0120e9e297b932c92988abf5a66"
+  },
+  "video": "Esercizi/1049128181/1049128181.mp4",
+  "thumbnail": "Esercizi/1049128181/1049128181.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.867,
+  "bytes": 1241662,
+  "sha256": "7be553bbb581becd3458bfb5e30f780b036dedddbf0fb03a6d883d197f19eee4",
+  "metadata_file": "Esercizi/1049128181/metadata.json"
+}

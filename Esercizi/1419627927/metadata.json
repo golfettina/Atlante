@@ -1,0 +1,57 @@
+{
+  "id": 1419627927,
+  "slug": "affondi-all-indietro-con-manubri",
+  "name": "Dumbbell Rear Lunge",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1419627927.glb",
+    "bytes": 1454748,
+    "duration": 8.267,
+    "sha256": "cc3451f986edadbfd2f96f897844110f7cab90bd0023eacd3cc5a58cb4f30379"
+  },
+  "video": "Esercizi/1419627927/1419627927.mp4",
+  "thumbnail": "Esercizi/1419627927/1419627927.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.267,
+  "bytes": 1002067,
+  "sha256": "c94369bf8b97ef02883ed7d5066b01ecfdb987aaf2ad9f27bff90c1ef67a77eb",
+  "metadata_file": "Esercizi/1419627927/metadata.json"
+}

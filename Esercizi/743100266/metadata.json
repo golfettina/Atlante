@@ -1,0 +1,60 @@
+{
+  "id": 743100266,
+  "slug": "rematore-a-busto-inclinato-con-bilanciere-e-piedi-su-panca",
+  "name": "Straight Bar Bench Mid Rows",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Lower Back",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Lower Back",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/743100266.glb",
+    "bytes": 1371772,
+    "duration": 2.867,
+    "sha256": "30b606b74be4e0c76f32547c24753571da1249cfcfbae3d63ffed9113c4081a5"
+  },
+  "video": "Esercizi/743100266/743100266.mp4",
+  "thumbnail": "Esercizi/743100266/743100266.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.867,
+  "bytes": 348755,
+  "sha256": "d2fb1d0d3a37e45e642ec14af2fdd72f694a57867f9ef0bd7da9e0d0aaf5fa5d",
+  "metadata_file": "Esercizi/743100266/metadata.json"
+}

@@ -1,0 +1,50 @@
+{
+  "id": 799164923,
+  "slug": "torsioni-del-busto-da-seduto-con-bilanciere",
+  "name": "Barbell seated twist",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/799164923.glb",
+    "bytes": 1361792,
+    "duration": 3.0,
+    "sha256": "ae26536c14e17dee169282d0141948a2e29d6d188694d074816c29e0325a744b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/799164923/799164923.mp4",
+  "thumbnail": "Esercizi/799164923/799164923.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 474743,
+  "sha256": "887de1a45912e84fccbf52c0ebe017bf702ad69781f3481829766cfe96f2d8c9",
+  "metadata_file": "Esercizi/799164923/metadata.json"
+}

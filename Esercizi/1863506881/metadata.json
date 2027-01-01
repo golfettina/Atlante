@@ -1,0 +1,55 @@
+{
+  "id": 1863506881,
+  "slug": "lat-machine-al-petto-con-barra-a-presa-neutra-alla-larghezza-delle-spalle",
+  "name": "Shoulder-Width Neutral-Grip Bar Lat Pulldown",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Trapezius",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Trapezius",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1863506881.glb",
+    "bytes": 1370276,
+    "duration": 3.467,
+    "sha256": "ee9a8eb3b48abad87c848636d60d39c32168e20bef9a82271a436ec97f1961c3"
+  },
+  "video": "Esercizi/1863506881/1863506881.mp4",
+  "thumbnail": "Esercizi/1863506881/1863506881.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.467,
+  "bytes": 347717,
+  "sha256": "c9aceb16e474de170566cc8a1d01f05cc03ff1ca96741b4ff8827181c9eeaf62",
+  "metadata_file": "Esercizi/1863506881/metadata.json"
+}

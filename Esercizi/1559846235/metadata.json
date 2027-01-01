@@ -1,0 +1,49 @@
+{
+  "id": 1559846235,
+  "slug": "calf-raise-su-rialzo-con-discesa-eccentrica-a-una-gamba",
+  "name": "Eccentric Calf Lowers",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1559846235.glb",
+    "bytes": 1389056,
+    "duration": 8.8,
+    "sha256": "9c5547418c7391d5cec81b42f6aad35437e81503601e22489a2be640878b63db"
+  },
+  "video": "Esercizi/1559846235/1559846235.mp4",
+  "thumbnail": "Esercizi/1559846235/1559846235.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.8,
+  "bytes": 430052,
+  "sha256": "93b3ac9d2120309e1f4952c92b169598c09f49c026a1dde8335e3c6c45ce29ca",
+  "metadata_file": "Esercizi/1559846235/metadata.json"
+}

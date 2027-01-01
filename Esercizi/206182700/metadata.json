@@ -1,0 +1,58 @@
+{
+  "id": 206182700,
+  "slug": "distensioni-alla-landmine-a-un-braccio",
+  "name": "Single-Arm Landmine Press",
+  "equipment": [
+    "Barbell",
+    "Landmine"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Landmine",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Trapezius",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Trapezius",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Landmine"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/206182700.glb",
+    "bytes": 1303920,
+    "duration": 2.5,
+    "sha256": "09c61342a5aaec03ff294cb7ecc7aedc1355f08e7bba04a318072d45e3e07874"
+  },
+  "video": "Esercizi/206182700/206182700.mp4",
+  "thumbnail": "Esercizi/206182700/206182700.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.5,
+  "bytes": 344300,
+  "sha256": "a745a963258196810f2f5aeff1759f6c01b2cfe7ace1373c997b6b86b8ad29ea",
+  "metadata_file": "Esercizi/206182700/metadata.json"
+}

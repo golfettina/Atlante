@@ -1,0 +1,54 @@
+{
+  "id": 1710545642,
+  "slug": "alzate-posteriori-a-un-braccio-con-manubrio-e-petto-in-appoggio",
+  "name": "Dumbbell Lying One-Arm Rear Lateral Raise",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1710545642.glb",
+    "bytes": 1430488,
+    "duration": 6.4,
+    "sha256": "6fdc1269e3e430dabee05db2b9902291954353035e149d2179e2148cde367a42"
+  },
+  "video": "Esercizi/1710545642/1710545642.mp4",
+  "thumbnail": "Esercizi/1710545642/1710545642.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.4,
+  "bytes": 966478,
+  "sha256": "4ffad234a4ef213b2dfc81495e02b0193d11c995453c926d4fb33b66d154be1b",
+  "metadata_file": "Esercizi/1710545642/metadata.json"
+}

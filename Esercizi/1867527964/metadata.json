@@ -1,0 +1,51 @@
+{
+  "id": 1867527964,
+  "slug": "woodchopper-al-cavo-all-altezza-del-petto",
+  "name": "Cable Wood Chopper",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1867527964.glb",
+    "bytes": 1360820,
+    "duration": 2.8,
+    "sha256": "d7f0c6706910e1bb016f969977af9dfe459d9dce3ba944f3196365e10b912e96"
+  },
+  "video": "Esercizi/1867527964/1867527964.mp4",
+  "thumbnail": "Esercizi/1867527964/1867527964.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.8,
+  "bytes": 455086,
+  "sha256": "bc00468f19d2985d78a664f8c47bae6ef48cdc1e225532820317d9226ecfd72d",
+  "metadata_file": "Esercizi/1867527964/metadata.json"
+}

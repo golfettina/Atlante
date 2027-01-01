@@ -1,0 +1,59 @@
+{
+  "id": 750130574,
+  "slug": "hip-thrust-con-manubrio-gamba-incrociata-e-tallone-rialzato",
+  "name": "Figure-four heel-elevated dumbbell hip thrust",
+  "equipment": [
+    "Dumbbells",
+    "Bench",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/750130574.glb",
+    "bytes": 1369224,
+    "duration": 4.533,
+    "sha256": "dc89daed51cf287d9d66ff951ce53e85a7bf707c9ddb32c99d2b25e9e8027570"
+  },
+  "video": "Esercizi/750130574/750130574.mp4",
+  "thumbnail": "Esercizi/750130574/750130574.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.556,
+  "duration_seconds": 4.534,
+  "bytes": 1089112,
+  "sha256": "014849569f8dfb99b56d7d1e4bb5b86126ba6439afe587e2f604f5d704f97529",
+  "metadata_file": "Esercizi/750130574/metadata.json"
+}

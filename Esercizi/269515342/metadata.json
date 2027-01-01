@@ -1,0 +1,51 @@
+{
+  "id": 269515342,
+  "slug": "scrollate-con-bilanciere",
+  "name": "Barbell Shrug",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/269515342.glb",
+    "bytes": 1467024,
+    "duration": 11.833,
+    "sha256": "62a9a5df880153b9daf635f5ceb5326b022756cf3d280f587e0415e6306f04b1"
+  },
+  "video": "Esercizi/269515342/269515342.mp4",
+  "thumbnail": "Esercizi/269515342/269515342.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 11.834,
+  "bytes": 1805322,
+  "sha256": "8d4f6bf43c45eb7ed8734100b6b5e67bd826bc87198a34a4c40a7df7cc8846dc",
+  "metadata_file": "Esercizi/269515342/metadata.json"
+}

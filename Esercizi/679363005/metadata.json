@@ -1,0 +1,52 @@
+{
+  "id": 679363005,
+  "slug": "dip-su-fitball",
+  "name": "Exercise ball dip",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/679363005.glb",
+    "bytes": 1356320,
+    "duration": 3.0,
+    "sha256": "2e8ab82b8a569e79fc3c787275d103b3473889c9802f3789158438dc4d83b395"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/679363005/679363005.mp4",
+  "thumbnail": "Esercizi/679363005/679363005.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 310021,
+  "sha256": "8d6c36c4205c9befdf1635efcb27ef211feb91106a194bb3541266492e61fc38",
+  "metadata_file": "Esercizi/679363005/metadata.json"
+}

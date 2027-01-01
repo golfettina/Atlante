@@ -1,0 +1,54 @@
+{
+  "id": 601542996,
+  "slug": "pullover-alla-macchina",
+  "name": "Machine Lat Pullover",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Triceps",
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Triceps",
+      "Biceps"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/601542996.glb",
+    "bytes": 1412792,
+    "duration": 4.733,
+    "sha256": "4640cc5eee10485ae0f91aa479cc0b3077470a1089bdf76c07045b2021879947"
+  },
+  "video": "Esercizi/601542996/601542996.mp4",
+  "thumbnail": "Esercizi/601542996/601542996.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.734,
+  "bytes": 749221,
+  "sha256": "cd860eb3c4ad4b0be5b75c4706adeb0591ddd76d9c97586c3060a539ae0eacf6",
+  "metadata_file": "Esercizi/601542996/metadata.json"
+}

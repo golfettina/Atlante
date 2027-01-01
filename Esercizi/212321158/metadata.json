@@ -1,0 +1,53 @@
+{
+  "id": 212321158,
+  "slug": "abduzione-dell-anca-in-piedi-con-il-cavo-davanti-alla-gamba-d-appoggio",
+  "name": "Standing Cable Hip Abduction",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/212321158.glb",
+    "bytes": 1365320,
+    "duration": 2.833,
+    "sha256": "acc45529fef05f0859891dbce43ce1f783dc48e3d54e747398e62bbfaf14bb59"
+  },
+  "video": "Esercizi/212321158/212321158.mp4",
+  "thumbnail": "Esercizi/212321158/212321158.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.834,
+  "bytes": 419081,
+  "sha256": "127730287be31d645f028934998c32bd0b3e3ea07c0f3062d3a22f80c1e26b98",
+  "metadata_file": "Esercizi/212321158/metadata.json"
+}

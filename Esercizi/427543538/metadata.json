@@ -1,0 +1,51 @@
+{
+  "id": 427543538,
+  "slug": "rematore-al-cavo-a-un-braccio-a-presa-neutra",
+  "name": "Cable Single Arm Neutral Grip Row",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/427543538.glb",
+    "bytes": 1378384,
+    "duration": 5.033,
+    "sha256": "91bc40cbfdcaacbf45c23c69e9a0e710a195d930d9f5303d68e10604658ae802"
+  },
+  "video": "Esercizi/427543538/427543538.mp4",
+  "thumbnail": "Esercizi/427543538/427543538.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.034,
+  "bytes": 496508,
+  "sha256": "af880d97fa3f24b25ed9a9c9732a85ab95b8389f8afae18f42c5c1c03b534c95",
+  "metadata_file": "Esercizi/427543538/metadata.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 254155542,
+  "slug": "split-squat-isometrico",
+  "name": "Split Squat Isometric Hold",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/254155542.glb",
+    "bytes": 1410092,
+    "duration": 6.667,
+    "sha256": "a4c55da594f34b6986701f1dadf7b76f31c8f81a08dc287677b51cfc578a7fa3"
+  },
+  "video": "Esercizi/254155542/254155542.mp4",
+  "thumbnail": "Esercizi/254155542/254155542.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 363635,
+  "sha256": "7837946d9f44f675b4e5db83ad2c80773f3ab7626e917c8d427d883622907937",
+  "metadata_file": "Esercizi/254155542/metadata.json"
+}

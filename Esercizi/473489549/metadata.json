@@ -1,0 +1,57 @@
+{
+  "id": 473489549,
+  "slug": "affondi-all-indietro-con-piede-anteriore-su-rialzo-a-corpo-libero",
+  "name": "Bodyweight Deficit Reverse Lunge",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/473489549.glb",
+    "bytes": 1401272,
+    "duration": 2.967,
+    "sha256": "8de3584e8a6e0a3c1ce67c7eb37245d89c087a1ff0f9388a5154e45b7ac924ff"
+  },
+  "video": "Esercizi/473489549/473489549.mp4",
+  "thumbnail": "Esercizi/473489549/473489549.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.967,
+  "bytes": 263717,
+  "sha256": "5bb8158dba9358c73f5b3d06ee6637744461bd9d8f09c09a38249f2b3ee5ea88",
+  "metadata_file": "Esercizi/473489549/metadata.json"
+}

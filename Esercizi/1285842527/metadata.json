@@ -1,0 +1,51 @@
+{
+  "id": 1285842527,
+  "slug": "estensioni-dei-tricipiti-sopra-la-testa-con-bilanciere-ez-in-piedi",
+  "name": "EZ-Bar Standing French Press",
+  "equipment": [
+    "EZ bar"
+  ],
+  "equipment_taxonomy": [
+    "EZ bar",
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1285842527.glb",
+    "bytes": 1415288,
+    "duration": 3.0,
+    "sha256": "350e37fb1ff4312371eb490a269984c57f005abab1e06a842f141ae643dfa859"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "EZ bar"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1285842527/1285842527.mp4",
+  "thumbnail": "Esercizi/1285842527/1285842527.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 197684,
+  "sha256": "fd53067eff6772a64b7562e58aade2560b970280188fecd00dafef86af98a462",
+  "metadata_file": "Esercizi/1285842527/metadata.json"
+}

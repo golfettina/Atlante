@@ -1,0 +1,53 @@
+{
+  "id": 2012526780,
+  "slug": "alzate-posteriori-ai-cavi-in-piedi",
+  "name": "Standing Cable Rear-Delt Fly",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2012526780.glb",
+    "bytes": 1401912,
+    "duration": 2.967,
+    "sha256": "95e7ec67c26fe0ec9c962e285f55e0d8aaf37fc2fc19fcb5e5fa34b92b92b6c4"
+  },
+  "video": "Esercizi/2012526780/2012526780.mp4",
+  "thumbnail": "Esercizi/2012526780/2012526780.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.967,
+  "bytes": 399695,
+  "sha256": "430cc50cf51c6b2026059d2d5fd902c86a922fb06360945d7458db642c6329aa",
+  "metadata_file": "Esercizi/2012526780/metadata.json"
+}

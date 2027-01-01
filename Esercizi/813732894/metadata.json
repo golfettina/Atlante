@@ -1,0 +1,56 @@
+{
+  "id": 813732894,
+  "slug": "hip-thrust-con-kettlebell",
+  "name": "Kettlebell Hip Thrust",
+  "equipment": [
+    "Kettlebell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/813732894.glb",
+    "bytes": 1339236,
+    "duration": 3.767,
+    "sha256": "b8ec99bacd3b2c1385418023f55913bb4a5533808fc7fc2ca6353cc9ddcd228b"
+  },
+  "video": "Esercizi/813732894/813732894.mp4",
+  "thumbnail": "Esercizi/813732894/813732894.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.767,
+  "bytes": 752279,
+  "sha256": "9e7cf31ddf5c5d37ae2a8852523b302c7837fa73560ac4fe842b59906391d11a",
+  "metadata_file": "Esercizi/813732894/metadata.json"
+}

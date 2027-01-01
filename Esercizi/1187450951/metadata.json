@@ -1,0 +1,55 @@
+{
+  "id": 1187450951,
+  "slug": "dip-scapolari-su-panca",
+  "name": "Scapula dips",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1187450951.glb",
+    "bytes": 1320484,
+    "duration": 3.0,
+    "sha256": "8e62eaf4d252aff7a89a2d92c8501fbf05e9951399851b57fdde7df815089987"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/1187450951/1187450951.mp4",
+  "thumbnail": "Esercizi/1187450951/1187450951.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 139970,
+  "sha256": "453507adb3975bfaa5ac966ceb1dc2dfe5549f6c76e558a92c4964693bd1000d",
+  "metadata_file": "Esercizi/1187450951/metadata.json"
+}

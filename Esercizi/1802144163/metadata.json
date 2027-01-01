@@ -1,0 +1,54 @@
+{
+  "id": 1802144163,
+  "slug": "sollevamenti-delle-gambe-tese-alle-parallele-con-manubrio",
+  "name": "Weighted Parallel-Bar Straight-Leg Raise",
+  "equipment": [
+    "Dumbbells",
+    "Parallel bars"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Parallel bars",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Parallel bars"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1802144163.glb",
+    "bytes": 1410056,
+    "duration": 2.167,
+    "sha256": "4553bb43d3d9c7dc049963343e72319e5a15343a2175c74511ba51a69b7f96f1"
+  },
+  "video": "Esercizi/1802144163/1802144163.mp4",
+  "thumbnail": "Esercizi/1802144163/1802144163.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.167,
+  "bytes": 186074,
+  "sha256": "f2ed010fd8fa7390a583218820732368c7b5b9412df4966eb69758b66d48f5ac",
+  "metadata_file": "Esercizi/1802144163/metadata.json"
+}

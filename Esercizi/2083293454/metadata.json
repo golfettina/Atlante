@@ -1,0 +1,52 @@
+{
+  "id": 2083293454,
+  "slug": "burpee-senza-salto",
+  "name": "Burpee",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2083293454.glb",
+    "bytes": 1379208,
+    "duration": 2.367,
+    "sha256": "7e747cef05b22ef6bc6bfaee1bb433bfb0176891335ba89247341d93b53a71f1"
+  },
+  "video": "Esercizi/2083293454/2083293454.mp4",
+  "thumbnail": "Esercizi/2083293454/2083293454.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.367,
+  "bytes": 232959,
+  "sha256": "9939a719446293d417ee6e09d66add5caf8446262fe46dc5361328e885de0744",
+  "metadata_file": "Esercizi/2083293454/metadata.json"
+}

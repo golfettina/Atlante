@@ -1,0 +1,53 @@
+{
+  "id": 169301817,
+  "slug": "alzate-frontali-con-bilanciere",
+  "name": "Barbell Front Raise",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/169301817.glb",
+    "bytes": 1418972,
+    "duration": 3.867,
+    "sha256": "d659e97059ac0c886b42de6f84671b6ebd0cb5499d83e93df8f977815fca2629"
+  },
+  "video": "Esercizi/169301817/169301817.mp4",
+  "thumbnail": "Esercizi/169301817/169301817.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.867,
+  "bytes": 568699,
+  "sha256": "9e62e818fd997757fd5a3834fefe62e38953619a6ed221fc4b341c2b512008b9",
+  "metadata_file": "Esercizi/169301817/metadata.json"
+}

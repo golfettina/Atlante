@@ -1,0 +1,52 @@
+{
+  "id": 135264307,
+  "slug": "estensioni-dellanca-a-busto-flesso-con-elastico",
+  "name": "Band bent-over hip extension",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/135264307.glb",
+    "bytes": 1388328,
+    "duration": 3.0,
+    "sha256": "5965ccfa9dfe84b7a7a52f362ecb774e362f32b0b955394cf67eb53ff1a40701"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/135264307/135264307.mp4",
+  "thumbnail": "Esercizi/135264307/135264307.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 295070,
+  "sha256": "e110f7c46598a912fe1188353e9659fccea980fb4c928c86392700501b4a7adf",
+  "metadata_file": "Esercizi/135264307/metadata.json"
+}

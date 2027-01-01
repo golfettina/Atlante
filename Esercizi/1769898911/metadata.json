@@ -1,0 +1,54 @@
+{
+  "id": 1769898911,
+  "slug": "chest-press-in-sospensione",
+  "name": "Suspension Chest Press",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1769898911.glb",
+    "bytes": 1415708,
+    "duration": 2.067,
+    "sha256": "c7d37232b1af64a5dbe4654b3c88c46ca066bdb47d1ec28cb9ba6fe671c9268f"
+  },
+  "video": "Esercizi/1769898911/1769898911.mp4",
+  "thumbnail": "Esercizi/1769898911/1769898911.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.067,
+  "bytes": 410614,
+  "sha256": "1585589b821a0b1a7804b25e8cfd642ae5a71a682cf7d5350a9fa61b391c7747",
+  "metadata_file": "Esercizi/1769898911/metadata.json"
+}

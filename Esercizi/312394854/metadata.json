@@ -1,0 +1,55 @@
+{
+  "id": 312394854,
+  "slug": "thruster-con-manubri",
+  "name": "Dumbbell Thruster",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Shoulders",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Shoulders",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/312394854.glb",
+    "bytes": 1421812,
+    "duration": 3.3,
+    "sha256": "ea5355011838c0d2e65edb0f6eb33afc9d491049ec7ce4f8924689744166045b"
+  },
+  "video": "Esercizi/312394854/312394854.mp4",
+  "thumbnail": "Esercizi/312394854/312394854.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 634015,
+  "sha256": "1cafc0b79afb94e1a8b16957a0373f3a0a2fed4210bf1da79ab93c8ac595a5e3",
+  "metadata_file": "Esercizi/312394854/metadata.json"
+}

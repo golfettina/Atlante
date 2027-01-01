@@ -1,0 +1,62 @@
+{
+  "id": 671237778,
+  "slug": "spinte-simultanee-allo-ski-erg",
+  "name": "Ski Erg",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Core",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest",
+    "Quadriceps",
+    "Glutes",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Core",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest",
+      "Quadriceps",
+      "Glutes",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/671237778.glb",
+    "bytes": 1320100,
+    "duration": 1.8,
+    "sha256": "e5a11c0bf35d9afd61b9efce4004af357e6b454dd0d2ce7045604488e00a6f5a"
+  },
+  "video": "Esercizi/671237778/671237778.mp4",
+  "thumbnail": "Esercizi/671237778/671237778.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.8,
+  "bytes": 298465,
+  "sha256": "82e4cdb3d680d7017c707f003f410a170f0d0c407ac9f34d6c4747cec65c2ef8",
+  "metadata_file": "Esercizi/671237778/metadata.json"
+}

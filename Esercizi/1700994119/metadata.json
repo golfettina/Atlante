@@ -1,0 +1,53 @@
+{
+  "id": 1700994119,
+  "slug": "curl-con-manubri-da-supino-su-panca-variant-2",
+  "name": "Dumbbell lying supine curl (variant 2)",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1700994119.glb",
+    "bytes": 1349672,
+    "duration": 3.0,
+    "sha256": "dfe16ee83ab7f613891f4f0dfbd5d5491a58471705e33620e5fee92ba0ddc5f6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/1700994119/1700994119.mp4",
+  "thumbnail": "Esercizi/1700994119/1700994119.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 574814,
+  "sha256": "e40160fd6fe9bfcf8c322edd20b2dd590f52ac0b94796d1e09bced3d6d004ad3",
+  "metadata_file": "Esercizi/1700994119/metadata.json"
+}

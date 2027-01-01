@@ -1,0 +1,52 @@
+{
+  "id": 1520630261,
+  "slug": "circonduzioni-del-bacino-in-piedi",
+  "name": "Hip Circles",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Adductors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1520630261.glb",
+    "bytes": 1374544,
+    "duration": 2.233,
+    "sha256": "389583f4d19f04667f171113fc5a658e637133c4e5654bc12aeaed8b56cc4639"
+  },
+  "video": "Esercizi/1520630261/1520630261.mp4",
+  "thumbnail": "Esercizi/1520630261/1520630261.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.234,
+  "bytes": 207478,
+  "sha256": "5ceea8d81b10374ee7a252282e5c9a1ac36c08c08fce6ef0edc94314e59f0634",
+  "metadata_file": "Esercizi/1520630261/metadata.json"
+}

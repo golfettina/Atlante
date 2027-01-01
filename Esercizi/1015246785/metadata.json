@@ -1,0 +1,59 @@
+{
+  "id": 1015246785,
+  "slug": "box-squat-a-corpo-libero",
+  "name": "Bodyweight Box Squat",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1015246785.glb",
+    "bytes": 1377692,
+    "duration": 3.3,
+    "sha256": "26e3419dfadfb0a1b7e4f6d1a8fc3b04e6e717d6a007b6a080eacfdc8c4dc444"
+  },
+  "video": "Esercizi/1015246785/1015246785.mp4",
+  "thumbnail": "Esercizi/1015246785/1015246785.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 344078,
+  "sha256": "173f7116f08d652c3af69d87e13ef2cfdb380b059e4363c3bf63566d797b54e9",
+  "metadata_file": "Esercizi/1015246785/metadata.json"
+}

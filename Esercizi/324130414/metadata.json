@@ -1,0 +1,52 @@
+{
+  "id": 324130414,
+  "slug": "rotazioni-alternate-delle-anche-in-90-90",
+  "name": "90/90 Hip Switches",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Adductors",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/324130414.glb",
+    "bytes": 1408640,
+    "duration": 7.6,
+    "sha256": "62c1cea8f2440e04565d32a938fc32285d9c346442c27c32be47399bf54421e7"
+  },
+  "video": "Esercizi/324130414/324130414.mp4",
+  "thumbnail": "Esercizi/324130414/324130414.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.6,
+  "bytes": 1892770,
+  "sha256": "9e0aa525cf74b9269314a75d1f2f76d451072e97ceeb973fa85c40779163366e",
+  "metadata_file": "Esercizi/324130414/metadata.json"
+}

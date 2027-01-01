@@ -1,0 +1,58 @@
+{
+  "id": 1533784604,
+  "slug": "nuoto-a-dorso",
+  "name": "Backstroke Swim",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core",
+    "Glutes",
+    "Quadriceps",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core",
+      "Glutes",
+      "Quadriceps",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1533784604.glb",
+    "bytes": 1391020,
+    "duration": 3.133,
+    "sha256": "b9083f3373981735ff4b8f567f619e6604da0a737490371de6ca79d4e6630d1c"
+  },
+  "video": "Esercizi/1533784604/1533784604.mp4",
+  "thumbnail": "Esercizi/1533784604/1533784604.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.134,
+  "bytes": 582896,
+  "sha256": "82e796fe93b650d3cd1f97cc3ec210bea6c93666d47f5e753aea96c2466b1df4",
+  "metadata_file": "Esercizi/1533784604/metadata.json"
+}

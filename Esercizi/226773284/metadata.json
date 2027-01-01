@@ -1,0 +1,53 @@
+{
+  "id": 226773284,
+  "slug": "military-press-a-due-braccia-con-kettlebell",
+  "name": "Two-Arm Kettlebell Military Press",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/226773284.glb",
+    "bytes": 1382668,
+    "duration": 5.2,
+    "sha256": "d8e1b830744de02836d7037593c1bc741ba01aa1e16a2928d34aacd5ccbdd7e8"
+  },
+  "video": "Esercizi/226773284/226773284.mp4",
+  "thumbnail": "Esercizi/226773284/226773284.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.2,
+  "bytes": 299081,
+  "sha256": "0831f2a3aa96d43b51fb8f4844248818c2f27cb0d5d7e7a532ee77204c85efa4",
+  "metadata_file": "Esercizi/226773284/metadata.json"
+}

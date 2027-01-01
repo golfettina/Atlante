@@ -1,0 +1,50 @@
+{
+  "id": 2020176586,
+  "slug": "rematore-con-elastico-in-piedi",
+  "name": "Band Row",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2020176586.glb",
+    "bytes": 1315736,
+    "duration": 2.267,
+    "sha256": "d9909dbda2ef2d0d9f374d43ada91ba319b96255664e93a094204836cbb944f2"
+  },
+  "video": "Esercizi/2020176586/2020176586.mp4",
+  "thumbnail": "Esercizi/2020176586/2020176586.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.267,
+  "bytes": 196444,
+  "sha256": "4104b45ace52966a4214bd57b579263fa011cc9880cdf3009c7855d96a14715a",
+  "metadata_file": "Esercizi/2020176586/metadata.json"
+}

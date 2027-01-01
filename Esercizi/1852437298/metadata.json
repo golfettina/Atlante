@@ -1,0 +1,58 @@
+{
+  "id": 1852437298,
+  "slug": "nuoto-a-farfalla",
+  "name": "Butterfly Swim",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core",
+    "Triceps",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core",
+      "Triceps",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1852437298.glb",
+    "bytes": 1399508,
+    "duration": 5.033,
+    "sha256": "ad1e0407df2785c63381ec8f1a61aa19daab7ee84b7b4d1fef68cddb046f5216"
+  },
+  "video": "Esercizi/1852437298/1852437298.mp4",
+  "thumbnail": "Esercizi/1852437298/1852437298.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.034,
+  "bytes": 946997,
+  "sha256": "341e5365f8af6241a2014270c0a512a438cbaa76fd37abf639d5812862dd418e",
+  "metadata_file": "Esercizi/1852437298/metadata.json"
+}

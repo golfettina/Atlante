@@ -1,0 +1,60 @@
+{
+  "id": 1250666823,
+  "slug": "step-up-con-sollevamento-del-ginocchio-e-bilanciere-in-appoggio-frontale",
+  "name": "Front-rack barbell step-up with knee drive",
+  "equipment": [
+    "Barbell",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1250666823.glb",
+    "bytes": 1431700,
+    "duration": 3.333,
+    "sha256": "65f3d09952d5f45a7997564bc82443852efe8e12ab454f4b58d12a58817fa546"
+  },
+  "video": "Esercizi/1250666823/1250666823.mp4",
+  "thumbnail": "Esercizi/1250666823/1250666823.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 511637,
+  "sha256": "ad16bd671a827f35de1b62f14439a42a3d73a7b4835e91e0bfa2f744fdee02d9",
+  "metadata_file": "Esercizi/1250666823/metadata.json"
+}

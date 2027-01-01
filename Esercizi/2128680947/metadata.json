@@ -1,0 +1,50 @@
+{
+  "id": 2128680947,
+  "slug": "flessioni-del-collo-da-supini-con-disco",
+  "name": "Neck Curl",
+  "equipment": [
+    "Bench",
+    "Weight plates"
+  ],
+  "equipment_taxonomy": [
+    "Bench",
+    "Weight plates",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Neck"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Neck"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bench",
+      "Weight plates"
+    ]
+  },
+  "movement_type": "Neck movement",
+  "description": "A controlled movement of the neck. The range and load of this particular variation remain under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2128680947.glb",
+    "bytes": 1372240,
+    "duration": 9.467,
+    "sha256": "9a9fb5ac7624e30f1206a8b5c6afd443bbcbfd43d555f20391eb2af084b6cfdd"
+  },
+  "video": "Esercizi/2128680947/2128680947.mp4",
+  "thumbnail": "Esercizi/2128680947/2128680947.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.467,
+  "bytes": 1121584,
+  "sha256": "55012207a9b620c00996f744ee1df129698506846268d9ebfe613b0d6a70f00d",
+  "metadata_file": "Esercizi/2128680947/metadata.json"
+}

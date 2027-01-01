@@ -1,0 +1,59 @@
+{
+  "id": 68546935,
+  "slug": "military-press-da-seduti-con-bilanciere",
+  "name": "Seated Barbell Military Press",
+  "equipment": [
+    "Barbell",
+    "Squat rack",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Squat rack",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Barbell",
+      "Squat rack",
+      "Bench"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/68546935.glb",
+    "bytes": 1402968,
+    "duration": 3.333,
+    "sha256": "6ab6556229680c902e78e5e247febbff53f8f274c562bc013b15f28fcede9bb5"
+  },
+  "video": "Esercizi/68546935/68546935.mp4",
+  "thumbnail": "Esercizi/68546935/68546935.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 401828,
+  "sha256": "527192ee72d22befaca1e69b09f2890a0f0baa7a1d1b946d27261ff3f52113b0",
+  "metadata_file": "Esercizi/68546935/metadata.json"
+}

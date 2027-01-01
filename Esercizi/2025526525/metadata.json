@@ -1,0 +1,55 @@
+{
+  "id": 2025526525,
+  "slug": "pulldown-a-braccia-tese-con-corda-e-carico-leggero",
+  "name": "Straight Arm Rope Pulldown (Light)",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core",
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2025526525.glb",
+    "bytes": 1374856,
+    "duration": 3.0,
+    "sha256": "aa71e0e14840bc2f9a516446f464e0a7009b7468953237b2a245751a86925e5a"
+  },
+  "video": "Esercizi/2025526525/2025526525.mp4",
+  "thumbnail": "Esercizi/2025526525/2025526525.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 343048,
+  "sha256": "2fff6fad79c81c29928d230c80a0bea4ab8a8fb3fbc152cf3e5b7c81f8efec89",
+  "metadata_file": "Esercizi/2025526525/metadata.json"
+}

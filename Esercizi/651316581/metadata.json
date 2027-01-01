@@ -1,0 +1,54 @@
+{
+  "id": 651316581,
+  "slug": "french-press-da-sdraiati-con-bilanciere-dritto",
+  "name": "Barbell Skullcrusher",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/651316581.glb",
+    "bytes": 1366156,
+    "duration": 3.9,
+    "sha256": "b9edd2ee9ca887a72cc5207ea38b109831747b84a9c02bf436f033464ce2f7b7"
+  },
+  "video": "Esercizi/651316581/651316581.mp4",
+  "thumbnail": "Esercizi/651316581/651316581.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.9,
+  "bytes": 775129,
+  "sha256": "e3c916d0b5edd3b67d2e058dce183c5e76b2c281cd1ef7239edda02c4b5c7001",
+  "metadata_file": "Esercizi/651316581/metadata.json"
+}

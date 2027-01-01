@@ -1,0 +1,56 @@
+{
+  "id": 974255479,
+  "slug": "distensioni-su-panca-inclinata-con-kettlebell",
+  "name": "Kettlebell Incline Bench Press",
+  "equipment": [
+    "Kettlebell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/974255479.glb",
+    "bytes": 1415792,
+    "duration": 2.867,
+    "sha256": "2b1d2d1ec1fc51d93e3a0ff3c878e0c9eda681ee76d294a1ffb907e768826b70"
+  },
+  "video": "Esercizi/974255479/974255479.mp4",
+  "thumbnail": "Esercizi/974255479/974255479.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.867,
+  "bytes": 272141,
+  "sha256": "e01512f196847f571534aaf1052845d4234c531f3873703ac7589eaeb83e11fb",
+  "metadata_file": "Esercizi/974255479/metadata.json"
+}

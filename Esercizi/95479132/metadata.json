@@ -1,0 +1,52 @@
+{
+  "id": 95479132,
+  "slug": "waiter-curl-con-manubrio",
+  "name": "Dumbbell waiter biceps curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/95479132.glb",
+    "bytes": 1395488,
+    "duration": 3.0,
+    "sha256": "627037fe7fc4d88f54af8b3be70add136499597caf43db3d3ceb421314060016"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/95479132/95479132.mp4",
+  "thumbnail": "Esercizi/95479132/95479132.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 202901,
+  "sha256": "a02d6272606d17c7cf1d22a1614f33f59651ff3fb6124de516c363be814a9f1a",
+  "metadata_file": "Esercizi/95479132/metadata.json"
+}

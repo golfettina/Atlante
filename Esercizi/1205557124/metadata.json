@@ -1,0 +1,51 @@
+{
+  "id": 1205557124,
+  "slug": "distensioni-sopra-la-testa-ai-cavi",
+  "name": "Cable Overhead Press",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1205557124.glb",
+    "bytes": 1403964,
+    "duration": 3.3,
+    "sha256": "d8be124ae302829d6bda883a588a9706ba18e78b114fc8961f482a6c2768e6f4"
+  },
+  "video": "Esercizi/1205557124/1205557124.mp4",
+  "thumbnail": "Esercizi/1205557124/1205557124.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 401249,
+  "sha256": "4a3ebd42973d5f89e2a5e40e11e7f9452826bbfe06c5a32d1b9e7d6e9f749ffa",
+  "metadata_file": "Esercizi/1205557124/metadata.json"
+}

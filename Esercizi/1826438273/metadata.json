@@ -1,0 +1,49 @@
+{
+  "id": 1826438273,
+  "slug": "flessione-ed-estensione-del-ginocchio-da-seduti",
+  "name": "Knee Flexion / Extension Range of Motion",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1826438273.glb",
+    "bytes": 1393104,
+    "duration": 3.0,
+    "sha256": "3dad1db2402016004a912deb35b39715ea5037eaba4cc8326e850ea94c65598d"
+  },
+  "video": "Esercizi/1826438273/1826438273.mp4",
+  "thumbnail": "Esercizi/1826438273/1826438273.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 261240,
+  "sha256": "118982456db274b0c2105631756e2d8fea8236b3c94e75fba42e4f8cfe056401",
+  "metadata_file": "Esercizi/1826438273/metadata.json"
+}

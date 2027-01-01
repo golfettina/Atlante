@@ -1,0 +1,50 @@
+{
+  "id": 1601917549,
+  "slug": "richiamo-delle-ginocchia-con-piedi-su-fitball",
+  "name": "Pull-in (on stability ball)",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1601917549.glb",
+    "bytes": 1349688,
+    "duration": 3.0,
+    "sha256": "6dc3cf2bf865433b12ce753d8c80600647be88fe2e5a823ffaa21fe32e837ed6"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1601917549/1601917549.mp4",
+  "thumbnail": "Esercizi/1601917549/1601917549.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 530245,
+  "sha256": "0750da3304375dc2e2111c4b425c335e598c56509d107c4581e8b9b352eaf9df",
+  "metadata_file": "Esercizi/1601917549/metadata.json"
+}

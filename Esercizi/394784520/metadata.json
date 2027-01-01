@@ -1,0 +1,50 @@
+{
+  "id": 394784520,
+  "slug": "curl-dei-bicipiti-sul-fianco-a-corpo-libero",
+  "name": "Bodyweight Side-Lying Biceps Curl",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/394784520.glb",
+    "bytes": 1369184,
+    "duration": 3.0,
+    "sha256": "0081f423bf7ac6b7c6c6579ff5ddd479d578f2fc8d3ec90b32cf6e80eab16a99"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "video": "Esercizi/394784520/394784520.mp4",
+  "thumbnail": "Esercizi/394784520/394784520.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 634456,
+  "sha256": "58e9c8736435501b6cb8eeaa114c5c8db74ba39a9deaa626a121471ba0860616",
+  "metadata_file": "Esercizi/394784520/metadata.json"
+}

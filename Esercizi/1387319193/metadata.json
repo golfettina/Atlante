@@ -1,0 +1,50 @@
+{
+  "id": 1387319193,
+  "slug": "scrollate-con-elastico",
+  "name": "Band Shrug",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1387319193.glb",
+    "bytes": 1387024,
+    "duration": 2.433,
+    "sha256": "453c5793b93c1e6675a3bc8b741b217d0bbb84cf3d49de1b72596db1dc1601dc"
+  },
+  "video": "Esercizi/1387319193/1387319193.mp4",
+  "thumbnail": "Esercizi/1387319193/1387319193.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.434,
+  "bytes": 231666,
+  "sha256": "75da3a05d7d8ef37d5b2836aff9f86b5d50be69ceb095aac70b23f11517d9b15",
+  "metadata_file": "Esercizi/1387319193/metadata.json"
+}

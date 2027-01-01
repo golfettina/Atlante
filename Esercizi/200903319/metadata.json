@@ -1,0 +1,61 @@
+{
+  "id": 200903319,
+  "slug": "turkish-get-up-con-kettlebell-e-flessione-finale-del-gomito",
+  "name": "Kettlebell Turkish get-up with final elbow flexion",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core",
+    "Shoulders",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core",
+      "Shoulders",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/200903319.glb",
+    "bytes": 1426700,
+    "duration": 9.867,
+    "sha256": "79bececd2a2186d932351ed1427a344d788e0b659fa036e12cb1d0c8f2636aa6"
+  },
+  "video": "Esercizi/200903319/200903319.mp4",
+  "thumbnail": "Esercizi/200903319/200903319.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.867,
+  "bytes": 1038174,
+  "sha256": "f865c7ffd166a02aaed1e66256603eaa100513d3a2806f03b6f3efe1d0dd273b",
+  "metadata_file": "Esercizi/200903319/metadata.json"
+}

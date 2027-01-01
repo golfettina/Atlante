@@ -1,0 +1,54 @@
+{
+  "id": 1827225719,
+  "slug": "sprint-in-bicicletta",
+  "name": "Cycling Sprint",
+  "equipment": [
+    "Bicycle"
+  ],
+  "equipment_taxonomy": [
+    "Bicycle"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bicycle"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1827225719.glb",
+    "bytes": 1506432,
+    "duration": 9.867,
+    "sha256": "e1f3547932bed552385ea9e6b96226b0fd5002987c369852254398d058ab027e"
+  },
+  "video": "Esercizi/1827225719/1827225719.mp4",
+  "thumbnail": "Esercizi/1827225719/1827225719.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.867,
+  "bytes": 3369170,
+  "sha256": "0cf913b57edb5fc3e3320a50eb7d89a798c623c7caf079b8f10245eeaff5e924",
+  "metadata_file": "Esercizi/1827225719/metadata.json"
+}

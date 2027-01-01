@@ -1,0 +1,50 @@
+{
+  "id": 767834074,
+  "slug": "estensioni-del-polso-con-manubri",
+  "name": "Dumbbell Wrist Extension",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Wrist and forearm",
+  "description": "An exercise focusing on wrist or forearm control, as indicated by the movement name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/767834074.glb",
+    "bytes": 1363956,
+    "duration": 5.6,
+    "sha256": "5061e41e0cebfa436c77aea32d4a1cdd5af84c0185f921104a81157b32c97e34"
+  },
+  "video": "Esercizi/767834074/767834074.mp4",
+  "thumbnail": "Esercizi/767834074/767834074.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.6,
+  "bytes": 573640,
+  "sha256": "35a4c8ebd5271daca4918ff0a936598a0d3e92b120e24907447595b0586de9e4",
+  "metadata_file": "Esercizi/767834074/metadata.json"
+}

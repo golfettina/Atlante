@@ -1,0 +1,58 @@
+{
+  "id": 1254484506,
+  "slug": "nordic-curl",
+  "name": "Nordic Hamstring Curl",
+  "equipment": [
+    "Bodyweight",
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Barbell"
+    ]
+  },
+  "movement_type": "Knee flexion",
+  "description": "A knee-flexion exercise targeting the hamstrings, with the resistance and body position defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1254484506.glb",
+    "bytes": 1435736,
+    "duration": 4.433,
+    "sha256": "d5739da857cc5b35ff0eaa9e76b1ab76141eb3fa4bb302ecf0d6b597745a22c2"
+  },
+  "video": "Esercizi/1254484506/1254484506.mp4",
+  "thumbnail": "Esercizi/1254484506/1254484506.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.434,
+  "bytes": 566827,
+  "sha256": "66a87c38277e4af618de984994bff0a4344764cef3581cf47473836b4d73b0e2",
+  "metadata_file": "Esercizi/1254484506/metadata.json"
+}

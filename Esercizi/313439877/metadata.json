@@ -1,0 +1,54 @@
+{
+  "id": 313439877,
+  "slug": "squat-thrust",
+  "name": "Squat Thrusts",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/313439877.glb",
+    "bytes": 1393300,
+    "duration": 3.333,
+    "sha256": "82965510a9b419e05eb2b7cde25aa2defcdd60ebd4222fddbf3165bf1e45f416"
+  },
+  "video": "Esercizi/313439877/313439877.mp4",
+  "thumbnail": "Esercizi/313439877/313439877.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 299138,
+  "sha256": "544e01fcc23f451bf650f7dbedfd776634e2c7715c850f3e3e6b6144bcef924f",
+  "metadata_file": "Esercizi/313439877/metadata.json"
+}

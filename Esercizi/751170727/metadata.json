@@ -1,0 +1,46 @@
+{
+  "id": 751170727,
+  "slug": "calf-raise-in-piedi-alla-macchina",
+  "name": "Standing Calf Raise (Machine)",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/751170727.glb",
+    "bytes": 1343952,
+    "duration": 3.733,
+    "sha256": "3070a7a8b0dbf0c9c797156d5d530d915351cd9a2254f1a34c1a527e6801910a"
+  },
+  "video": "Esercizi/751170727/751170727.mp4",
+  "thumbnail": "Esercizi/751170727/751170727.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.734,
+  "bytes": 305307,
+  "sha256": "976e753200b57445a0a168b11481d425eca125c45dc11446a9a2bfba557e69df",
+  "metadata_file": "Esercizi/751170727/metadata.json"
+}

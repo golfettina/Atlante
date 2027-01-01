@@ -1,0 +1,56 @@
+{
+  "id": 825051022,
+  "slug": "rematore-a-un-braccio-con-rotazione-in-sospensione",
+  "name": "Suspension Power Pull",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Core",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Core",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/825051022.glb",
+    "bytes": 1448920,
+    "duration": 6.667,
+    "sha256": "5cae773e1e01b45c6cc977d36d92d4e4d6d54a7bdbabf063fdc41ca0cca93b3c"
+  },
+  "video": "Esercizi/825051022/825051022.mp4",
+  "thumbnail": "Esercizi/825051022/825051022.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 615071,
+  "sha256": "54fdeabb4640875166333b302a7a00c3857251ed48c64bfdc462abbdb558191d",
+  "metadata_file": "Esercizi/825051022/metadata.json"
+}

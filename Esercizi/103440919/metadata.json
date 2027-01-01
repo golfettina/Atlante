@@ -1,0 +1,54 @@
+{
+  "id": 103440919,
+  "slug": "estensioni-per-tricipiti-sopra-la-testa-con-manubrio-da-seduti",
+  "name": "Dumbbell Seated Overhead Tricep Extension",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/103440919.glb",
+    "bytes": 1353376,
+    "duration": 3.3,
+    "sha256": "8895d3476c55a959d8146fb67d16c5ca867068ad1fca08aab0ab2fcdfa5f613b"
+  },
+  "video": "Esercizi/103440919/103440919.mp4",
+  "thumbnail": "Esercizi/103440919/103440919.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 266190,
+  "sha256": "c183fe99d54ebde61d27682f61ece140390a3f04483416ec21902f27afce89ae",
+  "metadata_file": "Esercizi/103440919/metadata.json"
+}

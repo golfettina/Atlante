@@ -1,0 +1,59 @@
+{
+  "id": 202858189,
+  "slug": "squat-frontale-con-manubri-a-tempo",
+  "name": "Dumbbell Front Squat (Tempo)",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Hamstrings",
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Hamstrings",
+      "Shoulders",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/202858189.glb",
+    "bytes": 1434020,
+    "duration": 5.0,
+    "sha256": "327278cc01b5cd0a776542e34f8fc9bd2032effe70af017ad50f42878cab7871"
+  },
+  "video": "Esercizi/202858189/202858189.mp4",
+  "thumbnail": "Esercizi/202858189/202858189.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5,
+  "bytes": 613588,
+  "sha256": "975e39d030e967fcae81e8cab41d0a352d94d9a10c73feac94d89eae773cd210",
+  "metadata_file": "Esercizi/202858189/metadata.json"
+}

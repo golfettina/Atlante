@@ -1,0 +1,57 @@
+{
+  "id": 1804697274,
+  "slug": "affondi-in-avanti-alternati-con-bilanciere",
+  "name": "Barbell Lunges",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1804697274.glb",
+    "bytes": 1431256,
+    "duration": 4.1,
+    "sha256": "4c79407c5a4bdda6c8a67fbd892e13e4e13697167d2c7b865f068b5d7f7a6cf4"
+  },
+  "video": "Esercizi/1804697274/1804697274.mp4",
+  "thumbnail": "Esercizi/1804697274/1804697274.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.1,
+  "bytes": 963560,
+  "sha256": "900538d7c82d8195bcaa45073592419bf6616c03e26c9104b41a244b67807271",
+  "metadata_file": "Esercizi/1804697274/metadata.json"
+}

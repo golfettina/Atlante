@@ -1,0 +1,54 @@
+{
+  "id": 39086068,
+  "slug": "piegamenti-con-mani-su-fitball",
+  "name": "Push-up (on stability ball)",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/39086068.glb",
+    "bytes": 1357176,
+    "duration": 3.0,
+    "sha256": "8c8f0d7e4bb4d250daac371a76cc9b563d222b8e1567e6a9bdd752bfb6d24d36"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/39086068/39086068.mp4",
+  "thumbnail": "Esercizi/39086068/39086068.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 229359,
+  "sha256": "9ae13c72de71e013d11a3f07a9cdc5b045d0e8112bf51fe234faee7223b23796",
+  "metadata_file": "Esercizi/39086068/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 936079333,
+  "slug": "estensioni-per-tricipiti-sopra-la-testa-con-manubrio-a-un-braccio-da-seduti",
+  "name": "Single-Arm Tricep Extension",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/936079333.glb",
+    "bytes": 1357864,
+    "duration": 5.4,
+    "sha256": "ae689768286051986ed20676ac5a688d1dcbfe2a8e28516958d94d3ad7a2b92d"
+  },
+  "video": "Esercizi/936079333/936079333.mp4",
+  "thumbnail": "Esercizi/936079333/936079333.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.4,
+  "bytes": 496961,
+  "sha256": "4bca7660de0c615523a3c6214c75f15cf7f0432c8f41a6d7569b7cf4843662a3",
+  "metadata_file": "Esercizi/936079333/metadata.json"
+}

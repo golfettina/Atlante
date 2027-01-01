@@ -1,0 +1,54 @@
+{
+  "id": 1706095822,
+  "slug": "camminata-in-salita-sul-tapis-roulant",
+  "name": "Incline Treadmill Walk",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Loaded or locomotor movement",
+  "description": "A locomotor or load-moving exercise. The named variant specifies the support or equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1706095822.glb",
+    "bytes": 1329164,
+    "duration": 1.167,
+    "sha256": "7fb8aa674604310c22b67a37442306d00719b4ee418c939d039631c39245af84"
+  },
+  "video": "Esercizi/1706095822/1706095822.mp4",
+  "thumbnail": "Esercizi/1706095822/1706095822.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.167,
+  "bytes": 214193,
+  "sha256": "dd26b32d1b8aff0129713b6e9c9f4a17f2c6456ffaae8d0f4a2e5f3cef17c924",
+  "metadata_file": "Esercizi/1706095822/metadata.json"
+}

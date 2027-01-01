@@ -1,0 +1,54 @@
+{
+  "id": 1143480670,
+  "slug": "rematore-iso-laterale-hammer-strength-a-un-braccio",
+  "name": "Single-Arm Hammer Strength Iso-Lateral Row",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1143480670.glb",
+    "bytes": 1398892,
+    "duration": 1.733,
+    "sha256": "11c199cbe4a5d0f7f7ac7a3b1f94208a119ddba3b36d9d40c072283ef731c621"
+  },
+  "video": "Esercizi/1143480670/1143480670.mp4",
+  "thumbnail": "Esercizi/1143480670/1143480670.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.734,
+  "bytes": 116922,
+  "sha256": "1d24e861984e0fd96a02ec140239cf142d03c30ad2a7d6b7101d07a28f31d848",
+  "metadata_file": "Esercizi/1143480670/metadata.json"
+}

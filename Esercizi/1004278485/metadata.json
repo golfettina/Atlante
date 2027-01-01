@@ -1,0 +1,53 @@
+{
+  "id": 1004278485,
+  "slug": "alzate-frontali-al-cavo-basso",
+  "name": "Cable Front Raise",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1004278485.glb",
+    "bytes": 1394024,
+    "duration": 8.033,
+    "sha256": "21ad0aef59c66e4805e6d6a45f10b5bde69b2b7a8f3a2e06577596bc609bae08"
+  },
+  "video": "Esercizi/1004278485/1004278485.mp4",
+  "thumbnail": "Esercizi/1004278485/1004278485.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.034,
+  "bytes": 956510,
+  "sha256": "eb0a4ed5591a950df6a2ceb999678ad81ac2ea72fad9ed261f5b36299af14e0a",
+  "metadata_file": "Esercizi/1004278485/metadata.json"
+}

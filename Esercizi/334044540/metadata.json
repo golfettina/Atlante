@@ -1,0 +1,55 @@
+{
+  "id": 334044540,
+  "slug": "rematore-con-bilanciere-a-presa-supina-e-gomiti-ai-fianchi",
+  "name": "Underhand Barbell Row",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Biceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Biceps",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/334044540.glb",
+    "bytes": 1461376,
+    "duration": 7.0,
+    "sha256": "02ce506536888f617a153d8d6dab0fbc351944962344441d67c03b55caea96c7"
+  },
+  "video": "Esercizi/334044540/334044540.mp4",
+  "thumbnail": "Esercizi/334044540/334044540.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7,
+  "bytes": 1220362,
+  "sha256": "07476a75d1c814d1bd509ca7f1a4062f957065e8cc76bf3a4be8cf37ab8c8770",
+  "metadata_file": "Esercizi/334044540/metadata.json"
+}

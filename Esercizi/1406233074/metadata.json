@@ -1,0 +1,55 @@
+{
+  "id": 1406233074,
+  "slug": "panca-piana-al-collo-con-bilanciere",
+  "name": "Barbell guillotine bench press",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1406233074.glb",
+    "bytes": 1385320,
+    "duration": 3.0,
+    "sha256": "c087ae6f8bd11c6538e796418b89ef2ea926aa4705a34975a99860d020a5c5bb"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1406233074/1406233074.mp4",
+  "thumbnail": "Esercizi/1406233074/1406233074.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 324548,
+  "sha256": "b9b67c44b1d6ef8e3458df9b2c91e7b549c750e059179ad2a84ff9579f7eeea2",
+  "metadata_file": "Esercizi/1406233074/metadata.json"
+}

@@ -1,0 +1,46 @@
+{
+  "id": 139939048,
+  "slug": "torsioni-del-busto-da-seduto-con-elastico",
+  "name": "Band seated twist",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/139939048.glb",
+    "bytes": 1391892,
+    "duration": 3.0,
+    "sha256": "a14e1db32b8390aaab6d97396076b6ffa0749dbdd64d583d66dc8c41d1bb94bc"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/139939048/139939048.mp4",
+  "thumbnail": "Esercizi/139939048/139939048.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 449237,
+  "sha256": "2e1a481d8dc7811e2e8f11944ececb41502fef49835ec5f5c1e3028ff7f371e8",
+  "metadata_file": "Esercizi/139939048/metadata.json"
+}

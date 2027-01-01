@@ -1,0 +1,52 @@
+{
+  "id": 765151717,
+  "slug": "slanci-posteriori-delle-braccia-con-bilanciere-a-busto-flesso",
+  "name": "Barbell skier",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/765151717.glb",
+    "bytes": 1399348,
+    "duration": 3.0,
+    "sha256": "a5e17bce8c36c2cbad4ce821b365ce5dda8c9dd678dd1eb7f7a51014f5160c76"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/765151717/765151717.mp4",
+  "thumbnail": "Esercizi/765151717/765151717.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 186945,
+  "sha256": "54f1dc738a1850c7acc12363177875ea89f7d20382ce8859d9d0862451f79321",
+  "metadata_file": "Esercizi/765151717/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 2066355976,
+  "slug": "spinte-alternate-con-kettlebell-e-inclinazione-laterale",
+  "name": "Kettlebell seesaw press",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2066355976.glb",
+    "bytes": 1361300,
+    "duration": 3.0,
+    "sha256": "00ffe0b69a3b1fd49db597ef13d8b0050a810ccc62d5a560a83ac965beb6fc3a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/2066355976/2066355976.mp4",
+  "thumbnail": "Esercizi/2066355976/2066355976.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 189681,
+  "sha256": "6ca85fece9d70bef78bfdc693611977d3af51873ae43de72da2775a7c428f999",
+  "metadata_file": "Esercizi/2066355976/metadata.json"
+}

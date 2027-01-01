@@ -1,0 +1,55 @@
+{
+  "id": 420964932,
+  "slug": "trazioni-archer",
+  "name": "Archer Pull-Up",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/420964932.glb",
+    "bytes": 1283716,
+    "duration": 3.0,
+    "sha256": "880602967f966184e462ff884d05d7a6478ee9301051a5934ef137ae23ccddda"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/420964932/420964932.mp4",
+  "thumbnail": "Esercizi/420964932/420964932.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 168199,
+  "sha256": "70a78b4a1683c21f18ddb408ea5e50d29277fbf39bf2eac23c9536e385c92924",
+  "metadata_file": "Esercizi/420964932/metadata.json"
+}

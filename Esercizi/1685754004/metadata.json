@@ -1,0 +1,50 @@
+{
+  "id": 1685754004,
+  "slug": "curl-con-elastico-in-piedi",
+  "name": "Band Curl",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1685754004.glb",
+    "bytes": 1452104,
+    "duration": 3.2,
+    "sha256": "6b0dcb367d5387d244229ece3610bd616a093b043dfbbfeed38e3f5da6afd058"
+  },
+  "video": "Esercizi/1685754004/1685754004.mp4",
+  "thumbnail": "Esercizi/1685754004/1685754004.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 347987,
+  "sha256": "886da0b31e22ca4f9e65900ce8c33a5be3dcb75185d051c8b472ebdf5ecf376b",
+  "metadata_file": "Esercizi/1685754004/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 341446264,
+  "slug": "piegamenti-con-calcio-esterno-della-gamba",
+  "name": "Outside leg kick push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/341446264.glb",
+    "bytes": 1392524,
+    "duration": 3.0,
+    "sha256": "b79987731ac32e5ac38e76eb2129d40dc3a2625eddb185448cb76802e424a942"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/341446264/341446264.mp4",
+  "thumbnail": "Esercizi/341446264/341446264.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 894547,
+  "sha256": "3eee2cf07252c5023d69fe99d97efa7ff02b67595b42cd1945f9d85bbe2827b0",
+  "metadata_file": "Esercizi/341446264/metadata.json"
+}

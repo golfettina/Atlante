@@ -1,0 +1,56 @@
+{
+  "id": 1948872617,
+  "slug": "affondi-all-indietro-assistiti-con-cinghie-da-sospensione",
+  "name": "Suspension Assisted Reverse Lunge",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1948872617.glb",
+    "bytes": 1446200,
+    "duration": 4.5,
+    "sha256": "af4569fa0cab868379a7e9243ce8508a13705b823ddacf88eb6a0f25176a1aee"
+  },
+  "video": "Esercizi/1948872617/1948872617.mp4",
+  "thumbnail": "Esercizi/1948872617/1948872617.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.5,
+  "bytes": 639817,
+  "sha256": "0311b347fcfd3cdda3985bd96d198866898787571b0ab25e96ee254ae7593675",
+  "metadata_file": "Esercizi/1948872617/metadata.json"
+}

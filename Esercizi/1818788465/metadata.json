@@ -1,0 +1,61 @@
+{
+  "id": 1818788465,
+  "slug": "step-up-a-corpo-libero-su-box-basso",
+  "name": "Bodyweight Step-Up",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Adductors",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Adductors",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1818788465.glb",
+    "bytes": 1405808,
+    "duration": 4.133,
+    "sha256": "6c9c03a0915edd5fdd5d54cfbcaccee8b4144655028b31ad43896873654adbc6"
+  },
+  "video": "Esercizi/1818788465/1818788465.mp4",
+  "thumbnail": "Esercizi/1818788465/1818788465.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.134,
+  "bytes": 449022,
+  "sha256": "b96b2eeaad37ab666d3038df29aa4e89a74d45eb26f90ed83df94c2fdeb57076",
+  "metadata_file": "Esercizi/1818788465/metadata.json"
+}

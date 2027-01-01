@@ -1,0 +1,56 @@
+{
+  "id": 224262932,
+  "slug": "corsa-a-intervalli",
+  "name": "Running Intervals",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/224262932.glb",
+    "bytes": 1395688,
+    "duration": 3.533,
+    "sha256": "19735753adf9186fcd72ea8115a65d8471947559899ecebd0f7a4e42f417ea35"
+  },
+  "video": "Esercizi/224262932/224262932.mp4",
+  "thumbnail": "Esercizi/224262932/224262932.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.534,
+  "bytes": 1022329,
+  "sha256": "9f918e28fd310c4f706f5ce9597c91d6361891a6877170af02209586b071def9",
+  "metadata_file": "Esercizi/224262932/metadata.json"
+}

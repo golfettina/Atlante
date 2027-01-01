@@ -1,0 +1,50 @@
+{
+  "id": 676055397,
+  "slug": "ginocchia-al-petto-in-sospensione",
+  "name": "Suspension Knee Tuck",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/676055397.glb",
+    "bytes": 1428996,
+    "duration": 3.6,
+    "sha256": "5f43bc55d355fb4375c39a27b539768977cc3d187821184d58212199af2d7441"
+  },
+  "video": "Esercizi/676055397/676055397.mp4",
+  "thumbnail": "Esercizi/676055397/676055397.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.6,
+  "bytes": 640171,
+  "sha256": "75eec2b4524fa9de1b6d1b4a427c79eb1f2c371c01dcd4cd8ac7bcdc0ea50a94",
+  "metadata_file": "Esercizi/676055397/metadata.json"
+}

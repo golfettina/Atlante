@@ -1,0 +1,57 @@
+{
+  "id": 57456331,
+  "slug": "step-down-laterale-da-box-basso-con-tocco-a-terra",
+  "name": "Single-Leg Step-Down",
+  "equipment": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/57456331.glb",
+    "bytes": 1389456,
+    "duration": 3.167,
+    "sha256": "1ca447563c1b89f616df391523cfadd0385dfb7a7fc0ea44734d31084314bd02"
+  },
+  "video": "Esercizi/57456331/57456331.mp4",
+  "thumbnail": "Esercizi/57456331/57456331.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.167,
+  "bytes": 362258,
+  "sha256": "acf0a6f12e659c63e9bd41616f8199ca6c9261605faa14f78e41923438901bc0",
+  "metadata_file": "Esercizi/57456331/metadata.json"
+}

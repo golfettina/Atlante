@@ -1,0 +1,58 @@
+{
+  "id": 1227966062,
+  "slug": "calf-raise-con-fitball-contro-il-muro",
+  "name": "Exercise ball on the wall calf raise",
+  "equipment": [
+    "Dumbbells",
+    "Stability ball",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Stability ball",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1227966062.glb",
+    "bytes": 1339704,
+    "duration": 3.0,
+    "sha256": "8f31798023ae7dd7aca1d626f5ef6e30c39d50472fd0e8ecfe30374876e6b5ee"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Stability ball",
+      "Wall"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/1227966062/1227966062.mp4",
+  "thumbnail": "Esercizi/1227966062/1227966062.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 184975,
+  "sha256": "199cf293dd3d4b15394f48709bc33f9b02f223e82e027607489cd2e8a36146c5",
+  "metadata_file": "Esercizi/1227966062/metadata.json"
+}

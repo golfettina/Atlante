@@ -1,0 +1,57 @@
+{
+  "id": 974295380,
+  "slug": "windmill-con-manubrio",
+  "name": "Dumbbell Windmill",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/974295380.glb",
+    "bytes": 1416704,
+    "duration": 4.7,
+    "sha256": "6084476c1fbe3297255b368528b61a003b34917e89fcf778f52ca7824f0372d3"
+  },
+  "video": "Esercizi/974295380/974295380.mp4",
+  "thumbnail": "Esercizi/974295380/974295380.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.7,
+  "bytes": 475671,
+  "sha256": "ac3dfdb3a6218c409d600f897706fab4df089075be6b3f0d3dc24ff9a538df33",
+  "metadata_file": "Esercizi/974295380/metadata.json"
+}

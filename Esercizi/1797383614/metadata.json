@@ -1,0 +1,57 @@
+{
+  "id": 1797383614,
+  "slug": "stacco-rumeno-con-manubri-in-appoggio-sfalsato",
+  "name": "Kickstand Dumbbell Romanian Deadlift",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Calves",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Calves",
+      "Adductors"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1797383614.glb",
+    "bytes": 1421764,
+    "duration": 3.5,
+    "sha256": "c04d43e68cea0e6e76b9b5db5f5879331f66e0707c90ca6f6a6e9d675a37be3d"
+  },
+  "video": "Esercizi/1797383614/1797383614.mp4",
+  "thumbnail": "Esercizi/1797383614/1797383614.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.5,
+  "bytes": 448328,
+  "sha256": "4f1c6c17846d51e566e9993803e4f7f7ccde3a03792b3978880ff6549c2ef375",
+  "metadata_file": "Esercizi/1797383614/metadata.json"
+}

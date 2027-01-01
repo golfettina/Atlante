@@ -1,0 +1,60 @@
+{
+  "id": 1472311065,
+  "slug": "equilibrio-su-una-gamba-per-la-propriocezione-della-caviglia",
+  "name": "Single-Leg Balance (Ankle Proprioception)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Core",
+    "Hamstrings",
+    "Adductors",
+    "Tibialis Anterior"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Core",
+      "Hamstrings",
+      "Adductors",
+      "Tibialis Anterior"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1472311065.glb",
+    "bytes": 1414624,
+    "duration": 8.533,
+    "sha256": "5b662015366efd0b6d67a88c18650b14c7c1cfb1b66b2a24ce0881f83d41523d"
+  },
+  "video": "Esercizi/1472311065/1472311065.mp4",
+  "thumbnail": "Esercizi/1472311065/1472311065.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.534,
+  "bytes": 706592,
+  "sha256": "4dd4e9e90348ee68918e2d96485ce6049b89a661d9d25dc43954ea8e9324ce3d",
+  "metadata_file": "Esercizi/1472311065/metadata.json"
+}

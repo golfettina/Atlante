@@ -1,0 +1,57 @@
+{
+  "id": 2034460966,
+  "slug": "affondi-all-indietro-con-bilanciere",
+  "name": "Barbell Reverse Lunge",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2034460966.glb",
+    "bytes": 1465140,
+    "duration": 8.533,
+    "sha256": "a166ec4e37386daf930a0003b95c128547083c8ad002f18a0587c1c509bd4460"
+  },
+  "video": "Esercizi/2034460966/2034460966.mp4",
+  "thumbnail": "Esercizi/2034460966/2034460966.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.534,
+  "bytes": 1616126,
+  "sha256": "f223850d4af2a6fd8f37e777dfc9924ae527649f9ca4309c05c8d0c40966805a",
+  "metadata_file": "Esercizi/2034460966/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 574871399,
+  "slug": "spider-curl",
+  "name": "Spider Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/574871399.glb",
+    "bytes": 1435968,
+    "duration": 4.8,
+    "sha256": "8fd2ab0ec57442298bc934d0eb0365dc12eb90b09637b9ec3df402155dd9721e"
+  },
+  "video": "Esercizi/574871399/574871399.mp4",
+  "thumbnail": "Esercizi/574871399/574871399.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.8,
+  "bytes": 919267,
+  "sha256": "98cc0b0cae0d0fc8ec18c16873bc51edca2f0666510803a8509dc7fc2d095e23",
+  "metadata_file": "Esercizi/574871399/metadata.json"
+}

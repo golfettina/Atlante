@@ -1,0 +1,53 @@
+{
+  "id": 321566315,
+  "slug": "lat-machine-al-petto-a-presa-prona-stretta",
+  "name": "Narrow Pulldown",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/321566315.glb",
+    "bytes": 1371268,
+    "duration": 4.0,
+    "sha256": "7b49193bedb7e6363a72dcd1013ad0dbf075cc1842178678920d5608b0cb1b91"
+  },
+  "video": "Esercizi/321566315/321566315.mp4",
+  "thumbnail": "Esercizi/321566315/321566315.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 501053,
+  "sha256": "bb678cbf6312e686f8a7aa1a3c9f81bb1bec884d7e11aab70ce162655a716462",
+  "metadata_file": "Esercizi/321566315/metadata.json"
+}

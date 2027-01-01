@@ -1,0 +1,57 @@
+{
+  "id": 1341072486,
+  "slug": "piegamenti-sulle-braccia-a-presa-larga-con-mani-rialzate",
+  "name": "Incline Push-Up Wide",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1341072486.glb",
+    "bytes": 1330120,
+    "duration": 3.8,
+    "sha256": "28f4acbbfec6fb49ae7291aacd5c85a9b7073eda38c60bcb051f951ad7c3491f"
+  },
+  "video": "Esercizi/1341072486/1341072486.mp4",
+  "thumbnail": "Esercizi/1341072486/1341072486.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.8,
+  "bytes": 348921,
+  "sha256": "9b15079d38dc95ce341021b2782f3bf4d41c6ea48bb9913e6383a29319b5c4e3",
+  "metadata_file": "Esercizi/1341072486/metadata.json"
+}

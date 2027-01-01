@@ -1,0 +1,61 @@
+{
+  "id": 1622159351,
+  "slug": "devil-press-con-due-manubri",
+  "name": "Devil Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Chest",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Triceps",
+    "Core",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Chest",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Triceps",
+      "Core",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1622159351.glb",
+    "bytes": 1437676,
+    "duration": 4.933,
+    "sha256": "04c495bac69d3c1b581d9d9629caa805ee7e0c670f5fdb27c04f38ab59a9ac4d"
+  },
+  "video": "Esercizi/1622159351/1622159351.mp4",
+  "thumbnail": "Esercizi/1622159351/1622159351.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.934,
+  "bytes": 621223,
+  "sha256": "b2e742db1c3f0615be4a92b1314372baccde30aef14eb01579947f1529040719",
+  "metadata_file": "Esercizi/1622159351/metadata.json"
+}

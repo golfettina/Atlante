@@ -1,0 +1,54 @@
+{
+  "id": 1341583907,
+  "slug": "piegamenti-con-spostamento-circolare",
+  "name": "Clock push-up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1341583907.glb",
+    "bytes": 1378512,
+    "duration": 3.0,
+    "sha256": "93875342cd04162dd3e0771b8281c45e4dda1254bfad511e0114c48d36630d8b"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1341583907/1341583907.mp4",
+  "thumbnail": "Esercizi/1341583907/1341583907.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 641020,
+  "sha256": "f98fff3aed31f09844e0ddada6924d79673059a658515cc7e63cbf529a4a6dc8",
+  "metadata_file": "Esercizi/1341583907/metadata.json"
+}

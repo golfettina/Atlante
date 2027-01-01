@@ -1,0 +1,51 @@
+{
+  "id": 553004130,
+  "slug": "alzate-laterali-a-un-braccio-con-manubrio-su-un-fianco-a-terra",
+  "name": "Lying One-Arm Lateral Raise",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/553004130.glb",
+    "bytes": 1400676,
+    "duration": 2.833,
+    "sha256": "a65017529b98d78af50222308fb7eba192710199719530053fa3eb295e9d2b62"
+  },
+  "video": "Esercizi/553004130/553004130.mp4",
+  "thumbnail": "Esercizi/553004130/553004130.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.834,
+  "bytes": 632561,
+  "sha256": "b0deacd8e342a524652e2bb8048da690ba6c6817779d475e4bf9ec684e83ed40",
+  "metadata_file": "Esercizi/553004130/metadata.json"
+}

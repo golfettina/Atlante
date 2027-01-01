@@ -1,0 +1,53 @@
+{
+  "id": 710405407,
+  "slug": "retrazione-scapolare-da-seduti",
+  "name": "Seated Scapular Retraction",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/710405407.glb",
+    "bytes": 1390384,
+    "duration": 2.867,
+    "sha256": "cb6d25c220f0bbbe290702dfbb99ac93fc8d7d00029a8c24e94d1b5f69fde5e8"
+  },
+  "video": "Esercizi/710405407/710405407.mp4",
+  "thumbnail": "Esercizi/710405407/710405407.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.867,
+  "bytes": 225647,
+  "sha256": "aa91e7b129d4988319fe58829d4eb5e93d13e3aa2168084a41a87d3ce1cb68ca",
+  "metadata_file": "Esercizi/710405407/metadata.json"
+}

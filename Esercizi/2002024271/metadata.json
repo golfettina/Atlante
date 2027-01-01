@@ -1,0 +1,52 @@
+{
+  "id": 2002024271,
+  "slug": "slancio-con-due-kettlebell",
+  "name": "Kettlebell double jerk",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2002024271.glb",
+    "bytes": 1369096,
+    "duration": 3.0,
+    "sha256": "fbef3cd7968b2147e555c4b498a623336a22a4cf8dad70fca8465d487f254fae"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/2002024271/2002024271.mp4",
+  "thumbnail": "Esercizi/2002024271/2002024271.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 430952,
+  "sha256": "227ce453d8075d24a78ef5e8520c4d9b0351a441f54e5c526654b42788223c82",
+  "metadata_file": "Esercizi/2002024271/metadata.json"
+}

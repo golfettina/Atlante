@@ -1,0 +1,55 @@
+{
+  "id": 904368981,
+  "slug": "spinte-scapolari-con-manubri-su-panca-inclinata",
+  "name": "Dumbbell incline shoulder raise",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Serratus anterior"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/904368981.glb",
+    "bytes": 1387140,
+    "duration": 3.0,
+    "sha256": "9872d1afcbf42086b3feecfc410602b5612f8f8587e7bc3d5eaa82eab718df11"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Serratus anterior"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "video": "Esercizi/904368981/904368981.mp4",
+  "thumbnail": "Esercizi/904368981/904368981.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 133228,
+  "sha256": "17f7418c1debea620a19a586c68bcbd633af2f19dc9e345d36d229ad5be35f40",
+  "metadata_file": "Esercizi/904368981/metadata.json"
+}

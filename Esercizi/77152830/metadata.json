@@ -1,0 +1,58 @@
+{
+  "id": 77152830,
+  "slug": "squat-bulgaro-con-bilanciere-e-piede-posteriore-su-box-basso",
+  "name": "One Leg Barbell Squat",
+  "equipment": [
+    "Barbell",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Adductors",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Adductors",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Barbell",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/77152830.glb",
+    "bytes": 1432280,
+    "duration": 2.6,
+    "sha256": "8c0cb98d361fc2988f4e8b14dc21846078458a01a8675bd47ac6694b5d1819ed"
+  },
+  "video": "Esercizi/77152830/77152830.mp4",
+  "thumbnail": "Esercizi/77152830/77152830.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.6,
+  "bytes": 507557,
+  "sha256": "e30a9724ac45aa1d16cd5c6d6ace0434d8c294d9c2200f79493957bc98e7182f",
+  "metadata_file": "Esercizi/77152830/metadata.json"
+}

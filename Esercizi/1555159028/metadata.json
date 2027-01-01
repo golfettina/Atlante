@@ -1,0 +1,46 @@
+{
+  "id": 1555159028,
+  "slug": "plank-laterale-sull-avambraccio",
+  "name": "Elbow Side Plank",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Wrist and forearm",
+  "description": "An exercise focusing on wrist or forearm control, as indicated by the movement name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1555159028.glb",
+    "bytes": 1399824,
+    "duration": 6.933,
+    "sha256": "24a88bdca825561af4a33db70fdc37582c4e1a51dce0305af4a68476b7d52e54"
+  },
+  "video": "Esercizi/1555159028/1555159028.mp4",
+  "thumbnail": "Esercizi/1555159028/1555159028.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.71,
+  "duration_seconds": 6.934,
+  "bytes": 574129,
+  "sha256": "6644a86b0b0ba81d0b9fd3b18b763c754387ba4ccc424f5a1f7751bbd867e48a",
+  "metadata_file": "Esercizi/1555159028/metadata.json"
+}

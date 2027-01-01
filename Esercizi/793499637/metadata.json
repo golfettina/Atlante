@@ -1,0 +1,51 @@
+{
+  "id": 793499637,
+  "slug": "push-press-con-manubri",
+  "name": "Dumbbell Push Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/793499637.glb",
+    "bytes": 1416964,
+    "duration": 3.8,
+    "sha256": "a01b77fdb73b06e5f4489469d4608a085349d9b398dff12fb9d11dfef84601f2"
+  },
+  "video": "Esercizi/793499637/793499637.mp4",
+  "thumbnail": "Esercizi/793499637/793499637.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.8,
+  "bytes": 329917,
+  "sha256": "4740a3487e7963660c2fd77971555fca9b7145b302d7f6dda681a7cf434aad98",
+  "metadata_file": "Esercizi/793499637/metadata.json"
+}

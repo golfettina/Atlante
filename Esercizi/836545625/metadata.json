@@ -1,0 +1,56 @@
+{
+  "id": 836545625,
+  "slug": "bear-crawl",
+  "name": "Bear Crawl",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Quadriceps",
+    "Glutes",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Quadriceps",
+      "Glutes",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/836545625.glb",
+    "bytes": 1385896,
+    "duration": 2.333,
+    "sha256": "3dafa16bbc0fdb481537ebc9a1f3e878be04b6f31fabb3a358461da57bdcfacd"
+  },
+  "video": "Esercizi/836545625/836545625.mp4",
+  "thumbnail": "Esercizi/836545625/836545625.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.334,
+  "bytes": 767392,
+  "sha256": "857b3047fdc3284423985c654019423220bebad973c2be2ed5172c796dd75051",
+  "metadata_file": "Esercizi/836545625/metadata.json"
+}

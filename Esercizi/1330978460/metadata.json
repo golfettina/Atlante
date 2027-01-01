@@ -1,0 +1,60 @@
+{
+  "id": 1330978460,
+  "slug": "boxe-a-vuoto",
+  "name": "Shadow Boxing",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Chest",
+    "Biceps",
+    "Forearms",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Chest",
+      "Biceps",
+      "Forearms",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1330978460.glb",
+    "bytes": 1411376,
+    "duration": 6.133,
+    "sha256": "13affd77e00c8ff9e41a813d3db4a96e5d18cf5eaf88cf96ea7f51c60acf6bc7"
+  },
+  "video": "Esercizi/1330978460/1330978460.mp4",
+  "thumbnail": "Esercizi/1330978460/1330978460.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.134,
+  "bytes": 1205344,
+  "sha256": "3b3ed7a53ff231257e29b0fcc270b787acceb63ff6dc11f5aa43e6cf34da9014",
+  "metadata_file": "Esercizi/1330978460/metadata.json"
+}

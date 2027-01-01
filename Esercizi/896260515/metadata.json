@@ -1,0 +1,60 @@
+{
+  "id": 896260515,
+  "slug": "squat-profondo-e-piegamento-in-avanti-a-corpo-libero",
+  "name": "Bodyweight Squat to Stand",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Calves",
+    "Lower Back",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Calves",
+      "Lower Back",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/896260515.glb",
+    "bytes": 1435260,
+    "duration": 9.867,
+    "sha256": "ed1624b31f601446027d719125df23436c118e644189c6a47961d121e23dfd40"
+  },
+  "video": "Esercizi/896260515/896260515.mp4",
+  "thumbnail": "Esercizi/896260515/896260515.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9.867,
+  "bytes": 1466419,
+  "sha256": "a00049903d273d38638cfe0cbbcfe6ce14804d6762e20cb5c59ed912841d184d",
+  "metadata_file": "Esercizi/896260515/metadata.json"
+}

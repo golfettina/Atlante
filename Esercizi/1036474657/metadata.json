@@ -1,0 +1,54 @@
+{
+  "id": 1036474657,
+  "slug": "piegamenti-sulla-cupola-del-bosu",
+  "name": "Push up on bosu ball",
+  "equipment": [
+    "BOSU"
+  ],
+  "equipment_taxonomy": [
+    "BOSU"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1036474657.glb",
+    "bytes": 1413408,
+    "duration": 3.0,
+    "sha256": "8af09f1798294f45a5f61023a2d074dc6b9209ca7021c01d99fab7ef88cabf79"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "BOSU"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1036474657/1036474657.mp4",
+  "thumbnail": "Esercizi/1036474657/1036474657.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 303192,
+  "sha256": "be03b3e35c23fe47347c28bee6be2fd19826c539eeb87c11847fb75cdb91c0d8",
+  "metadata_file": "Esercizi/1036474657/metadata.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 1141442491,
+  "slug": "lancio-della-palla-medica-a-terra",
+  "name": "Medicine Ball Slam",
+  "equipment": [
+    "Medicine ball"
+  ],
+  "equipment_taxonomy": [
+    "Medicine ball"
+  ],
+  "primary_muscles": [
+    "Core",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Back",
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Back",
+      "Quadriceps",
+      "Glutes"
+    ],
+    "equipment": [
+      "Medicine ball"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1141442491.glb",
+    "bytes": 1391244,
+    "duration": 3.633,
+    "sha256": "610784ee53ed970e87b7074d65cac0abae7d63c471b9b66d8c3535f69f0e14af"
+  },
+  "video": "Esercizi/1141442491/1141442491.mp4",
+  "thumbnail": "Esercizi/1141442491/1141442491.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.634,
+  "bytes": 284711,
+  "sha256": "dc1b3cbb4d8f4b8741ff43b713ab59544a589dc87bde8d6e60332ec73231c7a5",
+  "metadata_file": "Esercizi/1141442491/metadata.json"
+}

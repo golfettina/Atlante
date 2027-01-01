@@ -1,0 +1,56 @@
+{
+  "id": 250143465,
+  "slug": "leg-press-a-una-gamba",
+  "name": "Single-Leg Press",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/250143465.glb",
+    "bytes": 1352808,
+    "duration": 3.3,
+    "sha256": "177e0140fb9dc13b6bf20943e22d18ea1d77ce79676bee572b9092117f49c01b"
+  },
+  "video": "Esercizi/250143465/250143465.mp4",
+  "thumbnail": "Esercizi/250143465/250143465.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 645072,
+  "sha256": "5e04417cbe1376b1d939f4c1b3258e9d9f1b0d39975357e105ff19e7635db27a",
+  "metadata_file": "Esercizi/250143465/metadata.json"
+}

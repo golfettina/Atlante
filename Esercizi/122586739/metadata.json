@@ -1,0 +1,55 @@
+{
+  "id": 122586739,
+  "slug": "rematore-a-busto-inclinato-con-manubri-a-presa-neutra-verso-i-fianchi",
+  "name": "Bent Over Two-Dumbbell Row Palms In",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/122586739.glb",
+    "bytes": 1414492,
+    "duration": 2.3,
+    "sha256": "500e003c09964179bca92ffed96f3a89cd454c54b81fd1b37ad971357f4140a8"
+  },
+  "video": "Esercizi/122586739/122586739.mp4",
+  "thumbnail": "Esercizi/122586739/122586739.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 2.3,
+  "bytes": 335073,
+  "sha256": "4fad76fc9a9062b1adf8bf549f81f1326fdb2300e9f5821eed623fac3b8c14ea",
+  "metadata_file": "Esercizi/122586739/metadata.json"
+}

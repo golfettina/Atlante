@@ -1,0 +1,58 @@
+{
+  "id": 77352764,
+  "slug": "rematore-al-cavo-alto-a-un-braccio-con-il-petto-in-appoggio",
+  "name": "Single-Arm High Cable Row, Seated on a Bench (chest-supported)",
+  "equipment": [
+    "Cable machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Bench",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Trapezius",
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Trapezius",
+      "Biceps"
+    ],
+    "equipment": [
+      "Cable machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/77352764.glb",
+    "bytes": 1416768,
+    "duration": 3.1,
+    "sha256": "05e50a68643e7a7633add0b1cb07cad920c636da752bb3a234664d55b16857c8"
+  },
+  "video": "Esercizi/77352764/77352764.mp4",
+  "thumbnail": "Esercizi/77352764/77352764.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.1,
+  "bytes": 300170,
+  "sha256": "b8a2794d66220441cf9d654b1c5010ef4f9fd6e90b78a85ea5d7444863138af1",
+  "metadata_file": "Esercizi/77352764/metadata.json"
+}

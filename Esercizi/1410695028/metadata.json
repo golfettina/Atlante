@@ -1,0 +1,59 @@
+{
+  "id": 1410695028,
+  "slug": "strappo-in-semipiegata-con-bilanciere-dalla-sospensione-bassa",
+  "name": "Barbell Power Snatch",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1410695028.glb",
+    "bytes": 1462412,
+    "duration": 5.8,
+    "sha256": "b67d3fedab9f84d7d8c94d3b0e20bce5f78d8e2983719b05a8da67424f9db4bd"
+  },
+  "video": "Esercizi/1410695028/1410695028.mp4",
+  "thumbnail": "Esercizi/1410695028/1410695028.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.8,
+  "bytes": 1285776,
+  "sha256": "e60776591f1d38fb4076bc196acd927cbe11191c6da32863850840fab440500b",
+  "metadata_file": "Esercizi/1410695028/metadata.json"
+}

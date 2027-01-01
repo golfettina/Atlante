@@ -1,0 +1,54 @@
+{
+  "id": 1576343205,
+  "slug": "frog-stand",
+  "name": "Frog planche",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1576343205.glb",
+    "bytes": 1373044,
+    "duration": 2.1,
+    "sha256": "08d2785cfbc42f04bdb0afe843b5f241d2eb509f191e9ea8a3cda97b79d1f883"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1576343205/1576343205.mp4",
+  "thumbnail": "Esercizi/1576343205/1576343205.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 177021,
+  "sha256": "3d3156bc730eb30b619ee24e35a2beafae7701940bbe472918d9fb1fac1db552",
+  "metadata_file": "Esercizi/1576343205/metadata.json"
+}

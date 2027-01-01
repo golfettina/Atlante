@@ -1,0 +1,52 @@
+{
+  "id": 902243123,
+  "slug": "rotazione-toracica-in-quadrupedia-con-passaggio-sotto-il-braccio",
+  "name": "Quadruped thread-the-needle thoracic rotation",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/902243123.glb",
+    "bytes": 1399484,
+    "duration": 5.833,
+    "sha256": "21f33b98b2f1782914da7acfc8df85be90c873ccf5a1608ac6ae86ea298f7829"
+  },
+  "video": "Esercizi/902243123/902243123.mp4",
+  "thumbnail": "Esercizi/902243123/902243123.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.834,
+  "bytes": 469620,
+  "sha256": "6c13f29eadede5938645290861d87352dbdf717081b03cf0fa185f957cf7d087",
+  "metadata_file": "Esercizi/902243123/metadata.json"
+}

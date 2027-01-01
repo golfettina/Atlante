@@ -1,0 +1,56 @@
+{
+  "id": 1896174272,
+  "slug": "jm-press",
+  "name": "JM Press",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1896174272.glb",
+    "bytes": 1353868,
+    "duration": 6.7,
+    "sha256": "a924380625aa37b50e3717a722a1d64619caaff40efa5199130f28f6b61b86bc"
+  },
+  "video": "Esercizi/1896174272/1896174272.mp4",
+  "thumbnail": "Esercizi/1896174272/1896174272.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.7,
+  "bytes": 915711,
+  "sha256": "c5098059e59b02fdacc99b066bb089ce447f3c1126401a141dc2d1d81eb7b3bd",
+  "metadata_file": "Esercizi/1896174272/metadata.json"
+}

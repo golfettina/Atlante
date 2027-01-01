@@ -1,0 +1,51 @@
+{
+  "id": 581282888,
+  "slug": "curl-a-martello-con-manubri-in-piedi",
+  "name": "Dumbbell Hammer Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/581282888.glb",
+    "bytes": 1435068,
+    "duration": 8.8,
+    "sha256": "5dd09822ed01e953b1b38cc1c640b6e19f60cac9abc36c0ef810431dfcb345ea"
+  },
+  "video": "Esercizi/581282888/581282888.mp4",
+  "thumbnail": "Esercizi/581282888/581282888.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.8,
+  "bytes": 769997,
+  "sha256": "6019f27c6f7863f7c7b2dcd5665248ff46d4d35ab36136bcd84575a96f059d0c",
+  "metadata_file": "Esercizi/581282888/metadata.json"
+}

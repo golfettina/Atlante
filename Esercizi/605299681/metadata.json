@@ -1,0 +1,54 @@
+{
+  "id": 605299681,
+  "slug": "curl-con-manubri-da-seduti",
+  "name": "Seated Dumbbell Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/605299681.glb",
+    "bytes": 1385252,
+    "duration": 3.867,
+    "sha256": "c619090f5fd4b9191a937d48b2dd18d5182352c969032c4e0c3d13e76a4e10a6"
+  },
+  "video": "Esercizi/605299681/605299681.mp4",
+  "thumbnail": "Esercizi/605299681/605299681.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.867,
+  "bytes": 535532,
+  "sha256": "f7f93f2c002028a368bafedd9601f9f72181f99ca262d10237660e9938b3d7bb",
+  "metadata_file": "Esercizi/605299681/metadata.json"
+}

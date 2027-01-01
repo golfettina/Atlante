@@ -1,0 +1,54 @@
+{
+  "id": 785276319,
+  "slug": "curl-a-un-braccio-in-sospensione",
+  "name": "Suspension Single-Arm Biceps Curl",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/785276319.glb",
+    "bytes": 1427040,
+    "duration": 5.033,
+    "sha256": "89c01719f87e8ec5e286032289f569896a517884230810e14c66def4ab3f06bd"
+  },
+  "video": "Esercizi/785276319/785276319.mp4",
+  "thumbnail": "Esercizi/785276319/785276319.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 425553,
+  "sha256": "0abfc2059020040e23aae601de34899a39eedaa99387e4cb5ab023e3f1bd311e",
+  "metadata_file": "Esercizi/785276319/metadata.json"
+}

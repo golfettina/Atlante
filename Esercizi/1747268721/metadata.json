@@ -1,0 +1,50 @@
+{
+  "id": 1747268721,
+  "slug": "chiusure-a-v-a-ginocchia-flesse",
+  "name": "V-Up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1747268721.glb",
+    "bytes": 1384396,
+    "duration": 4.1,
+    "sha256": "b9f69555c0bcfffce872e7940e870d11f96d29581167770b8c469a256f229d0a"
+  },
+  "video": "Esercizi/1747268721/1747268721.mp4",
+  "thumbnail": "Esercizi/1747268721/1747268721.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.1,
+  "bytes": 905700,
+  "sha256": "f9e36f24c8171d4e289bb18cfaf01219d0631d0570f2517e53d53b47f230583f",
+  "metadata_file": "Esercizi/1747268721/metadata.json"
+}

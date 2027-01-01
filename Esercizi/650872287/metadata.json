@@ -1,0 +1,63 @@
+{
+  "id": 650872287,
+  "slug": "squat-bulgaro-assistito-con-kettlebell",
+  "name": "Kettlebell Assisted Bulgarian Split Squat",
+  "equipment": [
+    "Kettlebell",
+    "Bench",
+    "Trekking pole"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Bench",
+    "Trekking pole",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bench",
+      "Trekking pole"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/650872287.glb",
+    "bytes": 1329796,
+    "duration": 3.7,
+    "sha256": "a7f16569cd759b9716049eb4e113716a120d2e74d392fa9e6a9fcbba0c5c2411"
+  },
+  "video": "Esercizi/650872287/650872287.mp4",
+  "thumbnail": "Esercizi/650872287/650872287.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.7,
+  "bytes": 491416,
+  "sha256": "495617dafdc4febc48ae1001073de324c166030d1eaf9e447830823582dcc72f",
+  "metadata_file": "Esercizi/650872287/metadata.json"
+}

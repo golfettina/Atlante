@@ -1,0 +1,50 @@
+{
+  "id": 1200089367,
+  "slug": "face-pull-con-elastico-ad-ancoraggio-alto",
+  "name": "Band High Face Pull",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1200089367.glb",
+    "bytes": 1301372,
+    "duration": 3.3,
+    "sha256": "dedf343d6d051e441294e6e75ccf2bf064e869d76bc714472173f50c1b97e821"
+  },
+  "video": "Esercizi/1200089367/1200089367.mp4",
+  "thumbnail": "Esercizi/1200089367/1200089367.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 427210,
+  "sha256": "21323e8ab275896a0a89b5c770665983dd92d09720c459ae06a3a8e4f279751b",
+  "metadata_file": "Esercizi/1200089367/metadata.json"
+}

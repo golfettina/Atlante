@@ -1,0 +1,55 @@
+{
+  "id": 1413761162,
+  "slug": "trazioni-con-spostamento-laterale",
+  "name": "Side-to-side chin",
+  "equipment": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Pull-up bar"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1413761162.glb",
+    "bytes": 1285108,
+    "duration": 3.0,
+    "sha256": "9e4fdc7d14f41c36a7856ded9fac6d8ba8c9a9036b04bce70f34d7b026195f29"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Forearms"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Pull-up bar"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/1413761162/1413761162.mp4",
+  "thumbnail": "Esercizi/1413761162/1413761162.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 156548,
+  "sha256": "95689d3d0be7e3baa42d3d3d7d3c6a86021002345389e864b4edfbeebdde22de",
+  "metadata_file": "Esercizi/1413761162/metadata.json"
+}

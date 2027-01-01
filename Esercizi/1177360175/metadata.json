@@ -1,0 +1,47 @@
+{
+  "id": 1177360175,
+  "slug": "crunch-laterale-al-cavo-in-piedi",
+  "name": "Cable side crunch",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1177360175.glb",
+    "bytes": 1352808,
+    "duration": 3.0,
+    "sha256": "8caf18b1dd404ae3f911d5938ec1733122e4425cb5bac8328501a1557fffc163"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1177360175/1177360175.mp4",
+  "thumbnail": "Esercizi/1177360175/1177360175.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 250834,
+  "sha256": "19a3d878272c84d823e1aa9df9aa5a9c64e2dbc46733c0b517e0a02956d247d2",
+  "metadata_file": "Esercizi/1177360175/metadata.json"
+}

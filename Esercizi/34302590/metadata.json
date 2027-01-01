@@ -1,0 +1,55 @@
+{
+  "id": 34302590,
+  "slug": "distensioni-sopra-la-testa-a-un-braccio-con-manubrio-a-presa-neutra",
+  "name": "Dumbbell Single Arm Neutral Overhead Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core",
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/34302590.glb",
+    "bytes": 1425464,
+    "duration": 6.9,
+    "sha256": "4dd32727474dbeae41723f1756102c7459c6fdb86fe273803fdd94060a9bb7f9"
+  },
+  "video": "Esercizi/34302590/34302590.mp4",
+  "thumbnail": "Esercizi/34302590/34302590.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.709,
+  "duration_seconds": 6.9,
+  "bytes": 502567,
+  "sha256": "bc979963c992392439a340b0c92c40954911b7ce3022a8f6585c3d38a0b00e80",
+  "metadata_file": "Esercizi/34302590/metadata.json"
+}

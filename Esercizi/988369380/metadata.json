@@ -1,0 +1,60 @@
+{
+  "id": 988369380,
+  "slug": "rematore-su-panca-inclinata-con-manubri-verso-i-fianchi",
+  "name": "Dumbbell Incline Row",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Shoulders",
+    "Trapezius",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Shoulders",
+      "Trapezius",
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/988369380.glb",
+    "bytes": 1454356,
+    "duration": 7.733,
+    "sha256": "d60f044376e7e498e8332cd616f68b6475f1e693930b4fc5fafeb71a029f5293"
+  },
+  "video": "Esercizi/988369380/988369380.mp4",
+  "thumbnail": "Esercizi/988369380/988369380.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.734,
+  "bytes": 1065008,
+  "sha256": "859a43469ba095b4fc7364a359ed7b0b3e7fc5dc89bae091a238cfb178d882a6",
+  "metadata_file": "Esercizi/988369380/metadata.json"
+}

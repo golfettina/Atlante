@@ -1,0 +1,55 @@
+{
+  "id": 769215775,
+  "slug": "spinte-sui-gomiti-da-supino-tra-due-panche",
+  "name": "Elbow lift - reverse push-up",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/769215775.glb",
+    "bytes": 1379188,
+    "duration": 3.0,
+    "sha256": "5704658e78a9c6b48e1f703f4115890cd4e78fbfa46226da14c706bc38a068ad"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/769215775/769215775.mp4",
+  "thumbnail": "Esercizi/769215775/769215775.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 393189,
+  "sha256": "cae055480c08c540ead986b04a5ce618c8907162381efafb73025d40289d2f27",
+  "metadata_file": "Esercizi/769215775/metadata.json"
+}

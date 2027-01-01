@@ -1,0 +1,50 @@
+{
+  "id": 321458762,
+  "slug": "allungamento-dei-pettorali-in-sospensione",
+  "name": "Suspension Chest Stretch",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/321458762.glb",
+    "bytes": 1469164,
+    "duration": 8.733,
+    "sha256": "2b95eb5f88e788a46d934524d16660cd4703b3e858d1f2ed8648dc627d291592"
+  },
+  "video": "Esercizi/321458762/321458762.mp4",
+  "thumbnail": "Esercizi/321458762/321458762.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.734,
+  "bytes": 874192,
+  "sha256": "612f08d7b938da4217c75f4da311d084b488773260bacf8a31b1f0ba42129c16",
+  "metadata_file": "Esercizi/321458762/metadata.json"
+}

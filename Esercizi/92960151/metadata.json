@@ -1,0 +1,56 @@
+{
+  "id": 92960151,
+  "slug": "distensioni-su-panca-piana-con-bilanciere-a-presa-larga",
+  "name": "Wide-Grip Barbell Bench Press",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/92960151.glb",
+    "bytes": 1378368,
+    "duration": 4.467,
+    "sha256": "f945f24acf861d73c85547a59e683b3fc2d7c80d8319d3b1ddb5070d7e31dbc5"
+  },
+  "video": "Esercizi/92960151/92960151.mp4",
+  "thumbnail": "Esercizi/92960151/92960151.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.467,
+  "bytes": 556505,
+  "sha256": "b3ee6d7352e7a76f7781da25ac8d0976d0a33aff5f1e6fa2e3b5c4a516eebf60",
+  "metadata_file": "Esercizi/92960151/metadata.json"
+}

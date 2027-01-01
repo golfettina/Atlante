@@ -1,0 +1,55 @@
+{
+  "id": 798754133,
+  "slug": "distensioni-su-panca-inclinata-al-multipower",
+  "name": "Smith Machine Incline Bench Press",
+  "equipment": [
+    "Machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/798754133.glb",
+    "bytes": 1355684,
+    "duration": 2.933,
+    "sha256": "4cb79e1bf42dd831cbe1dfa5df35e54b43e1b31b24f4bab995d389b8be253598"
+  },
+  "video": "Esercizi/798754133/798754133.mp4",
+  "thumbnail": "Esercizi/798754133/798754133.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 522034,
+  "sha256": "6843416c78cfab37f70902d06b6ee888c6ca125bb32e44bba6ddfcd266d6f6c1",
+  "metadata_file": "Esercizi/798754133/metadata.json"
+}

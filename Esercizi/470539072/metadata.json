@@ -1,0 +1,54 @@
+{
+  "id": 470539072,
+  "slug": "saltelli-a-una-gamba",
+  "name": "Single-Leg Hop",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/470539072.glb",
+    "bytes": 1390868,
+    "duration": 2.4,
+    "sha256": "e9cb4a44eeb9e93eb7974210405dcccbd3a1a3a641068617d653e7f62d9e9572"
+  },
+  "video": "Esercizi/470539072/470539072.mp4",
+  "thumbnail": "Esercizi/470539072/470539072.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.4,
+  "bytes": 395338,
+  "sha256": "729faf6b13c4e9e8a75643e4a5baa0d84c6f5828c056aa89f26e38a0cca23375",
+  "metadata_file": "Esercizi/470539072/metadata.json"
+}

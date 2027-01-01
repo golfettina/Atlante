@@ -1,0 +1,57 @@
+{
+  "id": 430900997,
+  "slug": "affondi-in-avanti-con-manubrio-in-presa-goblet",
+  "name": "Dumbbell Goblet Forward Lunge",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/430900997.glb",
+    "bytes": 1414804,
+    "duration": 3.267,
+    "sha256": "109768b683e0678398a67b365033394ffe1d971cdfb130aa70bdefa31f574cf5"
+  },
+  "video": "Esercizi/430900997/430900997.mp4",
+  "thumbnail": "Esercizi/430900997/430900997.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.267,
+  "bytes": 415826,
+  "sha256": "0f4b0173317aa0566d63f471963ee5f12cba9b5a2c2b656cb1de6809db64f9c8",
+  "metadata_file": "Esercizi/430900997/metadata.json"
+}

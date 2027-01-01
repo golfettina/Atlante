@@ -1,0 +1,54 @@
+{
+  "id": 956433934,
+  "slug": "curl-su-panca-scott-con-bilanciere-ez",
+  "name": "EZ Bar Preacher Curl",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/956433934.glb",
+    "bytes": 1436360,
+    "duration": 4.0,
+    "sha256": "c9329938ad717b17e4c74847dca1ed3f417dad3d9c94568527b968d8c7f1e485"
+  },
+  "video": "Esercizi/956433934/956433934.mp4",
+  "thumbnail": "Esercizi/956433934/956433934.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4,
+  "bytes": 765150,
+  "sha256": "c5819041206eb29d5f926d25d879055c087dc4d2761620f8fc93f22c51009ade",
+  "metadata_file": "Esercizi/956433934/metadata.json"
+}

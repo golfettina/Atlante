@@ -1,0 +1,53 @@
+{
+  "id": 1145730440,
+  "slug": "distensioni-sopra-la-testa-al-multipower-da-seduti-con-schienale",
+  "name": "Smith Machine Overhead Press",
+  "equipment": [
+    "Machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1145730440.glb",
+    "bytes": 1365496,
+    "duration": 2.933,
+    "sha256": "772b1553d1564ea962f39fb990f82d4c0296e2b29b08856b77b2c9e3dfffd948"
+  },
+  "video": "Esercizi/1145730440/1145730440.mp4",
+  "thumbnail": "Esercizi/1145730440/1145730440.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.934,
+  "bytes": 616660,
+  "sha256": "59e07e4bd758aa8b4fe06d2ff38d2f06479a1a3735ed9e5b7435bc47756c4c92",
+  "metadata_file": "Esercizi/1145730440/metadata.json"
+}

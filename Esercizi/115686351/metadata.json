@@ -1,0 +1,54 @@
+{
+  "id": 115686351,
+  "slug": "french-press-da-sdraiati-su-panca-declinata-con-manubri",
+  "name": "Dumbbell Decline Skullcrusher",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/115686351.glb",
+    "bytes": 1409648,
+    "duration": 6.667,
+    "sha256": "a37e95bcf0eb9a91d31908c8e3d365bbd39edf6dadd0d7803fa432ed429791ef"
+  },
+  "video": "Esercizi/115686351/115686351.mp4",
+  "thumbnail": "Esercizi/115686351/115686351.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.667,
+  "bytes": 831729,
+  "sha256": "050f57c3edab828e58325a35e67deaa14239c13b3eae960d1a33bc75922256d7",
+  "metadata_file": "Esercizi/115686351/metadata.json"
+}

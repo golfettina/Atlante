@@ -1,0 +1,50 @@
+{
+  "id": 84949815,
+  "slug": "adduzione-dell-anca-in-ginocchio-con-disco-scorrevole",
+  "name": "Adductor Slide (slider adduction test)",
+  "equipment": [
+    "Slider"
+  ],
+  "equipment_taxonomy": [
+    "Slider"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Slider"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/84949815.glb",
+    "bytes": 1393072,
+    "duration": 4.933,
+    "sha256": "0924e1a9be37d964b389c9598572af74a06cdb6e09b3d485f92c86ef4f4a1a3b"
+  },
+  "video": "Esercizi/84949815/84949815.mp4",
+  "thumbnail": "Esercizi/84949815/84949815.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.592,
+  "duration_seconds": 4.934,
+  "bytes": 733821,
+  "sha256": "8ce0f5b069bf887bd3bd04b6c64e1c92d45543692cfa2fe15d7634b257c057ef",
+  "metadata_file": "Esercizi/84949815/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1956607091,
+  "slug": "squat-con-salto",
+  "name": "Jump Squats",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1956607091.glb",
+    "bytes": 1409708,
+    "duration": 6.133,
+    "sha256": "729cfb2b92c9f00c983c15ae98d8d10d635d64b451d2f9af48b43268f665eafd"
+  },
+  "video": "Esercizi/1956607091/1956607091.mp4",
+  "thumbnail": "Esercizi/1956607091/1956607091.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.134,
+  "bytes": 1028319,
+  "sha256": "379dcc814007acc903efdf67c53545d89a64f20943110aa7261d527ff8f55ece",
+  "metadata_file": "Esercizi/1956607091/metadata.json"
+}

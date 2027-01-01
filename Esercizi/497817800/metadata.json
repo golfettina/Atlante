@@ -1,0 +1,52 @@
+{
+  "id": 497817800,
+  "slug": "alzate-posteriori-alla-pec-deck",
+  "name": "Reverse Pec Deck",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Back"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/497817800.glb",
+    "bytes": 1347064,
+    "duration": 3.333,
+    "sha256": "47e7dba0d04af68616603cbd7efced7b120e8eb001a724b33a3aec0ab6035754"
+  },
+  "video": "Esercizi/497817800/497817800.mp4",
+  "thumbnail": "Esercizi/497817800/497817800.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 245342,
+  "sha256": "43e89f208f588f37fc17aa6b34d01f2633b212ced7c31af6600a2ec8d0a0e3ca",
+  "metadata_file": "Esercizi/497817800/metadata.json"
+}

@@ -1,0 +1,49 @@
+{
+  "id": 180337891,
+  "slug": "abduzione-dell-anca-in-piedi-con-elastico",
+  "name": "Band Hip Abduction",
+  "equipment": [
+    "Resistance band",
+    "Squat rack"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band",
+    "Squat rack"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Resistance band",
+      "Squat rack"
+    ]
+  },
+  "movement_type": "Hip abduction / adduction",
+  "description": "A movement of the thigh away from or toward the midline, as indicated by the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/180337891.glb",
+    "bytes": 1291428,
+    "duration": 3.3,
+    "sha256": "db52e88ef885c2bc6b56e822688b68334557fa0f1d9982e2f346eb69e57c2477"
+  },
+  "video": "Esercizi/180337891/180337891.mp4",
+  "thumbnail": "Esercizi/180337891/180337891.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 227480,
+  "sha256": "498de87af1f8771f9ea24d9a984ece2a20d02dcb062122d4ed8071cf0146593d",
+  "metadata_file": "Esercizi/180337891/metadata.json"
+}

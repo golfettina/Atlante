@@ -1,0 +1,59 @@
+{
+  "id": 1176944759,
+  "slug": "goblet-squat-con-kettlebell",
+  "name": "Kettlebell Goblet Squat",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Core",
+    "Calves",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Core",
+      "Calves",
+      "Adductors"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1176944759.glb",
+    "bytes": 1377676,
+    "duration": 3.033,
+    "sha256": "087a5ec706bd38de729e921b17486c25bcf3e54a2e78c11fc4ae0d1b1016100d"
+  },
+  "video": "Esercizi/1176944759/1176944759.mp4",
+  "thumbnail": "Esercizi/1176944759/1176944759.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.034,
+  "bytes": 388130,
+  "sha256": "c26d456993498d3458a25f14bdaa1b18b116e336c24433b625063560e53851ca",
+  "metadata_file": "Esercizi/1176944759/metadata.json"
+}

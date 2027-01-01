@@ -1,0 +1,50 @@
+{
+  "id": 2060161527,
+  "slug": "rollout-con-bilanciere-in-ginocchio",
+  "name": "Barbell Rollout",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2060161527.glb",
+    "bytes": 1414732,
+    "duration": 3.0,
+    "sha256": "f52ba3b9b080a2b70ddae8ee74e2e0e44c1fdbc08199876fd031418d67cc2690"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/2060161527/2060161527.mp4",
+  "thumbnail": "Esercizi/2060161527/2060161527.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 577473,
+  "sha256": "a6db8d7b4b8cb65165f3a57cd9109377e34ddfa35e0c3b8e0870d683d5cf8125",
+  "metadata_file": "Esercizi/2060161527/metadata.json"
+}

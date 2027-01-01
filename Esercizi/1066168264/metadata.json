@@ -1,0 +1,58 @@
+{
+  "id": 1066168264,
+  "slug": "trazioni-al-bilanciere-assistite-con-piedi-a-terra",
+  "name": "Foot-Assisted Pull-Up",
+  "equipment": [
+    "Barbell",
+    "Squat rack"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Squat rack",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Trapezius",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Trapezius",
+      "Forearms"
+    ],
+    "equipment": [
+      "Barbell",
+      "Squat rack"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1066168264.glb",
+    "bytes": 1358096,
+    "duration": 3.133,
+    "sha256": "da000ad40b6422aa69b8f440d889f900a31caf5e023dc461049aa2da973f9c49"
+  },
+  "video": "Esercizi/1066168264/1066168264.mp4",
+  "thumbnail": "Esercizi/1066168264/1066168264.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.134,
+  "bytes": 301824,
+  "sha256": "5c3350c764bab59288468a8664de9dcc3d884a5e124c853cec08bbbfff5047cc",
+  "metadata_file": "Esercizi/1066168264/metadata.json"
+}

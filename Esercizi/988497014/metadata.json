@@ -1,0 +1,51 @@
+{
+  "id": 988497014,
+  "slug": "russian-twist-con-manubrio",
+  "name": "Dumbbell Russian Twist",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/988497014.glb",
+    "bytes": 1411780,
+    "duration": 2.467,
+    "sha256": "ecde2ab3a0ccc4666be7c1a17e04ff95ef340363433bc125db93beb54b255778"
+  },
+  "video": "Esercizi/988497014/988497014.mp4",
+  "thumbnail": "Esercizi/988497014/988497014.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.467,
+  "bytes": 762882,
+  "sha256": "ef31d8dff3d1c5a7144401df78df7c7deef9e4e76a7e8ea0c810afeb19c8257d",
+  "metadata_file": "Esercizi/988497014/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 70964217,
+  "slug": "test-dei-piegamenti-pliometrici-con-stacco-delle-mani",
+  "name": "Plyometric Push-Up Test (hands off the floor)",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Shoulders",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Shoulders",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/70964217.glb",
+    "bytes": 1381792,
+    "duration": 3.2,
+    "sha256": "3a775dd32b01bf6521f0be078d1fcaa98deab5b96061d1e14022b5fb6770674f"
+  },
+  "video": "Esercizi/70964217/70964217.mp4",
+  "thumbnail": "Esercizi/70964217/70964217.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.2,
+  "bytes": 482007,
+  "sha256": "184c465e749bfd6d24cd899a87bf248a2899b1d6d4c63598229b2027877f900e",
+  "metadata_file": "Esercizi/70964217/metadata.json"
+}

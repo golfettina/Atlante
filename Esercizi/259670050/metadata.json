@@ -1,0 +1,59 @@
+{
+  "id": 259670050,
+  "slug": "lancio-della-palla-medica-sopra-la-testa-contro-la-parete",
+  "name": "MB Throw",
+  "equipment": [
+    "Medicine ball",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Medicine ball",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Core",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Core",
+      "Forearms"
+    ],
+    "equipment": [
+      "Medicine ball",
+      "Wall"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/259670050.glb",
+    "bytes": 1278948,
+    "duration": 3.333,
+    "sha256": "7a45a15f5e7202821999dc6e1ac6c686f278939d112b07e4208dd86a6c897f22"
+  },
+  "video": "Esercizi/259670050/259670050.mp4",
+  "thumbnail": "Esercizi/259670050/259670050.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 381521,
+  "sha256": "91393a3ced5d8ee8ea054399bd1180c75152f150671fe2dff2a0058dfaa4bf07",
+  "metadata_file": "Esercizi/259670050/metadata.json"
+}

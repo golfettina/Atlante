@@ -1,0 +1,60 @@
+{
+  "id": 1624443293,
+  "slug": "squat-bulgaro-con-bilanciere-e-piede-posteriore-su-panca",
+  "name": "Barbell Bulgarian Split Squat",
+  "equipment": [
+    "Barbell",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Adductors"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Adductors"
+    ],
+    "equipment": [
+      "Barbell",
+      "Bench"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1624443293.glb",
+    "bytes": 1374744,
+    "duration": 3.3,
+    "sha256": "17d1b9c49f9f958abf6ad6804ec1a824b8f3b7504dbb2903869822336159295a"
+  },
+  "video": "Esercizi/1624443293/1624443293.mp4",
+  "thumbnail": "Esercizi/1624443293/1624443293.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 624840,
+  "sha256": "43fb6ef74955394010c1e416281192cc57c0e55a9ee7e59e33c4408ddc1c91ea",
+  "metadata_file": "Esercizi/1624443293/metadata.json"
+}

@@ -1,0 +1,56 @@
+{
+  "id": 874094440,
+  "slug": "hack-squat-inverso",
+  "name": "Reverse Hack Squat",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/874094440.glb",
+    "bytes": 1385480,
+    "duration": 4.133,
+    "sha256": "f4b2496f895adc2146766952f4ac0129e998be47abc9a095bb144337cd199fb3"
+  },
+  "video": "Esercizi/874094440/874094440.mp4",
+  "thumbnail": "Esercizi/874094440/874094440.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.512,
+  "duration_seconds": 4.134,
+  "bytes": 595737,
+  "sha256": "c14e28e77023024910b4d038339b373a4fde098cbe7c5335ae2983aeb2361fe1",
+  "metadata_file": "Esercizi/874094440/metadata.json"
+}

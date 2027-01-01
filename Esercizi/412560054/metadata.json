@@ -1,0 +1,53 @@
+{
+  "id": 412560054,
+  "slug": "ponte-per-i-glutei-con-bilanciere",
+  "name": "Barbell Glute Bridge",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/412560054.glb",
+    "bytes": 1426324,
+    "duration": 4.5,
+    "sha256": "ef210eb097682bfd7f28dff3a5b28a13f730911a69a15580db1ff055ecf60606"
+  },
+  "video": "Esercizi/412560054/412560054.mp4",
+  "thumbnail": "Esercizi/412560054/412560054.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.776,
+  "duration_seconds": 4.5,
+  "bytes": 493787,
+  "sha256": "95d5181cf40cd622b23ffbbcccc2ce693bb348694964a147d04b0eaa763ad11e",
+  "metadata_file": "Esercizi/412560054/metadata.json"
+}

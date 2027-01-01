@@ -1,0 +1,51 @@
+{
+  "id": 1432828197,
+  "slug": "curl-con-manubrio-a-un-braccio-in-piedi",
+  "name": "Dumbbell Standing Single Arm Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1432828197.glb",
+    "bytes": 1397276,
+    "duration": 2.0,
+    "sha256": "6ab04e741f1af50e5b68825f1a1b98154bf212fa11d21eb9ff21f96bb0f00508"
+  },
+  "video": "Esercizi/1432828197/1432828197.mp4",
+  "thumbnail": "Esercizi/1432828197/1432828197.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2,
+  "bytes": 236243,
+  "sha256": "98a3adb4088f30007a5989f3b6ec1e3dd1ffea505ff583202a9c4d8257e23d67",
+  "metadata_file": "Esercizi/1432828197/metadata.json"
+}

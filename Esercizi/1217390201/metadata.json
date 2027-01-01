@@ -1,0 +1,50 @@
+{
+  "id": 1217390201,
+  "slug": "curl-con-zaino",
+  "name": "Backpack Curls",
+  "equipment": [
+    "Backpack"
+  ],
+  "equipment_taxonomy": [
+    "Backpack"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Backpack"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1217390201.glb",
+    "bytes": 1343976,
+    "duration": 3.6,
+    "sha256": "c9f469ded9d68a2ade25aef7f973b0949407e719edb04729149beb92476b9554"
+  },
+  "video": "Esercizi/1217390201/1217390201.mp4",
+  "thumbnail": "Esercizi/1217390201/1217390201.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.6,
+  "bytes": 431229,
+  "sha256": "b2b738c9324e41c8b788d0486665bdb67f23dc6ecf2d1aed8433a85af2b33458",
+  "metadata_file": "Esercizi/1217390201/metadata.json"
+}

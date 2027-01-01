@@ -1,0 +1,50 @@
+{
+  "id": 180633067,
+  "slug": "crunch-a-bicicletta",
+  "name": "Bicycle Crunches",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/180633067.glb",
+    "bytes": 1396032,
+    "duration": 6.0,
+    "sha256": "d682a90ea7206d0ff558ef12059febdbb5622dbfe77f86ff760f0b8190c5bbf3"
+  },
+  "video": "Esercizi/180633067/180633067.mp4",
+  "thumbnail": "Esercizi/180633067/180633067.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6,
+  "bytes": 1323285,
+  "sha256": "03444e45f6c4f816ae962f24ab664433bc64af38979cc124d58292304dc0ce09",
+  "metadata_file": "Esercizi/180633067/metadata.json"
+}

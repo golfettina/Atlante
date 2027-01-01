@@ -1,0 +1,51 @@
+{
+  "id": 680099928,
+  "slug": "curl-con-bilanciere-a-presa-prona",
+  "name": "Reverse Grip Barbell Curl",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/680099928.glb",
+    "bytes": 1406000,
+    "duration": 5.6,
+    "sha256": "ba8851fb6635df6d96537e38a2963e0d9c9821ceef2ae1f7cb7a376f1da668ef"
+  },
+  "video": "Esercizi/680099928/680099928.mp4",
+  "thumbnail": "Esercizi/680099928/680099928.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.6,
+  "bytes": 932912,
+  "sha256": "0af7113900a170abad927cfc7ba904a53abc2baa5055fbd9022de053b2b7d9ba",
+  "metadata_file": "Esercizi/680099928/metadata.json"
+}

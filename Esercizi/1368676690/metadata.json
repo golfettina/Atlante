@@ -1,0 +1,50 @@
+{
+  "id": 1368676690,
+  "slug": "bandiera-umana",
+  "name": "Flag",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1368676690.glb",
+    "bytes": 1275908,
+    "duration": 2.1,
+    "sha256": "28f8016cf0c1012119005abd9e238a5f543a35cc2ddb3bc68bdbc8f7bd50cf3c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1368676690/1368676690.mp4",
+  "thumbnail": "Esercizi/1368676690/1368676690.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 62045,
+  "sha256": "2c338c31434504367e7e5eceec282c546ad41d5bb9122bc8d0fa44b3e72409c9",
+  "metadata_file": "Esercizi/1368676690/metadata.json"
+}

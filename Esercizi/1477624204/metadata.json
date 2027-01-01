@@ -1,0 +1,50 @@
+{
+  "id": 1477624204,
+  "slug": "deviazioni-del-polso-a-presa-neutra-con-manubrio-da-seduto",
+  "name": "Dumbbell Single-Arm Seated Neutral Wrist Curl",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1477624204.glb",
+    "bytes": 1341640,
+    "duration": 3.0,
+    "sha256": "ea3c7b909b89ed56bccb15f7165c943ecd7b3503ff125f475b1dc6d800d67a74"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1477624204/1477624204.mp4",
+  "thumbnail": "Esercizi/1477624204/1477624204.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 193370,
+  "sha256": "8dfaebedfb417c34aae5c42542d7bb70e5e30c9c633a7291c334e22046133574",
+  "metadata_file": "Esercizi/1477624204/metadata.json"
+}

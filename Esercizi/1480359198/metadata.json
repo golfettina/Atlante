@@ -1,0 +1,52 @@
+{
+  "id": 1480359198,
+  "slug": "allungamento-dei-flessori-dell-anca-su-un-ginocchio-assistito-con-cinghie-da-sospensione",
+  "name": "Suspension Half-Kneeling Hip Flexor Stretch",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1480359198.glb",
+    "bytes": 1460932,
+    "duration": 9.0,
+    "sha256": "84b732ba079dc21207da75f535510b229f1836050f2ce379ad680d23c177eebe"
+  },
+  "video": "Esercizi/1480359198/1480359198.mp4",
+  "thumbnail": "Esercizi/1480359198/1480359198.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 9,
+  "bytes": 950916,
+  "sha256": "a2f8f8d84a613794f70a6bc7dc7e8c63b03eebf249b583b12df9cb40f651a27f",
+  "metadata_file": "Esercizi/1480359198/metadata.json"
+}

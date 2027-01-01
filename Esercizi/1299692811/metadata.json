@@ -1,0 +1,56 @@
+{
+  "id": 1299692811,
+  "slug": "tate-press-con-manubri",
+  "name": "Tate Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Chest"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Chest"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow extension",
+  "description": "An elbow-extension movement emphasizing the triceps, with the arm position and resistance defined by the variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1299692811.glb",
+    "bytes": 1370768,
+    "duration": 6.0,
+    "sha256": "236bf3f2b4df39fe66c0ae5b51a196a553b326f741d0db3feef7d1aaf5982448"
+  },
+  "video": "Esercizi/1299692811/1299692811.mp4",
+  "thumbnail": "Esercizi/1299692811/1299692811.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6,
+  "bytes": 786474,
+  "sha256": "cb0fcd654b1fb8dac8fdc779d8da16676b37f03d345052e79f7bf5e6848608ca",
+  "metadata_file": "Esercizi/1299692811/metadata.json"
+}

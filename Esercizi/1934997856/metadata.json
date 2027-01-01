@@ -1,0 +1,57 @@
+{
+  "id": 1934997856,
+  "slug": "girata-e-distensione-sopra-la-testa-con-due-kettlebell",
+  "name": "Kettlebell Clean & Press (Double)",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Core",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Core",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Compound lift",
+  "description": "A coordinated lifting movement involving multiple joints. The exact sequencing of this variant will be documented after review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1934997856.glb",
+    "bytes": 1390376,
+    "duration": 4.433,
+    "sha256": "6bd9c1e458b3cbffebb1f0b27aea801dd6e21852108b122ae01148457172848b"
+  },
+  "video": "Esercizi/1934997856/1934997856.mp4",
+  "thumbnail": "Esercizi/1934997856/1934997856.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.434,
+  "bytes": 449123,
+  "sha256": "8173932ea2a1fbbc6b19239fbbc1871a4ef33fdc68b0c4d0519be6e8fcdd5d86",
+  "metadata_file": "Esercizi/1934997856/metadata.json"
+}

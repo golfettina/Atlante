@@ -1,0 +1,50 @@
+{
+  "id": 1267014847,
+  "slug": "rematore-alla-macchina-a-presa-supina",
+  "name": "Machine Underhand Row",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1267014847.glb",
+    "bytes": 1383452,
+    "duration": 3.233,
+    "sha256": "97b3ee355e27d33e4acf0e232fcc92253549de2781e108ba36eb2462c58477b5"
+  },
+  "video": "Esercizi/1267014847/1267014847.mp4",
+  "thumbnail": "Esercizi/1267014847/1267014847.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3.234,
+  "bytes": 559010,
+  "sha256": "34b2b56ce9631c793e712de629e062d63042a258417622abed51129bc1a75f7b",
+  "metadata_file": "Esercizi/1267014847/metadata.json"
+}

@@ -1,0 +1,49 @@
+{
+  "id": 2043998853,
+  "slug": "calf-raise-al-multipower",
+  "name": "Smith Machine Calf Raise",
+  "equipment": [
+    "Machine",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Machine",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2043998853.glb",
+    "bytes": 1320164,
+    "duration": 2.1,
+    "sha256": "fc7a5f3ca33158e376ec739a27a6728c457fb26ef2ab509dbc6701097d74275f"
+  },
+  "video": "Esercizi/2043998853/2043998853.mp4",
+  "thumbnail": "Esercizi/2043998853/2043998853.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.1,
+  "bytes": 215660,
+  "sha256": "a7d5181ee108b39367fca169dc7b5b69784f782a918f1c2a942df3bb3de8d535",
+  "metadata_file": "Esercizi/2043998853/metadata.json"
+}

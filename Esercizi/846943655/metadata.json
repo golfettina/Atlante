@@ -1,0 +1,56 @@
+{
+  "id": 846943655,
+  "slug": "alzate-frontali-su-panca-inclinata-con-manubri",
+  "name": "Dumbbell Incline Front Raise",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Trapezius"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Trapezius"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/846943655.glb",
+    "bytes": 1387264,
+    "duration": 4.167,
+    "sha256": "0d3612d4d8dd70b75661ef9270790417908a1df9e469fc0fbd9a3f6f81e5aad6"
+  },
+  "video": "Esercizi/846943655/846943655.mp4",
+  "thumbnail": "Esercizi/846943655/846943655.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.167,
+  "bytes": 420407,
+  "sha256": "ec6df9d250ee0856de0e79659bf1f5c90eb971887f1d20f484abb3972b526aa9",
+  "metadata_file": "Esercizi/846943655/metadata.json"
+}

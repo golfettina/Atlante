@@ -1,0 +1,52 @@
+{
+  "id": 1636365564,
+  "slug": "body-saw-in-sospensione",
+  "name": "Suspension Body Saw",
+  "equipment": [
+    "Suspension straps"
+  ],
+  "equipment_taxonomy": [
+    "Suspension straps"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Back"
+    ],
+    "equipment": [
+      "Suspension straps"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1636365564.glb",
+    "bytes": 1441048,
+    "duration": 5.1,
+    "sha256": "ca43c74be1c720324e453e416125a0600128588d24f2aafc589e5aad7b78f5cb"
+  },
+  "video": "Esercizi/1636365564/1636365564.mp4",
+  "thumbnail": "Esercizi/1636365564/1636365564.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.803,
+  "duration_seconds": 5.1,
+  "bytes": 421999,
+  "sha256": "86fee230cd85e633101969c533ea11b54bac2baf9e5e52fef841c6d59f822fab",
+  "metadata_file": "Esercizi/1636365564/metadata.json"
+}

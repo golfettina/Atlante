@@ -1,0 +1,58 @@
+{
+  "id": 879399796,
+  "slug": "ellittica",
+  "name": "Elliptical",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves",
+    "Core",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves",
+      "Core",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/879399796.glb",
+    "bytes": 1349044,
+    "duration": 1.5,
+    "sha256": "e0546f6be992c23b64cfffa863590dd42a254a1325d56701801af68cbefb0a63"
+  },
+  "video": "Esercizi/879399796/879399796.mp4",
+  "thumbnail": "Esercizi/879399796/879399796.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 1.5,
+  "bytes": 367450,
+  "sha256": "a761a7b4ac32c04c62eb72f0967cde103eda0c1fe585aa1d076aeef8a939170a",
+  "metadata_file": "Esercizi/879399796/metadata.json"
+}

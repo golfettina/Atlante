@@ -1,0 +1,50 @@
+{
+  "id": 1686525034,
+  "slug": "lavoro-eccentrico-degli-estensori-del-polso-con-manubrio",
+  "name": "Loaded Wrist-Extensor Eccentric",
+  "equipment": [
+    "Dumbbells",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Chair",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Dumbbells",
+      "Chair"
+    ]
+  },
+  "movement_type": "Wrist and forearm",
+  "description": "An exercise focusing on wrist or forearm control, as indicated by the movement name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1686525034.glb",
+    "bytes": 1440224,
+    "duration": 3.533,
+    "sha256": "7a1efc518a50c679382462462a3073e30a1f9bba64cc4ef862109357a03eb6fa"
+  },
+  "video": "Esercizi/1686525034/1686525034.mp4",
+  "thumbnail": "Esercizi/1686525034/1686525034.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.534,
+  "bytes": 818099,
+  "sha256": "182ee28561a0dfb58c3a9cd2fca8ebc8ad5f4a2de73cd83c5699ac0ed1232c03",
+  "metadata_file": "Esercizi/1686525034/metadata.json"
+}

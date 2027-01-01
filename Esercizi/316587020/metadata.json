@@ -1,0 +1,61 @@
+{
+  "id": 316587020,
+  "slug": "stacco-da-terra-con-presa-da-strappo",
+  "name": "Snatch-Grip Deadlift",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes",
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core",
+    "Forearms",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes",
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core",
+      "Forearms",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/316587020.glb",
+    "bytes": 1449992,
+    "duration": 3.8,
+    "sha256": "3632f42a41331aead53a9d62e1c68107a56759dc6a150512deeb1ee41ed38749"
+  },
+  "video": "Esercizi/316587020/316587020.mp4",
+  "thumbnail": "Esercizi/316587020/316587020.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.8,
+  "bytes": 698491,
+  "sha256": "39fa64e0b7c9fad462138bb35761d43bcd5bc590ed6f2d24a24cc5429fcda6db",
+  "metadata_file": "Esercizi/316587020/metadata.json"
+}

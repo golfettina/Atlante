@@ -1,0 +1,60 @@
+{
+  "id": 199979517,
+  "slug": "split-squat-con-piede-anteriore-rialzato",
+  "name": "Front-Foot-Elevated Split Squat",
+  "equipment": [
+    "Dumbbells",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Plyometric box",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/199979517.glb",
+    "bytes": 1458188,
+    "duration": 8.533,
+    "sha256": "a3b899ed0f166de6fb4c1c33047f3366d2e9a04a30b93d4631f95c69cbc278e8"
+  },
+  "video": "Esercizi/199979517/199979517.mp4",
+  "thumbnail": "Esercizi/199979517/199979517.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 8.534,
+  "bytes": 797705,
+  "sha256": "7dd85e1621c9326f4b6780195af9ea0cd0320ace3812258dd8fd6985543c1ae3",
+  "metadata_file": "Esercizi/199979517/metadata.json"
+}

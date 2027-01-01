@@ -1,0 +1,53 @@
+{
+  "id": 753656046,
+  "slug": "flessioni-laterali-del-busto-su-panca-romana-a-45",
+  "name": "45° Roman Chair Side Bend (oblique hyperextension)",
+  "equipment": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Bench"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/753656046.glb",
+    "bytes": 1391156,
+    "duration": 5.033,
+    "sha256": "7fcabea74fca147c0b8d23f9a8f78b69bcde47a584d02efc6e080d0325bae1ca"
+  },
+  "video": "Esercizi/753656046/753656046.mp4",
+  "thumbnail": "Esercizi/753656046/753656046.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29,
+  "duration_seconds": 5.034,
+  "bytes": 465898,
+  "sha256": "b02bfd4eb60d4aa8592cc3409ebc4a433ecf57663614a982e5f3e210de58280c",
+  "metadata_file": "Esercizi/753656046/metadata.json"
+}

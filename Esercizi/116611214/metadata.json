@@ -1,0 +1,57 @@
+{
+  "id": 116611214,
+  "slug": "farmer-walk-con-trap-bar",
+  "name": "Trap Bar Carry",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Forearms",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Shoulders",
+    "Quadriceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Forearms",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Shoulders",
+      "Quadriceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Loaded or locomotor movement",
+  "description": "A locomotor or load-moving exercise. The named variant specifies the support or equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/116611214.glb",
+    "bytes": 1461120,
+    "duration": 4.4,
+    "sha256": "01351736a31d97f9339cafbcd33a7fd2e786c03a78979b6a6eb6db82d5dbdebb"
+  },
+  "video": "Esercizi/116611214/116611214.mp4",
+  "thumbnail": "Esercizi/116611214/116611214.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.4,
+  "bytes": 613482,
+  "sha256": "cc3ed78112ad6d3e966e5e7305c0be54aa4ad834c9d3078bf6e971075f53cb41",
+  "metadata_file": "Esercizi/116611214/metadata.json"
+}

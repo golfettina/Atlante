@@ -1,0 +1,54 @@
+{
+  "id": 1201396573,
+  "slug": "stacco-laterale-a-un-braccio-con-bilanciere",
+  "name": "Barbell Single-Arm Side Deadlift",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1201396573.glb",
+    "bytes": 1438048,
+    "duration": 3.0,
+    "sha256": "73758828ef481a931e1378247b92a3235436ecf15d21a3857f130da1864ab9b4"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/1201396573/1201396573.mp4",
+  "thumbnail": "Esercizi/1201396573/1201396573.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 335690,
+  "sha256": "595833a92a39168348a8d3a51d7169193b6a3c31a808fb83dcd286dd682b4f47",
+  "metadata_file": "Esercizi/1201396573/metadata.json"
+}

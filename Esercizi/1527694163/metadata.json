@@ -1,0 +1,56 @@
+{
+  "id": 1527694163,
+  "slug": "corsa-sul-tapis-roulant",
+  "name": "Treadmill Run",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes",
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes",
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Endurance",
+  "description": "An endurance or conditioning movement. The pace, duration and technique of this particular version will be shown in the video.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1527694163.glb",
+    "bytes": 1319596,
+    "duration": 1.333,
+    "sha256": "8e876dc9de6aed08787faa771782cec1a74de6540157e64cc07fe83746f34e98"
+  },
+  "video": "Esercizi/1527694163/1527694163.mp4",
+  "thumbnail": "Esercizi/1527694163/1527694163.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 1.334,
+  "bytes": 376772,
+  "sha256": "3354781218a28d1c9f61e4206a4ca435fab17c91eda82a75fd0aaaf2c7b95c56",
+  "metadata_file": "Esercizi/1527694163/metadata.json"
+}

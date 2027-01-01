@@ -1,0 +1,52 @@
+{
+  "id": 1333444202,
+  "slug": "calf-raise-alla-leg-press-orizzontale",
+  "name": "Calf Press",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Calves"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Calves"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1333444202.glb",
+    "bytes": 1403840,
+    "duration": 5.133,
+    "sha256": "0bc79e1b7e9abd77799cb5b29766913b9b7e1b4070046c92b51c31ef1f493dcd"
+  },
+  "video": "Esercizi/1333444202/1333444202.mp4",
+  "thumbnail": "Esercizi/1333444202/1333444202.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.608,
+  "duration_seconds": 5.134,
+  "bytes": 382633,
+  "sha256": "273d627793a70c433615ebc5fd3ae2dfb7cedb654bb095a39d32b1f52c4318ab",
+  "metadata_file": "Esercizi/1333444202/metadata.json"
+}

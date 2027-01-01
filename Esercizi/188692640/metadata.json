@@ -1,0 +1,53 @@
+{
+  "id": 188692640,
+  "slug": "distensioni-sopra-la-testa-a-un-braccio-al-multipower-da-seduti-di-lato",
+  "name": "Single-Arm Smith Machine Shoulder Press (seated, side-on)",
+  "equipment": [
+    "Machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Machine",
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Overhead movement",
+  "description": "A movement bringing the arms or load overhead. The specific grip, stance and support are indicated in the name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/188692640.glb",
+    "bytes": 1330552,
+    "duration": 3.333,
+    "sha256": "28d1b4bcdd75f0bf53227405f1fb68c181eb72806d1a1274227970c27d3756c4"
+  },
+  "video": "Esercizi/188692640/188692640.mp4",
+  "thumbnail": "Esercizi/188692640/188692640.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.334,
+  "bytes": 451721,
+  "sha256": "f2dbb2003eecf2d814f268002cc25433281d9cf4932321f3a3cf6c758544af0d",
+  "metadata_file": "Esercizi/188692640/metadata.json"
+}

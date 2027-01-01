@@ -1,0 +1,57 @@
+{
+  "id": 1544917053,
+  "slug": "stacco-a-gambe-tese-con-manubri",
+  "name": "Stiff-Legged Dumbbell Deadlift",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Lower Back",
+    "Calves",
+    "Forearms"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Lower Back",
+      "Calves",
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1544917053.glb",
+    "bytes": 1439728,
+    "duration": 7.467,
+    "sha256": "e0ca454777f3711a27aabf7e7c72670fdb781926d109258a61467e99ccca1e0b"
+  },
+  "video": "Esercizi/1544917053/1544917053.mp4",
+  "thumbnail": "Esercizi/1544917053/1544917053.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.467,
+  "bytes": 1150883,
+  "sha256": "2cd954a24a850b0e797187219c3538cb9b6caa8d404de75bbef82c75891ae0d3",
+  "metadata_file": "Esercizi/1544917053/metadata.json"
+}

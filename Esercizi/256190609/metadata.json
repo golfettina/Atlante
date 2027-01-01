@@ -1,0 +1,53 @@
+{
+  "id": 256190609,
+  "slug": "estensione-toracica-da-seduti-su-sedia",
+  "name": "Seated Thoracic Extension (Chest Opener)",
+  "equipment": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Chair"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Trapezius"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Trapezius"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Chair"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/256190609.glb",
+    "bytes": 1395772,
+    "duration": 3.233,
+    "sha256": "b9d6f59150213ff4540a396027aa644ff6b43b70070261ade2a01c7be4259c08"
+  },
+  "video": "Esercizi/256190609/256190609.mp4",
+  "thumbnail": "Esercizi/256190609/256190609.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.234,
+  "bytes": 284793,
+  "sha256": "418bcb037e8608a8c2de376a1ab9bd634aab4c5fc70a3236733bdc6b8af68c20",
+  "metadata_file": "Esercizi/256190609/metadata.json"
+}

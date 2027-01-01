@@ -1,0 +1,56 @@
+{
+  "id": 1567204983,
+  "slug": "distensioni-con-manubri-da-proni-su-panca-inclinata",
+  "name": "Anti-Gravity Press",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Back"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1567204983.glb",
+    "bytes": 1425540,
+    "duration": 3.1,
+    "sha256": "fa361d697350d5821bd762a1b539cd9568474081eff340a7f8719c8e49848d65"
+  },
+  "video": "Esercizi/1567204983/1567204983.mp4",
+  "thumbnail": "Esercizi/1567204983/1567204983.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.1,
+  "bytes": 486009,
+  "sha256": "3fcb7055a88acf9e3e899e1596f998ccf857ba57c6a743a48a17706b09363481",
+  "metadata_file": "Esercizi/1567204983/metadata.json"
+}

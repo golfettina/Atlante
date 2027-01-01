@@ -1,0 +1,53 @@
+{
+  "id": 1043476321,
+  "slug": "rotazioni-del-busto-con-disco-da-seduto-su-fitball",
+  "name": "Weighted seated twist (on stability ball)",
+  "equipment": [
+    "Weight plates",
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Weight plates",
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1043476321.glb",
+    "bytes": 1372400,
+    "duration": 3.0,
+    "sha256": "d94c4b164abd43ddd6921450393e9018af4bff39cea44d990bb137f0f2be43c0"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Weight plates",
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/1043476321/1043476321.mp4",
+  "thumbnail": "Esercizi/1043476321/1043476321.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 276777,
+  "sha256": "529fb3cc6615b803d9ec6a459b9fa506133d350a97cc99e82280b8ac7d0e559f",
+  "metadata_file": "Esercizi/1043476321/metadata.json"
+}

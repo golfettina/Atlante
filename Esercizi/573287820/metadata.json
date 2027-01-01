@@ -1,0 +1,50 @@
+{
+  "id": 573287820,
+  "slug": "plank-di-copenaghen",
+  "name": "Copenhagen Plank",
+  "equipment": [
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Bench"
+  ],
+  "primary_muscles": [
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Bench"
+    ]
+  },
+  "movement_type": "Static control",
+  "description": "A stability or load-holding movement; the body position specified in the name determines the particular variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/573287820.glb",
+    "bytes": 1349284,
+    "duration": 9.7,
+    "sha256": "1d462b8e09c3c7fcbd36c5a87eabb58ebdab44932f564aa0c145f9c313fb9c2c"
+  },
+  "video": "Esercizi/573287820/573287820.mp4",
+  "thumbnail": "Esercizi/573287820/573287820.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.7,
+  "bytes": 822347,
+  "sha256": "8368e1dbd44c0d24934ab671fe857aa4cbe474b4073a8bf70ee25bf807c63d90",
+  "metadata_file": "Esercizi/573287820/metadata.json"
+}

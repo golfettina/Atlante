@@ -1,0 +1,46 @@
+{
+  "id": 1243173020,
+  "slug": "allungamento-degli-addominali-con-flessione-laterale",
+  "name": "Side-bending abdominal stretch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [],
+  "secondary_classification": "not_specified",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1243173020.glb",
+    "bytes": 1402420,
+    "duration": 8.8,
+    "sha256": "760b527d15b31e088e92e9856f690bff91312d049f8719e2f55e4faee3ed2150"
+  },
+  "video": "Esercizi/1243173020/1243173020.mp4",
+  "thumbnail": "Esercizi/1243173020/1243173020.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8.8,
+  "bytes": 559111,
+  "sha256": "d7b1eeb03999adb1a2f57305f224e28f45c42e74df98e466821757bf25fcc713",
+  "metadata_file": "Esercizi/1243173020/metadata.json"
+}

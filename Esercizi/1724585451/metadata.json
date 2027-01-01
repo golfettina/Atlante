@@ -1,0 +1,56 @@
+{
+  "id": 1724585451,
+  "slug": "estensioni-dell-anca-all-indietro-al-cavo-su-panca-a-gamba-tesa",
+  "name": "Bench-supported straight-leg cable kickback",
+  "equipment": [
+    "Cable machine",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Bench",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Cable machine",
+      "Bench"
+    ]
+  },
+  "movement_type": "Hip extension",
+  "description": "A hip-extension movement, emphasizing the gluteal muscles. The particular support and loading are specified in the exercise name.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1724585451.glb",
+    "bytes": 1382220,
+    "duration": 4.667,
+    "sha256": "4625280902635f7a21e0e9ab43a87d1d9c0f8f3f27d230b25e0880b814af98ae"
+  },
+  "video": "Esercizi/1724585451/1724585451.mp4",
+  "thumbnail": "Esercizi/1724585451/1724585451.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 4.667,
+  "bytes": 715609,
+  "sha256": "4d086bf9c6cbe1497586ab3284f7852173e42b9167adb4d911c2fc951aadf8ab",
+  "metadata_file": "Esercizi/1724585451/metadata.json"
+}

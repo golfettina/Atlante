@@ -1,0 +1,52 @@
+{
+  "id": 8950931,
+  "slug": "chiusure-della-presa-alla-macchina",
+  "name": "Machine Gripper Hands",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Forearms"
+  ],
+  "secondary_muscles": [
+    "Biceps",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/8950931.glb",
+    "bytes": 1363104,
+    "duration": 3.0,
+    "sha256": "ab15a6a5a83f05a2be601ed32825052dc750ba633ade4bfb5b5e1e722b8c04dc"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Forearms"
+    ],
+    "secondary_muscles": [
+      "Biceps",
+      "Triceps"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Joint rotation",
+  "description": "A controlled rotational movement at the joint named in the exercise. The equipment and body position define the variant.",
+  "video": "Esercizi/8950931/8950931.mp4",
+  "thumbnail": "Esercizi/8950931/8950931.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 238793,
+  "sha256": "be13d8a8185e4b7d0cd240fce64bea98d3bbd79647087b3c02df587724ae74fa",
+  "metadata_file": "Esercizi/8950931/metadata.json"
+}

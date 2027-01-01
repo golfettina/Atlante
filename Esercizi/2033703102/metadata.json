@@ -1,0 +1,52 @@
+{
+  "id": 2033703102,
+  "slug": "sissy-squat-alla-macchina",
+  "name": "Sissy Squat",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Core",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core",
+      "Calves"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2033703102.glb",
+    "bytes": 1411068,
+    "duration": 4.933,
+    "sha256": "d54134f60f820544105bea6735c9436845bbae2936aa73b6391b2795ad43e932"
+  },
+  "video": "Esercizi/2033703102/2033703102.mp4",
+  "thumbnail": "Esercizi/2033703102/2033703102.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.934,
+  "bytes": 341298,
+  "sha256": "8b8e35a8f6cf11d6ffaaf2691b230b5f996929c0e54950073e433202b3436a93",
+  "metadata_file": "Esercizi/2033703102/metadata.json"
+}

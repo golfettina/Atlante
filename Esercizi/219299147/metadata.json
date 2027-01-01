@@ -1,0 +1,55 @@
+{
+  "id": 219299147,
+  "slug": "stacco-da-terra-al-cavo",
+  "name": "Cable deadlift",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/219299147.glb",
+    "bytes": 1398512,
+    "duration": 3.0,
+    "sha256": "f4d0122d307b969d578c76894cc06a4d37266a34012961414bd132b2307a420c"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Lower Back"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/219299147/219299147.mp4",
+  "thumbnail": "Esercizi/219299147/219299147.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 410733,
+  "sha256": "36d382f9258b07a601008d08ee447b6c3c387cea8e7d578336a11a841e3be5a6",
+  "metadata_file": "Esercizi/219299147/metadata.json"
+}

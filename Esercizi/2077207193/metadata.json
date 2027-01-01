@@ -1,0 +1,59 @@
+{
+  "id": 2077207193,
+  "slug": "spinta-in-divaricata-con-bilanciere",
+  "name": "Split Jerk",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Triceps",
+    "Glutes",
+    "Trapezius",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Triceps",
+      "Glutes",
+      "Trapezius",
+      "Core"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Loaded or locomotor movement",
+  "description": "A locomotor or load-moving exercise. The named variant specifies the support or equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2077207193.glb",
+    "bytes": 1437740,
+    "duration": 3.3,
+    "sha256": "6af546eac23ad49f2b8bfd8fa4ea257c80be6f62b01cae241ab3186627e4f24d"
+  },
+  "video": "Esercizi/2077207193/2077207193.mp4",
+  "thumbnail": "Esercizi/2077207193/2077207193.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 531726,
+  "sha256": "5a97d8d195eb45770ce338cb60c1dd34fa22feaab47c7724ec38ab30eac8a3c5",
+  "metadata_file": "Esercizi/2077207193/metadata.json"
+}

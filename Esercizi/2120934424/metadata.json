@@ -1,0 +1,53 @@
+{
+  "id": 2120934424,
+  "slug": "tirate-al-mento-a-un-braccio-con-manubrio",
+  "name": "Dumbbell Single Arm Upright Row",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Shoulders",
+    "Trapezius"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders",
+      "Trapezius"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2120934424.glb",
+    "bytes": 1423624,
+    "duration": 6.7,
+    "sha256": "36ccdf1054ab179f612238a6ba7c9bdc385dd54d2b3c02aa2230a59b85c45a48"
+  },
+  "video": "Esercizi/2120934424/2120934424.mp4",
+  "thumbnail": "Esercizi/2120934424/2120934424.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 6.7,
+  "bytes": 643035,
+  "sha256": "664a98d62dd82015713b238da6442ab76724c382f5f714fc37ef05cb98a9059f",
+  "metadata_file": "Esercizi/2120934424/metadata.json"
+}

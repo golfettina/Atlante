@@ -1,0 +1,55 @@
+{
+  "id": 833766534,
+  "slug": "goblet-squat-in-tenuta-con-spostamento-laterale-del-bacino",
+  "name": "Goblet Squat Prying Hold",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Adductors"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Adductors"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/833766534.glb",
+    "bytes": 1397100,
+    "duration": 7.2,
+    "sha256": "2fceb599d856af1a8498ba564ee114f605648b8e0318ed54577dcf47bdbc79ad"
+  },
+  "video": "Esercizi/833766534/833766534.mp4",
+  "thumbnail": "Esercizi/833766534/833766534.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.2,
+  "bytes": 1451248,
+  "sha256": "99738ebe578b2adcc49cd40db9a3f61237f520ecb22fd0b35d7ec3a261dc0da8",
+  "metadata_file": "Esercizi/833766534/metadata.json"
+}

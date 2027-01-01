@@ -1,0 +1,52 @@
+{
+  "id": 29974457,
+  "slug": "ab-wheel-in-piedi",
+  "name": "Standing Wheel Rollout",
+  "equipment": [
+    "Ab wheel"
+  ],
+  "equipment_taxonomy": [
+    "Ab wheel"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Lower Back",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/29974457.glb",
+    "bytes": 1385164,
+    "duration": 3.0,
+    "sha256": "9ee27fa0d9f771b38fcbdd476314eaf319c266de30360b7a6f29b8862781f89f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Lower Back",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Ab wheel"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/29974457/29974457.mp4",
+  "thumbnail": "Esercizi/29974457/29974457.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3,
+  "bytes": 448419,
+  "sha256": "213daab2aa7248da3df2e7d32c710d99104d732a3ef1fab2716d5e24eaac0b46",
+  "metadata_file": "Esercizi/29974457/metadata.json"
+}

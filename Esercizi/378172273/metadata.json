@@ -1,0 +1,54 @@
+{
+  "id": 378172273,
+  "slug": "curl-concentrato-con-manubrio",
+  "name": "Dumbbell Concentration Curl",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Biceps"
+  ],
+  "secondary_muscles": [
+    "Forearms"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Biceps"
+    ],
+    "secondary_muscles": [
+      "Forearms"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Elbow flexion",
+  "description": "An elbow-flexion exercise; the equipment, grip and support distinguish this curl variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/378172273.glb",
+    "bytes": 1350424,
+    "duration": 3.3,
+    "sha256": "26033117fe62c67dbfe4c78ed477c397f15c2f2cd6c907df000ae3cadf137580"
+  },
+  "video": "Esercizi/378172273/378172273.mp4",
+  "thumbnail": "Esercizi/378172273/378172273.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.3,
+  "bytes": 366880,
+  "sha256": "512cf926d8193dc5255f76d9328a65aecb2bcf4c700a536029ad314448121303",
+  "metadata_file": "Esercizi/378172273/metadata.json"
+}

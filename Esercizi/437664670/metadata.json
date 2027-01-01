@@ -1,0 +1,52 @@
+{
+  "id": 437664670,
+  "slug": "rotazioni-toraciche-a-libro-aperto",
+  "name": "Open-book thoracic rotation",
+  "equipment": [
+    "Towel"
+  ],
+  "equipment_taxonomy": [
+    "Towel"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Chest",
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Chest",
+      "Shoulders"
+    ],
+    "equipment": [
+      "Towel"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/437664670.glb",
+    "bytes": 1406504,
+    "duration": 4.933,
+    "sha256": "959b394a55d30bc5ec026f413691c141d1641b3f393a3a6d58ff93f0528fe1ab"
+  },
+  "video": "Esercizi/437664670/437664670.mp4",
+  "thumbnail": "Esercizi/437664670/437664670.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.934,
+  "bytes": 789938,
+  "sha256": "ec4f6fdb318e7b0be549bf6bfcb570194155b7dca94f5f0322d3a839c3006f51",
+  "metadata_file": "Esercizi/437664670/metadata.json"
+}

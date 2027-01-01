@@ -1,0 +1,52 @@
+{
+  "id": 1667903115,
+  "slug": "sollevamenti-del-bacino-da-seduto-con-una-gamba-su-rullo",
+  "name": "Roller Seated Single Leg Shoulder Flexor Depressor Retractor",
+  "equipment": [
+    "Foam roller"
+  ],
+  "equipment_taxonomy": [
+    "Foam roller"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1667903115.glb",
+    "bytes": 1404904,
+    "duration": 3.0,
+    "sha256": "a1236e4d39f9bd844cf1f681d1fbe7034ba6104771ad0d4b19963c3e475ffa8d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Foam roller"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1667903115/1667903115.mp4",
+  "thumbnail": "Esercizi/1667903115/1667903115.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 3,
+  "bytes": 490762,
+  "sha256": "a0008138b786be56d241ffb7c881e12ea8ffdf576c42e7e9c743810ed3dcae76",
+  "metadata_file": "Esercizi/1667903115/metadata.json"
+}

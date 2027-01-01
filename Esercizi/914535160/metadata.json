@@ -1,0 +1,55 @@
+{
+  "id": 914535160,
+  "slug": "alzate-laterali-al-cavo-a-un-braccio-con-busto-inclinato",
+  "name": "Leaning Cable Lateral Raise",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Core",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Core",
+      "Triceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Shoulder and scapular movement",
+  "description": "A movement of the shoulders or shoulder blades. The direction and equipment are specified by the named variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/914535160.glb",
+    "bytes": 1377384,
+    "duration": 4.667,
+    "sha256": "5d0737ac56b76ceb89701a0d5f34191be7506ffdfd6bdc9af86f9ef8137e73f1"
+  },
+  "video": "Esercizi/914535160/914535160.mp4",
+  "thumbnail": "Esercizi/914535160/914535160.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 4.667,
+  "bytes": 528726,
+  "sha256": "fa3ac0e5c2e513e149054230a1775491231519494df928c59734be03c84d9307",
+  "metadata_file": "Esercizi/914535160/metadata.json"
+}

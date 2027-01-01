@@ -1,0 +1,50 @@
+{
+  "id": 1036718539,
+  "slug": "crunch-inverso",
+  "name": "Reverse Crunch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Hip Flexors"
+  ],
+  "secondary_classification": "preliminary_movement_classification",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Hip Flexors"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Trunk control",
+  "description": "An exercise focused on movement or stability of the trunk. The equipment and direction in the title identify this variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1036718539.glb",
+    "bytes": 1389168,
+    "duration": 3.733,
+    "sha256": "d327217821bc03640d49993c1c2263050ee97fe1a0d0ea13bf1ba471cb55faa8"
+  },
+  "video": "Esercizi/1036718539/1036718539.mp4",
+  "thumbnail": "Esercizi/1036718539/1036718539.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.734,
+  "bytes": 478056,
+  "sha256": "d918077d746f36b22a43e76421a82ae3587a5b35c9e5482b523c29feba0620ed",
+  "metadata_file": "Esercizi/1036718539/metadata.json"
+}

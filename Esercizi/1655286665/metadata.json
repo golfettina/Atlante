@@ -1,0 +1,51 @@
+{
+  "id": 1655286665,
+  "slug": "rematore-al-cavo-a-un-braccio-a-presa-supina",
+  "name": "Cable Single Arm Underhand Grip Row",
+  "equipment": [
+    "Cable machine"
+  ],
+  "equipment_taxonomy": [
+    "Cable machine",
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Biceps"
+    ],
+    "equipment": [
+      "Cable machine"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1655286665.glb",
+    "bytes": 1360448,
+    "duration": 3.7,
+    "sha256": "848c0dfff641ca56a20b3425305234bff2af7f3a98e0778fff2dfae3ad4a976a"
+  },
+  "video": "Esercizi/1655286665/1655286665.mp4",
+  "thumbnail": "Esercizi/1655286665/1655286665.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 3.7,
+  "bytes": 212106,
+  "sha256": "2ed8a29b879b7e7e13a2df9149dbe3523a241959e25bc6426f3c2282f9a1d104",
+  "metadata_file": "Esercizi/1655286665/metadata.json"
+}

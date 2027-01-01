@@ -1,0 +1,53 @@
+{
+  "id": 166270301,
+  "slug": "distensioni-da-terra-con-manubri",
+  "name": "Floor Press",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest",
+    "Triceps"
+  ],
+  "secondary_muscles": [
+    "Shoulders"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest",
+      "Triceps"
+    ],
+    "secondary_muscles": [
+      "Shoulders"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/166270301.glb",
+    "bytes": 1437996,
+    "duration": 8.0,
+    "sha256": "760e8f23a150f92338a5f75f001e35c15d3ec43e3161d4e181ec2fa9fa8ac8b6"
+  },
+  "video": "Esercizi/166270301/166270301.mp4",
+  "thumbnail": "Esercizi/166270301/166270301.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8,
+  "bytes": 1617107,
+  "sha256": "3b374bbc6dca627cb95b8ed7101ad0cc1f8916d3f652d238b0e7bcb9aa616ea2",
+  "metadata_file": "Esercizi/166270301/metadata.json"
+}

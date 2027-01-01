@@ -1,0 +1,59 @@
+{
+  "id": 773721420,
+  "slug": "squat-zercher",
+  "name": "Zercher Squat",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Core",
+    "Back",
+    "Biceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Core",
+      "Back",
+      "Biceps"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Squat / leg press",
+  "description": "A lower-body movement based on flexion and extension of the hips and knees. The listed equipment and stance distinguish this variant.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/773721420.glb",
+    "bytes": 1398748,
+    "duration": 2.467,
+    "sha256": "211561f3a98373d415407ba1186de1b684f053ffa4e5ff1e7406e19085a081d0"
+  },
+  "video": "Esercizi/773721420/773721420.mp4",
+  "thumbnail": "Esercizi/773721420/773721420.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 2.467,
+  "bytes": 351298,
+  "sha256": "3932bdcd28eec09be73b3b519106124b9b27f11158cbdf57f90af1757f5719cc",
+  "metadata_file": "Esercizi/773721420/metadata.json"
+}

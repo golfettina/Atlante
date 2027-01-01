@@ -1,0 +1,56 @@
+{
+  "id": 670105325,
+  "slug": "distensioni-su-panca-piana-con-un-manubrio-e-mano-libera-sollevata",
+  "name": "One-arm dumbbell bench press, free hand raised",
+  "equipment": [
+    "Dumbbells",
+    "Bench"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells",
+    "Bench",
+    "Free weights"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Dumbbells",
+      "Bench"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/670105325.glb",
+    "bytes": 1379720,
+    "duration": 9.333,
+    "sha256": "9234406fabd0e69c23951696f380eb81a84d1f5fdbbbc1251537dcd9b9b2fef0"
+  },
+  "video": "Esercizi/670105325/670105325.mp4",
+  "thumbnail": "Esercizi/670105325/670105325.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 9.334,
+  "bytes": 819465,
+  "sha256": "d1731d08a1d0e8bc9cbeee4f5edd0316530d7f5a7675159f6ab3703a0e65e1c7",
+  "metadata_file": "Esercizi/670105325/metadata.json"
+}

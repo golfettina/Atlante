@@ -1,0 +1,54 @@
+{
+  "id": 2082487182,
+  "slug": "allungamento-dinamico-dei-flessori-dell-anca-con-un-ginocchio-a-terra",
+  "name": "Half-Kneeling Hip Flexor Rock",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Core",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Core",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Mobility and range of motion",
+  "description": "A mobility or stretching exercise focusing on controlled range of motion. The exact starting position and demonstration are still under review.",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/2082487182.glb",
+    "bytes": 1402764,
+    "duration": 4.133,
+    "sha256": "149678cefc0ce1daf057d330d6ec9124f8f813997cc95f4b2c26268a0d9ce5d8"
+  },
+  "video": "Esercizi/2082487182/2082487182.mp4",
+  "thumbnail": "Esercizi/2082487182/2082487182.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.512,
+  "duration_seconds": 4.134,
+  "bytes": 321550,
+  "sha256": "db6b2eab2c5ce6f876898e1ffd42dd45669f2300a18373d605cad7cb8a32fd1e",
+  "metadata_file": "Esercizi/2082487182/metadata.json"
+}
