@@ -31,7 +31,7 @@ Free full-HD video · highlighted muscle groups · optional editable Blender sou
 
 Developing a fitness app is hard enough without having to assemble hundreds of inconsistent exercise GIFs. Atlante is designed to give developers, designers and fitness creators a single, consistent visual exercise library.
 
-Each exercise is animated in Blender with an anatomically styled 3D character and muscle highlights. Every finished MP4 is free. Editable Blender source files are optional: the barbell bench press is provided as a free example, and additional exercise-source packs are available separately in the [Atlante store](https://payhip.com/AtlanteRender) to support the creation of new animations.
+Each exercise is animated in Blender with an anatomically styled 3D character and muscle highlights. Every finished MP4 is free. Editable Blender source files are optional: the barbell bench press is provided as a free example, and additional exercise-source packs are available separately in the [unified Blender source store](https://golfettina.github.io/Atlante/pack100/?lang=en&target=10) to support the creation of new animations.
 
 > **WORK IN PROGRESS:** Atlante is in active development. The library now contains 1,116 interactive 3D exercise models and 1027 completed free videos. Of those, 22 previously published exercises have independently reviewed metadata; the remaining 1005 have preliminary classification. A further 89 videos are still in preparation.
 
@@ -148,7 +148,7 @@ These are created 3D visual demonstrations, not footage of an athlete and not me
 
 ## Free videos, optional source packs
 
-Every MP4 video is free. Try the free bench press Blender demo. [Choose any 100 of the 1,116 editable Blender exercise sources](https://golfettina.github.io/Atlante/pack100/?lang=en) for €15 before applicable VAT, with a verified ZIP delivered privately by email within 48 hours after verified payment and valid selection code. Selected individual sources and the existing 10-exercise collection remain available through the [Atlante store](https://payhip.com/AtlanteRender). The complete-library pack is still in preparation.
+Every MP4 video and interactive GLB preview remains free. Try the free bench press Blender demo. [Choose from all 1,116 editable Blender source files](https://golfettina.github.io/Atlante/pack100/?lang=en&target=10): 1–9 for €3 each, 10–99 for €1 each in one purchase, any 100 for €15, or the complete library for €25 (before applicable VAT). Custom selections are delivered privately by email within 48 hours after verified payment and valid selection code. The complete-library ZIP is downloaded immediately from Payhip in your selected language.
 
 ## Licensing
 

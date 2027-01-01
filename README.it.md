@@ -81,7 +81,7 @@ La galleria permette di consultare gli esercizi e selezionarli in base al muscol
 
 ## Sorgenti Blender facoltativi
 
-Tutti i video MP4 sono gratuiti. Prova la [demo Blender gratuita della panca piana](https://github.com/golfettina/Atlante/releases/tag/v0.1.0). [Scegli 100 dei 1.116 sorgenti Blender modificabili](https://golfettina.github.io/Atlante/pack100/?lang=it) per 15 € (IVA eventuale esclusa), con ZIP verificato consegnato tramite link privato via email entro 48 ore dal pagamento verificato e dal codice di selezione valido. Alcuni sorgenti singoli e la raccolta esistente da 10 esercizi restano disponibili nello [store Atlante](https://payhip.com/AtlanteRender). Il pacchetto dell’intera libreria è in preparazione.
+Tutti i video MP4 e le anteprime GLB interattive restano gratuiti. Prova la [demo Blender gratuita della panca piana](https://github.com/golfettina/Atlante/releases/tag/v0.1.0). [Scegli fra tutte le 1.116 sorgenti Blender modificabili](https://golfettina.github.io/Atlante/pack100/?lang=it&target=10): 1–9 a 3 € ciascuna, 10–99 a 1 € ciascuna in un unico acquisto, 100 a 15 € oppure la libreria completa a 25 € (IVA eventuale esclusa). Le selezioni personalizzate vengono consegnate via link privato entro 48 ore dal pagamento verificato e dal codice valido. Lo ZIP della libreria completa è scaricabile subito da Payhip nella lingua selezionata.
 
 ## Sviluppo e feedback
 
