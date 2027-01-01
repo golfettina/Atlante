@@ -1,0 +1,50 @@
+{
+  "id": 1956569029,
+  "slug": "marcia-in-piedi-con-mini-band-ai-piedi",
+  "name": "Mini-Band Standing Hip Flexor March",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1956569029.glb",
+    "bytes": 1394380,
+    "duration": 5.6,
+    "sha256": "8ff695822be56fc59b4c106ee57b26b94733d187f3cf81d28ead87c0744138a9"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Core"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1956569029/1956569029.mp4",
+  "thumbnail": "Esercizi/1956569029/1956569029.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.6,
+  "bytes": 603937,
+  "sha256": "a94366ffce412c73bc64261008cb4c2870d2414b3fa353348f4e5da1418a9df8",
+  "metadata_file": "Esercizi/1956569029/metadata.json"
+}

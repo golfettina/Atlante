@@ -1,0 +1,60 @@
+{
+  "id": 937011220,
+  "slug": "burpee-con-manubri",
+  "name": "Dumbbell burpee",
+  "equipment": [
+    "Dumbbells"
+  ],
+  "equipment_taxonomy": [
+    "Dumbbells"
+  ],
+  "primary_muscles": [
+    "Cardiovascular system"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves",
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/937011220.glb",
+    "bytes": 1439128,
+    "duration": 5.5,
+    "sha256": "3f8c286e7845b8198050f73ae0a1c11468b410f0e19367af8a05ea4b1c7d3144"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Cardiovascular system"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves",
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Dumbbells"
+    ]
+  },
+  "movement_type": "Dynamic conditioning",
+  "description": "A dynamic movement involving coordinated force production or landing. This preview describes the movement family; the exact sequence is not yet demonstrated.",
+  "video": "Esercizi/937011220/937011220.mp4",
+  "thumbnail": "Esercizi/937011220/937011220.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.5,
+  "bytes": 624356,
+  "sha256": "e334fe1a2b93b3e3401bdb4cc30fe35690caf422cf4e0d6297a27ef35270be4c",
+  "metadata_file": "Esercizi/937011220/metadata.json"
+}

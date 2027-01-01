@@ -1,0 +1,54 @@
+{
+  "id": 286535279,
+  "slug": "affondo-statico",
+  "name": "Static Lunge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/286535279.glb",
+    "bytes": 1398960,
+    "duration": 5.4667,
+    "sha256": "3025f03464bbdc3e6418adcf21478bc78e356bd454736310feec5bc5c1a72436"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/286535279/286535279.mp4",
+  "thumbnail": "Esercizi/286535279/286535279.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.467,
+  "bytes": 469939,
+  "sha256": "30ca331bef44636a5c4facafed8fc76588e74bb3b8398e7e8ada9cb3327eef1c",
+  "metadata_file": "Esercizi/286535279/metadata.json"
+}

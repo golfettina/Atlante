@@ -1,0 +1,58 @@
+{
+  "id": 1070421636,
+  "slug": "affondo-incrociato-alternato-a-corpo-libero",
+  "name": "Bodyweight Alternating Curtsy Lunge",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Adductors",
+    "Calves",
+    "Hamstrings",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1070421636.glb",
+    "bytes": 1404076,
+    "duration": 5.3667,
+    "sha256": "ace7510421a6ea8e2fe7bd01efec74b0d5c9b5f19d61cd03e69d974e0351d02f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Adductors",
+      "Calves",
+      "Hamstrings",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1070421636/1070421636.mp4",
+  "thumbnail": "Esercizi/1070421636/1070421636.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.367,
+  "bytes": 710422,
+  "sha256": "6af6e25fb1917fa699b61faaab4edcac34597d18f7a69b78216d9fc0e7c3ebe7",
+  "metadata_file": "Esercizi/1070421636/metadata.json"
+}

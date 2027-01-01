@@ -1,0 +1,54 @@
+{
+  "id": 338090478,
+  "slug": "tocchi-di-tallone-in-avanti",
+  "name": "Heel Digs",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Calves",
+    "Tibialis Anterior",
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/338090478.glb",
+    "bytes": 1404136,
+    "duration": 5.5,
+    "sha256": "ad6c49f655a9f37b4cc751323d6b9b9c4d90a9720d75379ab0feb4c48b6c651e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Calves",
+      "Tibialis Anterior",
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/338090478/338090478.mp4",
+  "thumbnail": "Esercizi/338090478/338090478.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.5,
+  "bytes": 703854,
+  "sha256": "9c200247dd1230fd022313e5bcbb7da87c1558e903c76c8877156837016e3426",
+  "metadata_file": "Esercizi/338090478/metadata.json"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 1911492693,
+  "slug": "affondo-indietro-con-slider",
+  "name": "Slider Reverse Lunge",
+  "equipment": [
+    "Slider"
+  ],
+  "equipment_taxonomy": [
+    "Slider"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1911492693.glb",
+    "bytes": 1403628,
+    "duration": 5.4333,
+    "sha256": "31230ea8258a419c56cba719d6bccc1725fb338f16e3e2026c51ec3bdf05d1ea"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Slider"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1911492693/1911492693.mp4",
+  "thumbnail": "Esercizi/1911492693/1911492693.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.434,
+  "bytes": 826619,
+  "sha256": "8167ef062bd8abfb8adf3ec1348756e1d31be579e85d738522cc0addb88e0add",
+  "metadata_file": "Esercizi/1911492693/metadata.json"
+}

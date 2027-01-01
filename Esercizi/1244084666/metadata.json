@@ -1,0 +1,57 @@
+{
+  "id": 1244084666,
+  "slug": "squat-jump-su-step-e-affondo-indietro-con-bilanciere",
+  "name": "Barbell squat jump step rear lunge",
+  "equipment": [
+    "Barbell",
+    "Plyometric box"
+  ],
+  "equipment_taxonomy": [
+    "Barbell",
+    "Plyometric box"
+  ],
+  "primary_muscles": [
+    "Quadriceps"
+  ],
+  "secondary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1244084666.glb",
+    "bytes": 1445468,
+    "duration": 5.5,
+    "sha256": "ae343b4f8c17f6f828b0915a73074f0c3bada9dc40c724c33dd6259fcc4a413a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps"
+    ],
+    "secondary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Barbell",
+      "Plyometric box"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1244084666/1244084666.mp4",
+  "thumbnail": "Esercizi/1244084666/1244084666.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.5,
+  "bytes": 1167617,
+  "sha256": "b1d5561a498888b18ac649bc37491e791c6011c5dc50616dee14d96b1ec0e790",
+  "metadata_file": "Esercizi/1244084666/metadata.json"
+}

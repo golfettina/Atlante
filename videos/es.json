@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "es",
-  "count": 1015,
+  "count": 1027,
   "reviewed_count": 22,
-  "preliminary_count": 993,
+  "preliminary_count": 1005,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -1162,6 +1162,21 @@
       "fps": 30,
       "sha256": "acf555d642a23aaee3f3eea359b34788f55ae116ea4abb7d46b82986b31b6c87",
       "bytes": 251394
+    },
+    {
+      "id": 937011220,
+      "slug": "burpee-con-manubri",
+      "name": "Burpee con mancuernas",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/937011220/937011220.mp4",
+      "thumbnail": "../Esercizi/937011220/937011220.jpg",
+      "metadata_file": "../Esercizi/937011220/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.5,
+      "fps": 30,
+      "sha256": "e334fe1a2b93b3e3401bdb4cc30fe35690caf422cf4e0d6297a27ef35270be4c",
+      "bytes": 624356
     },
     {
       "id": 1794546515,
@@ -2889,6 +2904,21 @@
       "bytes": 733719
     },
     {
+      "id": 817348649,
+      "slug": "stir-the-pot-sulla-fitball",
+      "name": "Círculos de antebrazos sobre balón suizo",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/817348649/817348649.mp4",
+      "thumbnail": "../Esercizi/817348649/817348649.jpg",
+      "metadata_file": "../Esercizi/817348649/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.334,
+      "fps": 29.623,
+      "sha256": "a3b788d9d881fc1888e91d62ccab48f4e75425f0fbcf3039785235006af29b1c",
+      "bytes": 762122
+    },
+    {
       "id": 1818534839,
       "slug": "circonduzioni-della-caviglia-da-seduti",
       "name": "Círculos de la tobillo sentado",
@@ -3622,6 +3652,21 @@
       "fps": 30.0,
       "sha256": "eb6ad4929549a5b557a599e35380e20a47f275696ebfaac6b81dc861420e5bad",
       "bytes": 326596
+    },
+    {
+      "id": 1030683708,
+      "slug": "sollevamenti-a-i-da-proni",
+      "name": "Elevaciones en I boca abajo",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1030683708/1030683708.mp4",
+      "thumbnail": "../Esercizi/1030683708/1030683708.jpg",
+      "metadata_file": "../Esercizi/1030683708/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.067,
+      "fps": 29.801,
+      "sha256": "98395ea1be1752f0b5b23b5a7da1a87e0a5dde5b1d824850d3af124b8c5a3a3e",
+      "bytes": 298988
     },
     {
       "id": 1343909123,
@@ -4627,6 +4672,21 @@
       "fps": 30,
       "sha256": "f9343f58a589802c9b3e8be1630ea6994333c41a79e7db53e28cf9d495fd68ad",
       "bytes": 1509573
+    },
+    {
+      "id": 1797498394,
+      "slug": "hip-thrust-alla-macchina-leg-curl",
+      "name": "Empuje de cadera en máquina de curl femoral",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1797498394/1797498394.mp4",
+      "thumbnail": "../Esercizi/1797498394/1797498394.jpg",
+      "metadata_file": "../Esercizi/1797498394/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.6,
+      "fps": 30,
+      "sha256": "7f64c8e8fe88fddf40c071c036b1e775bb7ecad6764187a675273ec710241e5b",
+      "bytes": 531194
     },
     {
       "id": 1306147835,
@@ -8484,6 +8544,21 @@
       "bytes": 1402088
     },
     {
+      "id": 1956569029,
+      "slug": "marcia-in-piedi-con-mini-band-ai-piedi",
+      "name": "Marcha de pie con minibanda en los pies",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1956569029/1956569029.mp4",
+      "thumbnail": "../Esercizi/1956569029/1956569029.jpg",
+      "metadata_file": "../Esercizi/1956569029/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.6,
+      "fps": 30,
+      "sha256": "a94366ffce412c73bc64261008cb4c2870d2414b3fa353348f4e5da1418a9df8",
+      "bytes": 603937
+    },
+    {
       "id": 226773284,
       "slug": "military-press-a-due-braccia-con-kettlebell",
       "name": "Military press a dos brazos con kettlebell",
@@ -8797,6 +8872,21 @@
       "fps": 30.0,
       "sha256": "d85c866cb69b63f29bd558a2b828f77ea5a46cfdb31e0f936a15217121acfd9c",
       "bytes": 248202
+    },
+    {
+      "id": 2117301617,
+      "slug": "passaggio-laterale-sopra-il-box",
+      "name": "Paso lateral sobre cajón",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2117301617/2117301617.mp4",
+      "thumbnail": "../Esercizi/2117301617/2117301617.jpg",
+      "metadata_file": "../Esercizi/2117301617/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.4,
+      "fps": 30.0,
+      "sha256": "e36142d16dd304deeedfb8dff8219a04ca2cdd3eccc123971cd936350d56579d",
+      "bytes": 594335
     },
     {
       "id": 611731262,
@@ -13464,6 +13554,21 @@
       "bytes": 1028319
     },
     {
+      "id": 1244084666,
+      "slug": "squat-jump-su-step-e-affondo-indietro-con-bilanciere",
+      "name": "Sentadilla con salto a escalón y zancada atrás con barra",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1244084666/1244084666.mp4",
+      "thumbnail": "../Esercizi/1244084666/1244084666.jpg",
+      "metadata_file": "../Esercizi/1244084666/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.5,
+      "fps": 30.0,
+      "sha256": "b1d5561a498888b18ac649bc37491e791c6011c5dc50616dee14d96b1ec0e790",
+      "bytes": 1167617
+    },
+    {
       "id": 1382368766,
       "slug": "squat-con-salto-assistito-con-cinghie-da-sospensione",
       "name": "Sentadilla con salto asistido con correas de suspensión",
@@ -14529,6 +14634,21 @@
       "bytes": 369707
     },
     {
+      "id": 283988874,
+      "slug": "tirata-alta-con-kettlebell-a-un-braccio",
+      "name": "Tirón alto unilateral con pesa rusa",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/283988874/283988874.mp4",
+      "thumbnail": "../Esercizi/283988874/283988874.jpg",
+      "metadata_file": "../Esercizi/283988874/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.4,
+      "fps": 30.0,
+      "sha256": "9e6a1ef48d7a83e14294d797d8778aee980584d6a71f7d936d9397fccd990442",
+      "bytes": 939400
+    },
+    {
       "id": 21802481,
       "slug": "trazione-dell-arciere-con-elastico-in-piedi",
       "name": "Tirón de arquero con banda de pie",
@@ -14587,6 +14707,21 @@
       "fps": 30.0,
       "sha256": "3c9590e3b6b86eb4dc01f1a8c0c0ba13556f690c5036f08e3c86a735cc5ba73a",
       "bytes": 511126
+    },
+    {
+      "id": 338090478,
+      "slug": "tocchi-di-tallone-in-avanti",
+      "name": "Toques de talón hacia delante",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/338090478/338090478.mp4",
+      "thumbnail": "../Esercizi/338090478/338090478.jpg",
+      "metadata_file": "../Esercizi/338090478/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.5,
+      "fps": 30.0,
+      "sha256": "9c200247dd1230fd022313e5bcbb7da87c1558e903c76c8877156837016e3426",
+      "bytes": 703854
     },
     {
       "id": 1686525034,
@@ -14752,6 +14887,51 @@
       "fps": 30.0,
       "sha256": "5e34ee97c739b5f7ab554416d57b5d1db6363b9f6457532065a45b79dc24b05d",
       "bytes": 1307144
+    },
+    {
+      "id": 1911492693,
+      "slug": "affondo-indietro-con-slider",
+      "name": "Zancada atrás con disco deslizante",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1911492693/1911492693.mp4",
+      "thumbnail": "../Esercizi/1911492693/1911492693.jpg",
+      "metadata_file": "../Esercizi/1911492693/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.434,
+      "fps": 30.0,
+      "sha256": "8167ef062bd8abfb8adf3ec1348756e1d31be579e85d738522cc0addb88e0add",
+      "bytes": 826619
+    },
+    {
+      "id": 1070421636,
+      "slug": "affondo-incrociato-alternato-a-corpo-libero",
+      "name": "Zancada cruzada alterna con peso corporal",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1070421636/1070421636.mp4",
+      "thumbnail": "../Esercizi/1070421636/1070421636.jpg",
+      "metadata_file": "../Esercizi/1070421636/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.367,
+      "fps": 30.0,
+      "sha256": "6af6e25fb1917fa699b61faaab4edcac34597d18f7a69b78216d9fc0e7c3ebe7",
+      "bytes": 710422
+    },
+    {
+      "id": 286535279,
+      "slug": "affondo-statico",
+      "name": "Zancada estática",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/286535279/286535279.mp4",
+      "thumbnail": "../Esercizi/286535279/286535279.jpg",
+      "metadata_file": "../Esercizi/286535279/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.467,
+      "fps": 30,
+      "sha256": "30ca331bef44636a5c4facafed8fc76588e74bb3b8398e7e8ada9cb3327eef1c",
+      "bytes": 469939
     },
     {
       "id": 1930884924,

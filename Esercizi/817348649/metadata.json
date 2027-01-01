@@ -1,0 +1,52 @@
+{
+  "id": 817348649,
+  "slug": "stir-the-pot-sulla-fitball",
+  "name": "Stir the Pot",
+  "equipment": [
+    "Stability ball"
+  ],
+  "equipment_taxonomy": [
+    "Stability ball"
+  ],
+  "primary_muscles": [
+    "Core"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Glutes"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/817348649.glb",
+    "bytes": 1370464,
+    "duration": 5.3333,
+    "sha256": "84f4ab862675c6dcb34a7368c1dd08d1a5a02bfbc874628e668c150d69bf88c3"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Core"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Glutes"
+    ],
+    "equipment": [
+      "Stability ball"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/817348649/817348649.mp4",
+  "thumbnail": "Esercizi/817348649/817348649.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.623,
+  "duration_seconds": 5.334,
+  "bytes": 762122,
+  "sha256": "a3b788d9d881fc1888e91d62ccab48f4e75425f0fbcf3039785235006af29b1c",
+  "metadata_file": "Esercizi/817348649/metadata.json"
+}

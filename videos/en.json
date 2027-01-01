@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "en",
-  "count": 1015,
+  "count": 1027,
   "reviewed_count": 22,
-  "preliminary_count": 993,
+  "preliminary_count": 1005,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -2124,6 +2124,21 @@
       "bytes": 455708
     },
     {
+      "id": 1244084666,
+      "slug": "squat-jump-su-step-e-affondo-indietro-con-bilanciere",
+      "name": "Barbell squat jump step rear lunge",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1244084666/1244084666.mp4",
+      "thumbnail": "../Esercizi/1244084666/1244084666.jpg",
+      "metadata_file": "../Esercizi/1244084666/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.5,
+      "fps": 30.0,
+      "sha256": "b1d5561a498888b18ac649bc37491e791c6011c5dc50616dee14d96b1ec0e790",
+      "bytes": 1167617
+    },
+    {
       "id": 1001722897,
       "slug": "rollout-con-bilanciere-partendo-in-piedi",
       "name": "Barbell Standing Ab Rollout",
@@ -2559,6 +2574,21 @@
       "bytes": 573590
     },
     {
+      "id": 1070421636,
+      "slug": "affondo-incrociato-alternato-a-corpo-libero",
+      "name": "Bodyweight Alternating Curtsy Lunge",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1070421636/1070421636.mp4",
+      "thumbnail": "../Esercizi/1070421636/1070421636.jpg",
+      "metadata_file": "../Esercizi/1070421636/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.367,
+      "fps": 30.0,
+      "sha256": "6af6e25fb1917fa699b61faaab4edcac34597d18f7a69b78216d9fc0e7c3ebe7",
+      "bytes": 710422
+    },
+    {
       "id": 321902829,
       "slug": "affondi-laterali-alternati-a-corpo-libero",
       "name": "Bodyweight Alternating Lateral Lunge",
@@ -2887,6 +2917,21 @@
       "fps": 30,
       "sha256": "b2fbf21aa18db22024be1f811fa7a6a8bba134c9ba2151bc3e1eef4489a92904",
       "bytes": 729070
+    },
+    {
+      "id": 2117301617,
+      "slug": "passaggio-laterale-sopra-il-box",
+      "name": "Box Step-Over",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2117301617/2117301617.mp4",
+      "thumbnail": "../Esercizi/2117301617/2117301617.jpg",
+      "metadata_file": "../Esercizi/2117301617/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.4,
+      "fps": 30.0,
+      "sha256": "e36142d16dd304deeedfb8dff8219a04ca2cdd3eccc123971cd936350d56579d",
+      "bytes": 594335
     },
     {
       "id": 1363387426,
@@ -4792,6 +4837,21 @@
       "fps": 30,
       "sha256": "50ab8181d7487738a0d9ca3ec23eaeb164ccfb829adf19027527d477f40edf16",
       "bytes": 535401
+    },
+    {
+      "id": 937011220,
+      "slug": "burpee-con-manubri",
+      "name": "Dumbbell burpee",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/937011220/937011220.mp4",
+      "thumbnail": "../Esercizi/937011220/937011220.jpg",
+      "metadata_file": "../Esercizi/937011220/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.5,
+      "fps": 30,
+      "sha256": "e334fe1a2b93b3e3401bdb4cc30fe35690caf422cf4e0d6297a27ef35270be4c",
+      "bytes": 624356
     },
     {
       "id": 308033994,
@@ -7494,6 +7554,21 @@
       "bytes": 1555534
     },
     {
+      "id": 338090478,
+      "slug": "tocchi-di-tallone-in-avanti",
+      "name": "Heel Digs",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/338090478/338090478.mp4",
+      "thumbnail": "../Esercizi/338090478/338090478.jpg",
+      "metadata_file": "../Esercizi/338090478/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.5,
+      "fps": 30.0,
+      "sha256": "9c200247dd1230fd022313e5bcbb7da87c1558e903c76c8877156837016e3426",
+      "bytes": 703854
+    },
+    {
       "id": 408826632,
       "slug": "squat-frontale-con-manubri-e-talloni-rialzati",
       "name": "Heel Elevated Dumbbell Front Squat",
@@ -8244,6 +8319,21 @@
       "bytes": 598878
     },
     {
+      "id": 283988874,
+      "slug": "tirata-alta-con-kettlebell-a-un-braccio",
+      "name": "Kettlebell High Pull",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/283988874/283988874.mp4",
+      "thumbnail": "../Esercizi/283988874/283988874.jpg",
+      "metadata_file": "../Esercizi/283988874/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.4,
+      "fps": 30.0,
+      "sha256": "9e6a1ef48d7a83e14294d797d8778aee980584d6a71f7d936d9397fccd990442",
+      "bytes": 939400
+    },
+    {
       "id": 813732894,
       "slug": "hip-thrust-con-kettlebell",
       "name": "Kettlebell Hip Thrust",
@@ -8857,6 +8947,21 @@
       "fps": 30,
       "sha256": "afbfe314b566c902e626fe2593d8bb086ea620ba3a31bb1ddc446a4996457152",
       "bytes": 244505
+    },
+    {
+      "id": 1797498394,
+      "slug": "hip-thrust-alla-macchina-leg-curl",
+      "name": "Leg Curl Machine Hip Thrust",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1797498394/1797498394.mp4",
+      "thumbnail": "../Esercizi/1797498394/1797498394.jpg",
+      "metadata_file": "../Esercizi/1797498394/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.6,
+      "fps": 30,
+      "sha256": "7f64c8e8fe88fddf40c071c036b1e775bb7ecad6764187a675273ec710241e5b",
+      "bytes": 531194
     },
     {
       "id": 1191123342,
@@ -9669,6 +9774,21 @@
       "bytes": 576548
     },
     {
+      "id": 1956569029,
+      "slug": "marcia-in-piedi-con-mini-band-ai-piedi",
+      "name": "Mini-Band Standing Hip Flexor March",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1956569029/1956569029.mp4",
+      "thumbnail": "../Esercizi/1956569029/1956569029.jpg",
+      "metadata_file": "../Esercizi/1956569029/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.6,
+      "fps": 30,
+      "sha256": "a94366ffce412c73bc64261008cb4c2870d2414b3fa353348f4e5da1418a9df8",
+      "bytes": 603937
+    },
+    {
       "id": 969038805,
       "slug": "piegamenti-hindu",
       "name": "Modified Hindu Push-Up",
@@ -10312,6 +10432,21 @@
       "fps": 30,
       "sha256": "c246c040824ca615f19f9df987a48d8d81e16f74e9319e5a9b96477433faeed9",
       "bytes": 536477
+    },
+    {
+      "id": 1030683708,
+      "slug": "sollevamenti-a-i-da-proni",
+      "name": "Prone I Raises",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1030683708/1030683708.mp4",
+      "thumbnail": "../Esercizi/1030683708/1030683708.jpg",
+      "metadata_file": "../Esercizi/1030683708/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.067,
+      "fps": 29.801,
+      "sha256": "98395ea1be1752f0b5b23b5a7da1a87e0a5dde5b1d824850d3af124b8c5a3a3e",
+      "bytes": 298988
     },
     {
       "id": 1915619896,
@@ -12399,6 +12534,21 @@
       "bytes": 1069987
     },
     {
+      "id": 1911492693,
+      "slug": "affondo-indietro-con-slider",
+      "name": "Slider Reverse Lunge",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1911492693/1911492693.mp4",
+      "thumbnail": "../Esercizi/1911492693/1911492693.jpg",
+      "metadata_file": "../Esercizi/1911492693/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.434,
+      "fps": 30.0,
+      "sha256": "8167ef062bd8abfb8adf3ec1348756e1d31be579e85d738522cc0addb88e0add",
+      "bytes": 826619
+    },
+    {
       "id": 1255178486,
       "slug": "lento-dietro-da-seduto-al-multipower",
       "name": "Smith behind neck press",
@@ -13299,6 +13449,21 @@
       "bytes": 448419
     },
     {
+      "id": 286535279,
+      "slug": "affondo-statico",
+      "name": "Static Lunge",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/286535279/286535279.mp4",
+      "thumbnail": "../Esercizi/286535279/286535279.jpg",
+      "metadata_file": "../Esercizi/286535279/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.467,
+      "fps": 30,
+      "sha256": "30ca331bef44636a5c4facafed8fc76588e74bb3b8398e7e8ada9cb3327eef1c",
+      "bytes": 469939
+    },
+    {
       "id": 628311561,
       "slug": "pedalata-a-ritmo-costante",
       "name": "Steady State Ride",
@@ -13372,6 +13537,21 @@
       "fps": 30,
       "sha256": "2cd954a24a850b0e797187219c3538cb9b6caa8d404de75bbef82c75891ae0d3",
       "bytes": 1150883
+    },
+    {
+      "id": 817348649,
+      "slug": "stir-the-pot-sulla-fitball",
+      "name": "Stir the Pot",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/817348649/817348649.mp4",
+      "thumbnail": "../Esercizi/817348649/817348649.jpg",
+      "metadata_file": "../Esercizi/817348649/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 5.334,
+      "fps": 29.623,
+      "sha256": "a3b788d9d881fc1888e91d62ccab48f4e75425f0fbcf3039785235006af29b1c",
+      "bytes": 762122
     },
     {
       "id": 1174059667,

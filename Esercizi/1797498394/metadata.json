@@ -1,0 +1,50 @@
+{
+  "id": 1797498394,
+  "slug": "hip-thrust-alla-macchina-leg-curl",
+  "name": "Leg Curl Machine Hip Thrust",
+  "equipment": [
+    "Machine"
+  ],
+  "equipment_taxonomy": [
+    "Machine"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1797498394.glb",
+    "bytes": 1395336,
+    "duration": 5.6,
+    "sha256": "0fad010fd0d2e4d6255014261bfd08c405e8a1ec379397c94174755770bc77bd"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings"
+    ],
+    "equipment": [
+      "Machine"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/1797498394/1797498394.mp4",
+  "thumbnail": "Esercizi/1797498394/1797498394.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 5.6,
+  "bytes": 531194,
+  "sha256": "7f64c8e8fe88fddf40c071c036b1e775bb7ecad6764187a675273ec710241e5b",
+  "metadata_file": "Esercizi/1797498394/metadata.json"
+}

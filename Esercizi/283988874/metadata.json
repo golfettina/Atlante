@@ -1,0 +1,58 @@
+{
+  "id": 283988874,
+  "slug": "tirata-alta-con-kettlebell-a-un-braccio",
+  "name": "Kettlebell High Pull",
+  "equipment": [
+    "Kettlebell"
+  ],
+  "equipment_taxonomy": [
+    "Kettlebell"
+  ],
+  "primary_muscles": [
+    "Glutes",
+    "Hamstrings",
+    "Shoulders"
+  ],
+  "secondary_muscles": [
+    "Trapezius",
+    "Forearms",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/283988874.glb",
+    "bytes": 1390384,
+    "duration": 5.4,
+    "sha256": "dba2d38336c90a55fb6f58f8a4e92c458a3ba445028c17cbffb6bba9db25e0df"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes",
+      "Hamstrings",
+      "Shoulders"
+    ],
+    "secondary_muscles": [
+      "Trapezius",
+      "Forearms",
+      "Core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ]
+  },
+  "movement_type": "Upper-body pulling",
+  "description": "An upper-body pulling pattern involving the shoulder girdle. The grip, support and direction distinguish the variation.",
+  "video": "Esercizi/283988874/283988874.mp4",
+  "thumbnail": "Esercizi/283988874/283988874.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30.0,
+  "duration_seconds": 5.4,
+  "bytes": 939400,
+  "sha256": "9e6a1ef48d7a83e14294d797d8778aee980584d6a71f7d936d9397fccd990442",
+  "metadata_file": "Esercizi/283988874/metadata.json"
+}
