@@ -1,0 +1,55 @@
+{
+  "id": 738920639,
+  "slug": "test-della-posizione-streamline-al-muro",
+  "name": "Wall Streamline Position Test",
+  "equipment": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight",
+    "Wall"
+  ],
+  "primary_muscles": [
+    "Back"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/738920639.glb",
+    "bytes": 1322712,
+    "duration": 7.9333,
+    "sha256": "122ac6b4930656bf390e2f441068f05cf57374369d0cc08507eb771cc90a029f"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Back"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Wall"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/738920639/738920639.mp4",
+  "thumbnail": "Esercizi/738920639/738920639.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.934,
+  "bytes": 458291,
+  "sha256": "91c750f52447bc1311164a8a81efc5d0805fe71b01f27c1e39c208d5c57fee6a",
+  "metadata_file": "Esercizi/738920639/metadata.json"
+}

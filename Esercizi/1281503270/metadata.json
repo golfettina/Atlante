@@ -1,0 +1,54 @@
+{
+  "id": 1281503270,
+  "slug": "affondi-con-salto",
+  "name": "Lunge with jump",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Quadriceps",
+    "Hamstrings",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1281503270.glb",
+    "bytes": 1415860,
+    "duration": 7.5,
+    "sha256": "13cc725625d60eacd2327494102b1e7e605770b2e4a97ec17d22fb37b214f0d7"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Quadriceps",
+      "Hamstrings",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Unilateral lower-body movement",
+  "description": "A lower-body movement emphasizing one leg at a time, with balance and control through the hip and knee.",
+  "video": "Esercizi/1281503270/1281503270.mp4",
+  "thumbnail": "Esercizi/1281503270/1281503270.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.5,
+  "bytes": 758161,
+  "sha256": "2ed0b3f15d9ccf0bdcdac57a54af6e0b8cd4e07a42e63b9c6a5f8138599e588e",
+  "metadata_file": "Esercizi/1281503270/metadata.json"
+}

@@ -1,0 +1,52 @@
+{
+  "id": 1969705151,
+  "slug": "step-touch",
+  "name": "Step Touch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Quadriceps",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1969705151.glb",
+    "bytes": 1422452,
+    "duration": 7.3333,
+    "sha256": "7e36bc8a0a75eb440fca2fca018f851cec726825bbf96d60c0884911fa62424e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Quadriceps",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1969705151/1969705151.mp4",
+  "thumbnail": "Esercizi/1969705151/1969705151.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.334,
+  "bytes": 1195582,
+  "sha256": "d8c664fe6095dfd556d8f5a9c9bbe3a0ed44e03ac7ad4e6f8259d45b3e8d5129",
+  "metadata_file": "Esercizi/1969705151/metadata.json"
+}

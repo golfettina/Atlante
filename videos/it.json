@@ -1,9 +1,9 @@
 {
   "project": "Atlante",
   "locale": "it",
-  "count": 1078,
+  "count": 1088,
   "reviewed_count": 22,
-  "preliminary_count": 1056,
+  "preliminary_count": 1066,
   "license": "CC BY 4.0",
   "attribution": "https://github.com/golfettina/Atlante/blob/main/ATTRIBUTION.md",
   "note": "Video URLs are relative to this manifest. Reviewed SDK catalog remains separate. Preliminary exercise classifications are not independently reviewed or tutorials.",
@@ -397,6 +397,21 @@
       "fps": 30.0,
       "sha256": "6921e670c3112e0f8b839e76b4fc9c5f7a149250755a9039c133808350381b94",
       "bytes": 517258
+    },
+    {
+      "id": 1281503270,
+      "slug": "affondi-con-salto",
+      "name": "Affondi con salto",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1281503270/1281503270.mp4",
+      "thumbnail": "../Esercizi/1281503270/1281503270.jpg",
+      "metadata_file": "../Esercizi/1281503270/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.5,
+      "fps": 30,
+      "sha256": "2ed0b3f15d9ccf0bdcdac57a54af6e0b8cd4e07a42e63b9c6a5f8138599e588e",
+      "bytes": 758161
     },
     {
       "id": 1060022139,
@@ -6129,6 +6144,36 @@
       "bytes": 594176
     },
     {
+      "id": 1585052564,
+      "slug": "flessioni-circolari-del-busto-con-mani-unite",
+      "name": "Flessioni circolari del busto con mani unite",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1585052564/1585052564.mp4",
+      "thumbnail": "../Esercizi/1585052564/1585052564.jpg",
+      "metadata_file": "../Esercizi/1585052564/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.9,
+      "fps": 30,
+      "sha256": "fa88a255666297634a345034e7584d931448f69ff86208cbade09e9b779cfd5d",
+      "bytes": 683014
+    },
+    {
+      "id": 1694894249,
+      "slug": "flessioni-circolari-del-busto-con-mani-unite-e-palmi-ruotati",
+      "name": "Flessioni circolari del busto con mani unite e palmi ruotati",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1694894249/1694894249.mp4",
+      "thumbnail": "../Esercizi/1694894249/1694894249.jpg",
+      "metadata_file": "../Esercizi/1694894249/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.9,
+      "fps": 30,
+      "sha256": "86c2408bfb388a8c475af5cb2961193d6d9745761e9dea3809672d6946e62712",
+      "bytes": 747764
+    },
+    {
       "id": 860836836,
       "slug": "flessioni-dei-polsi-con-elastico",
       "name": "Flessioni dei polsi con elastico",
@@ -6172,6 +6217,21 @@
       "fps": 30.0,
       "sha256": "2b5bf60bf9f73bbc8b2828f521caa0bc433424c0bb5175453334a42376f5b4b1",
       "bytes": 282312
+    },
+    {
+      "id": 1227703640,
+      "slug": "flessioni-del-busto-con-tocco-incrociato-dei-piedi",
+      "name": "Flessioni del busto con tocco incrociato dei piedi",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1227703640/1227703640.mp4",
+      "thumbnail": "../Esercizi/1227703640/1227703640.jpg",
+      "metadata_file": "../Esercizi/1227703640/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8,
+      "fps": 30,
+      "sha256": "3583c2c7e4883b06774ef1c3e0e231e0b5a3256ee3c72446fe53b88f98de5ab3",
+      "bytes": 684482
     },
     {
       "id": 2128680947,
@@ -6804,6 +6864,21 @@
       "bytes": 705094
     },
     {
+      "id": 380524917,
+      "slug": "good-morning-con-bilanciere",
+      "name": "Good morning con bilanciere",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/380524917/380524917.mp4",
+      "thumbnail": "../Esercizi/380524917/380524917.jpg",
+      "metadata_file": "../Esercizi/380524917/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 8,
+      "fps": 30,
+      "sha256": "02f3fbe4a227141dd63af05900d3d65618c3408eb5477c7ef984939b700ddaa0",
+      "bytes": 1362054
+    },
+    {
       "id": 1342497016,
       "slug": "good-morning-con-elastico",
       "name": "Good morning con elastico",
@@ -7177,6 +7252,21 @@
       "fps": 30,
       "sha256": "81f90d90c622ce795ff73fa62b11f9e1e68b0ada1b6b446154ffbbb2346cecbd",
       "bytes": 383870
+    },
+    {
+      "id": 38264618,
+      "slug": "inversione-della-caviglia-con-elastico",
+      "name": "Inversione della caviglia con elastico",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/38264618/38264618.mp4",
+      "thumbnail": "../Esercizi/38264618/38264618.jpg",
+      "metadata_file": "../Esercizi/38264618/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.734,
+      "fps": 29.74,
+      "sha256": "cb8d9a000496190c2cb089b88a0a78fb6afdc5c98f7365768d0c15ba1cbf8893",
+      "bytes": 335698
     },
     {
       "id": 450929453,
@@ -9037,6 +9127,21 @@
       "fps": 30.0,
       "sha256": "67254d901933d78f9cb7637da5129ab3d0790b4b25400904f48eb82f81e09fb1",
       "bytes": 361455
+    },
+    {
+      "id": 1767268098,
+      "slug": "piegamento-negativo",
+      "name": "Piegamento negativo",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1767268098/1767268098.mp4",
+      "thumbnail": "../Esercizi/1767268098/1767268098.jpg",
+      "metadata_file": "../Esercizi/1767268098/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.4,
+      "fps": 30,
+      "sha256": "d58015435b449df64dbb71dcf15e4f30a3abc74e4c54818d2f93a97eb23aa26a",
+      "bytes": 1233111
     },
     {
       "id": 1559060850,
@@ -13674,6 +13779,21 @@
       "bytes": 285885
     },
     {
+      "id": 1969705151,
+      "slug": "step-touch",
+      "name": "Step touch",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/1969705151/1969705151.mp4",
+      "thumbnail": "../Esercizi/1969705151/1969705151.jpg",
+      "metadata_file": "../Esercizi/1969705151/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.334,
+      "fps": 30,
+      "sha256": "d8c664fe6095dfd556d8f5a9c9bbe3a0ed44e03ac7ad4e6f8259d45b3e8d5129",
+      "bytes": 1195582
+    },
+    {
       "id": 1914622071,
       "slug": "step-down-in-equilibrio-con-tallone-sospeso",
       "name": "Step-down in equilibrio con tallone sospeso",
@@ -14994,6 +15114,21 @@
       "bytes": 498022
     },
     {
+      "id": 738920639,
+      "slug": "test-della-posizione-streamline-al-muro",
+      "name": "Test della posizione streamline al muro",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/738920639/738920639.mp4",
+      "thumbnail": "../Esercizi/738920639/738920639.jpg",
+      "metadata_file": "../Esercizi/738920639/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.934,
+      "fps": 30,
+      "sha256": "91c750f52447bc1311164a8a81efc5d0805fe71b01f27c1e39c208d5c57fee6a",
+      "bytes": 458291
+    },
+    {
       "id": 1417040337,
       "slug": "test-dello-step-di-3-minuti",
       "name": "Test dello step di 3 minuti",
@@ -15022,6 +15157,21 @@
       "fps": 30,
       "sha256": "0de47d009e2c0083dbe3f9cf6895f6601ca0519bbc660bc212358f5d505c7652",
       "bytes": 335005
+    },
+    {
+      "id": 2050559239,
+      "slug": "test-di-compressione-degli-adduttori-a-ginocchia-piegate",
+      "name": "Test di compressione degli adduttori a ginocchia piegate",
+      "classification_status": "preliminary_project_registry",
+      "video": "../Esercizi/2050559239/2050559239.mp4",
+      "thumbnail": "../Esercizi/2050559239/2050559239.jpg",
+      "metadata_file": "../Esercizi/2050559239/metadata.json",
+      "width": 1920,
+      "height": 1080,
+      "duration_seconds": 7.6,
+      "fps": 30,
+      "sha256": "9e4688adf68580784b811971f5f7f70ef4025311ec3547a7ebc283a9c9050ebf",
+      "bytes": 391975
     },
     {
       "id": 1123683557,

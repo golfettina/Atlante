@@ -14,20 +14,20 @@ Video Full HD gratuiti · gruppi muscolari evidenziati · sorgenti Blender modif
 
 [Guida per sviluppatori](https://golfettina.github.io/Atlante/developers/it/) · [Catalogo JSON in italiano](locales/it/catalog.json) · [Scarica i video](https://github.com/golfettina/Atlante/releases/download/v0.3.2/Atlante-v0.3.2-videos-it.zip)
 
-**IN SVILUPPO** · **1.116 esercizi 3D interattivi · 1078 video Full HD disponibili** · [CC BY 4.0](LICENSE)
+**IN SVILUPPO** · **1.116 esercizi 3D interattivi · 1088 video Full HD disponibili** · [CC BY 4.0](LICENSE)
 
-[Indice dei video gratuiti — Italiano](videos/it.json) · [English](videos/en.json) · [Español](videos/es.json). Include tutti gli 1078 MP4 completati, ID, percorsi e checksum. I 22 originali hanno classificazioni revisionate; gli altri 1056 hanno metadati preliminari del registro. Il catalogo SDK dei 22 e i pacchetti sorgente rimangono invariati.
+[Indice dei video gratuiti — Italiano](videos/it.json) · [English](videos/en.json) · [Español](videos/es.json). Include tutti gli 1088 MP4 completati, ID, percorsi e checksum. I 22 originali hanno classificazioni revisionate; gli altri 1066 hanno metadati preliminari del registro. Il catalogo SDK dei 22 e i pacchetti sorgente rimangono invariati.
 
 **[Manifest dei GLB (JSON)](https://golfettina.github.io/Atlante/models3d.json) · [Sfoglia il ramo dei GLB](https://github.com/golfettina/Atlante/tree/atlante-3d-assets/models) · [Guida all’integrazione 3D interattiva](https://golfettina.github.io/Atlante/developers/it/#glb)**
 
 
-[Indice degli esercizi aggiuntivi (1.094 voci, di cui 38 in attesa di MP4)](preview/it.json)
+[Indice degli esercizi aggiuntivi (1.094 voci, di cui 28 in attesa di MP4)](preview/it.json)
 
 </div>
 
 ## Cos’è Atlante
 
-Atlante offre una libreria visiva coerente a chi sviluppa app di fitness, crea contenuti o progetta interfacce. Ogni esercizio è animato in Blender con un personaggio 3D e con i gruppi muscolari evidenziati. Ogni MP4 pubblicato è gratuito. Sono già disponibili 1.116 modelli GLB e 1078 video MP4; gli altri 38 video sono in preparazione.
+Atlante offre una libreria visiva coerente a chi sviluppa app di fitness, crea contenuti o progetta interfacce. Ogni esercizio è animato in Blender con un personaggio 3D e con i gruppi muscolari evidenziati. Ogni MP4 pubblicato è gratuito. Sono già disponibili 1.116 modelli GLB e 1088 video MP4; gli altri 28 video sono in preparazione.
 
 ## Modelli 3D interattivi (GLB)
 

@@ -1,0 +1,54 @@
+{
+  "id": 1227703640,
+  "slug": "flessioni-del-busto-con-tocco-incrociato-dei-piedi",
+  "name": "Arms Apart Circular Toe Touch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1227703640.glb",
+    "bytes": 1411348,
+    "duration": 8.0,
+    "sha256": "296dd8cdd1499700a9ce840e611644f918926b23462e70279af4b7719ad3672a"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1227703640/1227703640.mp4",
+  "thumbnail": "Esercizi/1227703640/1227703640.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8,
+  "bytes": 684482,
+  "sha256": "3583c2c7e4883b06774ef1c3e0e231e0b5a3256ee3c72446fe53b88f98de5ab3",
+  "metadata_file": "Esercizi/1227703640/metadata.json"
+}

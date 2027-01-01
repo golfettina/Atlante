@@ -1,0 +1,54 @@
+{
+  "id": 1585052564,
+  "slug": "flessioni-circolari-del-busto-con-mani-unite",
+  "name": "Hands Clasped Circular Toe Touch",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Hamstrings",
+    "Quadriceps",
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1585052564.glb",
+    "bytes": 1407052,
+    "duration": 7.9,
+    "sha256": "ccb616db35f99d78bed74d1b03d24241a9a0fdc50c47d791f6d8fcf4b0ab98e0"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Hamstrings",
+      "Quadriceps",
+      "Calves"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Movement demonstration",
+  "description": "Follow the animated model to observe the movement and equipment for this variation. The full tutorial is in preparation.",
+  "video": "Esercizi/1585052564/1585052564.mp4",
+  "thumbnail": "Esercizi/1585052564/1585052564.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.9,
+  "bytes": 683014,
+  "sha256": "fa88a255666297634a345034e7584d931448f69ff86208cbade09e9b779cfd5d",
+  "metadata_file": "Esercizi/1585052564/metadata.json"
+}

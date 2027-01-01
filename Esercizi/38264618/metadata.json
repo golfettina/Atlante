@@ -1,0 +1,50 @@
+{
+  "id": 38264618,
+  "slug": "inversione-della-caviglia-con-elastico",
+  "name": "Banded Ankle Inversion / Posterior Tibialis Pull",
+  "equipment": [
+    "Resistance band"
+  ],
+  "equipment_taxonomy": [
+    "Resistance band"
+  ],
+  "primary_muscles": [
+    "Tibialis Anterior"
+  ],
+  "secondary_muscles": [
+    "Calves"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/38264618.glb",
+    "bytes": 1421700,
+    "duration": 7.7333,
+    "sha256": "3f89924e577ef1bacdae443a78c8258b3e37f75bdd591a11133f0c8846e25d17"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Tibialis Anterior"
+    ],
+    "secondary_muscles": [
+      "Calves"
+    ],
+    "equipment": [
+      "Resistance band"
+    ]
+  },
+  "movement_type": "Ankle movement",
+  "description": "An ankle-focused exercise. The direction of movement and position are indicated in the exercise title.",
+  "video": "Esercizi/38264618/38264618.mp4",
+  "thumbnail": "Esercizi/38264618/38264618.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 29.74,
+  "duration_seconds": 7.734,
+  "bytes": 335698,
+  "sha256": "cb8d9a000496190c2cb089b88a0a78fb6afdc5c98f7365768d0c15ba1cbf8893",
+  "metadata_file": "Esercizi/38264618/metadata.json"
+}

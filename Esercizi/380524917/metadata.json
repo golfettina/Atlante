@@ -1,0 +1,52 @@
+{
+  "id": 380524917,
+  "slug": "good-morning-con-bilanciere",
+  "name": "Barbell Good Morning, bar on the upper back",
+  "equipment": [
+    "Barbell"
+  ],
+  "equipment_taxonomy": [
+    "Barbell"
+  ],
+  "primary_muscles": [
+    "Hamstrings",
+    "Glutes"
+  ],
+  "secondary_muscles": [
+    "Lower Back"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/380524917.glb",
+    "bytes": 1435552,
+    "duration": 8.0,
+    "sha256": "81bf2c6a2d7904f452617c9431b82f763bc876d1d65f9d557b3479b46081e00e"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Hamstrings",
+      "Glutes"
+    ],
+    "secondary_muscles": [
+      "Lower Back"
+    ],
+    "equipment": [
+      "Barbell"
+    ]
+  },
+  "movement_type": "Hip hinge",
+  "description": "This movement is based on bending and straightening at the hip. The exact load, stance and range depend on the named variation.",
+  "video": "Esercizi/380524917/380524917.mp4",
+  "thumbnail": "Esercizi/380524917/380524917.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 8,
+  "bytes": 1362054,
+  "sha256": "02f3fbe4a227141dd63af05900d3d65618c3408eb5477c7ef984939b700ddaa0",
+  "metadata_file": "Esercizi/380524917/metadata.json"
+}

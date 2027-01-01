@@ -1,0 +1,54 @@
+{
+  "id": 1767268098,
+  "slug": "piegamento-negativo",
+  "name": "Negative Push-Up",
+  "equipment": [
+    "Bodyweight"
+  ],
+  "equipment_taxonomy": [
+    "Bodyweight"
+  ],
+  "primary_muscles": [
+    "Chest"
+  ],
+  "secondary_muscles": [
+    "Shoulders",
+    "Triceps",
+    "Core"
+  ],
+  "secondary_classification": "project_registry",
+  "availability": "video_available",
+  "media_available": true,
+  "source_available": false,
+  "classification_status": "preliminary_project_registry",
+  "interactive_3d": {
+    "url": "https://raw.githubusercontent.com/golfettina/Atlante/atlante-3d-assets/models/1767268098.glb",
+    "bytes": 1401100,
+    "duration": 7.4,
+    "sha256": "8b0db4f4a1c6fbf09153f5b792eb0ace4f311583d3ca12cca0cae07964cf0f5d"
+  },
+  "localized": {
+    "primary_muscles": [
+      "Chest"
+    ],
+    "secondary_muscles": [
+      "Shoulders",
+      "Triceps",
+      "Core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ]
+  },
+  "movement_type": "Upper-body pressing",
+  "description": "An upper-body pressing exercise involving shoulder and elbow movement. The variation determines the angle and equipment.",
+  "video": "Esercizi/1767268098/1767268098.mp4",
+  "thumbnail": "Esercizi/1767268098/1767268098.jpg",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration_seconds": 7.4,
+  "bytes": 1233111,
+  "sha256": "d58015435b449df64dbb71dcf15e4f30a3abc74e4c54818d2f93a97eb23aa26a",
+  "metadata_file": "Esercizi/1767268098/metadata.json"
+}
